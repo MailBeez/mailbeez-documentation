@@ -5,7 +5,7 @@ template: docs
 visible: false
 taxonomy:
     category: [docs]
-    tag: [SPF, DKIM, DMARC, Gmail, Yahoo, SMTP, ESP, MailBeez.Email, Zustellereignisse, Absenderdomain, Rückläufer, E-Mail-Versand]
+    tag: [SPF, DKIM, DMARC, Gmail, Yahoo, Gambio, SMTP, ESP, MailBeez.Email, List-Unsubscribe, Ein-Klick-Abmeldung, Zustellereignisse, Absenderdomain, Rückläufer, E-Mail-Versand]
 ---
 
 Dein Kaffeeshop erinnert Alex daran, Espresso nachzubestellen. Alex findet die E-Mail nicht. Wo kannst du nachsehen? Das hängt davon ab, welcher Dienst die Nachricht nach der Übergabe durch MailBeez verschickt hat.
@@ -22,9 +22,21 @@ Ein E-Mail-Versanddienst (Email Service Provider, kurz ESP) verschickt Nachricht
 | **SMTP** | SMTP-Zugang beim Anbieter | Protokoll oder Rückläufer beim Anbieter |
 | **MailBeez.Email** | Konto bei MailBeez | **Meldungen** und **Rückläufer** in MailBeez V5 |
 
-Kommen deine Bestellbestätigungen zuverlässig an, kannst du mit **Shop** denselben Versandweg nutzen. Wähle **SMTP**, wenn MailBeez eigene Zugangsdaten bei deinem Anbieter verwenden soll. Möchte dein Support eine Erinnerung direkt in MailBeez nachverfolgen, eignet sich **MailBeez.Email**.
+Kommen deine Bestellbestätigungen zuverlässig an, kannst du mit **Shop** denselben Versandweg nutzen. Wähle **SMTP**, wenn sich MailBeez direkt mit deinem Versanddienst verbinden soll. Möchte dein Support eine Erinnerung direkt in MailBeez nachverfolgen, eignet sich **MailBeez.Email**.
 
 Im selbst betriebenen Shop richtest du die Verbindung unter [Versandmethode](/configbeez/config_email_engine) ein. Bei einem gehosteten MailBeez-Konto verwaltet MailBeez Services diese Einstellungen. **MailBeez.Email V4** ist eine ältere Anbindung. Für ESP-Meldungen direkt in MailBeez brauchst du die aktuelle Methode **MailBeez.Email**.
+
+### Wie Gambio E-Mails beim Versand über Shop archiviert
+
+Mit der Versandmethode **Shop** speichert Gambio jede MailBeez-Nachricht
+in der Datenbanktabelle `emails`. Ein Newsletter an 5.000 Empfänger
+füllt das Gambio-Archiv also mit 5.000 zusätzlichen Nachrichten.
+
+Wenn du künftige MailBeez-Nachrichten außerhalb des Gambio-Archivs
+versenden möchtest, wähle in MailBeez **SMTP**. Verschickt Gambio deine
+Bestellbestätigungen über SMTP, übernimm Server, Port, Verschlüsselung
+und Zugangsdaten aus diesen Einstellungen. Du kannst auch
+**MailBeez.Email** wählen. Beide Versandwege umgehen das Gambio-Archiv.
 
 ### Was MailBeez.Email übernimmt
 
@@ -87,6 +99,29 @@ an Yahoo-Adressen, richte DMARC vor der nächsten großen Aussendung ein.
 3. Prüfe, in welchem Ordner die E-Mail angekommen ist, und antworte darauf. So siehst du, wie die Zustellung **bei diesem Postfach** funktioniert und wo Kundenantworten ankommen.
 
 Die technischen Standards findest du unter [SPF (RFC 7208)](https://www.rfc-editor.org/info/rfc7208/), [DKIM (RFC 6376)](https://www.rfc-editor.org/info/rfc6376/) und [DMARC (RFC 9989)](https://www.rfc-editor.org/info/rfc9989/).
+
+## Abmeldung direkt im Postfach ermöglichen
+
+Gmail, Yahoo Mail und andere E-Mail-Programme können neben dem Absender
+eine eigene Schaltfläche zum Abbestellen anzeigen. Damit MailBeez die
+dafür nötigen Kopfzeilen einfügt, wähle **SMTP** oder **MailBeez.Email**.
+Bei **Shop** übergibt MailBeez die Nachricht ohne diese Kopfzeilen an die
+Versandfunktion des Shops.
+
+Gmail und Yahoo verlangen von Massenversendern die Ein-Klick-Abmeldung
+für Werbe-E-Mails wie deinen Kaffee-Newsletter. Eine reine
+Bestellbestätigung ist davon ausgenommen. Lass den Abmeldelink auch im
+Newsletter selbst gut sichtbar. Wer die Abmeldung leicht findet, hat
+weniger Anlass, die Nachricht als Spam zu melden.
+[Gmail-Vorgaben zur Abmeldung](https://support.google.com/mail/answer/14229414?hl=de) · [Yahoo-Vorgaben zur Abmeldung](https://senders.yahooinc.com/faqs/)
+
+Öffne zur Kontrolle den Nachrichtenquelltext eines Newsletters in deinem
+eigenen Postfach. Unter `List-Unsubscribe` sollte eine HTTPS-Adresse
+stehen, unter `List-Unsubscribe-Post` der Wert `List-Unsubscribe=One-Click`.
+Eine gültige DKIM-Signatur muss beide Kopfzeilen abdecken. Ob die
+Schaltfläche erscheint, entscheidet der Postfachanbieter auch bei
+vorhandenen Kopfzeilen selbst.
+[Ein-Klick-Abmeldung (RFC 8058)](https://www.rfc-editor.org/rfc/rfc8058#section-3.1)
 
 <span id="zustellmeldungen"></span>
 

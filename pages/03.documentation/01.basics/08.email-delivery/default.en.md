@@ -5,7 +5,7 @@ template: docs
 visible: false
 taxonomy:
     category: [docs]
-    tag: [SPF, DKIM, DMARC, Gmail, Yahoo, SMTP, ESP, MailBeez.Email, delivery events, sender authentication, hard bounce, soft bounce]
+    tag: [SPF, DKIM, DMARC, Gmail, Yahoo, Gambio, SMTP, ESP, MailBeez.Email, List-Unsubscribe, one-click unsubscribe, delivery events, sender authentication, hard bounce, soft bounce]
 ---
 
 Your coffee shop sends Alex a reminder to reorder espresso. When Alex asks where it went, the first question is who handled the email after MailBeez sent it. Your sending method determines where you can look for the answer.
@@ -22,9 +22,20 @@ An email service provider (ESP) sends email on your behalf. SMTP is the protocol
 | **SMTP** | Your provider’s SMTP server and login | Provider log or bounce mailbox |
 | **MailBeez.Email** | Your service account | **Updates** and **Bounces** in MailBeez V5 |
 
-If your order confirmations already arrive reliably, **Shop** lets you use that same route. Choose **SMTP** when you want MailBeez to use its own provider login. If your support team needs to trace a reminder without leaving MailBeez, choose **MailBeez.Email**.
+If your order confirmations already arrive reliably, **Shop** lets you use that same route. Choose **SMTP** to connect MailBeez directly to your mail provider. If your support team needs to trace a reminder without leaving MailBeez, choose **MailBeez.Email**.
 
 If you manage your own installation, open [Sending method](/configbeez/config_email_engine) to set up the connection. For a hosted MailBeez account, MailBeez Services manages these settings. **MailBeez.Email V4** is an older connection. The integrated ESP events require the current **MailBeez.Email** method.
+
+### How Gambio archives email sent through Shop
+
+When you choose **Shop**, Gambio stores each MailBeez email in its
+`emails` database table. A newsletter sent to 5,000 recipients adds
+5,000 messages to the Gambio archive.
+
+To keep future MailBeez messages out of that archive, choose **SMTP** in
+MailBeez. If Gambio uses SMTP for order confirmations, enter the same
+server, port, encryption setting and login. You can also choose
+**MailBeez.Email**. Both methods bypass Gambio’s mail archive.
 
 ### What MailBeez.Email handles
 
@@ -84,6 +95,26 @@ Yahoo addresses, set up DMARC before your next large campaign.
 3. Check where the message landed and reply to it. This tests the route to **that mailbox** and the address that receives customer replies.
 
 For the protocol details, see [SPF (RFC 7208)](https://www.rfc-editor.org/info/rfc7208/), [DKIM (RFC 6376)](https://www.rfc-editor.org/info/rfc6376/) and [DMARC (RFC 9989)](https://www.rfc-editor.org/info/rfc9989/).
+
+## Let readers unsubscribe from their inbox
+
+Gmail, Yahoo Mail and other email apps can show their own **Unsubscribe**
+button beside the sender’s name. To include the headers they use, choose
+**SMTP** or **MailBeez.Email** in MailBeez. With **Shop**, MailBeez hands
+the message to the shop’s mail function without adding those headers.
+
+For bulk senders, Gmail and Yahoo require one-click unsubscribe for
+marketing email such as your coffee newsletter. A plain order confirmation
+is exempt. Keep a visible unsubscribe link in the newsletter itself, too.
+Easy unsubscribe helps readers opt out before they mark the message as spam.
+[Gmail unsubscribe requirements](https://support.google.com/mail/answer/14229414?hl=en) · [Yahoo unsubscribe requirements](https://senders.yahooinc.com/faqs/)
+
+To check your setup, open the original of a newsletter received in your
+own mailbox. Look for an HTTPS address in `List-Unsubscribe` and the value
+`List-Unsubscribe=One-Click` in `List-Unsubscribe-Post`. A valid DKIM
+signature must cover both headers. Even with the headers present, the
+mailbox provider decides whether to display its button.
+[One-click unsubscribe (RFC 8058)](https://www.rfc-editor.org/rfc/rfc8058#section-3.1)
 
 <span id="delivery-events"></span>
 
