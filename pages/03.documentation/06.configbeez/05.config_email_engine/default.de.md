@@ -44,6 +44,11 @@ metadata:
 
 Öffne im selbst betriebenen Shop **System → Konfiguration → Versandmethode**. Wähle **Shop** für die Mailfunktion deines Shops, **SMTP** für deinen eigenen Versanddienst oder **MailBeez.Email**, wenn du Zustellmeldungen in MailBeez sehen möchtest. Der [Vergleich der drei Versandmethoden](/grundlagen/e-mail-zustellung#methodenvergleich) hilft dir bei der Auswahl.
 
+- **Gambio-Archiv.** Bei der Versandmethode **Shop** speichert Gambio jede MailBeez-Nachricht in der Tabelle `emails`.
+  Mit **SMTP** oder **MailBeez.Email** kannst du [das Archiv umgehen](/grundlagen/e-mail-zustellung#wie-gambio-e-mails-beim-v).
+- **Ein-Klick-Abmeldung.** Wähle **SMTP** oder **MailBeez.Email**, damit Postfächer wie Gmail eine Abmeldeschaltfläche anzeigen können.
+  [So prüfst du die Abmelde-Kopfzeilen in einem Newsletter](/grundlagen/e-mail-zustellung#abmeldung-direkt-im-postf).
+
 Speichere für **SMTP** oder **MailBeez.Email** die Verbindungsdaten deines Anbieters. Wähle danach **Verbindung prüfen**. Bei **MailBeez.Email** findest du unter **Domain-Prüfung** die DNS-Vorgaben für dein Konto.
 
 Wähle für einen Test mit einer der drei Methoden **Test-E-Mail senden…** und schicke die Nachricht an ein eigenes Postfach. Prüfe den sichtbaren Absender und antworte einmal, um zu sehen, wo Kundenantworten ankommen. Du kannst an [dieser Testnachricht auch SPF, DKIM und DMARC prüfen](/grundlagen/e-mail-zustellung#testnachricht).

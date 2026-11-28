@@ -44,6 +44,11 @@ metadata:
 
 Open **System → Configuration → Sending method** in a self-hosted shop. Choose **Shop** to use the shop’s existing mail function, **SMTP** to connect your own provider, or **MailBeez.Email** for delivery updates in MailBeez. For help choosing, [compare the three sending methods](/basics/email-delivery#compare-methods).
 
+- **Gambio archive.** With **Shop**, Gambio saves each MailBeez email in its `emails` table.
+  You can [bypass the archive](/basics/email-delivery#how-gambio-archives-email) with **SMTP** or **MailBeez.Email**.
+- **One-click unsubscribe.** Choose **SMTP** or **MailBeez.Email** so inboxes such as Gmail can show an unsubscribe button.
+  [Check the unsubscribe headers in a newsletter](/basics/email-delivery#let-readers-unsubscribe-f).
+
 With **SMTP** or **MailBeez.Email**, save the connection details from your provider, then choose **Check Connection**. With **MailBeez.Email**, open **Domain checks** to see the DNS settings for your account.
 
 For any method, choose **Send test email…** and send to a mailbox you can open. Check the visible sender and reply once to see where customer replies arrive. You can also [check authentication on the test message](/basics/email-delivery#check-message).
