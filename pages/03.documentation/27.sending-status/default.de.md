@@ -26,4 +26,6 @@ Ein Kunde wartet auf eine E-Mail. Frage nach der Adresse und dem Tag, an dem er 
 - **Du suchst eine Testnachricht**<br>
   Prüfe den Versandmodus des Laufs. Im [Simulationsmodus](/configbeez/config_simulation) gehen die E-Mails an das eingestellte Simulationspostfach.
 
+Was **Angenommen**, **Hard Bounce** und **Keine Antwort** bedeuten und wo du bei anderen Versandmethoden nachsiehst, liest du unter [Zustellmeldungen lesen](/grundlagen/e-mail-zustellung#zustellmeldungen).
+
 Geht die Aktivität bei vielen Empfängern zurück, nutze [E-Mail-Performance](/mailbeez-results/email-performance).

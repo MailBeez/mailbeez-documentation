@@ -25,4 +25,6 @@ To trace a missing email, start with the address and the day the customer expect
 - **You’re tracing a test**<br>
   Check which sending mode the run used. If it ran in [Simulation Mode](/configbeez/config_simulation), look in the configured simulation inbox.
 
+For the difference between **Accepted**, **Hard bounce** and **No response**, and where to look with each sending method, see [Read delivery events](/basics/email-delivery#delivery-events).
+
 For a drop in activity across many recipients, use [Email performance](/mailbeez-results/email-performance).

@@ -16,6 +16,7 @@ Selbst zwei Shops mit demselben Shopsystem können unterschiedliche Pakete benö
 [doc-link-card href="/de/grundlagen/voraussetzungen" title="Shop- und PHP-Voraussetzungen prüfen" new-tab="false" /]
 [doc-link-card href="/de/grundlagen/installation" title="Installation" new-tab="false" /]
 [doc-link-card href="/de/grundlagen/updates" title="Aktualisieren des MailBeez Grundsystems" new-tab="false" /]
+[doc-link-card href="/de/grundlagen/e-mail-zustellung" title="Versandmethoden, SPF, DKIM und DMARC" new-tab="false" /]
 [doc-link-card href="/de/grundlagen/responsive-emails" title="Responsive Emails mit MailBeez" new-tab="false" /]
 [doc-link-card href="/de/grundlagen/email-design-elements" title="E-Mail-Designelemente" new-tab="false" /]
 [/doc-grid]

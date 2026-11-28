@@ -36,6 +36,8 @@ groups:
                 title: { en: "Shopware", de: "Shopware" }
           - page: 01.basics/03.updates
             title: { en: "Updates", de: "Aktualisieren" }
+          - page: 01.basics/08.email-delivery
+            title: { en: "Email delivery", de: "E-Mail-Zustellung" }
           - page: 01.basics/05.responsive-emails
             title: { en: "Responsive Emails", de: "Responsive E-Mails" }
           - page: 01.basics/06.email-design-elements
@@ -166,6 +168,8 @@ groups:
                   - page: 06.configbeez/35.automatic-processing
                   - page: 06.configbeez/36.appearance
                   - page: 06.configbeez/02.config_cloudbeez
+                  - page: 06.configbeez/41.config_mcp
+                    before: { en: 06.configbeez/01.config_queen }
               - category: { en: "Email Delivery", de: "E-Mail-Versand" }
                 items:
                   - page: 06.configbeez/37.sender-addresses

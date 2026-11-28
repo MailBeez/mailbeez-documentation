@@ -42,11 +42,11 @@ metadata:
 #  last_modified: true
 ---
 
-Halte die Verbindungsdaten deines Versanddienstes und ein eigenes Testpostfach bereit. Schicke nach der Einrichtung eine Testnachricht dorthin. Prüfe den sichtbaren Absender und antworte auf die Nachricht, um zu sehen, in welchem Postfach die Antwort ankommt.
+Öffne im selbst betriebenen Shop **System → Konfiguration → Versandmethode**. Wähle **Shop** für die Mailfunktion deines Shops, **SMTP** für deinen eigenen Versanddienst oder **MailBeez.Email**, wenn du Zustellmeldungen in MailBeez sehen möchtest. Der [Vergleich der drei Versandmethoden](/grundlagen/e-mail-zustellung#methodenvergleich) hilft dir bei der Auswahl.
 
-Öffne **System → Konfiguration** und wähle **Versandmethode**.
+Speichere für **SMTP** oder **MailBeez.Email** die Verbindungsdaten deines Anbieters. Wähle danach **Verbindung prüfen**. Bei **MailBeez.Email** findest du unter **Domain-Prüfung** die DNS-Vorgaben für dein Konto.
 
-Wähle den Versanddienst für deinen Shop und trage dessen Verbindungsdaten ein. Prüfe die Verbindung und teste den Empfang mit deiner eigenen Adresse, bevor du den Dienst für Kampagnen nutzt.
+Wähle für einen Test mit einer der drei Methoden **Test-E-Mail senden…** und schicke die Nachricht an ein eigenes Postfach. Prüfe den sichtbaren Absender und antworte einmal, um zu sehen, wo Kundenantworten ankommen. Du kannst an [dieser Testnachricht auch SPF, DKIM und DMARC prüfen](/grundlagen/e-mail-zustellung#testnachricht).
 
 <span id="diese-einstellungen-sind-"></span>
 

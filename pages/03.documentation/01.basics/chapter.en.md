@@ -15,6 +15,7 @@ Two shops on the same platform can need different packages. Have the full versio
 [doc-link-card href="/basics/requirements" title="Check shop and PHP requirements" new-tab="false" /]
 [doc-link-card href="/basics/installation" title="Installation" new-tab="false" /]
 [doc-link-card href="/basics/updates" title="Updating the MailBeez Core System" new-tab="false" /]
+[doc-link-card href="/basics/email-delivery" title="Sending methods, SPF, DKIM and DMARC" new-tab="false" /]
 [doc-link-card href="/basics/responsive-emails" title="Responsive Emails with MailBeez" new-tab="false" /]
 [doc-link-card href="/basics/email-design-elements" title="Email Design Elements" new-tab="false" /]
 [/doc-grid]

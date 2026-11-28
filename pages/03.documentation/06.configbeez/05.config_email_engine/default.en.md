@@ -42,11 +42,11 @@ metadata:
 #  last_modified: true
 ---
 
-Have your delivery service’s connection details and a mailbox you can open. After connecting the service, send a test there. Check the sender customers will see and reply to the message to see where replies arrive.
+Open **System → Configuration → Sending method** in a self-hosted shop. Choose **Shop** to use the shop’s existing mail function, **SMTP** to connect your own provider, or **MailBeez.Email** for delivery updates in MailBeez. For help choosing, [compare the three sending methods](/basics/email-delivery#compare-methods).
 
-Open **System → Configuration** and select **Sending method**.
+With **SMTP** or **MailBeez.Email**, save the connection details from your provider, then choose **Check Connection**. With **MailBeez.Email**, open **Domain checks** to see the DNS settings for your account.
 
-Select the delivery service configured for your shop and enter the connection details supplied by that service. Check the connection and send a test to your own address before using it for campaigns.
+For any method, choose **Send test email…** and send to a mailbox you can open. Check the visible sender and reply once to see where customer replies arrive. You can also [check authentication on the test message](/basics/email-delivery#check-message).
 
 <span id="settings-to-check"></span>
 

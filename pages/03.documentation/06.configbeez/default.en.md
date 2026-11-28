@@ -51,6 +51,7 @@ Also check that automatic processing is running. The settings you see depend on 
 ### General
 
 [doc-grid columns="2"]
+[doc-link-card href="/configbeez/config_mcp" title="AI Access (MCP)" description="Coming soon" new-tab="false" /]
 [doc-link-card href="/configbeez/config_queen" title="Core Settings" new-tab="false" /]
 [doc-link-card href="/configbeez/automatic-processing" title="Automatic processing" new-tab="false" /]
 [doc-link-card href="/configbeez/appearance" title="Appearance" new-tab="false" /]

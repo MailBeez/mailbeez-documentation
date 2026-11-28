@@ -55,6 +55,7 @@ Prüfe auch, ob die automatische Verarbeitung läuft. Welche Einstellungen du si
 [doc-link-card href="/de/configbeez/automatische-verarbeitung" title="Automatische Verarbeitung" new-tab="false" /]
 [doc-link-card href="/de/configbeez/erscheinungsbild" title="Erscheinungsbild" new-tab="false" /]
 [doc-link-card href="/de/configbeez/config_cloudbeez" title="CloudLoader & Lizenzen" new-tab="false" /]
+[doc-link-card href="/de/configbeez/config_mcp" title="KI-Zugriff (MCP)" description="Demnächst verfügbar" new-tab="false" /]
 [/doc-grid]
 
 ### E-Mail-Versand
