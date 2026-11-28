@@ -73,7 +73,7 @@ Wähle unter **Bestell-Status** deinen Versandstatus und trage unter **Wartezeit
 [doc-step]
 **Den Gutschein für Stammkunden einrichten**
 
-Mit **Bestell-Status für Mindest-Anzahl an Bestellungen** legst du fest, welche Bestellungen für **Mindest-Anzahl Bestellung** zählen. Wähle beispielsweise abgeschlossene Bestellungen und als Mindestanzahl zwei. Unter **Anzahl an Wiederbestell Gutscheinen** bestimmst du, wie oft derselbe Kunde das Angebot bekommen kann.
+Mit **Bestell-Status für Mindest-Anzahl an Bestellungen** legst du fest, welche Bestellungen für **Mindest-Anzahl Bestellung** zählen. Wähle beispielsweise abgeschlossene Bestellungen und als Mindestanzahl zwei. Das Limit zählt alle erfassten Erinnerungen pro Kunde, auch E-Mails ohne Gutschein.
 [/doc-step]
 [doc-step]
 **Angebot und Warenkorb prüfen**

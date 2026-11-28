@@ -74,3 +74,7 @@ Use an account whose registration anniversary falls inside your sending window. 
 [/doc-steps]
 
 If you allow a late greeting, “Thank you for a year with us” works even when the sending day falls just after the anniversary.
+
+## Coupon settings
+
+Choose whether to include an anniversary coupon. With no template selected, the standard greeting thanks the customer for their loyalty.

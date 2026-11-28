@@ -104,3 +104,7 @@ Prüfe vor dem Einschalten den [ersten Lauf](/quickstart/step-3-set-forget#den-e
 ## Wann sich ein eigener Flow lohnt
 
 Eine Kundin hat letzte Woche Bohnen bestellt. Trotzdem braucht sie vielleicht einen neuen Wasserfilter für die Maschine, die sie vor sechs Monaten gekauft hat. Für diese Erinnerung zählt der **Kauf der Maschine**. Unter [Eigene Flows](/mailbeez/eigene-flows) findest du Rezepte für Ersatzteile, Nachbestellungen und E-Mails, die Kunden den Einstieg mit ihrem neuen Produkt erleichtern.
+
+## Gutschein einrichten
+
+Wähle für jede Erinnerung, ob sie einen Gutschein enthalten soll. Prüfe die Vorschau jedes aktiven Schritts. Ohne Gutscheinvorlage erhält der Kunde eine Einladung zum erneuten Besuch.

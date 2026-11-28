@@ -62,6 +62,10 @@ Sieht ein Käufer seine Bewertung bereits bei Shopauskunft, hat aber noch keine 
 2. Lege fest, nach wie vielen Bewertungen ein Kunde einen Gutschein erhalten soll. Wähle das Angebot und prüfe den Gutscheinwert.
 3. Prüfe in der Vorschau, ob Angebot und persönlicher Code gemeinsam in der E-Mail erscheinen.
 
+## Gutschein einrichten
+
+Wähle für die Bewertungsprämie eine Gutscheinvorlage aus Ihrem Shop. Wenn die E-Mail den Code direkt ausgibt und die Vorlage fehlt, hält MailBeez die E-Mail zurück. Für eine reine Dankesnachricht entferne das Gutscheinversprechen und die zugehörigen Platzhalter aus Betreff, Vorschautext und Inhalt.
+
 [plugin:content-inject](/content_blocks/pro_coupon)
 
 [plugin:content-inject](/content_blocks/pro_responsive_template)

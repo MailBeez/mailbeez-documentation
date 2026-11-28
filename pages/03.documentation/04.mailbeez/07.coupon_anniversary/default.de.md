@@ -77,3 +77,7 @@ Nutze ein Konto, dessen Jahrestag im Versandzeitraum liegt. Vergleiche den Gruß
 [/doc-steps]
 
 Lässt du nachträgliche Grüße zu, passt „Danke für ein Jahr mit uns“ auch dann, wenn die E-Mail ein paar Tage später eintrifft.
+
+## Gutschein einrichten
+
+Du kannst zum Kundenjubiläum einen Gutschein beilegen. Ohne Gutscheinvorlage bedankt sich die E-Mail für die Treue des Kunden.

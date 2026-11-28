@@ -67,3 +67,7 @@ Für die neue Kollektion am Freitag kannst du den Newsletter schon heute als Ent
 Vom ersten Zielgruppencheck bis zum Kalendereintrag führt dich das Tutorial [Einen Newsletter für Freitag planen](/tutorials-und-rezepte/newsletter-planen).
 
 Der Lernpfad [Einen Newsletter planen und auswerten](/tutorials-und-rezepte/newsletter-lernpfad) führt dich von der ersten Empfängerauswahl bis zum Vergleich zweier Ausgaben.
+
+## Gutschein einrichten
+
+Eine Newsletter-Ausgabe übernimmt die Gutscheinvorlage ihrer Sammlung. Wähle in der Ausgabe eine andere Vorlage, wenn du ein anderes Angebot machen möchtest. Prüfe Code und Gültigkeit in der Vorschau der Ausgabe. Reguläre Anmeldebestätigungen enthalten keinen Gutschein. Für die Gutschein-E-Mail nach der Anmeldung gilt deren eigene Einstellung.

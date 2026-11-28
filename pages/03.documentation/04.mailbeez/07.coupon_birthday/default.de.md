@@ -77,3 +77,7 @@ Nutze für die Vorschau ein Profil mit passendem Geburtstag. „Heute ist dein G
 [/doc-steps]
 
 Möchtest du stattdessen an die Registrierung in deinem Shop anknüpfen, nutze [Zum Kundenjubiläum gratulieren](/mailbeez/coupon_anniversary).
+
+## Gutschein einrichten
+
+Lass die Gutscheinvorlage leer, wenn du nur gratulieren möchtest. Hast du einen Gutschein ausgewählt, prüfe in der Vorschau, ob der Geburtstagsgruß und das Angebot erscheinen.

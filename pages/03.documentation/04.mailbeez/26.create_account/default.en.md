@@ -69,3 +69,15 @@ Open the welcome email and put the parts-finder link next to the instructions fo
 [/doc-steps]
 
 Compare an eligible two-day-old account with one opened a month ago. With the settings above, only the newer account falls inside the window. The [first-run guide](/quickstart/step-3-set-forget#check-the-first-run) explains how to check the result before sending.
+
+## Offer a welcome coupon
+
+**Welcome coupon** defaults to **No coupon**. Select a coupon template and set **Coupon validity in days**. The default is 14 days from sending. Each recipient gets a personal code. Customers who have already ordered can also receive this email.
+
+The current welcome design shows the code and expiry date when a coupon is assigned. The flow also flags a saved HTML body when it can verify that the body has no coupon placeholder. Check the preview for each language, including designs that use shared content. To add it to your own design, use:
+
+```smarty
+[[if !empty($coupon_code)]]Your welcome code is [[$coupon_code|escape]]. Valid until [[$coupon_expire_date|escape]].[[/if]]
+```
+
+Preview uses a sample code. Choose **No coupon** to send the welcome message without the offer again. If the selected template is deleted or the shop coupon system is unavailable, the flow step shows the reason. See [Email template placeholders](/content/template-fields) for the other coupon fields.

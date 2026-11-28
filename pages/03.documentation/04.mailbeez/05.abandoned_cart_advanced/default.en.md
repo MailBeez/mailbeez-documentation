@@ -76,3 +76,7 @@ Use a signed-in test account with a saved cart old enough to qualify. Compare th
 Want the wording to depend on the product? See [Write different reminders for different cart contents](/tutorials-and-recipes/cart-reminders-by-product) for a Custom Flow example.
 
 The [first-run guide](/quickstart/step-3-set-forget#check-the-first-run) explains how to check the recipient selection and the scheduled run.
+
+## Coupon settings
+
+You can remind a customer about their cart in the first step and offer a coupon in a later step. Select the coupon in the step that makes the offer, then preview both emails.

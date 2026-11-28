@@ -101,3 +101,7 @@ Before activation, [check the first run](/quickstart/step-3-set-forget#check-the
 ## When a Custom Flow fits better
 
 A customer who bought beans last week might still need a new water filter for a machine they bought six months ago. For that reminder, the date of the **machine purchase** matters. The [Custom Flows guide](/mailbeez/custom-flows) shows how to reach buyers of a particular product, with recipes for replacement parts, refills and emails that teach customers how to use their purchase.
+
+## Coupon settings
+
+Choose a coupon separately for each reminder. Preview each active step. A step without a template sends a welcome-back message without a discount.

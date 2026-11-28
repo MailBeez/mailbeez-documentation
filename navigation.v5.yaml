@@ -151,6 +151,7 @@ groups:
           - page: 25.content/01.main-templates
           - page: 25.content/02.newsletter-templates
           - page: 25.content/03.coupons
+          - page: 25.content/04.template-fields
   - title: { en: "", de: "" }
     section: app
     items:

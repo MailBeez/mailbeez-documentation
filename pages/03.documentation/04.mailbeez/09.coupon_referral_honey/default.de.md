@@ -63,3 +63,7 @@ Erkläre beiden Seiten, was sie bekommen. Geworbene Freunde brauchen den einlös
 2. Wähle die Gutscheinvorlage zum Teilen. Lass das Nutzungslimit offen oder erlaube ausreichend Einlösungen. Eine Nutzung wird dem werbenden Kunden zugerechnet, damit nur Freunde das Angebot einlösen können.
 3. Lege Gültigkeit des geteilten Codes, Wartezeit nach Ablauf und Anzahl der nötigen Bestellungen je Prämienstufe fest. Jede der drei Stufen erhält eine eigene Gutscheinvorlage. Die Prämiengutscheine haben eine eigene Gültigkeit.
 4. Prüfe Einladung und Empfehlungsseite. Kopiere für eine eigene Seite die Vorlage aus `mailhive/mailbeez/coupon_referral_honey/templates/` und entferne in der Kopie den Präfix `default_`. Das Modul sucht zuerst die sprachspezifische, dann die allgemeine eigene Vorlage und danach die entsprechenden Standardvorlagen.
+
+## Gutschein einrichten
+
+Eine Einladung braucht einen gültigen Empfehlungsgutschein. Fehlt die Vorlage, wartet die Einladung, bis du eine auswählst. Bei einer erneuten externen Einladung kann der Kunde seinen aktiven Empfehlungscode weiterverwenden. CPOS bindet einen Gutschein an den ursprünglichen Kunden. Für Einladungen mit Referral Honey brauchst du daher ein anderes unterstütztes Gutscheinsystem.

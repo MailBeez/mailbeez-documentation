@@ -1,0 +1,149 @@
+Placeholder	Scope	English description	German description	English example	German example
+firstname	module	First name, if given	Vorname, falls angegeben	Alex
+lastname	module	Last name	Nachname	Weber
+email_address	module	Delivery address, sometimes the review service’s	Versandadresse, teils die des Bewertungsdienstes	alex@example.test
+customers_id	module	Shop account ID	Kundennummer im Shop	381
+storename	shared	Shop name	Shopname	Café Uno
+storeowner	shared	Shop owner	Shopinhaber	Kim Weber
+storecompany	shared	Company name or shop name	Firmenname, sonst Shopname	Café Uno GmbH
+storeurl	shared	Storefront URL	Adresse der Shop-Startseite	https://shop.test/
+store_url	shared	Storefront URL from the connector	Shopadresse aus der Anbindung	https://shop.test/
+catalog_server	shared	Catalog URL	Katalogadresse	https://shop.test/shop/
+catalog_server_ssl	shared	Secure catalog URL	HTTPS-Adresse des Katalogs	https://shop.test/shop/
+root_catalog	shared	Catalog URL with shop directory	Katalogadresse mit Shopverzeichnis	https://shop.test/shop/
+page_contact_us	shared	Contact page, if available	Kontaktseite, falls vorhanden	https://…/contact
+page_customer_support	shared	Support page, usually the contact page	Supportseite, meist die Kontaktseite	https://…/contact
+page_my_account	shared	Account page, if available	Kontoseite, falls vorhanden	https://…/account
+page_password	shared	Password page, if available	Passwortseite, falls vorhanden	https://…/account/password
+mailhive_path	shared	MailBeez directory within the shop	MailBeez-Verzeichnis im Shop	mailhive/
+blank_img	shared	Transparent spacer image	Transparentes Abstandsbild	…/blank.gif
+themes_root	shared	Base URL for shared template files	Basisadresse für gemeinsame Vorlagendateien	…/common/templates
+modules_root	shared	Base URL for module files	Basisadresse für Moduldateien	…/mailhive/mailbeez/
+block_url	shared	Personal unsubscribe link	Persönlicher Abmeldelink	…?ma=block&…
+module_code	shared	Sending module ID	Kennung des Versandmoduls	review_advanced
+iteration	shared	Send reference, often an order or event ID	Versandkennung, oft Bestell- oder Ereignis-ID	1042
+module_iteration	shared	Module ID and send reference	Modul- und Versandkennung	review_advanced::1042
+list_unsubscribe_post	shared	Unsubscribe URL for the email header	Abmelde-URL für den E-Mail-Header	…?ma=block&…
+subject	main	Finished subject line	Fertiger Betreff	Your coffee	Dein Kaffee
+preheader	main	Inbox preview text	Vorschautext im Posteingang	How was it?	Wie war er?
+body	main	Finished email content	Fertiger E-Mail-Inhalt	Hello Alex, …	Hallo Alex, …
+customers_email_address	module	Customer’s own email address	E-Mail-Adresse des Kunden	alex@example.test
+customers_language_id	module	Shop language ID	ID der Kundensprache im Shop	2
+date_of_birth	module	Birthday, usually day and month	Geburtstag, meist Tag und Monat	14.06.
+date_of_registration	module	Account signup date	Datum der Registrierung	14.06.2023
+anniversary	module	Years since signup	Jahre seit der Registrierung	3
+date_of_anniversary	module	Account anniversary, day and month	Kundenjubiläum, Tag und Monat	14.06.
+order_id	module	Shop order ID	Bestellnummer im Shop	1042
+orders_ids	module	Orders in one review invitation	Bestellnummern einer Bewertungseinladung	1042,1047
+orderNumber	module	Order number from the hosted connector	Bestellnummer aus der gehosteten Anbindung	WEB-1042
+customerNumber	module	Customer number from the hosted connector	Kundennummer aus der gehosteten Anbindung	K-381
+order_date	module	Order date in the module’s format	Bestelldatum im Format des Moduls	14 Jun 2026	14.06.2026
+order_date_raw	module	Unformatted order date	Unformatiertes Bestelldatum	2026-06-14 10:30:00
+status_date	module	Date of the triggering status change	Datum des auslösenden Statuswechsels	15 Jun 2026	15.06.2026
+status_date_raw	module	Unformatted status change date	Unformatiertes Datum des Statuswechsels	2026-06-15 09:00:00
+ORDER_STATUS	module	Order status in the customer’s language	Bestellstatus in der Kundensprache	Shipped	Versendet
+order_status	module	Status that triggered the email	Status, der die E-Mail ausgelöst hat	Shipped	Versendet
+status_name	module	Selected status label	Name des gewählten Bestellstatus	Shipped	Versendet
+status_id	module	Numeric order status ID	Nummer des Bestellstatus	3
+ORDER_STATUS_DATE	module	Status change timestamp	Zeitpunkt des Statuswechsels	2026-06-15 09:00:00
+order_status_date	module	Status change timestamp	Zeitpunkt des Statuswechsels	2026-06-15 09:00:00
+payment_method	module	Order payment method	Zahlungsart der Bestellung	Invoice	Rechnung
+comments	module	Comment on the status change	Kommentar zum Statuswechsel	Parcel follows	Paket folgt
+orders_data.orders_id	module	Internal ID in the order record	Interne ID im Bestelldatensatz	1042
+orders_total.ot_total.text	module	Formatted order total	Formatierter Gesamtbetrag	€34.90	34,90 €
+orders_total.ot_total.title	module	Order total label	Bezeichnung des Gesamtbetrags	Total	Gesamt
+orders_total.ot_subtotal.text	module	Formatted subtotal, if present	Formatierte Zwischensumme, falls vorhanden	€30.00	30,00 €
+orders_total.ot_subtotal.title	module	Subtotal label	Bezeichnung der Zwischensumme	Subtotal	Zwischensumme
+orders_total.ot_shipping.text	module	Formatted shipping charge, if present	Formatierte Versandkosten, falls vorhanden	€4.90	4,90 €
+orders_total.ot_shipping.title	module	Shipping charge label	Bezeichnung der Versandkosten	Shipping	Versand
+tracking	module	Parcel tracking HTML from Gambio	Sendungsverfolgung von Gambio als HTML	DHL · 003404…
+trackingData.0.service	module	First parcel’s carrier in Gambio	Paketdienst des ersten Pakets in Gambio	DHL
+trackingData.0.code	module	First parcel’s tracking number	Sendungsnummer des ersten Pakets	003404…
+trackingData.0.url	module	First parcel’s tracking link, if available	Trackinglink des ersten Pakets, falls vorhanden	https://…/track/1042
+cancellation_date	module	Planned cancellation date for prepayment	Geplantes Stornodatum bei Vorkasse	30 Jun 2026	30.06.2026
+cancellation_date_raw	module	Unformatted cancellation date	Unformatiertes Stornodatum	2026-06-30
+cashing_date	module	Planned debt collection date	Geplanter Inkassotermin	8 Jul 2026	08.07.2026
+cashing_date_raw	module	Unformatted debt collection date	Unformatierter Inkassotermin	2026-07-08
+final_reminder_date	module	Planned final reminder date	Geplanter Termin der letzten Mahnung	1 Jul 2026	01.07.2026
+final_reminder_date_raw	module	Unformatted final reminder date	Unformatiertes Datum der letzten Mahnung	2026-07-01
+loop	module	Reminder repetition number	Nummer der Wiederholung	2
+reference_id	module	Module’s reference for this email	Modulinterne Kennung der E-Mail	1042
+products	module	Product rows for a loop or condition	Produktliste für Schleifen oder Bedingungen	2 items	2 Artikel
+list_engine.productlist_responsive_columns_v2	module	Product cards in the installed layout	Produktkarten im installierten Layout	Espresso
+list_engine.productlist_review_responsive_columns_v2	review_advanced	Product cards with review links	Produktkarten mit Bewertungslinks	Review espresso	Espresso bewerten
+list_engine.productlist_backorder_responsive	notification_backorder	Cards for backordered items	Produktkarten für Lieferrückstände	Paper filters	Papierfilter
+products[product].name	review_advanced	Current product name	Name des aktuellen Artikels	Espresso blend	Espressomischung
+products[product].products_id	review_advanced	Current product ID	ID des aktuellen Artikels	47
+products[product].model	review_advanced	Product model or SKU	Modell- oder Artikelnummer	ESP-250
+products[product].link	review_advanced	Product review form link	Link zum Bewertungsformular	https://…/review/47
+products[product].product_link	review_advanced	Product page link	Link zur Artikelseite	https://…/products/47
+products[product].image_path	review_advanced	Image URL for the Image Engine	Bildadresse für die Image Engine	…/espresso.jpg
+products[product].image_src	review_advanced	Image filename or relative path	Bilddateiname oder relativer Pfad	espresso.jpg
+products[product].image	review_advanced	Shop’s product image HTML	HTML des Produktbilds	<img …>
+products[product].button	review_advanced	Shop’s review button, if available	Bewertungsschaltfläche, falls vorhanden	Write a review	Bewertung schreiben
+coupon_code	module	Coupon code at checkout	Gutscheincode an der Kasse	COFFEE10
+coupon	module	Coupon layouts. Referral step 2 supplies data	Gutscheinlayouts, im Empfehlungsschritt 2 Gutscheindaten	Coupon block	Gutscheinblock
+coupon_amount	module	Formatted discount or percentage	Formatierter Rabattbetrag oder Prozentsatz	10 %
+coupon_data_array	module	Coupon data with shop-specific keys	Gutscheindaten mit shopspezifischen Feldern	COFFEE10 (…)
+coupon_name	module	Coupon name shown to customers	Gutscheinname für Kunden	Coffee refill	Kaffeenachschub
+coupon_description	module	Template coupon description and terms	Beschreibung und Bedingungen aus der Gutscheinvorlage	Beans only	Nur für Bohnen
+coupon_type	module	Discount type (S = free shipping in referrals)	Rabattart (S = Gratisversand bei Empfehlungen)	S
+coupon_expire_date	module	Formatted expiry date	Formatiertes Ablaufdatum	30 Jun 2026	30.06.2026
+coupon_expire_date_raw	module	Unformatted expiry date	Unformatiertes Ablaufdatum	2026-06-30
+coupon_expire_days	module	Days the coupon is valid	Gültigkeitsdauer in Tagen	14
+coupon_minimum_order	module	Minimum order value	Mindestbestellwert	€25.00	25,00 €
+coupon_expire_days_left_min	module	Minimum days left for a reminder	Mindestzahl verbleibender Tage	5
+coupon_expire_days_left_max	module	Upper limit for days left	Obergrenze der verbleibenden Tage	8
+template_coupon_id	module	Template coupon ID	ID der Gutscheinvorlage	17
+coupon_id	module	Referral coupon ID	ID des Empfehlungsgutscheins	851
+coupon_valid_id	module	Active referral coupon ID, if found	ID des aktiven Empfehlungsgutscheins, falls vorhanden	851
+coupon_remind_id	module	Referral coupon ID for this reminder	Gutschein-ID für diese Erinnerung	851
+invite_coupon_id	module	Invitation coupon ID for this redemption	ID des eingelösten Einladungsgutscheins	851
+friend_coupon.coupon.coupon_expire_date	module	Friend’s coupon expiry date	Ablaufdatum des Gutscheins für den Geworbenen	2026-06-30
+reward_coupon_data.1.coupon.coupon_type	module	Reward type for tier 1 (also 2 or 3)	Gutscheinart der Stufe 1 (auch 2 oder 3)	S
+reward_coupon_data.1.coupon_out.coupon_amount	module	Tier 1 discount, if set	Rabatt der ersten Stufe, falls festgelegt	€5.00	5,00 €
+sharepage	module	Personal referral link	Persönlicher Empfehlungslink	https://…/refer/…
+redeem_count	module	Redemptions for this referral	Einlösungen dieser Empfehlung	2
+redeem_customer_id	module	Redeeming customer’s account ID	Kundennummer des Einlösenden	492
+redeem_customer_firstname	module	Redeeming customer’s first name	Vorname des Einlösenden	Sam
+redeem_customer_lastname	module	Redeeming customer’s last name	Nachname des Einlösenden	König
+redeem_order_id	module	Order ID for the redemption	Bestellnummer der Einlösung	1047
+redeem_order_date	module	Order date for the redemption	Bestelldatum der Einlösung	16 Jun 2026	16.06.2026
+redeem_status_date	module	Qualifying order status change date	Datum des maßgeblichen Bestellstatuswechsels	17 Jun 2026	17.06.2026
+account_balance	module	Store credit balance	Guthaben im Shop	€8.00	8,00 €
+account_balance_new	module	Balance after the review reward	Guthaben nach der Bewertungsgutschrift	€13.00	13,00 €
+reward_amount	module	Credit earned for the review	Gutschrift für die Bewertung	€5.00	5,00 €
+votelink	module	Store review link	Link zur Shopbewertung	https://…/rate
+ausgezeichnet_invite_link	module	AUSGEZEICHNET.org invitation link	Einladungslink für AUSGEZEICHNET.org	https://…/invite/…
+googlereviews_url	module	Google review link	Link zur Google-Bewertung	https://…/google/…
+idealo_dealer_id	module	idealo merchant ID	Händlerkennung bei idealo	12345
+idealo_url	module	idealo review link	Bewertungslink für idealo	https://…/idealo/…
+shopauskunft_url	module	Shopauskunft review link	Bewertungslink für Shopauskunft	https://…/shopauskunft/…
+shopvote_url	module	SHOPVOTE review link	Bewertungslink für SHOPVOTE	https://…/shopvote/…
+ts_invite_link	module	Trusted Shops invitation link	Einladungslink für Trusted Shops	https://…/invite/…
+tp_invite_link	module	Trustpilot invitation link	Einladungslink für Trustpilot	https://…/evaluate/…
+tp_invite_params	module	Trustpilot URL parameters	URL-Parameter für Trustpilot	?a=1042&b=…
+sa_invite_link	module	Shopper Approved store review link	Link zur Shopbewertung bei Shopper Approved	https://…/store/…
+sa_invite_parameter_value	module	Encoded store review parameter	Kodierter Parameter für die Shopbewertung	MTA0Mg…
+sa_invite_products_link	module	Shopper Approved product review link	Link zur Produktbewertung bei Shopper Approved	https://…/product/…
+sa_invite_products_parameter_value	module	Encoded product review parameter	Kodierter Parameter für die Produktbewertung	MTA0Mg…
+senderName	module	Trustpilot sender name	Absendername für Trustpilot	Café Uno
+senderEmail	module	Trustpilot sender address	Absenderadresse für Trustpilot	service@example.test
+replyTo	module	Trustpilot reply address	Antwortadresse für Trustpilot	service@example.test
+preferredSendTime	module	Requested send time with time zone	Gewünschter Versandzeitpunkt mit Zeitzone	2026-06-18T10:00:00+02:00
+locale	module	Trustpilot language and region	Sprache und Region für Trustpilot	de-DE
+addProductsData	module	Whether Trustpilot receives product data	Gibt an, ob Trustpilot Produktdaten erhält	true
+productsData.0.sku	module	First Trustpilot product’s SKU	Artikelnummer des ersten Trustpilot-Produkts	ESP-250
+productsData.0.name	module	First Trustpilot product’s name	Name des ersten Trustpilot-Produkts	Espresso blend	Espressomischung
+productsData.0.productUrl	module	First product’s shop link	Shoplink des ersten Produkts	https://…/espresso
+productsData.0.imageUrl	module	First product’s image URL, if available	Bildadresse des ersten Produkts, falls vorhanden	…/espresso.jpg
+optin_url	module	Personal signup confirmation link	Persönlicher Bestätigungslink zur Anmeldung	https://…/confirm/…
+survey_id	module	Newsletter survey ID	ID der Newsletter-Umfrage	12
+survey_token	module	Personal survey access code	Persönlicher Teilnahmecode	sample-381
+survey_url	module	Personal survey link	Persönlicher Umfragelink	https://…/start/…
+check_result_html	module	Update check result for HTML email	Ergebnis der Updateprüfung für HTML-E-Mails	Update available	Update verfügbar
+check_result_txt	module	Update check result as plain text	Ergebnis der Updateprüfung als Text	Update available	Update verfügbar
+modules	module	Installed module versions	Installierte Modulversionen	review_advanced 5.5
+number_of_emails	module	Email count from the diagnostic module	E-Mail-Anzahl laut Diagnosemodul	42
+platform	module	Shop system and version	Shopsystem und Version	modified 3.0.2
+msg	module	Diagnostic module message	Nachricht des Diagnosemoduls	Test shop	Testshop

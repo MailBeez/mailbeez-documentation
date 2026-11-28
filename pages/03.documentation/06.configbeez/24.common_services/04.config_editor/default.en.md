@@ -43,3 +43,9 @@ An original image and a generated preview serve different purposes. Identify the
   Enter the cache path relative to the shop root. The engine can rebuild the cache and moves it when the setting changes. Keep the former directory and its `.htaccess` so image URLs in emails already sent still work.
 - **Mobile Editor width settings**<br>
   Choose three preview widths, for example 320, 480 and 600 pixels. Use widths supported by the template.
+
+## Insert a placeholder
+
+Place the cursor in a text field and choose **Insert placeholder…**. Search by name or filter by group. Select a result to insert it at the cursor or replace the selected text. You can use the picker in both visual and source mode.
+
+For a product review email, choose **Products and lists** and open **View loop example** under `products`. Selecting the product list inserts a loop that writes each product name. Save the field and preview the email to see the result. The [placeholder reference](/content/template-fields) lists the fields available to each module and sending step.

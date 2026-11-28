@@ -76,3 +76,7 @@ Nutze ein angemeldetes Testkonto mit einem ausreichend alten Warenkorb. Vergleic
 Soll der Text zum Produkt passen? Im Rezept [Warenkorberinnerungen nach Produkt gestalten](/tutorials-und-rezepte/warenkorberinnerungen-nach-produkt) siehst du, wie das mit eigenen Flows gelingt.
 
 Wie du Empfängerauswahl und Zeitplan prüfst, liest du unter [Den ersten Lauf prüfen](/quickstart/step-3-set-forget#den-ersten-lauf-pruefen).
+
+## Gutschein einrichten
+
+Du kannst zunächst an den Warenkorb erinnern und erst in einer späteren E-Mail einen Gutschein anbieten. Wähle die Gutscheinvorlage in dem Schritt, der das Angebot enthält, und prüfe beide Vorschauen.

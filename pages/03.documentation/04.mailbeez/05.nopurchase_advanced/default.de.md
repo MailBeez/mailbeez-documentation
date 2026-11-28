@@ -80,3 +80,7 @@ Nutzt du bereits [Warenkorberinnerungen](/mailbeez/abandoned_cart_advanced), akt
 [/doc-steps]
 
 [Den ersten Lauf prüfen](/quickstart/step-3-set-forget#den-ersten-lauf-pruefen)
+
+## Gutschein einrichten
+
+Wähle den Gutschein für den ersten Einkauf im jeweiligen Erinnerungsschritt. Ohne Gutscheinvorlage lädt die E-Mail zum Besuch im Shop ein. Prüfe Code und Gültigkeit in der Vorschau des Schritts mit Gutschein.

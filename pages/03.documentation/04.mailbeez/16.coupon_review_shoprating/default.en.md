@@ -48,6 +48,10 @@ Look up the store review before investigating a missing reward. A product rating
 2. Choose how many reviews a customer must submit to qualify. Select the coupon offer and check its value.
 3. Preview the reward email and check that the personal code appears with the offer.
 
+## Coupon settings
+
+Choose a shop coupon template for a review reward. If the email displays the code directly and the selected template is missing, MailBeez holds the email. To send a simple thank-you, remove the reward copy and coupon fields from the subject, preheader and body.
+
 [plugin:content-inject](/content_blocks/pro_coupon)
 
 [plugin:content-inject](/content_blocks/pro_responsive_template)

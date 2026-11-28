@@ -74,3 +74,7 @@ Preview the email with a suitable test profile. If the wording says “Today is 
 [/doc-steps]
 
 To celebrate the date a customer joined your shop, use [Celebrate customer anniversaries](/mailbeez/coupon_anniversary).
+
+## Coupon settings
+
+Leave the coupon selection empty to send birthday wishes on their own. With a coupon selected, check that both the greeting and the offer appear in the birthday email preview.

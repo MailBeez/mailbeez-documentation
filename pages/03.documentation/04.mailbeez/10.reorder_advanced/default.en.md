@@ -70,7 +70,7 @@ Choose your shipped status under **Order Status Trigger** and enter 25 in **Wait
 [doc-step]
 **Choose who gets the offer**
 
-Use **Order Status to Count** to specify which orders count towards **Number of Orders Before Sending a Reorder Coupon**. For example, choose completed orders and set the minimum to two if the coupon is a thank-you for repeat buyers. Under **Number of Times to Send a Reorder Coupon**, decide how often one customer can receive the offer.
+Use **Order Status to Count** to specify which orders count towards **Number of Orders Before Sending a Reorder Coupon**. For example, choose completed orders and set the minimum to two if the coupon is a thank-you for repeat buyers. The **Reorder reminder limit per customer** counts every tracked reminder, including reminders without a coupon.
 [/doc-step]
 [doc-step]
 **Check the message against an order**

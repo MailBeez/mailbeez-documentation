@@ -67,3 +67,7 @@ For a scheduled newsletter, check the sending day in the [Calendar](/calendar). 
 For a mailing that starts with a prospect list, follow [Plan a newsletter for Friday](/tutorials-and-recipes/plan-a-newsletter).
 
 For the whole sequence, follow [Plan a newsletter and understand its results](/tutorials-and-recipes/newsletter-learning-path).
+
+## Coupon settings
+
+A newsletter item inherits the coupon from its collection. Select a different template on the item to change the offer. Preview the item to see its code and validity. Ordinary opt-in confirmations have no coupon. The opt-in reward emails use their own coupon settings.

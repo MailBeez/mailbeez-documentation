@@ -16,4 +16,5 @@ To put a new address in the footer of several campaigns, open **Content** and ed
 [doc-link-card href="/content/main-templates" title="Main Templates" description="Change the shared header and footer. Preview an email from a campaign that uses the template before applying changes." new-tab="false" /]
 [doc-link-card href="/content/newsletter-templates" title="Newsletter Templates" description="Choose a starting layout for a new mailing." new-tab="false" /]
 [doc-link-card href="/content/coupons" title="Coupons" description="Set discount rules and look up codes. Check restrictions and validity before attaching a coupon to a campaign." new-tab="false" /]
+[doc-link-card href="/content/template-fields" title="Email template placeholders" new-tab="false" /]
 [/doc-grid]

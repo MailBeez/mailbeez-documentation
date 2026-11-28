@@ -73,3 +73,15 @@ Trage für den Teilefinder unter **Wartezeit nach der Registrierung** einen Tag 
 [/doc-steps]
 
 Vergleiche ein zwei Tage altes Testkonto mit einem, das vor einem Monat eröffnet wurde. Von beiden liegt nur das jüngere im Beispielfenster. Unter [Den ersten Lauf prüfen](/quickstart/step-3-set-forget#den-ersten-lauf-pruefen) siehst du, wie du die Auswahl vor dem Versand kontrollierst.
+
+## Einen Willkommensgutschein anbieten
+
+Unter **Willkommensgutschein** ist zunächst **Kein Gutschein** ausgewählt. Wähle eine Gutscheinvorlage und lege die **Gültigkeit in Tagen** fest. Voreingestellt sind 14 Tage ab dem Versand. Jede angeschriebene Person erhält einen eigenen Code. Auch Kunden, die bereits bestellt haben, können diese E-Mail erhalten.
+
+Die aktuelle Willkommensvorlage zeigt Code und Ablaufdatum, sobald ein Gutschein zugewiesen ist. Erkennt der Flow in einer gespeicherten HTML-Version keinen Gutscheinplatzhalter, zeigt er einen Hinweis an. Prüfe die Vorschau für jede Sprache, auch bei Designs mit eingebundenen Inhalten. Ergänze bei Bedarf im Editor:
+
+```smarty
+[[if !empty($coupon_code)]]Dein Gutscheincode: [[$coupon_code|escape]]. Gültig bis [[$coupon_expire_date|escape]].[[/if]]
+```
+
+Die Vorschau verwendet einen Beispielcode. Mit **Kein Gutschein** versendest du die Begrüßung wieder ohne Angebot. Wenn die gewählte Vorlage gelöscht wurde oder das Gutscheinsystem fehlt, zeigt der Versandschritt den Grund an. Die [Platzhalterübersicht](/content/template-fields) enthält die weiteren Gutscheinfelder.

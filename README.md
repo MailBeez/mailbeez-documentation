@@ -80,3 +80,17 @@ Start a first-time reader on the V5 documentation home page in their preferred l
 Keep the answers with the facilitator. For SiteZen, the reader should find MailBeez Services and recognize that the hosted account has no settings for this connection. For Winback, they should choose 95 days and explain why the other two orders fall outside the window. For the missing invitation, they should distinguish a recorded send from confirmed delivery and check the order status, waiting period and next run if there is no record.
 
 Record the language, whether the reader finished unaided and the first place they went wrong or needed help. Keep their wording for anything they misunderstood. Revise that passage and repeat the same task with a new reader in that language.
+
+## Refresh the email field reference
+
+The English and German pages share one field table. Edit the introduction above the
+matrix marker in each language. Maintain field descriptions and illustrative values
+in `scripts/template-field-descriptions.tsv`. The exporter reads the sending modules
+and steps from their declarations and excludes the Community families archived in V4. Steps with identical field sets share a
+dropdown entry. The exporter reuses guide icons and reads BeezUI’s compact module
+identity for the remaining choices. Run it against a development tree with
+`app_dev` and its installed Tailwind theme.
+
+```sh
+php scripts/export-template-fields.php /path/to/dev_mailbeez/catalog/mailhive
+```

@@ -59,3 +59,9 @@ Originalbild und erzeugte Vorschau erfüllen verschiedene Aufgaben. Kläre, wo d
   Gib das Cache-Verzeichnis relativ zum Shopverzeichnis an. Der Bildgenerator kann den Cache neu erzeugen und verschiebt ihn bei einer Pfadänderung. Erhalte den alten Ordner samt `.htaccess`, damit Bilder in bereits versandten E-Mails erreichbar bleiben.
 - **Mobil-Editor Breitenangaben**<br>
   Lege drei Vorschaubreiten fest, etwa 320, 480 und 600 Pixel. Wähle Breiten, die deine Vorlage unterstützt.
+
+## Platzhalter einfügen
+
+Setze den Cursor in ein Textfeld und wähle **Platzhalter einfügen…**. Suche nach dem Namen oder grenze die Auswahl über eine Gruppe ein. Ein Klick auf den Treffer fügt den Platzhalter am Cursor ein. Ist Text markiert, wird er ersetzt. Das funktioniert auch in der Quelltextansicht.
+
+Wähle für eine Bewertungsanfrage **Produkte und Listen**. Unter `products` kannst du dir das **Schleifenbeispiel ansehen**. Ein Klick auf die Produktliste fügt eine Schleife ein, die jeden Produktnamen ausgibt. Speichere das Feld und öffne die Vorschau. Die [Platzhalterübersicht](/content/template-fields) zeigt, welche Felder dein Modul im jeweiligen Versandschritt bereitstellt.

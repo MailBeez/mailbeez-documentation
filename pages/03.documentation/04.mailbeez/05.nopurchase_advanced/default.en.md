@@ -77,3 +77,7 @@ If you already send [cart reminders](/mailbeez/abandoned_cart_advanced), enable 
 [/doc-steps]
 
 [Check the first run](/quickstart/step-3-set-forget#check-the-first-run)
+
+## Coupon settings
+
+Select the first-purchase coupon on the individual reminder. Leave a step without a coupon for a simple invitation to visit the shop. Preview the step that includes the offer to check the code and expiry.
