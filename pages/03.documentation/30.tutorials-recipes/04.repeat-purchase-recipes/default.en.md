@@ -27,3 +27,5 @@ Link to the correct filter and tell the reader where to find the model number on
 A scale can help a new pour-over brewer owner repeat a cup they enjoyed. Select subscribed customers who bought that brewer two to three weeks ago. Exclude buyers of the scale you plan to recommend. Verify that the scale fits the brewer you feature.
 
 In the email, show one use for the scale, such as weighing the water for a second cup. Check an order that included both the brewer and the scale. Its buyer should be absent. If your brewing course already recommends the same scale, include the tip there and skip the separate email.
+
+Try the [repeat-purchase exercise in MailBeez Academy](https://academy.mailbeez.com/en/courses/automate-after-a-purchase/shop-practice). Choose a shop, compare purchase histories and check which buyer qualifies for a reminder.

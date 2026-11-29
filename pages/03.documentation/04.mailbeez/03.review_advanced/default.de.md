@@ -87,3 +87,5 @@ Wähle unter **Anzahl der E-Mails** eine E-Mail, wenn du nur einmal einladen mö
 [/doc-steps]
 
 Das Rezept [Bewertungseinladung planen](/kochbuch/optimierter-ablauf-bitte-um-bewertung) führt dich vom Versandstatus bis zum Formular. Wartet ein Käufer auf die E-Mail, prüfe den [geplanten Lauf](/quickstart/step-3-set-forget) und den [Versandeintrag](/sending-status).
+
+Probiere die [Übung zum Versandzeitpunkt in der MailBeez Academy](https://academy.mailbeez.com/de/courses/ask-for-product-reviews/trace-invitation) aus. Wähle einen Shop und berechne, wann seine Käufer genug Zeit zum Ausprobieren hatten.

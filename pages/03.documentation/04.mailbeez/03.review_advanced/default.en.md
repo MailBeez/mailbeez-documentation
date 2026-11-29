@@ -83,3 +83,5 @@ Open a product link in a test invitation and check the item and review form. **O
 [/doc-steps]
 
 To follow the invitation from a shipped order to its review form, use [Schedule a review invitation](/cookbook/optimized-review-invite-flow). If a buyer is waiting for an email, [check the scheduled run](/quickstart/step-3-set-forget) and [look up the send](/sending-status).
+
+Try the [review timing exercise in MailBeez Academy](https://academy.mailbeez.com/en/courses/ask-for-product-reviews/trace-invitation). Choose a shop and work out when its buyers have had enough time to use the product.
