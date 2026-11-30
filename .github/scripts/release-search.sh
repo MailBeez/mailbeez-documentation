@@ -52,29 +52,31 @@ build)
     python3 scripts/build-search-artifact.py
     tar -czf - manifest.json search.sqlite | transfer upload
     ;;
+activation)
+    # The worker reports indexing and popup checks independently of publication.
+    for ((i=0; i<120; i++)); do
+        if curl -fsS --max-time 8 "https://guide.mailbeez.com/guide-release.json?activation=$run-$i" -o "$RUNNER_TEMP/active.json" &&
+            jq -e --arg sha "$GITHUB_SHA" --arg run "$run" --arg builder "$INDEX_BUILDER" \
+                'select(.v5==$sha and .run==$run and .builder==$builder and (.release | test("^[0-9]+$")))' "$RUNNER_TEMP/active.json"; then
+            for path in / /de; do
+                curl -fsS --max-time 20 --retry 2 "https://guide.mailbeez.com$path" -o "$RUNNER_TEMP/home.html"
+                grep -Eiq '<h1([ >])' "$RUNNER_TEMP/home.html"
+            done
+            exit 0
+        fi
+        sleep 6
+    done
+    echo 'Forge did not activate this V5 revision and workflow attempt.' >&2
+    exit 1
+    ;;
 verify)
-    if [[ $INDEX_BUILDER == forge ]]; then
-        for ((i=0; i<120; i++)); do
-            if curl -fsS --max-time 8 "https://guide.mailbeez.com/guide-release.json?check=$run-$i" -o "$RUNNER_TEMP/active.json" &&
-                jq -e --arg sha "$GITHUB_SHA" --arg run "$run" \
-                    '.v5==$sha and .run==$run and .builder=="forge"' "$RUNNER_TEMP/active.json" >/dev/null; then
-                case "$(jq -r .search_check "$RUNNER_TEMP/active.json")" in
-                    passed) cat "$RUNNER_TEMP/active.json"; exit 0 ;;
-                    failed) cat "$RUNNER_TEMP/active.json"; echo 'Forge EN/DE browser checks failed' >&2; exit 1 ;;
-                esac
-            fi
-            sleep 6
-        done
-        echo 'No verified Forge release for this run and V5 revision' >&2
-        exit 1
-    fi
     cd "$state/candidate"
     release=$(jq -er '.release | select(test("^[0-9]+$"))' job.json)
     live=false
     for ((i=0; i<60; i++)); do
         if curl -fsS --max-time 8 "https://guide.mailbeez.com/guide-release.json?check=$run-$i" -o active.json &&
             jq -e --arg id "$release" --arg sha "$GITHUB_SHA" --arg run "$run" \
-                '.release==$id and .v5==$sha and .run==$run and .builder=="github-actions" and .search_check=="pending"' active.json >/dev/null; then
+                '.release==$id and .v5==$sha and .run==$run and .builder=="github-actions" and .search_index=="ready" and .search_check=="pending"' active.json >/dev/null; then
             live=true; break
         fi
         sleep 4

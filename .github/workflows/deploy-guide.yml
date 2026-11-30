@@ -42,8 +42,11 @@ jobs:
         env:
           FORGE_DEPLOY_URL: ${{ secrets.FORGE_GUIDE_DEPLOY_URL }}
         run: bash .github/scripts/release-search.sh request
-      - name: Build and stage the candidate's English and German index on GitHub
+      - name: Verify the published revision and both Guide homepages
+        run: bash .github/scripts/release-search.sh activation
+      - name: Build and upload the published Guide's English and German index on GitHub
         if: env.INDEX_BUILDER == 'github-actions'
         run: bash .github/scripts/release-search.sh build
-      - name: Verify both public Helios popups after Forge activates the candidate
+      - name: Verify both public Helios popups after the worker attaches the GitHub index
+        if: env.INDEX_BUILDER == 'github-actions'
         run: bash .github/scripts/release-search.sh verify
