@@ -60,4 +60,4 @@ Einstellungen in der aktuellen App findest du unter [System](/app-system). [Zur 
 
 Steht in der Fußzeile einer Community-E-Mail ein MailBeez-Hinweis, prüfe zuerst die Ausgabe. Das frühere Zertifikat entfernte den Hinweis bei den dafür vorgesehenen Community-Nachrichten. Profi-Vorlagen enthielten ihn bereits nicht.
 
-Vergleiche eine zugestellte E-Mail mit der Modulvorlage. So kannst du den betreffenden Herkunftshinweis einordnen, bevor du das Zertifikat des Shops prüfst.
+Öffne eine zugestellte E-Mail und vergleiche ihre Fußzeile mit der Vorlage desselben Moduls. Steht der Hinweis auch dort, prüfe das Zertifikat des Shops.

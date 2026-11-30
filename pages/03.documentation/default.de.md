@@ -41,12 +41,15 @@ navigation:
 
 <span id="dein-einstieg"></span>
 <span id="wofuer-du-mailbeez-im-sho"></span>
+<span id="deine-erste-aussendung"></span>
 
-## Deine erste Aussendung
+## Häufige Aufgaben
 
 [doc-grid columns="2"]
-[doc-link-card href="/de/tutorials-und-rezepte/newsletter-lernpfad" title="Einen Newsletter vorbereiten" description="Empfänger auswählen, die E-Mail testen und den Versand planen." icon="heroicons/outline/envelope.svg" new-tab="false" /]
-[doc-link-card href="/de/schnelleinstieg" title="Einen Flow einrichten" description="Den Auslöser wählen, eine Test-E-Mail senden und den ersten geplanten Lauf prüfen." icon="heroicons/outline/bolt.svg" new-tab="false" /]
+[doc-link-card href="/de/tutorials/anpassung-der-hauptvorlage" title="Hauptvorlage gestalten" description="Passe Logo, Kopfzeile und Fußzeile für deine E-Mails an." icon="heroicons/outline/paint-brush.svg" new-tab="false" /]
+[doc-link-card href="/de/configbeez/automatische-verarbeitung" title="E-Mail-Versand automatisieren" description="Lege fest, wie oft MailBeez fällige E-Mails verschickt, und prüfe den ersten Versandlauf." icon="heroicons/outline/clock.svg" new-tab="false" /]
+[doc-link-card href="/de/tutorials/erstellen-von-vorlagen-gutscheinen" title="Gutscheinvorlage erstellen" description="Lege den Rabatt fest und teste einen Gutscheincode." icon="heroicons/outline/ticket.svg" new-tab="false" /]
+[doc-link-card href="/de/mailbeez#automatisierungsmodule-installieren" title="Automatisierungsmodule installieren" description="Füge einen fertigen Flow für Bewertungen, Geburtstage oder Rückgewinnung hinzu." icon="heroicons/outline/puzzle-piece.svg" new-tab="false" /]
 [/doc-grid]
 
 <span id="nach-app-bereich-suchen"></span>
@@ -57,7 +60,7 @@ navigation:
 [doc-link-card href="/de/mailbeez" title="Automatisierung" description="Flows für wiederkehrende Aufgaben auswählen und einrichten." icon="heroicons/outline/paper-airplane.svg" new-tab="false" /]
 [doc-link-card href="/de/contacts" title="Kontakte" description="Kunden, Interessenten und Empfängerlisten verwalten." icon="heroicons/outline/user-group.svg" new-tab="false" /]
 [doc-link-card href="/de/mailbeez-results" title="Auswertung" description="Versand, Klicks und Ergebnisse deiner Kampagnen prüfen." icon="heroicons/outline/chart-bar.svg" new-tab="false" /]
-[doc-link-card href="/de/app-system" title="System" description="Konfiguration, Erweiterungen und Versandstatus finden." icon="heroicons/outline/cog-6-tooth.svg" new-tab="false" /]
+[doc-link-card href="/de/app-system" title="System" description="Absender einrichten, Erweiterungen verwalten und nach einer fehlenden E-Mail suchen." icon="heroicons/outline/cog-6-tooth.svg" new-tab="false" /]
 [/doc-grid]
 
 <span id="beispiele-aus-dem-shop"></span>

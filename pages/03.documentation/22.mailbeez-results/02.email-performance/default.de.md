@@ -16,7 +16,7 @@ Sind die Klicks gesunken, schau zuerst auf die Versandmenge. Bei weniger E-Mails
 
 ## Die Klickrate lesen
 
-Im Beispiel hat MailBeez in 90 Tagen 43.528 E-Mails versendet, 17.181 Öffnungen und 1.115 Klicks erfasst. Teilt man 1.115 durch 17.181, ergibt sich der Wert von 6,5 % unter **geklickt**.
+Im Beispiel hat MailBeez in 90 Tagen 43.528 E-Mails verschickt und 17.181 Öffnungen sowie 1.115 Klicks erfasst. Für die Klickrate teilst du die 1.115 Klicks durch die 17.181 Öffnungen. So ergeben sich die 6,5 % unter **geklickt**.
 
 [doc-image src="opens-clicks-de.jpg" alt="Beez-O-Graph mit 17.181 Öffnungen, 1.115 Klicks und einer Klickrate von 6,5 %" /]
 

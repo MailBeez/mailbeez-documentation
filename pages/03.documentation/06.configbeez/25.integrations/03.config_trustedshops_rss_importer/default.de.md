@@ -52,7 +52,7 @@ metadata:
 #  last_modified: true
 ---
 
-Du verkaufst gusseiserne Pfannen an Privatkunden und Küchenausstattung über einen zweiten Shop an die Gastronomie. Beide sammeln Bewertungen bei Trusted Shops. Sollen Privatkunden die Erfahrungen aus ihrem Shop sehen, brauchst du dessen Trusted-Shops-ID und am besten einen bekannten Kommentar aus genau diesem Profil.
+Verkaufst du über zwei Shops, hat jeder sein eigenes Profil bei Trusted Shops. Möchtest du im Privatkundenshop Bewertungen anzeigen, brauchst du die ID dieses Shops. Suche dir zum Vergleich eine aktuelle Bewertung aus seinem Profil.
 
 ## Das passende Trusted-Shops-Profil anbinden
 
@@ -63,7 +63,7 @@ Du verkaufst gusseiserne Pfannen an Privatkunden und Küchenausstattung über ei
 [doc-step]
 **Den Shop auswählen**
 
-Gib dessen Kennung unter **Trusted-Shops-ID** ein. Speichere und wähle **Feed testen**. Vergleiche den Shop und eine aktuelle Bewertung mit dem Privatkundenprofil, bevor du die Bewertungen in E-Mails verwendest.
+Trage die Kennung deines Privatkundenshops unter **Trusted-Shops-ID** ein. Speichere und wähle **Feed testen**. Vergleiche den Shop und eine aktuelle Bewertung mit dem Privatkundenprofil, bevor du die Bewertungen in E-Mails verwendest.
 [/doc-step]
 
 [doc-step]

@@ -11,7 +11,7 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Installation für frühere Shopversionen"]
-Prüfe die Versionsnummer in deiner Shopverwaltung. Für andere Versionen findest du die passende Anleitung unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
+Vergleiche die Version in deiner Shopverwaltung mit der hier genannten. Weicht sie ab, suche dein Installationspaket unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 Verwende das Installationspaket für osCMax 2.0.25. Für dieses frühere Paket war PHP ab 5.3 angegeben.
@@ -22,7 +22,7 @@ Die Datei zu registrieren und der Gruppe Zugriff zu geben sind zwei eigene Schri
 
 ## Shopdateien übertragen
 
-Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis des Shops. Kopiere `catalog/mailhive/` und `catalog/mailhive.php` ins Shopverzeichnis neben die `index.php`.
+Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
 
 ## Dateinamen registrieren
 
@@ -47,7 +47,7 @@ define('FILENAME_HIVE', 'mailhive.php');
 
 Öffne `admin/includes/boxes/tools.php` im Shopverzeichnis.
 
-Suche in der vorhandenen Datei nach diesem Ausschnitt.
+Suche in der Datei nach folgendem Ausschnitt.
 
 ```text
 tep_admin_files_boxes(FILENAME_WHOS_ONLINE, BOX_TOOLS_WHOS_ONLINE, TOP));

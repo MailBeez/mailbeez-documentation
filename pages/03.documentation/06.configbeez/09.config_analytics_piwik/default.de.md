@@ -21,7 +21,7 @@ metadata:
     author: admin
 ---
 
-Eine Warenkorberinnerung und eine E-Mail zur Rückgewinnung können einen Teekäufer zum selben Probierpaket führen. Suche in Matomo nach dem Kampagnennamen, den du in MailBeez hinterlegt hast. Am Stichwort erkennst du, welcher Flow den Link verschickt hat. Beide Werte findest du in der Zieladresse eines Links aus deiner Testmail.
+Eine Warenkorberinnerung und eine E-Mail zur Rückgewinnung verlinken auf dasselbe Tee-Probierpaket. Wie erkennst du, aus welcher E-Mail ein Besuch kam? Suche in Matomo nach dem Kampagnennamen, den du in MailBeez hinterlegt hast. Am Stichwort erkennst du, welcher Flow den Link verschickt hat. Beide Werte findest du in der Zieladresse eines Links aus deiner Testmail.
 
 1. Öffne **System → Konfiguration → Tracking-Codes** und prüfe die Einstellungen des installierten Anbieters.
 2. Schicke dir eine Testmail und öffne einen Link zum Shop. Suche in der Zieladresse nach `pk_campaign` und `pk_kwd`. Der erste Parameter enthält den Kampagnennamen, der zweite das Stichwort. Mit diesen Werten kannst du den Besuch in Matomo nachschlagen.

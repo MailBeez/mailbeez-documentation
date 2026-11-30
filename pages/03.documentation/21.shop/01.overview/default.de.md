@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Du verkaufst jetzt größere Kaffeepackungen und möchtest wissen, ob Kunden wiederkommen. Öffne **Auswertung → Shop → Überblick**. Auf der Seite **Shop-Einblicke** findest du unter **Kunden** die Wiederkäufer. Gehen Beschwerden über beschädigte Beutel ein, kannst du unter **Bewertungen** die Rückmeldungen hinter den Sternen lesen.
+Du verkaufst jetzt größere Kaffeepackungen und möchtest wissen, ob Kunden wiederkommen. Öffne **Auswertung → Shop → Überblick**. Auf der Seite **Shop-Einblicke** findest du unter **Kunden** die Wiederkäufer. Melden Käufer beschädigte Beutel, findest du unter **Bewertungen** ihre Kommentare zu den Lieferungen.
 
 Wähle auf der passenden Karte **Ansicht öffnen**. Den Zeitraum stellst du im Bericht ein. Im gehosteten Konto ist der Bericht **Bewertungen** ausgeblendet. Bei einer eigenen MailBeez-Installation hängen die verfügbaren Karten von den unterstützten Funktionen ab.
 

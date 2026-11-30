@@ -10,9 +10,9 @@ taxonomy:
 [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Suche in einer älteren Shopinstallation unter `mailhive/`. Die folgende Übersicht zeigt, wo du die Dateien für deine Aufgabe findest.
+In einer älteren Shopinstallation liegen die MailBeez-Dateien unter `mailhive/`.
 
-Grenze die Suche danach ein, was sich geändert hat. Bei einer einzelnen Kampagne beginnst du im Modulordner. Gemeinsame Funktionen können mehrere Module betreffen.
+Geht es um eine einzelne Kampagne, öffne zuerst ihren Modulordner. Betrifft eine Änderung mehrere Module, schau unter `common/` nach.
 
 | Verzeichnis | Inhalt |
 | --- | --- |

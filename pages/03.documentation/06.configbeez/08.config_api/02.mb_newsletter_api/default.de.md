@@ -14,7 +14,7 @@ Die Anleitung [Newsletter-Anmeldeformular anbinden](/tutorials/erstellen-eines-n
 
 Nutze die öffentliche Newsletter-API, wenn dein eigenes Shopformular eine Anmeldung mit Bestätigung starten soll. Das Formular übermittelt E-Mail-Adresse und Einwilligung. [Newsletter](/mailbeez/newsletter) stellt den persönlichen Bestätigungslink bereit.
 
-Nutze für die erste Anmeldung ein erreichbares Testpostfach. So kannst du zwischen einer vom Formular angenommenen Adresse und einer tatsächlich bestätigten Anmeldung unterscheiden.
+Melde dich beim ersten Test mit deiner eigenen E-Mail-Adresse an. Sobald das Formular die Anmeldung angenommen hat, öffne dein Postfach und bestätige sie über den Link.
 
 ## Anmeldeformular anbinden
 

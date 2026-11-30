@@ -37,7 +37,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Installation für frühere Shopversionen"]
-Prüfe die Versionsnummer in deiner Shopverwaltung. Für andere Versionen findest du die passende Anleitung unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
+Vergleiche die Version in deiner Shopverwaltung mit der hier genannten. Weicht sie ab, suche dein Installationspaket unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 Verwende das Installationspaket für modified-shop 1.x. Für dieses frühere Paket war PHP ab 5.3 angegeben. MailBeez legt eigene Tabellen an.
@@ -48,7 +48,7 @@ Diese Schritte beziehen sich auf die Dateistruktur der 1.x-Reihe. Für neuere mo
 
 ## Shopdateien übertragen
 
-<span id="schritt-1-neue-dateien-ko"></span>Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis des Shops. Kopiere `catalog/mailhive/` und `catalog/mailhive.php` ins Shopverzeichnis neben die `index.php`.
+<span id="schritt-1-neue-dateien-ko"></span>Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
 
 ## Menüeintrag für die passende Version setzen
 
@@ -56,13 +56,13 @@ Diese Schritte beziehen sich auf die Dateistruktur der 1.x-Reihe. Für neuere mo
 
 Verwende bis Version 1.05 die folgende Einfügestelle.
 
-Suche in der vorhandenen Datei nach diesem Ausschnitt.
+Suche in der Datei nach folgendem Ausschnitt.
 
 ```text
 ' . BOX_IMPORT . '</a><br>';
 ```
 
-Füge unmittelbar nach dieser Zeile den folgenden Eintrag ein.
+Füge direkt darunter diesen Eintrag ein.
 
 ```php
 if (($_SESSION['customers_status']['customers_status_id'] == '0') && ($admin_access['module_newsletter'] == '1')) echo '<li><a href="' . xtc_href_link('mailbeez.php') . '" class="menuBoxContentLink"> -MailBeez</a></li>';
@@ -70,7 +70,7 @@ if (($_SESSION['customers_status']['customers_status_id'] == '0') && ($admin_acc
 
 Suche ab Version 1.06 in derselben Datei nach `//----HILFSPROGRAMME`. Verwende innerhalb dieses Abschnitts die folgende Einfügestelle.
 
-Suche in der vorhandenen Datei nach diesem Ausschnitt.
+Suche in der Datei nach folgendem Ausschnitt.
 
 ```text
 echo ('</ul>');

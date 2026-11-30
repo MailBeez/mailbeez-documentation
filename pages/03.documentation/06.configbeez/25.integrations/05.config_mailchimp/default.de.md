@@ -62,7 +62,7 @@ Einstellungen in der aktuellen App findest du unter [System](/app-system). [Zur 
 
 <span id="die-mailbeez-fuer-mailchi"></span>Diese Referenz gilt für einen Shop mit dem früheren MailChimp-Connector. Er setzt die damalige MailChimp-API voraus. Prüfe die vorhandene Verbindung, bevor du eine Liste abgleichst.
 
-Vergleiche bei einer historischen Liste zunächst einen bekannten Abonnenten auf beiden Seiten in der Simulation. So hast du vor einem größeren Abgleich einen konkreten Vergleichsfall.
+Teste den Abgleich zuerst in der Simulation. Wähle einen bekannten Abonnenten und vergleiche seinen Eintrag in MailBeez mit dem in MailChimp.
 
 <span id="vorteile"></span>MailBeez bereitete die personalisierten Inhalte unterstützter Module vor. MailChimp versandte die Aussendung. Der Connector glich Änderungen an Listen in beide Richtungen ab. Bei großen Listen, auch mit mehr als 15.000 Abonnenten, übertrug er die Änderungen seit dem letzten Abgleich.
 

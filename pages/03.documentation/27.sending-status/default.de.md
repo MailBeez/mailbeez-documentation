@@ -24,7 +24,7 @@ Ein Kunde wartet auf eine E-Mail. Frage nach der Adresse und dem Tag, an dem er 
 - **Du findest keinen Versandeintrag**<br>
   Prüfe, wann die E-Mail fällig war. Bei einer Bewertungsanfrage zählt, wann die Bestellung den [auslösenden Status](/mailbeez/review_advanced) erreicht hat und ob nach Ablauf der Wartezeit ein [geplanter Lauf](/quickstart/step-3-set-forget) stattgefunden hat. War die E-Mail fällig, prüfe die Empfängerauswahl der Kampagne. Unter [**Auswertung → MailBeez → Kontakte**](/mailbeez-results/contacts) → **Abmeldungen & Sperren** kannst du nachsehen, ob die Adresse gesperrt ist.
 - **Du suchst eine Testnachricht**<br>
-  Prüfe den Versandmodus des Laufs. Im [Simulationsmodus](/configbeez/config_simulation) gehen die E-Mails an das eingestellte Simulationspostfach.
+  Prüfe den Versandmodus des Laufs. Im [Simulationsmodus](/configbeez/config_simulation) erhältst du nur dann eine E-Mail, wenn der Versand von Kopien eingeschaltet ist. Schau im eingestellten Simulationspostfach nach.
 
 Was **Angenommen**, **Hard Bounce** und **Keine Antwort** bedeuten und wo du bei anderen Versandmethoden nachsiehst, liest du unter [Zustellmeldungen lesen](/grundlagen/e-mail-zustellung#zustellmeldungen).
 

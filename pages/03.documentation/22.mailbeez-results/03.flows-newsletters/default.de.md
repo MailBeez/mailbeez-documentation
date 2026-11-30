@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Prüfe, auf welchen Flow oder Newsletter eine Veränderung zurückgeht. Öffne **Auswertung → MailBeez → Flows & Newsletter**, bevor du eine Kampagne überarbeitest.
+Sind die Klicks insgesamt zurückgegangen? Unter **Auswertung → MailBeez → Flows & Newsletter** kannst du nachsehen, bei welchen Kampagnen sich die Zahlen verändert haben.
 
 Vergleiche Kampagnen mit ähnlichem Zweck. Eine Ankündigung kann an einem Tag viele Menschen erreichen. Eine Warenkorberinnerung wird zu unterschiedlichen Zeiten für einzelne Käufer fällig.
 

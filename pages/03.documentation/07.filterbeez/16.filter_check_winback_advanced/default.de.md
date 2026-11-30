@@ -46,7 +46,7 @@ metadata:
 In V5 kannst du unter [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced) Erinnerungen zur Kundenrückgewinnung einrichten. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Beim Wechsel vom einfachen Modul zur Profi-Ausgabe berücksichtigte dieser frühere Filter die bisherige Versandhistorie und Abmeldungen. Wer die Nachricht über das einfache Modul bereits erhalten oder gesperrt hatte, sollte sie über das Profi-Modul nicht erneut bekommen.
+Beim Umstieg auf die Profi-Ausgabe prüfte der Filter, wem das einfache Modul schon geschrieben hatte und wer sich abgemeldet hatte. Diese Kunden sollten dieselbe Nachricht nach dem Wechsel nicht noch einmal erhalten.
 
 Ein Kunde kann auch nach einer früheren Rückgewinnungs-E-Mail inaktiv sein. Der damalige Versand zählt, wenn das neue Modul über eine erneute Ansprache entscheidet.
 

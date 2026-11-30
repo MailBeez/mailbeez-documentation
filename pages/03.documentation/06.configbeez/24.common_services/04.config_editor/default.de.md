@@ -51,7 +51,7 @@ In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen 
 
 Lege fest, wo der frühere visuelle Editor Bilder sucht, wo der Bildgenerator Dateien zwischenspeichert und mit welchen Breiten du Vorlagen prüfst. Die Einstellungen gelten für die Module, die diesen Editor nutzen.
 
-Originalbild und erzeugte Vorschau erfüllen verschiedene Aufgaben. Kläre, wo die Quelldateien liegen, bevor du ein Verzeichnis für zwischengespeicherte Bilder änderst oder aufräumst.
+Prüfe vor dem Aufräumen, in welchem Ordner die Originalbilder liegen und in welchem der Bildgenerator seine Kopien speichert.
 
 - **Ausgangsverzeichnis für Bilderverwaltung**<br>
   Gib einen Pfad relativ zum Shopverzeichnis ein. Ohne Angabe sind die Unterverzeichnisse in der Bildauswahl zugänglich. Beschränke den Pfad bei Bedarf auf Kampagnenbilder.

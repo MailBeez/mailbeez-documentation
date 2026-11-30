@@ -40,4 +40,4 @@ Kläre vor dem Datenexport, wer die Auskunft anfragt und welche E-Mail-Adresse d
 
 Öffne **System → Konfiguration** und wähle **DSGVO-Datenexport**.
 
-Prüfe, welche Daten der Export für diese E-Mail-Adresse enthält. Customer Insight liefert eine CSV-Datei. Angebundene Systeme können weitere Daten enthalten. Kontrolliere die Datei vor der Weitergabe. Dein Benutzerkonto braucht Zugriff auf den Export.
+Dein Benutzerkonto braucht Zugriff auf den Export. Customer Insight erstellt für die angefragte E-Mail-Adresse eine CSV-Datei. Sieh die Datei vor der Weitergabe durch und prüfe, ob in angebundenen Systemen weitere Daten zu dieser Adresse liegen.

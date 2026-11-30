@@ -45,8 +45,8 @@ metadata:
 In V5 kannst du unter [Zum ersten Kauf einladen](/mailbeez/nopurchase_advanced) Kontakte nach einer Registrierung ohne Kauf anschreiben. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Beim Wechsel vom einfachen Modul zur Profi-Ausgabe berücksichtigte dieser frühere Filter die bisherige Versandhistorie und Abmeldungen. Wer die Nachricht über das einfache Modul bereits erhalten oder gesperrt hatte, sollte sie über das Profi-Modul nicht erneut bekommen.
+Beim Umstieg auf die Profi-Ausgabe prüfte der Filter, wem das einfache Modul schon geschrieben hatte und wer sich abgemeldet hatte. Diese Kunden sollten dieselbe Nachricht nach dem Wechsel nicht noch einmal erhalten.
 
-Prüfe ein Konto, das vor dem Wechsel bereits zum ersten Kauf eingeladen wurde. Der frühere Versand an dieses Konto ist der Grund für den Abgleich beim Umstieg.
+Prüfe den Abgleich mit einem Konto, das schon vor dem Wechsel eine Einladung zum ersten Kauf erhalten hat.
 
 Bei einem Shop, der direkt mit der Profi-Ausgabe begann, gibt es keine Versandhistorie des einfachen Moduls zu prüfen.

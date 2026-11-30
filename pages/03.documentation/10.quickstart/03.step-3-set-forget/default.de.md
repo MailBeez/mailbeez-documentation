@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-Bei jedem geplanten Lauf prüft MailBeez, welche E-Mails fällig sind. Markierst du heute eine Testbestellung als versendet und hast für die Bewertungsanfrage sieben Tage Wartezeit eingestellt, kann der heutige Lauf ohne Einladung enden. Interessant ist der erste Lauf, der nach diesen sieben Tagen ins Versandfenster fällt.
+Hast du für Bewertungsanfragen sieben Tage Wartezeit eingestellt? Markierst du eine Testbestellung heute als versendet, ist die Einladung erst in sieben Tagen fällig. Prüfe den ersten geplanten Lauf, der danach im Versandfenster liegt.
 
 ## Den ersten Lauf prüfen
 

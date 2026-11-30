@@ -96,7 +96,7 @@ A product without a photo keeps its linked name. An empty list produces no links
 
 ## Find a placeholder
 
-In the editor, choose `[]` to insert a placeholder at the cursor, even when smileys are disabled. Search by name or browse by group. For a product list, expand the loop example to see what will be inserted.
+In the editor, choose `[]` to insert a placeholder at the cursor, even when smileys are disabled. The picker currently offers first name, last name, email address and any coupon fields available to the step. You can still enter other supported placeholders from the table below directly in your template.
 
 Choose a module or search by field name. Steps with the same fields share one entry. Choose a placeholder to copy it, including its brackets. Selecting a module shows the fields available across its steps. Example URLs are abbreviated. A customer, order or shop can leave a field empty. Use the main-template entries when working on the shared email layout.
 

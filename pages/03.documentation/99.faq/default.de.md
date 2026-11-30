@@ -28,7 +28,7 @@ toc:
 [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Halte bei einem Fehler zunächst Symptom, Modul, Uhrzeit, Versandmodus und genaue Fehlermeldung fest. Wähle dann den passenden Abschnitt für deine Shopversion.
+Notiere, was passiert ist, in welchem Modul der Fehler auftrat und zu welcher Uhrzeit. Halte auch den Versandmodus und den genauen Wortlaut der Fehlermeldung fest. Wähle dann den passenden Abschnitt für deine Shopversion.
 
 Verfolge möglichst eine betroffene Bestellung oder Adresse vom Auslöser bis zum erwarteten Ergebnis. So erkennst du, an welcher Stelle der tatsächliche Ablauf erstmals von der Anleitung abweicht.
 

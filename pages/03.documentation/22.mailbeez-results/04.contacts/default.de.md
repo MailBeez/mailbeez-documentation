@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Können weniger Menschen deinen nächsten Newsletter erhalten, öffne **Auswertung → MailBeez → Kontakte**. Gab es weniger neue Anmeldungen oder mehr Abmeldungen? Vergleiche die Zahlen für dieselben Tage und prüfe anschließend die Zielgruppe der Aussendung.
+Ist die Empfängerliste für deinen nächsten Newsletter kleiner als erwartet? Öffne **Auswertung → MailBeez → Kontakte**. Gab es weniger neue Anmeldungen oder mehr Abmeldungen? Vergleiche die Zahlen für dieselben Tage und prüfe anschließend die Zielgruppe der Aussendung.
 
 - **Kunden**<br>
   Hier findest du die Zahlen zu Kundenkonten. Am Datum bei **Bestand** erkennst du, wann dieser Stand ermittelt wurde.

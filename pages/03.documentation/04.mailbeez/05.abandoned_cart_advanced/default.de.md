@@ -47,7 +47,7 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Kundin meldet sich in deinem Kaffeeshop an, legt Espressobohnen und einen Wasserfilter in den Warenkorb und verlässt den Shop vor dem Kauf. Zwei Tage später erinnert sie die E-Mail „Dein Warenkorb ist noch da“ an ihren Einkauf. Darunter sieht sie die Bohnen, den Filter und den Link zurück in den Shop. Wer eine Kaffeemühle im Warenkorb hat, bekommt denselben Text und sieht die Mühle.
+Eine Kundin legt in deinem Kaffeeshop Espressobohnen und einen Wasserfilter in ihren Warenkorb. Sie ist angemeldet, verlässt den Shop aber vor der Bestellung. Zwei Tage später bekommt sie deine E-Mail „Dein Warenkorb ist noch da“. Darin sieht sie ihre beiden Artikel und kann über einen Link in den Shop zurückkehren.
 
 Für jede Erinnerungsstufe gibt es eine gemeinsame Vorlage. Du legst Text und Wartezeit fest und kannst einen Gutschein ergänzen. MailBeez fügt die Produkte aus dem jeweiligen Warenkorb ein. Dafür braucht der Flow ein Kundenkonto mit E-Mail-Adresse und gespeichertem Warenkorb.
 
@@ -79,4 +79,4 @@ Wie du Empfängerauswahl und Zeitplan prüfst, liest du unter [Den ersten Lauf p
 
 ## Gutschein einrichten
 
-Du kannst zunächst an den Warenkorb erinnern und erst in einer späteren E-Mail einen Gutschein anbieten. Wähle die Gutscheinvorlage in dem Schritt, der das Angebot enthält, und prüfe beide Vorschauen.
+Öffne die Vorschau beider E-Mails. Hast du den Gutschein nur für die zweite Erinnerung ausgewählt, sollte die erste allein die Artikel und den Link zum Warenkorb zeigen. In der zweiten sollte der Kunde auch seinen Code finden.

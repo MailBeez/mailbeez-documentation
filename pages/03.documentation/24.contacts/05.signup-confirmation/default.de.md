@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Vom Anmeldeformular geht es ins Postfach und von dort über den Bestätigungslink zurück zum Shop. Probiere diesen Weg mit einer Testadresse aus. Interessenten und Personen mit Kundenkonto können dabei unterschiedliche Nachrichten erhalten.
+Wer deinen Newsletter abonniert, trägt seine Adresse im Formular ein und bestätigt die Anmeldung über einen Link per E-Mail. Probiere beide Schritte mit einer eigenen Adresse aus. Interessenten und Personen mit Kundenkonto können dabei unterschiedliche Nachrichten erhalten.
 
 1. Öffne **Kontakte → Anmeldung** und beginne beim **Anmeldeformular**.
 2. Wähle unter **DOI-E-Mail** den Pfad **Interessenten** oder **Kunden**. Prüfe die Nachricht mit dem Bestätigungslink. DOI steht für Double-Opt-in.
@@ -20,7 +20,7 @@ Vom Anmeldeformular geht es ins Postfach und von dort über den Bestätigungslin
 Binde das Newsletter-Formular dort ein, wo sich Besucher anmelden möchten, etwa im Fußbereich oder auf einer eigenen Newsletter-Seite.
 Dein Shop braucht dafür die Formularintegration (Profi-Modul) und muss Newsletter-Abonnenten verwalten können.
 
-Sag am Formular, was die Abonnenten erwartet. Eine Kaffeerösterei könnte zum Beispiel einmal im Monat ihre neuen Röstungen vorstellen.
+Schreib ans Formular, welche E-Mails du verschickst und wie oft. Für eine Rösterei passt zum Beispiel „Einmal im Monat stellen wir dir unsere neuen Kaffees vor.“
 
 1. Öffne **Kontakte → Anmeldung** und suche im Ablauf das **Anmeldeformular**.
 2. Wähle im Menü des Anmeldeauslösers **Integrationscode**.

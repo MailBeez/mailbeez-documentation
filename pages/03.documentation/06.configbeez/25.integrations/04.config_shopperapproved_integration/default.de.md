@@ -69,7 +69,7 @@ Trage die **Shopper-Approved-Site-ID** und den **Shopper-Approved-API-Token** f�
 [doc-step]
 **Einen bekannten Kommentar prüfen**
 
-Speichere und wähle **Bewertungen importieren**, oder warte auf den nächsten geplanten Import. Lass **Bei normaler MailBeez-Verarbeitung ausführen** aktiv, sofern kein eigener Cronjob den Import übernimmt. Ist der Kommentar zur Welpenfutter-Lieferung da, legst du unter [Bewertungen in E-Mails](/filterbeez/filter_add_shopperapproved) die Auswahl für die Willkommensmail fest.
+Speichere und wähle **Bewertungen importieren**, oder warte auf den nächsten geplanten Import. Lass **Bei normaler MailBeez-Verarbeitung ausführen** aktiv, sofern kein eigener Cronjob den Import übernimmt. Siehst du die Bewertung zur ersten Futterlieferung, legst du unter [Bewertungen in E-Mails](/filterbeez/filter_add_shopperapproved) die Auswahl für die Willkommensmail fest.
 [/doc-step]
 
 [/doc-steps]

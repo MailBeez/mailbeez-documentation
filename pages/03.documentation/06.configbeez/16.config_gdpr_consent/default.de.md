@@ -43,7 +43,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Teeshop bietet Neuigkeiten zu saisonalen Mischungen an und bittet Käufer gelegentlich um eine Bewertung. Wer sich anmeldet, soll erkennen können, welchen E-Mails er zustimmt. Über die Einwilligungsart lässt sich diese Auswahl im Formular und im jeweiligen MailBeez-Modul wiederfinden.
+Ein Teeshop bietet Neuigkeiten zu saisonalen Mischungen an und bittet Käufer gelegentlich um eine Bewertung. Wer sich anmeldet, soll erkennen können, welchen E-Mails er zustimmt. Mit der Einwilligungsart legst du fest, welche Auswahl im Formular zur jeweiligen Kampagne gehört.
 
 ## Eine Einwilligung ihrem Zweck zuordnen
 

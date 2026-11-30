@@ -21,9 +21,9 @@ taxonomy:
 
 ---
 
-Lege für eine Einladung nach der Lieferung zuerst das Ziel fest. Eine Produktbewertung betrifft den Artikel. Eine Shopbewertung betrifft den Einkauf, etwa Lieferung oder Service.
+Was möchtest du nach der Lieferung wissen? Für eine Shopbewertung kannst du zum Beispiel fragen „Ist dein Paket pünktlich angekommen?“ Geht es darum, wie zufrieden der Käufer mit dem Artikel ist, bitte ihn um eine Produktbewertung.
 
-Stelle in der Einladung eine klare Frage. Die Liefergeschwindigkeit kann ein Käufer schon bei Ankunft beurteilen. Für eine Bewertung des Produkts braucht er unter Umständen länger.
+Wähle die Wartezeit passend zur Frage. Die Lieferung kann der Käufer beim Auspacken beurteilen. Um ein neues Produkt auszuprobieren, braucht er ein paar Tage.
 
 1. <span id="1-bitte-um-einwilligung"></span>Prüfe die für diese Einladung erfasste [Einwilligung](/configbeez/config_gdpr_consent).
 2. Öffne **Kampagnen → Automatisierung → MailBeez Flows** und wähle die Einladung für das gewünschte Bewertungsziel.
@@ -34,7 +34,7 @@ Stelle in der Einladung eine klare Frage. Die Liefergeschwindigkeit kann ein Kä
 
 Erreicht die Bestellung am Montag den Versandstatus, fällt das Ende der fünftägigen Wartezeit auf Samstag. Prüfe, welcher [Versandlauf](/configbeez/automatische-verarbeitung) die dann fälligen Bestellungen erfasst. Öffne die Testmail auf dem Handy. Führt der Bewertungslink zum richtigen Produkt oder Shop? Wenn du zusätzlich einen Kontakt zum Kundenservice anbietest, gib ihm einen eigenen, verständlichen Link.
 
-Fehlt eine von MailBeez verschickte Einladung, suche unter [Versand & Status](/sending-status) nach der Bestelladresse. Versendet ein Bewertungsdienst die E-Mail selbst, prüfe die Einladung dort.
+Fehlt eine von MailBeez verschickte Einladung, suche unter [Versand & Status](/sending-status) nach der E-Mail-Adresse aus der Bestellung. Versendet ein Bewertungsdienst die E-Mail selbst, prüfe die Einladung dort.
 
 <span id="bewertungseinladungen-verteilen"></span>
 ## Einladungen auf zwei Bewertungsdienste verteilen

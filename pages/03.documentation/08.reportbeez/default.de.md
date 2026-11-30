@@ -38,7 +38,7 @@ metadata:
 
 Wähle den früheren Bericht nach deiner Frage. Das Ereignisprotokoll zeigt Verarbeitungsläufe, der Versandbericht einzelne E-Mails, die Abmeldeliste Empfängersperren. Die aktuellen Kampagnenberichte findest du unter [MailBeez](/mailbeez-results).
 
-Halte Bestellnummer, Empfängeradresse und ungefähre Uhrzeit bereit. Je nach Bericht lässt sich eine einzelne Nachricht mit einer anderen dieser Angaben besser eingrenzen.
+Halte Bestellnummer, Empfängeradresse und ungefähre Uhrzeit bereit. Damit kannst du dieselbe Nachricht in den verschiedenen Berichten wiederfinden.
 
 ## Anleitungen
 

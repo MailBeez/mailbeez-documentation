@@ -30,7 +30,7 @@ metadata:
     author: admin
 ---
 
-Du erinnerst einen Kunden an den Wasserfilterwechsel. Er hat noch zwei ungeöffnete Filter. Mit der Frage „Kam diese Erinnerung zur richtigen Zeit?“ kann er dir sagen, dass die E-Mail zu früh kam. Häufen sich solche Rückmeldungen, lohnt sich ein Blick auf die Wartezeit des Flows.
+Du erinnerst einen Kunden an den Wasserfilterwechsel. Er hat noch zwei ungeöffnete Filter. Frag in der E-Mail „Kam diese Erinnerung zur richtigen Zeit?“ Dann kann er dir direkt sagen, dass er noch keinen Nachschub braucht. Häufen sich solche Rückmeldungen, lohnt sich ein Blick auf die Wartezeit des Flows.
 
 ## Nach der E-Mail fragen
 

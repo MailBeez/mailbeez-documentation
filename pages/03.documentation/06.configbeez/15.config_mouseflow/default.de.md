@@ -37,7 +37,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Angebot für Ersatzfilter wird angeklickt, doch im Support häuft sich die Frage, welcher Filter passt. Öffne den Produktfinder über eine Testmail. Kannst du diesen Besuch in Mouseflow wiederfinden, lässt sich später leichter nachvollziehen, an welcher Stelle Käufer hängen bleiben.
+Viele Käufer klicken auf dein Angebot für Ersatzfilter und fragen dann beim Support nach, welcher Filter passt. Öffne den Produktfinder über eine Testmail. Kannst du diesen Besuch in Mouseflow wiederfinden, lässt sich später leichter nachvollziehen, an welcher Stelle Käufer hängen bleiben.
 
 <span id="diese-einstellungen-sind-"></span>
 

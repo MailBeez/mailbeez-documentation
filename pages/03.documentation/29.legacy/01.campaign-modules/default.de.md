@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Suche die Kampagne unter dem Namen aus deiner früheren Shopverwaltung. Prüfe die Modulausgabe, besonders wenn du von einem einfachen Modul auf eine mehrstufige Kampagne umstellst.
+Suche die Kampagne unter dem Namen aus deiner früheren Shopverwaltung. Achte auch auf die installierte Ausgabe. Für das einfache Modul kann eine andere Anleitung gelten als für die mehrstufige Kampagne.
 
 ## Anleitungen
 

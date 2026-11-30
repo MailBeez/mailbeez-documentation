@@ -65,7 +65,7 @@ Eine Kundin öffnet deine Brühanleitung in einem E-Mail-Programm, das Bilder au
 [doc-step]
 **Genug Zeit zum Nachlesen geben**
 
-Ist der Gutschein einen Monat gültig, sollte die Kundin auch später noch auf die Anleitung zugreifen können. **Nie geöffnet: Aufbewahrung (Tage)** zählt ab der Archivierung. **Zuletzt geöffnet: Aufbewahrung (Tage)** zählt ab dem letzten Aufruf der Archivkopie.
+Ist der Gutschein einen Monat gültig, wähle die Aufbewahrungsfrist so, dass die Kundin die E-Mail während dieser Zeit im Browser öffnen kann. **Nie geöffnet: Aufbewahrung (Tage)** zählt ab der Archivierung. **Zuletzt geöffnet: Aufbewahrung (Tage)** zählt ab dem letzten Aufruf der Archivkopie.
 [/doc-step]
 
 [doc-step]

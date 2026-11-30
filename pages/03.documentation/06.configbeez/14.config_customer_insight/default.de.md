@@ -37,7 +37,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Blumenladen ruft wegen einer Vasenlieferung an. Zwei Kunden im Shop haben denselben Nachnamen. Der Support gleicht deshalb zuerst die E-Mail-Adresse der Bestellung ab. Über das Kundenpanel lassen sich die verfügbaren Kundendaten direkt bei der Bearbeitung in der Shopverwaltung einsehen.
+Ein Blumenladen ruft wegen einer Vasenlieferung an. Zwei Kunden im Shop haben denselben Nachnamen. Der Support gleicht deshalb zuerst die E-Mail-Adresse der Bestellung ab. Dein Team kann die Kundendaten direkt in der geöffneten Bestellung nachsehen, wenn das Kundenpanel dort eingebunden ist.
 
 ## Das Panel für den Kundenservice einrichten
 

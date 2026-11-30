@@ -37,7 +37,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Installation für frühere Shopversionen"]
-Prüfe die Versionsnummer in deiner Shopverwaltung. Für andere Versionen findest du die passende Anleitung unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
+Vergleiche die Version in deiner Shopverwaltung mit der hier genannten. Weicht sie ab, suche dein Installationspaket unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 Verwende das Installationspaket für osCommerce CE Phoenix.
@@ -46,7 +46,7 @@ Verwende das Installationspaket für osCommerce CE Phoenix.
 
 ## Shopdateien übertragen
 
-<span id="schritt-1-neue-dateien"></span>Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis des Shops. Kopiere `catalog/mailhive/` und `catalog/mailhive.php` ins Shopverzeichnis neben die `index.php`.
+<span id="schritt-1-neue-dateien"></span>Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
 
 ## Adminmenü und Hook anbinden
 

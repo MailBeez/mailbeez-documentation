@@ -53,7 +53,7 @@ metadata:
 
 Ein Café bestellt zwei Kartons Kaffeefilter auf Rechnung. Die Ware ist angekommen, doch die Rechnung steht im Shop noch als offen. Mit Rechnungsnummer, Betrag und Zahlungsdaten in der ersten Erinnerung kann das Café bezahlen oder dir mitteilen, dass es schon überwiesen hat.
 
-MailBeez richtet sich nach den Bestellstatus, die ihr für offene Rechnungen verwendet. Verbucht eingegangene Zahlungen vor dem nächsten Lauf im Shop. Sonst kann eine bereits bezahlte Bestellung weiterhin für eine Erinnerung infrage kommen.
+MailBeez erkennt offene Rechnungen am Bestellstatus. Buche eingegangene Zahlungen vor dem nächsten Lauf im Shop. Sonst erhält das Café womöglich eine Erinnerung, obwohl es schon bezahlt hat.
 
 ## Flow einrichten
 
@@ -63,17 +63,17 @@ MailBeez richtet sich nach den Bestellstatus, die ihr für offene Rechnungen ver
 [doc-step]
 **Offene Rechnungen auswählen**
 
-Wähle unter **Bestellstatus für offene Rechnungen** den Status für offene Rechnungen. Vergleiche eine unbezahlte mit einer ausgeglichenen Rechnung. Sobald die Zahlung verbucht ist, sollte die Bestellung keinen der für Erinnerungen ausgewählten Status mehr haben.
+Wähle unter **Bestellstatus für offene Rechnungen** den Status, den dein Shop bis zum Zahlungseingang verwendet. Vergleiche eine unbezahlte mit einer ausgeglichenen Rechnung. Sobald die Zahlung verbucht ist, sollte die Bestellung keinen der für Erinnerungen ausgewählten Status mehr haben.
 [/doc-step]
 [doc-step]
 **Fristen für die Erinnerungen festlegen**
 
-Trage unter **Erste Erinnerung: Wartezeit** die Wartezeit ab dem Wechsel in den auslösenden Status ein. Richte sie nach eurem Rechnungsablauf. **Wartezeit vor E-Mail 2** zählt ab der ersten E-Mail. Möchtest du dem Café danach eine weitere Woche geben, trage sieben Tage ein. Prüfe auch den Bestellstatus nach jeder Mahnstufe.
+Trage unter **Erste Erinnerung: Wartezeit** die Wartezeit ab dem Wechsel in den auslösenden Status ein. Passe sie an die Zahlungsfrist an, die du deinen Kunden einräumst. **Wartezeit vor E-Mail 2** zählt ab der ersten E-Mail. Möchtest du dem Café danach eine weitere Woche geben, trage sieben Tage ein. Prüfe auch den Bestellstatus nach jeder Mahnstufe.
 [/doc-step]
 [doc-step]
 **Empfänger der letzten Benachrichtigung prüfen**
 
-Nutzt ihr die Inkassostufe, stimme **Inkassoankündigung: Wartezeit**, **Bestellstatus für Inkasso** und **Benachrichtigung per Email (Inkasso)** mit der Person ab, die offene Rechnungen bearbeitet. Nach dem Versand der vierten E-Mail setzt MailBeez die Bestellung auf den gewählten Inkassostatus. Die letzte Benachrichtigung geht an die hinterlegte E-Mail-Adresse. Prüfe Empfänger und Inhalt vor der Aktivierung im Testshop.
+Nutzt dein Shop die Inkassostufe, stimme **Inkassoankündigung: Wartezeit**, **Bestellstatus für Inkasso** und **Benachrichtigung per Email (Inkasso)** mit der Person ab, die offene Rechnungen bearbeitet. Nach dem Versand der vierten E-Mail setzt MailBeez die Bestellung auf den gewählten Inkassostatus. Die letzte Benachrichtigung geht an die hinterlegte E-Mail-Adresse. Prüfe Empfänger und Inhalt vor der Aktivierung im Testshop.
 [/doc-step]
 [/doc-steps]
 

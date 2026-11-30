@@ -44,7 +44,7 @@ metadata:
 
 ---
 
-Ein Möbelshop verschickt einen zerlegten Eichentisch per Spedition. Erst wenn die Kartons angekommen sind, kann der Käufer Lieferung und Verpackung beurteilen. Eine Einladung zu Shopauskunft zehn Tage nach Versand passt hier besser als eine E-Mail beim Verlassen des Lagers.
+Ein Möbelshop verschickt einen zerlegten Eichentisch per Spedition. Erst wenn die Kartons angekommen sind, kann der Käufer Lieferung und Verpackung beurteilen. Dauert die Lieferung etwa eine Woche, kannst du ihn zum Beispiel zehn Tage nach dem Versand um eine Bewertung bei Shopauskunft bitten.
 
 MailBeez erstellt den Link für deinen Shopauskunft-Zugang. Bei hinterlegter Shop-ID enthält er Bestellnummer, Kundennummer und E-Mail-Adresse aus der Bestellung. Verwende zum Prüfen einen Testkunden.
 

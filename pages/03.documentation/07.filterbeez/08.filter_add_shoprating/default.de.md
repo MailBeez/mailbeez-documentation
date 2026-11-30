@@ -50,7 +50,7 @@ Ein kurzer Kundenkommentar zu Versand oder Service kann vor einem weiteren Kauf 
 
 ## Bewertung in die Vorlage einfügen
 
-<span id="installation"></span>Für eine Kampagne bearbeitest du die Inhaltsvorlage, für alle E-Mails mit demselben Design die Hauptvorlage. Setze diesen Platzhalter in die HTML-Fassung.
+<span id="installation"></span>Soll die Bewertung nur in einer Kampagne erscheinen, öffne deren Inhaltsvorlage. Für alle E-Mails mit demselben Design öffnest du die gemeinsame Hauptvorlage. Füge den folgenden Platzhalter in die HTML-Fassung ein.
 
 ```smarty
 {$content.shoprating.html}

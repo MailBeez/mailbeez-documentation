@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Dein letzter Newsletter hat 30 Klicks erzielt, der davor 60. Bevor du das Angebot änderst, schau auf die Öffnungen. Haben weniger Menschen die E-Mail geöffnet, oder haben von den Lesern weniger auf den Link geklickt?
+Beim letzten Newsletter hat MailBeez 30 Klicks erfasst, beim vorherigen 60. Gab es diesmal schon weniger erfasste Öffnungen? Oder gab es bei ähnlich vielen Öffnungen weniger Klicks? Vergleiche die beiden Ausgaben, bevor du das Angebot änderst.
 
 [doc-steps]
 [doc-step]

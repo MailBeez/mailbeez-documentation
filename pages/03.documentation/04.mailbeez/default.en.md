@@ -121,9 +121,11 @@ You can collect store reviews yourself or invite buyers to a review service you 
 [doc-link-card href="/mailbeez/trustpilot_advanced" title="Trustpilot" new-tab="false" /]
 [/doc-grid]
 
+<span id="install-automation-modules"></span>
+
 ## Set up an automation
 
-1. Open **Campaigns → Automations → MailBeez Flows** and choose the installed flow for the event. If you need another flow, use **Add Automation** to see the available modules.
+1. Open **Campaigns → Automations → MailBeez Flows** and choose the flow for the event. To install a module, select **Add Automation**, then select the plus button next to the module you want.
 2. Check who qualifies, which event starts the flow and how long it waits before each email. For a multi-step flow, check each step.
 3. Review the email content and test it before enabling the flow for customers.
 

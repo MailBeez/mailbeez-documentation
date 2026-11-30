@@ -37,8 +37,6 @@ Einstellungen in der aktuellen App findest du unter [System](/app-system). [Zur 
 
 Füge den Baustein `Live Content` ein, wenn eine Kampagne Produkte empfehlen soll. Wähle eine Quelle passend zur Nachricht. Eine Warenkorberinnerung kann die Artikel im Warenkorb zeigen, eine Nachbestell-E-Mail passende Produkte zu einem früheren Kauf.
 
-Stimme die Empfehlungen auf den Anlass ab. Bei einer Erinnerung an einen offenen Einkauf sollte für den Kunden erkennbar sein, warum die aufgeführten Artikel in dieser E-Mail stehen.
-
 ![Einstellungen für die Quelle der Produktempfehlungen](Screen_config.de.png)
 
 - <span id="katalog-basierte-produkt-"></span>**Katalog**<br>

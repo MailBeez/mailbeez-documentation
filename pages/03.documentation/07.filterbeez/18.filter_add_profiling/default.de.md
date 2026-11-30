@@ -23,7 +23,7 @@ Die Filter für deinen V5-Shop findest du unter [Zusatzmodule](/extensions/zusat
 
 Im früheren Entwicklungsstand von [Profilierungs-System](/configbeez/common_services/config_profiling_engine) kannst du zugewiesene Bestell- und Kunden-Tags in Smarty auslesen. `$data.profiles.order.profiles` und `$data.profiles.customer.profiles` enthalten die IDs als kommagetrennte Liste. Für jede passende ID gibt es außerdem einen Eintrag im zugehörigen Array.
 
-Betrachte eine bekannte Bestellung und den zugehörigen Kunden getrennt. Ein Bestell-Tag kann diesen Einkauf beschreiben, ohne etwas über die übrigen Bestellungen auszusagen.
+Ein Bestell-Tag gilt für einen einzelnen Einkauf. Möchtest du eine Eigenschaft des Kunden abfragen, verwende das Kunden-Tag.
 
 Das Beispiel zeigt in der Modulvorlage einen Text für Bestell-Tag `6`. Für Kunden-Tag `42` prüfst du entsprechend `$data.profiles.customer.42`.
 

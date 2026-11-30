@@ -43,7 +43,7 @@ metadata:
 
 Lege fest, ob MailBeez Öffnungen und Klicks für deine Kampagnen erfassen soll. Im Bericht erscheinen nur Ereignisse, die bei eingeschaltetem Tracking aufgezeichnet wurden.
 
-Eine Öffnung oder ein Klick ist eine erfasste Interaktion mit der Nachricht. Für den anschließenden Besuch im Shop prüfst du die Kampagnenparameter deines Analysedienstes.
+Möchtest du wissen, ob jemand über eine E-Mail in den Shop kam, suche in deinem Analysedienst nach den Kampagnenparametern des Links.
 
 Öffne **System → Konfiguration** und wähle **Öffnungs- & Klick-Tracking**.
 

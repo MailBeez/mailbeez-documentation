@@ -43,7 +43,7 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Weinhandlung lädt zur Verkostung ein und möchte ihre Kunden förmlich begrüßen. Für eine Kundin ist die passende Anrede im Konto hinterlegt. Ein anderer Gast hat bei der Anmeldung nur Namen und E-Mail-Adresse angegeben. Die Einladung soll in beiden Fällen so klingen, als hättest du sie persönlich geschrieben.
+Du lädst deine Kunden zu einer Weinverkostung ein. Bei manchen ist die passende Anrede im Kundenkonto hinterlegt, bei anderen kennst du nur Namen und E-Mail-Adresse. Bereite die Begrüßung für beide Fälle vor.
 
 ## Eine neutrale Anrede vorsehen
 

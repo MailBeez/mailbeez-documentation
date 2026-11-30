@@ -72,7 +72,7 @@ Trage für den Teilefinder unter **Wartezeit nach der Registrierung** einen Tag 
 [/doc-step]
 [/doc-steps]
 
-Vergleiche ein zwei Tage altes Testkonto mit einem, das vor einem Monat eröffnet wurde. Von beiden liegt nur das jüngere im Beispielfenster. Unter [Den ersten Lauf prüfen](/quickstart/step-3-set-forget#den-ersten-lauf-pruefen) siehst du, wie du die Auswahl vor dem Versand kontrollierst.
+Vergleiche ein zwei Tage altes Testkonto mit einem, das vor einem Monat eröffnet wurde. Bei sieben Tagen Höchstalter kommt nur das zwei Tage alte Konto für den Gruß infrage. Unter [Den ersten Lauf prüfen](/quickstart/step-3-set-forget#den-ersten-lauf-pruefen) siehst du, wie du die Auswahl vor dem Versand kontrollierst.
 
 ## Einen Willkommensgutschein anbieten
 

@@ -51,7 +51,7 @@ Wer empfindliches Keramikgeschirr bestellt, möchte vielleicht wissen, wie gut f
 [doc-step]
 **Die Auswahl eingrenzen**
 
-Lege **Bewertungen pro E-Mail** und **Mindestbewertung** fest. Über **Mindestlänge des Kommentars (Zeichen)** kannst du knappe Einwortbewertungen auslassen, wenn du einen lesbaren Erfahrungsbericht zeigen möchtest.
+Lege **Bewertungen pro E-Mail** und **Mindestbewertung** fest. Über **Mindestlänge des Kommentars (Zeichen)** kannst du knappe Einwortbewertungen auslassen, wenn du ausführlichere Erfahrungsberichte zeigen möchtest.
 [/doc-step]
 
 [doc-step]

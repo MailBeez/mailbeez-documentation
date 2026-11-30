@@ -25,7 +25,7 @@ taxonomy:
 
 ---
 
-<span id="problem"></span>Mit dem Willkommensgutschein bedankst du dich für eine bestätigte Anmeldung. Beim Geschenkgutschein lieferst du einen Wert, den jemand bereits bezahlt hat. Wähle den Ablauf passend zu diesem Unterschied. Für beide Beispiele braucht dein Shop ein unterstütztes Gutscheinsystem.
+<span id="problem"></span>Mit dem Willkommensgutschein bedankst du dich für eine bestätigte Anmeldung. Einen Geschenkgutschein hat der Kunde dagegen schon bezahlt. Dafür verschickst du einen Code über den gekauften Betrag. Für beide Beispiele braucht dein Shop ein unterstütztes Gutscheinsystem.
 
 <span id="gutschein-fr-registrierung-zum-newsletter"></span>
 

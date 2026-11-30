@@ -11,7 +11,7 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Installation für frühere Shopversionen"]
-Prüfe die Versionsnummer in deiner Shopverwaltung. Für andere Versionen findest du die passende Anleitung unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
+Vergleiche die Version in deiner Shopverwaltung mit der hier genannten. Weicht sie ab, suche dein Installationspaket unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 Verwende das Installationspaket für ECB 1.08 (MailBeez 2.5). Für dieses frühere Paket war PHP ab 5.3 angegeben. MailBeez legt eigene Tabellen an.
@@ -22,13 +22,13 @@ Bewahre die ursprüngliche Header-Datei dieses Shops auf. Im Vergleich mit dem B
 
 ## Shopdateien übertragen
 
-Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis des Shops. Kopiere `catalog/mailhive/` und `catalog/mailhive.php` ins Shopverzeichnis neben die `index.php`.
+Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
 
 ## Eintrag im Adminmenü anlegen
 
 Öffne `admin/includes/header.php` im Shopverzeichnis.
 
-Suche in der vorhandenen Datei nach diesem Ausschnitt.
+Suche in der Datei nach folgendem Ausschnitt.
 
 ```text
 BOX_RSS => array('acl' => true,
@@ -36,7 +36,7 @@ BOX_RSS => array('acl' => true,
                  'icon' => 'icon_rss.png'),
 ```
 
-Füge unmittelbar nach dieser Zeile den folgenden Eintrag ein.
+Füge direkt darunter diesen Eintrag ein.
 
 ```php
 'MailBeez' => array('acl' => true,

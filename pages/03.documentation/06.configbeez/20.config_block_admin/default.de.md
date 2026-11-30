@@ -54,7 +54,7 @@ metadata:
 In V5 kannst du unter [Kontakte](/mailbeez-results/contacts) Abmeldungen und Sperren auswerten. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-<span id="erweitertes-opt-out"></span>Prüfe einen Eintrag in der früheren Abmeldeverwaltung, bevor du ihn änderst. Die Sperre kann ein Modul oder alle MailBeez-E-Mails betreffen. Kläre den gewünschten Geltungsbereich mit dem Empfänger, bevor du eine Sperre aufhebst.
+<span id="erweitertes-opt-out"></span>Eine Sperre in der früheren Abmeldeverwaltung kann ein einzelnes Modul oder alle MailBeez-E-Mails betreffen. Prüfe den Eintrag und kläre mit dem Empfänger, welche Nachrichten er wieder bekommen möchte, bevor du die Sperre aufhebst.
 
 Kläre zuerst, welche Nachricht der Empfänger abbestellen wollte. Wer keine Bewertungsanfragen mehr möchte, kann weiterhin an anderen abonnierten Nachrichten interessiert sein.
 

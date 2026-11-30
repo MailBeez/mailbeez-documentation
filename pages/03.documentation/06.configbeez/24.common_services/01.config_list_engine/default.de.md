@@ -51,6 +51,6 @@ In V5 kannst du unter [Listen und Segmente](/contacts/lists-segments) eine Empf�
 
 <span id="darstellung-von-produkten"></span>Lege im Listen-Dienst fest, wie viele Produktbilder und Spalten eine E-Mail zeigt. Dafür muss das Modul den Listen-Dienst nutzen und seine Produktlistenvorlage die Einstellungen unterstützen.
 
-Teste das Raster mit einem langen Produktnamen und mit einer unvollständigen letzten Zeile. Beides zeigt, ob die gewählte Spaltenzahl gut lesbar ist.
+Öffne die Vorschau für eine Bestellung mit mehreren Artikeln. Ist ein langer Produktname noch lesbar? Sieht die letzte Zeile auch dann gut aus, wenn sie nur ein Produkt enthält?
 
-Prüfe die Vorschau mit einer Bestellung, die mehrere Produkte enthält. Bleibt das Raster gleich, kontrolliere die von der Kampagne verwendete Produktlistenvorlage.
+Ändert sich die Spaltenzahl in der Vorschau nicht, prüfe, welche Produktlistenvorlage die Kampagne verwendet.

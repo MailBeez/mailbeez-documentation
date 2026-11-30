@@ -8,9 +8,9 @@ taxonomy:
     category: docs
 ---
 
-Stell dir vor, du betreibst einen Onlineshop für Kaffee. Eine Kundin kauft ihre erste Espressomaschine. Diese Woche hilft ihr vielleicht eine Anleitung für den ersten Espresso. In sechs Monaten freut sie sich eher über einen Hinweis auf den passenden Ersatzfilter. Ein Stammkunde, der nur Bohnen kauft, freut sich vielleicht über eine Erinnerung, wenn sein Lieblingskaffee zur Neige geht.
+Eine Kundin kauft bei dir ihre erste Espressomaschine. In den ersten Tagen hilft ihr eine Anleitung für den ersten Espresso. Sechs Monate später braucht sie vielleicht einen Ersatzfilter. Wer regelmäßig Bohnen kauft, freut sich eher über eine Erinnerung, wenn der Kaffee zur Neige geht.
 
-MailBeez nutzt die Daten aus deinem Shop, um solche E-Mails zum passenden Zeitpunkt zu verschicken. Ein Tipp, eine Bitte um Bewertung oder ein Gruß zum Kundenjubiläum bringt deinen Shop auch zwischen zwei Käufen in Erinnerung. Beginne mit einem Anlass, der aus Sicht des Käufers sinnvoll ist.
+Mit MailBeez kannst du solche E-Mails automatisch verschicken. Welche Nachricht jemand bekommt und wann sie fällig wird, hängt zum Beispiel vom gekauften Artikel oder vom Datum der letzten Bestellung ab.
 
 ## Den Anlass für eine Nachricht wählen
 
@@ -19,7 +19,7 @@ MailBeez nutzt die Daten aus deinem Shop, um solche E-Mails zum passenden Zeitpu
 - **Einen eigenen Flow für eine Zielgruppe aufbauen**<br>
   Auch wer gestern Bohnen bestellt hat, kann einen Ersatzfilter brauchen. Wähle Käufer des passenden Maschinenmodells und schließe diejenigen aus, die den Filter schon haben. Du kannst neue Besitzer auch mit einem kurzen E-Mail-Kurs begleiten oder passendes Zubehör empfehlen. Unter [Eigene Flows](/mailbeez/eigene-flows) findest du Beispiele für Käufe und offene Warenkörbe.
 - **Einen Newsletter zu einem festen Termin verschicken**<br>
-  Kündige die neue Espressoröstung am Freitag bei Abonnenten an, die sich für Espresso interessieren. Bei einem Produktupdate oder einem Problem mit einem Modell wählst du gezielt die betroffenen Käufer. [Newsletter planen](/tutorials-und-rezepte/newsletter-planen) zeigt, wie du Empfänger und Termin prüfst.
+  Schick den Abonnenten, die sich für Espresso interessieren, am Freitag einen Newsletter zur neuen Röstung. Bei einem Produktupdate oder einem Problem mit einem Modell wählst du gezielt die betroffenen Käufer. [Newsletter planen](/tutorials-und-rezepte/newsletter-planen) zeigt, wie du Empfänger und Termin prüfst.
 
 Schau vor einer weiteren Aussendung, welche E-Mails derselbe Kunde in dieser Woche schon bekommt. Erklärt dein Kaffeekurs bereits den Filterwechsel, hilft ein Link an dieser Stelle oft mehr als eine zusätzliche Nachricht.
 

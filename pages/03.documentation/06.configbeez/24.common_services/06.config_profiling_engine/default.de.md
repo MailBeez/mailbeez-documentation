@@ -37,7 +37,7 @@ metadata:
 In V5 kannst du unter [Listen und Segmente](/contacts/lists-segments) eine Empfängerauswahl zusammenstellen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Der dokumentierte Entwicklungsstand sah Regeln für Tags an Bestellungen und Kundenkonten vor. So konnte etwa die Bedingung „Produkt B noch nie gekauft“ das Kunden-Tag `upsell-B` vergeben. Prüfe vor der Nutzung die installierte Ausgabe.
+In der damals beschriebenen Version sollten Regeln Bestellungen und Kundenkonten automatisch kennzeichnen. So konnte etwa die Bedingung „Produkt B noch nie gekauft“ das Kunden-Tag `upsell-B` vergeben. Prüfe vor der Nutzung die installierte Ausgabe.
 
 Ein Tag hilft einem anderen Modul nur, wenn seine Bedeutung feststeht. Halte fest, welche Regel es vergeben hat, bevor du damit eine Kundengruppe einordnest.
 

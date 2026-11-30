@@ -19,10 +19,8 @@ taxonomy:
 
 <span id="personalisierte-gutscheine"></span>Lege den Rabatt einmal fest und lass die Kampagne für jeden Empfänger einen eigenen Code erzeugen. Dein Shop braucht ein unterstütztes Gutscheinsystem. Bei älteren osCommerce-Installationen kann dafür eine zusätzliche Erweiterung nötig sein.
 
-Überlege vor dem Festlegen des Rabatts, wofür der Gutschein gelten soll. Ein fester Betrag für ausgewählte Artikel ist ein anderes Angebot als ein prozentualer Nachlass auf die Bestellung.
-
 1. Öffne **Inhalte → Gutscheine → Vorlagen** und wähle **Neue Vorlage**.
-2. Lege Rabatt, Gültigkeitsdauer und Einschränkungen des Angebots fest.
+2. Lege fest, welchen Rabatt der Gutschein gibt, wie lange er gilt und wofür er eingelöst werden kann. Zum Beispiel kannst du einen festen Betrag für ausgewählte Artikel oder einen prozentualen Rabatt auf die Bestellung anbieten.
 3. <span id="zuordnen-des-vorlagen-gutscheines"></span>Wähle in der Kampagne die Gutscheinvorlage für den gewünschten E-Mail-Schritt. Prüfe die erzeugte E-Mail in der Simulation, bevor du an Kunden versendest.
 4. Bereits erzeugte Codes findest du unter **Inhalte → Gutscheine → Generierte**. Die Vorlage gibt die Regeln für diese Codes vor.
 

@@ -43,4 +43,4 @@ Einstellungen in der aktuellen App findest du unter [System](/app-system). [Zur 
 
 Lege in dieser früheren Konfiguration zuerst fest, ob Empfänger ein Newsletter-Abo benötigen. Entscheide dann, wie weit der Abmeldelink reicht. Eine Modulsperre stoppt den Versand dieses Moduls. Eine globale Sperre gilt für alle MailBeez-Module. Prüfe die Einstellung mit einer Testadresse, bevor du eine laufende Kampagne änderst.
 
-Überlege, was Kunden beim Abmelden in einer Bewertungseinladung erwarten. Der Linktext sollte genau den Umfang der Abmeldung beschreiben, die der Link tatsächlich speichert.
+Überlege, was Kunden beim Abmelden in einer Bewertungseinladung erwarten. Am Link sollte der Empfänger erkennen, ob er nur diese Einladungen oder alle MailBeez-E-Mails abbestellt.

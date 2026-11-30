@@ -11,7 +11,7 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Installation für frühere Shopversionen"]
-Prüfe die Versionsnummer in deiner Shopverwaltung. Für andere Versionen findest du die passende Anleitung unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
+Vergleiche die Version in deiner Shopverwaltung mit der hier genannten. Weicht sie ab, suche dein Installationspaket unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 Verwende das Installationspaket für DigiStore 4.0. Für dieses frühere Paket war PHP ab 5.3 angegeben.
@@ -20,19 +20,19 @@ Verwende das Installationspaket für DigiStore 4.0. Für dieses frühere Paket w
 
 ## Shopdateien übertragen
 
-Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis des Shops. Kopiere `catalog/mailhive/` und `catalog/mailhive.php` ins Shopverzeichnis neben die `index.php`.
+Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
 
 ## MailBeez im E-Mail-Menü eintragen
 
 Öffne `admin/advanced_menu.php` im Shopverzeichnis.
 
-Suche in der vorhandenen Datei nach diesem Ausschnitt.
+Suche in der Datei nach folgendem Ausschnitt.
 
 ```text
 stm_aix("p7i3","p0i0",[0,"    <?php echo   BOX_CONFIGURATION_EMAIL_OPTIONS?>  ","","",-1,-1,0,"configuration.php?gID=12"]);
 ```
 
-Füge unmittelbar nach dieser Zeile den folgenden Eintrag ein.
+Füge direkt darunter diesen Eintrag ein.
 
 ```javascript
 stm_aix("p7i3","p0i0",[0,"    MailBeez   ","","",-1,-1,0,"mailbeez.php"]);

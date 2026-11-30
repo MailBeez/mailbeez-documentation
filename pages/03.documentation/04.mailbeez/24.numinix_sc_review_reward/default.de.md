@@ -56,6 +56,6 @@ metadata:
 Für einen aktuellen Shop wählst du den Flow unter [Automatisierung](/mailbeez). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Schreibe einem Zen-Cart-Kunden nach einer passenden Bewertung Guthaben gut. Das frühere Modul benötigt Numinix Store Credit & Reward Points. Erinnerungen an ungenutztes Guthaben beschreibt [Numinix Store Credit – Guthabenerinnerung](/mailbeez/numinix_sc_balance_reminder).
+Mit diesem Modul erhält ein Kunde in Zen Cart für eine passende Bewertung ein Guthaben für den nächsten Einkauf. Das frühere Modul benötigt Numinix Store Credit & Reward Points. Erinnerungen an ungenutztes Guthaben beschreibt [Numinix Store Credit – Guthabenerinnerung](/mailbeez/numinix_sc_balance_reminder).
 
 Prüfe bei einer Rückfrage das Guthaben des Kundenkontos. Dort steht der Wert, den der Kunde bei einem späteren Einkauf einsetzen kann.

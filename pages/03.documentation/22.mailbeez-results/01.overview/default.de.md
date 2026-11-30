@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Dein Freitagsnewsletter hat ein Probierpaket vorgestellt. Am Montag möchtest du wissen, wie er im Vergleich zu den Nachbestellerinnerungen am Wochenende abgeschnitten hat. Öffne **Auswertung → MailBeez → Überblick**. Unter **MailBeez-Ergebnisse** findest du die E-Mail-Performance für den Gesamtzeitraum und die einzelnen Aussendungen für den Vergleich. Wähle die Tage, an denen die E-Mails tatsächlich versendet wurden.
+Am Freitag hast du im Newsletter ein Probierpaket vorgestellt. Wie hat die Ausgabe im Vergleich zu den Nachbestellerinnerungen am Wochenende abgeschnitten? Öffne **Auswertung → MailBeez → Überblick**. Unter **MailBeez-Ergebnisse** siehst du die Zahlen für den gesamten Zeitraum und kannst einzelne Aussendungen vergleichen. Wähle den Zeitraum so, dass er alle Versandtage umfasst.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/mailbeez-results/email-performance" title="E-Mail-Performance" description="Sind die Klicks gesunken? Prüfe, ob sich schon die Versandmenge oder die Zahl der Öffnungen verändert hat." new-tab="false" /]

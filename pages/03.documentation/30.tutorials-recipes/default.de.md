@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Plane eine Aussendung, probiere einen Flow mit Testdaten aus oder finde die Ursache für weniger Klicks. Jedes Tutorial führt dich durch einen konkreten Fall im Shop. Die Rezepte darunter kannst du für eine einzelne Aufgabe aufschlagen.
+Hier kannst du einen Newsletter für Freitag planen, eine Rückgewinnung mit zwei Testbestellungen prüfen oder herausfinden, warum ein Newsletter weniger Klicks bekommen hat. Die Rezepte zeigen dir außerdem, wie du nach einem Kauf passende Erinnerungen und Tipps verschickst.
 
 ## Lernpfad
 

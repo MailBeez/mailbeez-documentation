@@ -43,7 +43,7 @@ In V5 kannst du unter [Tracking-Codes](/configbeez/tracking-codes) Kampagnenpara
 
 Lies die Kampagnenbesuche im früheren Google-Analytics-Profil ab, das mit diesem Widget verbunden ist. Dafür waren die damalige Analytics-Anbindung und das Tracking im Shop erforderlich. Die folgenden Schritte beziehen sich auf die damalige Google API Console.
 
-Lies das Diagramm mit Datum und Kampagnenname einer konkreten E-Mail. Mehrere Nachrichten können auf dieselbe Zielseite im Shop führen.
+Suche im Diagramm nach dem Versanddatum und dem Kampagnennamen einer bestimmten E-Mail. Mehrere Nachrichten können auf dieselbe Zielseite im Shop führen.
 
 ## Vorhandenes Analytics-Profil verbinden
 

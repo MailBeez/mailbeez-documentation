@@ -14,12 +14,12 @@ Am Freitag startet deine Frühjahrskollektion. Die Einladung soll an Newsletter-
 [doc-step]
 **Die Zielgruppe eingrenzen**
 
-Öffne [Kontakte → Listen und Segmente](/contacts/lists-segments), wähle **Neue Zielgruppe** und lege eine Liste für Interessenten an. Grenze die Auswahl auf bestätigte Abonnenten ein und gib der Liste einen eindeutigen Namen. Prüfe zwei bekannte Adressen. Der angemeldete Interessent soll in der Auswahl stehen, der bestehende Shopkunde nicht.
+Öffne [Kontakte → Listen und Segmente](/contacts/lists-segments), wähle **Neue Zielgruppe** und lege eine Liste für Interessenten an. Grenze die Auswahl auf bestätigte Abonnenten ein und gib der Liste einen eindeutigen Namen. Prüfe zwei bekannte Adressen. Ein bestätigter Abonnent ohne Shopkonto sollte in der Liste stehen. Ein Abonnent mit Shopkonto sollte fehlen.
 [/doc-step]
 [doc-step]
 **Die Freitagsausgabe anlegen**
 
-Öffne [Kampagnen → Newsletter](/mailbeez/newsletter) und wähle **Neuer Newsletter**. Wähle unter **Zielgruppe** deine Liste, unter **Vorlage** das Layout und unter **Details** den geplanten Versandzeitpunkt. Bist du direkt von der Liste eingestiegen, kann die Zielgruppe schon ausgewählt sein.
+Öffne [Kampagnen → Newsletter](/mailbeez/newsletter) und wähle **Neuer Newsletter**. Wähle unter **Zielgruppe** deine Liste, unter **Vorlage** das Layout und unter **Details** den geplanten Versandzeitpunkt. Hast du den Newsletter direkt aus der Liste heraus angelegt, ist die Zielgruppe möglicherweise schon ausgewählt.
 [/doc-step]
 [doc-step]
 **Den Link aus dem Postfach öffnen**
@@ -33,4 +33,4 @@ Schicke dir eine Testmail. Öffne sie auf dem Handy und tippe auf den Link zur F
 [/doc-step]
 [/doc-steps]
 
-Nach dem Versand kannst du [die Klicks zweier Ausgaben vergleichen](/tutorials-und-rezepte/newsletter-klicks-untersuchen). Zum ganzen Ablauf geht es im [Newsletter-Lernpfad](/tutorials-und-rezepte/newsletter-lernpfad).
+Nach dem Versand kannst du [die Klicks zweier Ausgaben vergleichen](/tutorials-und-rezepte/newsletter-klicks-untersuchen). Alle Schritte von der Empfängerauswahl bis zur Auswertung findest du im [Newsletter-Lernpfad](/tutorials-und-rezepte/newsletter-lernpfad).

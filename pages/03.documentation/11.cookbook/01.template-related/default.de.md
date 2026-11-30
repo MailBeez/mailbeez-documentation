@@ -24,7 +24,7 @@ taxonomy:
 [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-<span id="datums-formatierung"></span><span id="problem"></span>Formatiere das Ablaufdatum in der früheren Smarty-Vorlage dort, wo der Gutschein erscheint. Ein rein numerisches Format bleibt auch bei geänderter Serversprache eindeutig.
+<span id="datums-formatierung"></span><span id="problem"></span>Formatiere das Ablaufdatum in der früheren Smarty-Vorlage dort, wo der Gutschein erscheint. Ein Datum ohne ausgeschriebenen Monatsnamen kannst du unabhängig von der Spracheinstellung des Servers ausgeben.
 
 Wähle für den Test einen Tag nach dem Zwölften des Monats. So fällt ein vertauschter Monat in der englischen und deutschen Vorschau sofort auf.
 

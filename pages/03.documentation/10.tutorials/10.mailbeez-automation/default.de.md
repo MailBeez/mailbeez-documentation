@@ -15,7 +15,7 @@ Diese Anleitung gilt für ältere, selbst gehostete Shops mit MailBeez Auto-run 
 - **MailBeez Auto-run**<br>
   Nach Ablauf des Mindestabstands kann ein Shopbesuch die Verarbeitung starten. Liegt der Abstand bei zwölf Stunden und kommt nachts niemand in den Shop, beginnt der nächste Lauf unter Umständen erst mit dem ersten Besuch am Morgen. Prüfe, ob die erforderliche Einbindung im Shop vorhanden ist.
 - **Server-Cronjob**<br>
-  Soll die Verarbeitung auch bei wenig Besuchern pünktlich starten, hinterlege die private Cronjob-URL aus deiner Installation im Zeitplan deines Hosters. Ein Aufruf startet die Verarbeitung im eingestellten Modus. Prüfe den Versandmodus vor dem ersten Lauf.
+  Soll die Verarbeitung auch bei wenigen Besuchern pünktlich starten, hinterlege die private Cronjob-URL aus deiner Installation im Zeitplan deines Hosters. Ein Aufruf startet die Verarbeitung im eingestellten Modus. Prüfe den Versandmodus vor dem ersten Lauf.
 - **MailBeez Auto-run Advanced**<br>
   Mit der erweiterten Version kannst du für einzelne Kampagnen unterschiedliche Versandzeiten vorgeben. Auch hier können Shopbesuche die Verarbeitung starten.
 

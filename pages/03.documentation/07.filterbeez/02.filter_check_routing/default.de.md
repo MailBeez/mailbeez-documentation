@@ -46,7 +46,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Kochgeschirrshop bittet einen Teil seiner Käufer um eine Bewertung bei Google, den anderen bei AUSGEZEICHNET.org. Erfüllt eine Bestellung die Bedingungen beider Einladungsflows, könnte der Käufer zwei E-Mails bekommen. Verteilungsregeln teilen die Bestellungen im gewünschten Verhältnis auf die Dienste auf.
+Ein Kochgeschirrshop bittet einen Teil seiner Käufer um eine Bewertung bei Google, den anderen bei AUSGEZEICHNET.org. Erfüllt eine Bestellung die Bedingungen beider Einladungsflows, könnte der Käufer zwei E-Mails bekommen. Mit einer Verteilungsregel legst du fest, welcher Anteil der Bestellungen an welchen Dienst geht.
 
 ## Festlegen, was beim selben Dienst bleiben soll
 

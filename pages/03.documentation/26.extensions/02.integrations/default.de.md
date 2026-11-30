@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Unter **System → Erweiterungen → Externe Dienste** siehst du unter **Alle** die installierten Verbindungen. Wähle den Anbieter passend zu deiner Aufgabe. Die Kategorien richten sich nach den Diensten in deinem Shop.
+Öffne **System → Erweiterungen → Externe Dienste**. Unter **Alle** findest du die installierten Verbindungen. Wähle den Anbieter passend zu deiner Aufgabe. Die Kategorien richten sich nach den Diensten in deinem Shop.
 
 Im gehosteten Konto sind die Einstellungen für externe Dienste ausgeblendet. Wenn du zum Beispiel Bewertungen importieren möchtest, kläre mit MailBeez Services, welche Anbindung für deinen Shop möglich ist.
 

@@ -11,8 +11,8 @@ taxonomy:
 
 Passe die Oberfläche an den Bildschirm an, auf dem du den Shop verwaltest. Öffne **System → Konfiguration → Erscheinungsbild**.
 
-Wähle die Dichte anhand einer Ansicht, mit der du täglich arbeitest. An einer längeren Kundenliste lässt sich der Zeilenabstand besser beurteilen als auf einer fast leeren Seite.
+Öffne zum Vergleich eine längere Kundenliste. Dort siehst du gut, welcher Zeilenabstand für dich angenehm ist.
 
-1. Wähle unter **Farbschema** die Option **System**, um deinem Gerät zu folgen, oder wähle **Hell** bzw. **Dunkel**. Das Farbschema gilt für diesen Browser.
+1. Wähle unter **Farbschema** die Option **System**, um das Farbschema deines Geräts zu übernehmen, oder wähle **Hell** bzw. **Dunkel**. Das Farbschema gilt für diesen Browser.
 2. Stelle die Dichte so ein, dass du Tabellen gut lesen kannst. Mit einer kompakteren Darstellung siehst du mehr Zeilen auf einmal.
 3. Wähle **Einstellungen speichern** und prüfe die Darstellung in einer häufig verwendeten Tabelle.

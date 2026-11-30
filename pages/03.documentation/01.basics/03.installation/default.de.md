@@ -49,7 +49,7 @@ Wähle zuerst dein Shopsystem. Bei GambioCloud aktivierst du die mitgelieferte A
 
 ## Geplante SaaS-Anbindungen
 
-Diese Shopsysteme werden an MailBeez.io angebunden, die gehostete Version von MailBeez. Frage zuerst ein Angebot mit Beratung an. MailBeez Services bestätigt die Verfügbarkeit und stellt dir nach der Beauftragung den Connector für deinen Shop bereit.
+Für diese Shopsysteme ist eine Anbindung an MailBeez.io geplant. Frag bei MailBeez Services nach, ob die Anbindung für deinen Shop verfügbar ist. Du erhältst eine Beratung und ein Angebot. Nach der Beauftragung bekommst du den passenden Connector.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/grundlagen/installation/shopify" title="Shopify" icon="platforms/shopify.svg" new-tab="false" /]

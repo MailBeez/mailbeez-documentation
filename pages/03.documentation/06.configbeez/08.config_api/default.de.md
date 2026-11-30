@@ -39,7 +39,7 @@ Prüfe das benötigte API-Modul und dessen Zugangsdaten. Bewahre private Zugangs
 ## API-Zugriff und Anfragelimits festlegen
 
 - **API-Schlüssel**<br>
-  Authentifiziert geschützte API-Aufrufe. Passen Sie verbundene Integrationen an, wenn Sie diesen Schlüssel ändern.
+  Mit diesem Schlüssel weisen sich deine Integrationen bei geschützten API-Aufrufen aus.
 - **Öffentliche Anfragen pro Zeitfenster**<br>
   Maximale Anzahl von Anfragen an öffentliche Endpunkte im eingestellten Zeitfenster.
 - **Öffentliches Zeitfenster (Sekunden)**<br>

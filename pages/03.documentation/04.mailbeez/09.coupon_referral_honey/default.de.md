@@ -57,7 +57,7 @@ In V5 kannst du unter [Gutscheine](/content/coupons) einen erzeugten Gutscheinco
 
 Gib einem Käufer einen Gutschein zum Weitergeben. Bestellen Freunde damit und erfüllen die Bedingungen, erhält der Käufer eine Prämie. Verwende für den geteilten Rabatt und die Prämie getrennte Vorlagen.
 
-Erkläre beiden Seiten, was sie bekommen. Geworbene Freunde brauchen den einlösbaren Vorteil. Der ursprüngliche Käufer muss wissen, welcher Einkauf für seine Prämie zählt.
+Nenne den Freunden den Rabatt und die Bedingungen für ihren Einkauf. Erkläre dem Kunden, der sie einlädt, wann er seine Prämie bekommt.
 
 1. Wähle den Bestellstatus für die erste Einladung und den Status, ab dem die Bestellung eines Freundes zählt. Das Zeitfenster für die Verarbeitung muss länger sein als die Wartezeit vor der Einladung.
 2. Wähle die Gutscheinvorlage zum Teilen. Lass das Nutzungslimit offen oder erlaube ausreichend Einlösungen. Eine Nutzung wird dem werbenden Kunden zugerechnet, damit nur Freunde das Angebot einlösen können.

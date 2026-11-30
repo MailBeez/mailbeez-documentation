@@ -44,4 +44,4 @@ metadata:
 In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen E-Mail-Rahmen ändern. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Ist der Layout Optimizer in einer alten Installation aufgeführt, prüfe vor einer Neuinstallation die Version des Grundsystems. Die Layoutfunktion ging in das Grundsystem über. Den Test der resultierenden E-Mail beschreibt [Responsive Emails mit MailBeez](/grundlagen/responsive-emails).
+Ist der Layout Optimizer in einer alten Installation aufgeführt, prüfe vor einer Neuinstallation die Version des Grundsystems. Die Layoutfunktion ging in das Grundsystem über. Wie du das Layout einer Testmail prüfst, zeigt [Responsive Emails mit MailBeez](/grundlagen/responsive-emails).

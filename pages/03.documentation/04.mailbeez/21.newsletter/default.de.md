@@ -53,7 +53,7 @@ metadata:
 #  last_modified: true
 ---
 
-Für die neue Kollektion am Freitag kannst du den Newsletter schon heute als Entwurf vorbereiten. Du brauchst das Newsletter-Modul und eine Zielgruppe, die die Aussendung erhalten darf. Schick dir vor der Planung eine Test-E-Mail und öffne den Link zur Kollektion aus deinem Postfach.
+Deine neue Kollektion erscheint am Freitag. Den Newsletter dafür kannst du schon heute schreiben und den Versand für Freitag planen. Du brauchst das Newsletter-Modul und eine Zielgruppe, der du diesen Newsletter schicken darfst.
 
 ## Newsletter vorbereiten
 
@@ -64,7 +64,7 @@ Für die neue Kollektion am Freitag kannst du den Newsletter schon heute als Ent
 
 Öffne bei einem geplanten Newsletter den [Kalender](/calendar) und prüfe den Versandtag. Nach dem Versand findest du die Zahlen zur Aussendung unter [Auswertung → MailBeez → Flows & Newsletter](/mailbeez-results/flows-newsletters).
 
-Vom ersten Zielgruppencheck bis zum Kalendereintrag führt dich das Tutorial [Einen Newsletter für Freitag planen](/tutorials-und-rezepte/newsletter-planen).
+Wie du die Empfänger auswählst und den Termin im Kalender prüfst, zeigt das Tutorial [Einen Newsletter für Freitag planen](/tutorials-und-rezepte/newsletter-planen).
 
 Der Lernpfad [Einen Newsletter planen und auswerten](/tutorials-und-rezepte/newsletter-lernpfad) führt dich von der ersten Empfängerauswahl bis zum Vergleich zweier Ausgaben.
 

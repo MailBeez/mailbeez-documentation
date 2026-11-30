@@ -29,12 +29,12 @@ metadata:
     author: admin
 ---
 
-Beginne mit einem Flow und einem Testpostfach, das du öffnen kannst. Hat dein Shop einen Willkommens-Flow, kannst du dich mit der Testadresse registrieren und die erste Nachricht verfolgen. Die drei Anleitungen führen dich von der Installation bis zum Eintrag im Versandprotokoll.
+Für deinen ersten Test brauchst du ein eigenes Postfach. Nutzt dein Shop den Willkommens-Flow, registriere dich mit der Testadresse. Anschließend kannst du im Versandprotokoll nachsehen, wann MailBeez die Begrüßung verschickt hat.
 
 [doc-grid columns="1"]
 [doc-link-card href="/de/quickstart/step-1-download-install-mailhive" title="1. MailBeez installieren" description="Wähle die Anleitung für deine Shopversion und installiere oder aktiviere MailBeez." icon="heroicons/outline/arrow-down-tray.svg" new-tab="false" /]
 [doc-link-card href="/de/quickstart/step-2-choose-your-mailbeez" title="2. Automatisierung auswählen" description="Wähle einen Flow und prüfe eine Test-E-Mail." icon="heroicons/outline/bolt.svg" new-tab="false" /]
-[doc-link-card href="/de/quickstart/step-3-set-forget" title="3. Automatische Verarbeitung prüfen" description="Finde den nächsten fälligen Lauf und suche den Versandeintrag." icon="heroicons/outline/clock.svg" new-tab="false" /]
+[doc-link-card href="/de/quickstart/step-3-set-forget" title="3. Automatische Verarbeitung prüfen" description="Prüfe, wann die E-Mail fällig ist und ob der nächste Lauf sie verschickt hat." icon="heroicons/outline/clock.svg" new-tab="false" /]
 [/doc-grid]
 
 > [!TIP]

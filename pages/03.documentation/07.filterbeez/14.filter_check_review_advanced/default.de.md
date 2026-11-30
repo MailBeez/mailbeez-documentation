@@ -46,7 +46,7 @@ metadata:
 In V5 kannst du unter [Um Produktbewertungen bitten](/mailbeez/review_advanced) Einladungen zu Produktbewertungen einrichten. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Beim Wechsel vom einfachen Modul zur Profi-Ausgabe berücksichtigte dieser frühere Filter die bisherige Versandhistorie und Abmeldungen. Wer die Nachricht über das einfache Modul bereits erhalten oder gesperrt hatte, sollte sie über das Profi-Modul nicht erneut bekommen.
+Beim Umstieg auf die Profi-Ausgabe prüfte der Filter, wem das einfache Modul schon geschrieben hatte und wer sich abgemeldet hatte. Diese Kunden sollten dieselbe Nachricht nach dem Wechsel nicht noch einmal erhalten.
 
 Wähle eine Bestellung, für die das einfache Modul bereits um eine Produktbewertung gebeten hat. Prüfe ihren Verlauf beim Umstieg, bevor die neuere Edition Einladungen versendet.
 

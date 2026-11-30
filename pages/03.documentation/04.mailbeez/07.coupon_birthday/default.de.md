@@ -50,7 +50,7 @@ metadata:
 #  last_modified: true
 ---
 
-Stell dir vor, du betreibst eine Confiserie. Zum Geburtstag schenkst du einem Stammkunden einen Gutschein für eine Schachtel Pralinen. Du kannst am Geburtstag gratulieren oder ein paar Tage vorher schreiben, damit die Pralinen rechtzeitig bestellt werden können.
+Zum Geburtstag möchtest du einem Stammkunden eine Schachtel Pralinen schenken. Schick ihm den Gutschein am Geburtstag selbst. Soll er die Pralinen schon für seine Feier bestellen können, gratuliere ein paar Tage früher.
 
 MailBeez verwendet das Geburtsdatum aus dem Kundenprofil. Fehlt dort ein gültiger Geburtstag, kommt der Kontakt für diesen Flow nicht infrage. MailBeez merkt sich den Gruß für das jeweilige Jahr.
 
@@ -62,12 +62,12 @@ MailBeez verwendet das Geburtsdatum aus dem Kundenprofil. Fehlt dort ein gültig
 [doc-step]
 **Den Versandtag festlegen**
 
-Wähle unter **Versand vor dem Geburtstag** eine 0 für den Geburtstag selbst oder eine 3, wenn der Gruß bis zu drei Tage vorher ankommen darf. Unter **Nachträgliche Glückwünsche zulassen** legst du fest, ob der nächste Lauf einen verpassten Geburtstag nachholen darf.
+Wähle unter **Versand vor dem Geburtstag** eine 0 für den Geburtstag selbst oder eine 3, wenn MailBeez den Gruß bis zu drei Tage vorher verschicken darf. Unter **Nachträgliche Glückwünsche zulassen** legst du fest, ob der nächste Lauf einen verpassten Geburtstag nachholen darf.
 [/doc-step]
 [doc-step]
 **Das Geschenk einrichten**
 
-Dein Shop muss Gutscheine unterstützen. Wähle unter **Gutschein Vorlage** das Angebot für die Pralinen und lege unter **Gültigkeit des Gutscheins** die Laufzeit fest. Vierzehn Tage zählen ab Versand, auch bei einem vorgezogenen Gruß. Nenne das Ablaufdatum, damit der Kunde weiß, bis wann er bestellen kann.
+Für einen Geburtstagsgutschein braucht dein Shop ein Gutscheinsystem. Wähle unter **Gutschein Vorlage** das Angebot für die Pralinen und lege unter **Gültigkeit des Gutscheins** die Laufzeit fest. Für zwei Wochen trägst du 14 Tage ein. Die Frist beginnt mit dem Versand der E-Mail, auch wenn du schon vor dem Geburtstag gratulierst. Nenne das Ablaufdatum, damit der Kunde weiß, bis wann er bestellen kann.
 [/doc-step]
 [doc-step]
 **Den Text mit einem Testprofil lesen**
@@ -80,4 +80,4 @@ Möchtest du stattdessen an die Registrierung in deinem Shop anknüpfen, nutze [
 
 ## Gutschein einrichten
 
-Lass die Gutscheinvorlage leer, wenn du nur gratulieren möchtest. Hast du einen Gutschein ausgewählt, prüfe in der Vorschau, ob der Geburtstagsgruß und das Angebot erscheinen.
+Lass die Gutscheinvorlage leer, wenn du nur gratulieren möchtest. Mit Gutschein sollte die Vorschau neben deinem Gruß auch den Code und seine Einlösefrist zeigen.

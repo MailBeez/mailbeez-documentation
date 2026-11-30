@@ -50,9 +50,9 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Kundin hat am 12. Juni letzten Jahres ein Konto in deinem Teeshop angelegt. Am 12. Juni dieses Jahres kannst du ihr für das erste gemeinsame Jahr danken und einen Rabatt auf die nächste Dose Tee schenken. So hast du auch dann einen Anlass, dich zu melden, wenn zwischen den Bestellungen Monate liegen.
+Eine Kundin hat sich am 12. Juni vor einem Jahr in deinem Teeshop registriert. Zum Jahrestag kannst du ihr danken und ihr zum Beispiel einen Rabatt auf die nächste Dose Tee schenken.
 
-Für das Jubiläum zählt die Registrierung im Shop. MailBeez prüft für jedes Jahr, ob der Gruß schon verschickt wurde. Wer sich erst diesen Juni angemeldet hat, bekommt diesen Juni noch keine E-Mail zum ersten Jahrestag.
+Für das Jubiläum zählt die Registrierung im Shop. MailBeez prüft für jedes Jahr, ob der Gruß schon verschickt wurde. Hat sie ihr Konto erst diesen Juni eröffnet, ist ihr erster Jahrestag im Juni nächsten Jahres.
 
 ## Flow einrichten
 
@@ -62,12 +62,12 @@ Für das Jubiläum zählt die Registrierung im Shop. MailBeez prüft für jedes 
 [doc-step]
 **Den Tag für den Gruß wählen**
 
-Trage für den Jahrestag selbst unter **Versand vor dem Jahrestag der Registrierung** eine 0 ein. Mit 3 darf der Gruß bis zu drei Tage früher ankommen. **Nachträgliche Glückwünsche zulassen** gibt dem nächsten geplanten Lauf Zeit, einen verpassten Jahrestag nachzuholen. Wähle den Zeitraum passend zum Text.
+Trage für den Jahrestag selbst unter **Versand vor dem Jahrestag der Registrierung** eine 0 ein. Mit dem Wert 3 darf MailBeez den Gruß bis zu drei Tage früher verschicken. **Nachträgliche Glückwünsche zulassen** gibt dem nächsten geplanten Lauf Zeit, einen verpassten Jahrestag nachzuholen. Wähle den Zeitraum passend zum Text.
 [/doc-step]
 [doc-step]
 **Ein Geschenk vorbereiten**
 
-Dein Shop muss Gutscheine unterstützen. Wähle unter **Gutschein Vorlage** die Vorlage für das Angebot. Trage für ein Geschenk mit zwei Wochen Laufzeit unter **Gültigkeit des Gutscheins** 14 Tage ein. Die Frist zählt ab dem Versand. Erwähne einen Mindestbestellwert oder andere Bedingungen aus der Vorlage.
+Möchtest du zum Jahrestag einen Rabatt anbieten, braucht dein Shop ein Gutscheinsystem. Wähle unter **Gutschein Vorlage** die Vorlage für das Angebot. Trage für ein Geschenk mit zwei Wochen Laufzeit unter **Gültigkeit des Gutscheins** 14 Tage ein. Die Frist zählt ab dem Versand. Erwähne einen Mindestbestellwert oder andere Bedingungen aus der Vorlage.
 [/doc-step]
 [doc-step]
 **Jahrestag und Gutschein prüfen**
@@ -80,4 +80,4 @@ Lässt du nachträgliche Grüße zu, passt „Danke für ein Jahr mit uns“ auc
 
 ## Gutschein einrichten
 
-Du kannst zum Kundenjubiläum einen Gutschein beilegen. Ohne Gutscheinvorlage bedankt sich die E-Mail für die Treue des Kunden.
+Soll die Kundin nur einen Gruß erhalten, lass die Gutscheinvorlage leer. Lies die Vorschau und prüfe, ob der Text auch ohne Angebot passt.

@@ -17,13 +17,11 @@ taxonomy:
     tag: [pro]
 ---
 
-<span id="aufbau-der-vorlagen"></span>Bearbeite das gemeinsame Design, wenn ein neues Logo oder eine neue Fußzeile in mehreren Kampagnen erscheinen soll. Die Hauptvorlage umschließt den Inhalt der einzelnen Kampagnen. Wähle für die Vorschau eine typische Nachricht.
-
-Nutze eine Vorschau mit Logo und längerem Text. Daran siehst du, ob der gemeinsame Kopfbereich der eigentlichen Kampagnennachricht genügend Platz lässt.
+<span id="aufbau-der-vorlagen"></span>Soll ein neues Logo oder eine neue Fußzeile in mehreren Kampagnen erscheinen, bearbeite die Hauptvorlage. Sie gibt deinen E-Mails den gemeinsamen Rahmen. Den Text der jeweiligen Nachricht pflegst du in der Kampagne.
 
 1. Öffne **Inhalte → Haupt-Vorlagen** und wähle die Vorlage deiner Kampagne. Für den visuellen Editor brauchst du die entsprechenden Pro-Funktionen.
 2. Aktualisiere Logo, Links im Kopfbereich und Unternehmensangaben in der Fußzeile. Prüfe jede Versandsprache.
-3. Sieh dir eine Kampagnen-E-Mail mit realistisch langen Texten an. Prüfe neben der HTML- auch die Textversion.
+3. Öffne eine Kampagnen-E-Mail mit dem neuen Logo und einem längeren Text. Ist der Anfang der Nachricht auf dem Handy gut zu sehen? Prüfe auch die Textversion.
 
 Pflegst du eine eigene Smarty-Vorlage, behalte den Platzhalter `{$body}` bei. Er fügt den Kampagneninhalt in das gemeinsame Layout ein.
 
@@ -33,4 +31,4 @@ Pflegst du eine eigene Smarty-Vorlage, behalte den Platzhalter `{$body}` bei. Er
 
 <span id="testen-der-vorlage"></span><span id="text-version"></span>Prüfe die Vorschau bei **320px** und **480px**. Ragt der Inhalt über den Rand, suche nach einem Bild mit fester Breite oder einem langen Linktext. Mit **TXTMODE** kontrollierst du auch die Textfassung.
 
-<span id="speichern-einer-vorlage"></span><span id="aufpasst-nerd-mode"></span>Speichere einen benannten Stand mit **als Layout-Vorlage speichern**. Unter **Layout-Vorlage wählen → User** kannst du ihn erneut laden. Das ist besonders hilfreich, bevor du im **Nerd-Mode** den Quelltext bearbeitest.
+<span id="speichern-einer-vorlage"></span><span id="aufpasst-nerd-mode"></span>Gib deiner Vorlage einen Namen und wähle **als Layout-Vorlage speichern**. Unter **Layout-Vorlage wählen → User** kannst du ihn erneut laden. Das ist besonders hilfreich, bevor du im **Nerd-Mode** den Quelltext bearbeitest.

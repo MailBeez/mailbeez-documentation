@@ -51,7 +51,7 @@ metadata:
 #  last_modified: true
 ---
 
-Dein Ersatzteilshop reserviert eine Pumpe, während ein Kunde die Vorkasse überweist. Drei Tage später wartet die Bestellung noch auf Zahlung. Eine E-Mail mit Betrag, Bankverbindung und Verwendungszweck hilft dem Kunden, die Überweisung zu erledigen, ohne die Bestellbestätigung suchen zu müssen.
+Ein Kunde bestellt eine Ersatzpumpe per Vorkasse. Du reservierst die Pumpe für ihn, aber nach drei Tagen ist noch keine Zahlung im Shop verbucht. Eine E-Mail mit Betrag, Bankverbindung und Verwendungszweck hilft dem Kunden, die Überweisung zu erledigen, ohne die Bestellbestätigung suchen zu müssen.
 
 MailBeez orientiert sich am Status der offenen Vorkassebestellung. Plane Zeit für die Zuordnung der Zahlungseingänge ein. Sobald die Bestellung keinen der Erinnerungsstatus mehr hat, sollte der Kunde dazu keine Zahlungsaufforderung mehr erhalten.
 
@@ -63,7 +63,7 @@ MailBeez orientiert sich am Status der offenen Vorkassebestellung. Plane Zeit f�
 [doc-step]
 **Bestellungen mit offener Vorkasse erkennen**
 
-Wähle unter **Bestellstatus von offenen Vorkasse Bestellungen** den Status, der bei euch ausdrücklich für ausstehende Vorkasse steht. Prüfe, wohin die Bestellung wechselt, wenn die Zahlung eingeht. Ein allgemeines „In Bearbeitung“, das auch bezahlte Aufträge tragen, wäre zu weit gefasst.
+Wähle unter **Bestellstatus von offenen Vorkasse Bestellungen** den Status, der in deinem Shop ausdrücklich für ausstehende Vorkasse steht. Prüfe, wohin die Bestellung wechselt, wenn die Zahlung eingeht. Ein allgemeines „In Bearbeitung“, das auch bezahlte Aufträge tragen, wäre zu weit gefasst.
 [/doc-step]
 [doc-step]
 **Erste Erinnerung und Folge-E-Mail planen**
@@ -73,7 +73,7 @@ Trage für die Pumpe unter **Erste Erinnerung: Wartezeit** drei Tage ab dem Stat
 [doc-step]
 **Die Stornierung prüfen**
 
-Sieht euer Ablauf eine Stornierung vor, kontrolliere **Stornierung: Wartezeit** und **Bestellstatus für Stornierung**. In dieser Stufe kann MailBeez den Bestellstatus ändern und eine Stornierungsnachricht versenden. Spiele den Ablauf mit einer eigens angelegten Bestellung im Testshop durch, bevor du ihn für reservierte Ware einsetzt.
+Storniert dein Shop unbezahlte Bestellungen, kontrolliere **Stornierung: Wartezeit** und **Bestellstatus für Stornierung**. In dieser Stufe kann MailBeez den Bestellstatus ändern und eine Stornierungsnachricht versenden. Spiele den Ablauf mit einer eigens angelegten Bestellung im Testshop durch, bevor du ihn für reservierte Ware einsetzt.
 [/doc-step]
 [/doc-steps]
 

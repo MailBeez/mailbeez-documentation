@@ -37,9 +37,9 @@ metadata:
 #  last_modified: true
 ---
 
-Tauchen dasselbe Logo oder dieselbe Fußzeile in mehreren Kampagnen auf, prüfe vor der Bearbeitung einer einzelnen E-Mail die gemeinsame Vorlage.
+Logo, Anschrift und Fußzeile teilen sich oft mehrere Kampagnen. Ändere sie in der gemeinsamen Hauptvorlage, wenn die Änderung für alle diese E-Mails gelten soll.
 
-Eine neue Anschrift im gemeinsamen Fußbereich kannst du für mehrere Kampagnen zentral ändern. Geht es nur um den Text einer Einladung, öffne die Nachricht dieser Kampagne.
+Möchtest du den Text einer einzelnen Einladung ändern, öffne die E-Mail in der zugehörigen Kampagne.
 
 Öffne **System → Konfiguration** und wähle **E-Mail-Vorlagen**.
 

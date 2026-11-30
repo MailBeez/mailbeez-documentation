@@ -53,7 +53,7 @@ metadata:
 #  last_modified: true
 ---
 
-Stell dir vor, du verkaufst Hundefutter. Wer einen Vier-Kilo-Sack bestellt, braucht oft nach etwa einem Monat Nachschub. Eine E-Mail 25 Tage nach dem Versand lässt genug Zeit zum Nachbestellen. Du kannst einen Gutschein beilegen und das Angebot auf Kunden beschränken, die schon mehrfach bei dir gekauft haben.
+Ein Vier-Kilo-Sack Hundefutter reicht bei deinen Kunden meistens einen Monat. Erinnerst du sie 25 Tage nach dem Versand, bleibt Zeit zum Nachbestellen. Du kannst einen Gutschein beilegen oder die Erinnerung auf Kunden beschränken, die schon mehrfach bei dir bestellt haben.
 
 Der fertige Flow prüft die letzte Bestellung des Kunden und ihren Status. Möchtest du gezielt an eine bestimmte Packungsgröße erinnern, nutze einen [eigenen Flow auf Basis des Produktkaufs](/tutorials-und-rezepte/wiederkaeufe#bohnen-nachbestellen).
 
@@ -66,7 +66,7 @@ Der fertige Flow prüft die letzte Bestellung des Kunden und ihren Status. Möch
 
 [doc-steps]
 [doc-step]
-**Die Erinnerung zeitlich einordnen**
+**Die Wartezeit ab Versand festlegen**
 
 Wähle unter **Bestell-Status** deinen Versandstatus und trage unter **Wartezeit nach dem Statuswechsel** 25 Tage ein. Setze **Höchstalter des Statuswechsels** höher als die Wartezeit. Hat der Kunde inzwischen wieder bestellt, zählt die ältere Bestellung nicht mehr als seine letzte.
 [/doc-step]

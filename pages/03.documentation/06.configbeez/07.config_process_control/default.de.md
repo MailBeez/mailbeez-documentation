@@ -28,7 +28,7 @@ metadata:
 
 Prüfe nach einem abgebrochenen Lauf, ob noch ein Versandprozess arbeitet. Diese Einstellungen verhindern, dass zwei Läufe gleichzeitig E-Mails verarbeiten.
 
-Ein Lauf kann ohne Nachricht enden, wenn niemand die Bedingungen erfüllt. Ein unterbrochener Lauf hat ein anderes Fehlerbild. Kläre vor einem neuen Start, welcher Fall bei dir vorliegt.
+Ist der Lauf abgeschlossen, obwohl keine E-Mail verschickt wurde? Das kann vorkommen, wenn kein Kunde die Bedingungen erfüllt.
 
 Öffne **System → Konfiguration** und wähle **Prozess Konfiguration**.
 

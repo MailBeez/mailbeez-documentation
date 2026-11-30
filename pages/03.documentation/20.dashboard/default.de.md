@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Auf dem **Dashboard** siehst du, wo sich ein genauerer Blick lohnt. Sind die Klicks zurückgegangen, notiere den Zeitraum der Karte. Öffne den Bericht für dieselben Tage, um zu sehen, welche Aussendung sich verändert hat.
+Zeigt das **Dashboard** weniger Klicks als sonst? Öffne den Bericht für den Zeitraum der Karte. Dort kannst du nachsehen, bei welcher Aussendung die Klicks zurückgegangen sind.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/mailbeez-results/email-performance" title="E-Mail-Performance" description="Prüfe Veränderungen bei Versandmenge oder Klicks für denselben Zeitraum." new-tab="false" /]

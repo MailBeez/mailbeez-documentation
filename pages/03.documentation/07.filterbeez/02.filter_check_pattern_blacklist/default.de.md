@@ -46,7 +46,7 @@ metadata:
 #  last_modified: true
 ---
 
-Dein Team bestellt bei jedem Test des Checkouts Ersatzteile mit eigenen Testadressen. Diese Konten sollen keine Kundenmailings erhalten. Nutzen alle eine eigene Testdomain, kannst du sie mit einer Regel erfassen.
+Für Testbestellungen nutzt dein Team E-Mail-Adressen unter derselben Testdomain. Mit einer einzigen Regel kannst du diese Adressen vom Versand an Kunden ausschließen.
 
 ## Einen eindeutigen Adressbestandteil wählen
 

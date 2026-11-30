@@ -37,7 +37,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Installation für frühere Shopversionen"]
-Prüfe die Versionsnummer in deiner Shopverwaltung. Für andere Versionen findest du die passende Anleitung unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
+Vergleiche die Version in deiner Shopverwaltung mit der hier genannten. Weicht sie ab, suche dein Installationspaket unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 Verwende das Installationspaket für osCommerce 2.3.x (ursprüngliche Anleitung für 2.3.1). Für dieses frühere Paket war PHP ab 5.3 angegeben.
@@ -48,7 +48,7 @@ Vergleiche das Beispiel vor der Änderung mit den installierten 2.3.x-Dateien. E
 
 ## Shopdateien übertragen
 
-<span id="schritt-1-neue-dateien"></span>Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis des Shops. Kopiere `catalog/mailhive/` und `catalog/mailhive.php` ins Shopverzeichnis neben die `index.php`.
+<span id="schritt-1-neue-dateien"></span>Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
 
 ## Adminintegration wählen
 
@@ -60,7 +60,7 @@ extra_files/extras_osc_233x/admin/includes/boxes/customers_mailbeez.php → admi
 
 <span id="b-code-aenderung"></span>Für den manuellen Menüeintrag bei 2.3.x öffne `admin/includes/boxes/tools.php`.
 
-Suche in der vorhandenen Datei nach diesem Ausschnitt.
+Suche in der Datei nach folgendem Ausschnitt.
 
 ```text
 array(
@@ -70,7 +70,7 @@ array(
     )
 ```
 
-Füge unmittelbar nach dieser Zeile den folgenden Eintrag ein.
+Füge direkt darunter diesen Eintrag ein.
 
 ```php
 // mailbeez

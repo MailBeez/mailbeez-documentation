@@ -43,7 +43,7 @@ metadata:
 
 ---
 
-Eine Kundin hat für ihre nächste Bestellung Kaffeebohnen einen Gutschein bekommen. Er läuft nächste Woche ab, doch die E-Mail mit dem Code liegt weit unten im Postfach. Eine Erinnerung mit Code, Ablaufdatum und Link zu den Bohnen macht das Einlösen einfacher.
+Eine Kundin hat einen Gutschein für Kaffeebohnen bekommen. Er läuft nächste Woche ab, doch die E-Mail mit dem Code liegt weit unten im Postfach. Eine Erinnerung mit Code, Ablaufdatum und Link zu den Bohnen macht das Einlösen einfacher.
 
 MailBeez sucht nach ausgestellten Gutscheinen, die bald ablaufen. Dabei berücksichtigt es, wie oft der Code insgesamt und pro Empfänger eingelöst werden darf. Rabatt und Ablaufdatum des ursprünglichen Gutscheins gelten weiter.
 

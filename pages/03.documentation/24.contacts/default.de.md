@@ -20,4 +20,4 @@ Fragt jemand nach einer Bestellung, suche unter **Kontakte** das Kundenkonto. Ha
 [doc-link-card href="/de/contacts/signup-confirmation" title="Anmeldung" description="Teste die Anmeldung vom Absenden des Formulars bis zur Bestätigung der E-Mail-Adresse." new-tab="false" /]
 [/doc-grid]
 
-Die Entwicklung deines Kontaktbestands siehst du im Bericht [Kontakte](/mailbeez-results/contacts).
+Wie sich Kundenkonten, Newsletter-Anmeldungen und Abmeldungen entwickeln, siehst du im Bericht [Kontakte](/mailbeez-results/contacts).

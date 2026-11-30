@@ -48,9 +48,7 @@ metadata:
 #  last_modified: true
 ---
 
-Wenn jeder Empfänger einen eigenen Code erhalten soll, lege Rabatt und Einschränkungen in einer Gutscheinvorlage fest. Im Kampagnenschritt bestimmst du die Gültigkeit des erzeugten Codes.
-
-Lege für ein Geburtstagsangebot den Rabatt in der Vorlage und die Einlösefrist im Geburtstagsflow fest. Prüfe an einem erzeugten Code, ob beide Vorgaben stimmen.
+Eine Gutscheinvorlage legt fest, wie viel Rabatt ein Kunde bekommt und wofür er den Code einlösen kann. Wie lange sein persönlicher Code gültig ist, stellst du im Versandschritt der Kampagne ein.
 
 Öffne **System → Konfiguration** und wähle **Gutschein-Engine**.
 

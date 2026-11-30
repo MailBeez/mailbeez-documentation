@@ -9,7 +9,7 @@ taxonomy:
     category: [docs]
 ---
 
-Eine Kundin bestellt jeden Monat Kaffeebohnen. Ein halbes Jahr nach dem Kauf ihrer Espressomaschine braucht sie vielleicht einen neuen Wasserfilter. Die allgemeine Rückgewinnung erreicht sie bei so regelmäßigen Bestellungen kaum. Mit einem eigenen Flow kannst du gezielt Käufer dieser Maschine anschreiben, denen der passende Filter noch fehlt. Auch wer gestern Bohnen bestellt hat, kommt dafür infrage.
+Eine Kundin bestellt jeden Monat Kaffeebohnen. Ein halbes Jahr nach dem Kauf ihrer Espressomaschine braucht sie vielleicht einen neuen Wasserfilter. Solange sie regelmäßig Bohnen kauft, greift die Rückgewinnung nach einer längeren Kaufpause bei ihr kaum. Mit einem eigenen Flow kannst du gezielt Käufer dieser Maschine anschreiben, denen der passende Filter noch fehlt. Auch wer gestern Bohnen bestellt hat, kommt dafür infrage.
 
 ## Zielgruppe auswählen
 

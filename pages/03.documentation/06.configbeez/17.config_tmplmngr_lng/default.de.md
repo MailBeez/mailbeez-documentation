@@ -51,7 +51,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Sprache & Zuordnung](/configbeez/sprachzuordnung) die E-Mail-Sprachzuordnung prüfen. [Zur Referenz für ältere Versionen](/legacy).
+In V5 kannst du unter [Sprache & Zuordnung](/configbeez/sprachzuordnung) prüfen, welche Sprachfassung Kunden erhalten. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 <span id="betreiben-sie-ihren-onlin"></span><span id="der-erste-schritt-hello-z"></span><span id="einfache-anwendung"></span>Mit der mehrsprachigen Ausgabe von [Responsive Template Manager](/configbeez/config_tmplmngr) bereitest du pro Shopsprache eine E-Mail vor. Die Erweiterung erkennt die eingerichteten Sprachen. Die Übersetzungen für die einzelnen Module mit MailBeez-Vorlagen hinterlegst du selbst.

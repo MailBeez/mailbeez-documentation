@@ -55,7 +55,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Kunde bestellt in deinem Kaffeeshop eine Handmühle. Bei der Lieferung kann er schon sagen, ob das Paket heil angekommen ist. Nach einer Woche weiß er auch, wie gut sich der Mahlgrad für Espresso einstellen lässt. Mit diesem Flow bittest du ihn um eine Bewertung der Mühle auf der Produktseite.
+Ein Kunde bestellt bei dir eine Handmühle. Bei der Lieferung sieht er, ob das Paket heil angekommen ist. Wie gut sich der Mahlgrad für Espresso einstellen lässt, weiß er erst nach ein paar Tagen. Gib ihm diese Zeit, bevor du ihn um eine Bewertung auf der Produktseite bittest.
 
 Pro E-Mail-Stufe gilt derselbe Text für alle Produkte. MailBeez ergänzt die Bewertungslinks zu den Artikeln aus der jeweiligen Bestellung. Hat der Kunde eine Mühle und Kaffeebohnen bestellt und die Bohnen schon bewertet, erscheint nur die Mühle in seiner Einladung.
 
@@ -70,7 +70,7 @@ Pro E-Mail-Stufe gilt derselbe Text für alle Produkte. MailBeez ergänzt die Be
 [doc-step]
 **Zeit zum Ausprobieren einplanen**
 
-Wähle unter **Bestell-Status** deinen Versandstatus. Plane unter **Wartezeit nach dem Statuswechsel** Zeit für die Lieferung und das Ausprobieren ein, zum Beispiel zehn Tage. Diese Frist gilt für alle passenden Bestellungen. Setze **Höchstalter des Statuswechsels** über diese Wartezeit, um die Auswahl älterer Bestellungen zu begrenzen.
+Wähle unter **Bestell-Status** deinen Versandstatus. Plane unter **Wartezeit nach dem Statuswechsel** Zeit für die Lieferung und das Ausprobieren ein, zum Beispiel zehn Tage. Diese Frist gilt für alle passenden Bestellungen. Gib unter **Höchstalter des Statuswechsels** an, wie weit der Flow zurückschauen soll. Wähle dafür einen größeren Wert als für die Wartezeit.
 [/doc-step]
 [doc-step]
 **Einladung und Erinnerungen festlegen**

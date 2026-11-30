@@ -41,9 +41,7 @@ metadata:
 [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Bestelle das Zertifikat für ein früheres Premium-Modul für genau den Hostnamen des Shops, in dem es laufen soll. Ein Zertifikat gilt für eine Domain.
-
-Prüfe den Hostnamen im Shop, für den du das Zertifikat brauchst. Testshop und öffentlicher Shop können gleich aussehen und trotzdem unterschiedliche Hostnamen verwenden.
+Ein Zertifikat für ein früheres Premium-Modul gilt für genau eine Domain. Verwende bei der Bestellung den Hostnamen, den MailBeez im betreffenden Shop anzeigt.
 
 1. Öffne in diesem Shop **MailBeez → Über MailBeez** und suche unten im rot umrandeten Feld **Domain for Certification:** den Hostnamen.
 2. Übernimm den Hostnamen einschließlich einer angezeigten Subdomain in die Bestellung.

@@ -43,4 +43,4 @@ In V5 kannst du unter [Flows & Newsletter](/mailbeez-results/flows-newsletters) 
 
 Vergleiche den Zielwert für die Rückgewinnung mit dem Anteil angeschriebener Kunden, die wieder bestellt haben. Die Anzeige erfasst Käufe nach dem Kontakt. Wartezeiten und Angebot der Kampagne beschreibt [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced).
 
-Nutze die Anzeige, um einen Zeitraum für eine genauere Prüfung auszuwählen. Aus einem späteren Kauf allein lässt sich keine zusätzliche Wirkung der Nachricht ableiten.
+Nutze die Anzeige, um einen Zeitraum für eine genauere Prüfung auszuwählen. Ob der Kunde auch ohne die Erinnerung bestellt hätte, kannst du an der Anzeige nicht ablesen.

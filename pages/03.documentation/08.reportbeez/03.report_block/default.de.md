@@ -43,4 +43,4 @@ In V5 kannst du unter [Kontakte](/mailbeez-results/contacts) Abmeldungen und Spe
 
 Suche die Empfängeradresse, wenn eine erwartete E-Mail fehlt. Prüfe, ob die Sperre für ein einzelnes Modul oder für alle Module gilt. Möchte der Empfänger die Einstellung ändern, nutze [Erweitertes Opt-out mit Admin](/configbeez/config_block_admin).
 
-Erhält der Kunde weiterhin andere E-Mails, kann eine modulspezifische Abmeldung die Ursache sein. Prüfe ihren Umfang, bevor du von einer verlorenen Abmeldung ausgehst.
+Erhält der Kunde weiterhin andere E-Mails, kann eine modulspezifische Abmeldung die Ursache sein. Schau deshalb nach, welches Modul die Abmeldung erfasst hat.

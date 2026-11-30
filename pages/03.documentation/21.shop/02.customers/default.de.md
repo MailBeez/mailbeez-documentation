@@ -13,7 +13,7 @@ Wie viele Kunden haben diesen Monat bestellt? Wie viele davon hatten schon einma
 
 ## Kundenentwicklung lesen
 
-1. Wähle **Kundenentwicklung** und den gewünschten Zeitraum. Auf der Karte siehst du die genauen Daten. Vergleiche Kennzahlen für dieselbe Kundengruppe.
+1. Wähle **Kundenentwicklung** und den gewünschten Zeitraum. Auf der Karte siehst du, von welchem bis zu welchem Tag die Auswertung reicht. Vergleiche Kennzahlen für dieselbe Kundengruppe.
 2. Lies **Neue Konten** zusammen mit **Kaufende Kunden**. Die erste Zahl zählt Registrierungen. Die zweite zählt Kundenkonten mit mindestens einer berücksichtigten Bestellung im Zeitraum. Registrierung und Kauf können in unterschiedliche Zeiträume fallen.
 3. Vergleiche die Zahl unter **Wiederkäufer** mit dem Vorzeitraum. Jedes Konto mit einer zweiten oder weiteren berücksichtigten Bestellung zählt im gesamten Zeitraum einmal. Wenn die Karte **Kunden ansehen** anbietet, öffnest du darüber die passenden Konten. Kaufmuster findest du unter **Kaufverhalten**.
 

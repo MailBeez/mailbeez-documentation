@@ -47,4 +47,4 @@ In V5 kannst du unter [Flows & Newsletter](/mailbeez-results/flows-newsletters) 
 
 Verfolge eine Empfehlung von der Einladung über die Bestellung des Freundes bis zur Prämie. Fehlt eine erwartete Bestellung, vergleiche ihren Status mit den Bedingungen in [Neukunden-Gewinnungssystem "ReferralHoney"](/mailbeez/coupon_referral_honey).
 
-Geteilte Einladung, vermittelte Bestellung und verdiente Prämie sind eigene Schritte. Suche zuerst den letzten belegten Schritt, bevor du nach dem nächsten suchst.
+Ist die Einladung erfasst, aber die Prämie fehlt? Schau nach, ob die Bestellung des Freundes schon den nötigen Status erreicht hat.

@@ -18,4 +18,4 @@ Im gehosteten Konto ist der gesamte Bericht **Bewertungen** ausgeblendet. Ist di
 
 [doc-image src="rating-distribution-de.jpg" alt="Produktbewertungen mit einem Durchschnitt von 3,2 von 5 und der Anzahl je Sternezahl" /]
 
-Im Beispiel vergaben 524 von 4.163 Bewertungen einen Stern. Öffne die Zeile, um zu prüfen, ob Käufer dasselbe Problem beschreiben. Für einen Zeitraum ohne Bewertungen gibt es keinen Durchschnitt.
+Im Beispiel haben 524 von 4.163 Bewertungen nur einen Stern. Öffne die Zeile, um zu prüfen, ob Käufer dasselbe Problem beschreiben. Für einen Zeitraum ohne Bewertungen gibt es keinen Durchschnitt.

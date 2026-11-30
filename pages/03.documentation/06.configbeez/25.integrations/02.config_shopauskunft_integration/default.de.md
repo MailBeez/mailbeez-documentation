@@ -52,7 +52,7 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Kundin lobt auf Shopauskunft die Verpackung eines gerahmten Drucks. Du möchtest den Kommentar im Shop zeigen, siehst dort aber nur die Bewertungen von gestern. MailBeez kann einen bereits geladenen Feed eine Zeit lang weiterverwenden. Prüfe deshalb zuerst, wie alt der Abruf ist und wie viele Bewertungen angefordert werden.
+Eine Kundin lobt auf Shopauskunft die Verpackung eines gerahmten Drucks. Du möchtest den Kommentar im Shop zeigen, siehst dort aber nur die Bewertungen von gestern. MailBeez kann einen bereits geladenen Feed eine Zeit lang weiterverwenden. Schau nach, wann MailBeez die Bewertungen zuletzt geladen hat und wie viele es bei jedem Abruf anfordert.
 
 ## Anzahl und Aktualisierung der Bewertungen festlegen
 

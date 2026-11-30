@@ -38,9 +38,9 @@ metadata:
 
 ## Anleitungen
 
-Unter **Kampagnen → Automatisierung** wählst du den Flow passend zum Anlass. Für einen Kaffeeshop können zwei ganz unterschiedliche Erinnerungen sinnvoll sein.
+Unter **Kampagnen → Automatisierung** findest du fertige Flows und kannst eigene anlegen. Welche Variante passt, hängt davon ab, warum du deinen Kunden schreiben möchtest.
 
-- Mit [MailBeez Flows](#mailbeez-flows) erinnerst du zum Beispiel Kunden an deinen Shop, deren letzte Bestellung länger zurückliegt. Im fertigen Flow **Inaktive Kunden zurückgewinnen** legst du die Wartezeit fest und schreibst den Text.
+- Mit [MailBeez Flows](#mailbeez-flows) kannst du zum Beispiel Kunden anschreiben, die länger nichts bestellt haben. Im fertigen Flow **Inaktive Kunden zurückgewinnen** legst du die Wartezeit fest und schreibst den Text.
 - Unter [Eigene Flows](/mailbeez/eigene-flows) wählst du die Käufer einer bestimmten Kaffeemaschine als Zielgruppe. So kannst du sie nach sechs Monaten an den nächsten Wasserfilter erinnern.
 
 Möchtest du eine neue Röstung an einem festen Termin ankündigen, nutze einen [Newsletter](/mailbeez/newsletter).
@@ -121,10 +121,12 @@ Shopbewertungen kannst du selbst sammeln oder über einen Bewertungsdienst einho
 [doc-link-card href="/de/mailbeez/trustpilot_advanced" title="Trustpilot" new-tab="false" /]
 [/doc-grid]
 
+<span id="automatisierungsmodule-installieren"></span>
+
 ## Automatisierung einrichten
 
-1. Öffne **Kampagnen → Automatisierung → MailBeez Flows** und wähle den installierten Flow für deinen Anlass. Unter **Automation hinzufügen** siehst du weitere verfügbare Module.
-2. Prüfe, wer die E-Mail erhalten soll, welches Ereignis den Flow startet und wie lange er bis zum Versand wartet. Prüfe bei mehreren E-Mails jeden Schritt.
+1. Öffne **Kampagnen → Automatisierung → MailBeez Flows** und wähle den passenden Flow. Fehlt der Flow, klicke auf **Automation hinzufügen** und dann auf das Pluszeichen neben dem gewünschten Modul.
+2. Prüfe, wer die E-Mail erhalten soll, welches Ereignis den Flow startet und wie lange er bis zum Versand wartet. Besteht der Flow aus mehreren E-Mails, gehe die Einstellungen für jede einzeln durch.
 3. Kontrolliere den Inhalt und teste die E-Mail, bevor du den Flow für Kunden aktivierst.
 
 ## Passende Anleitung

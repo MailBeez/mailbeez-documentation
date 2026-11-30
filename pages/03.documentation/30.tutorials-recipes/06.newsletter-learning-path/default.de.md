@@ -14,11 +14,11 @@ Du brauchst Zugriff auf das Newsletter-Modul, zwei bekannte Kontakte zum Prüfen
 
 ## 1. Wer soll die Einladung bekommen?
 
-Öffne [Listen und Segmente](/contacts/lists-segments). Prüfe deine Auswahl mit einem bestätigten Abonnenten ohne Shopkonto und einem bestehenden Shopkunden. Kannst du erklären, warum nur die erste Adresse in diese Liste gehört?
+Öffne [Listen und Segmente](/contacts/lists-segments). Prüfe deine Auswahl mit einem bestätigten Abonnenten ohne Shopkonto und einem bestehenden Shopkunden. Erscheint nur die Adresse des Abonnenten ohne Shopkonto in der Liste?
 
 ## 2. Ist die Freitagsausgabe bereit?
 
-Folge [Einen Newsletter für Freitag planen](/tutorials-und-rezepte/newsletter-planen). Verwende die geprüfte Zielgruppe, öffne die Testmail auf dem Handy und tippe auf den Link. Du bist mit der Vorbereitung fertig, wenn die richtige Kollektion erscheint und du Uhrzeit und Status der Ausgabe im Kalender gefunden hast.
+Öffne die Anleitung [Einen Newsletter für Freitag planen](/tutorials-und-rezepte/newsletter-planen). Verwende die geprüfte Zielgruppe, öffne die Testmail auf dem Handy und tippe auf den Link. Du bist mit der Vorbereitung fertig, wenn die richtige Kollektion erscheint und du Uhrzeit und Status der Ausgabe im Kalender gefunden hast.
 
 ## 3. Warum hat eine Ausgabe weniger Klicks?
 

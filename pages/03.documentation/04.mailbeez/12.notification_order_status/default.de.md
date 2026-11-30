@@ -52,7 +52,7 @@ metadata:
 
 Eine Werkstatt hat die Espressomaschine eines Kunden repariert. Jetzt möchte er wissen, wann er sie abholen kann und ob er den Abholschein braucht. Sobald dein Team die Bestellung als abholbereit markiert, kann MailBeez diese Angaben per E-Mail verschicken.
 
-Wähle einen Status, den alle im Shop gleich verwenden. Eine Abholbenachrichtigung passt, wenn die Maschine wirklich zur Abholung bereitsteht.
+Wähle einen Status, den alle im Shop gleich verwenden. Setzt dein Team „Abholbereit“ schon während der Reparatur, könnte die E-Mail zu früh beim Kunden ankommen.
 
 ## Flow einrichten
 

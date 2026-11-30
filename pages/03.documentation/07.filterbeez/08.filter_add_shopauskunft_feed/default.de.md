@@ -53,7 +53,7 @@ Prüfe eine aktuelle Shopauskunft-Bewertung in der vorgesehenen E-Mail. Für Les
 
 ## Bewertung in die Vorlage einfügen
 
-<span id="installation"></span>Für eine Kampagne bearbeitest du die Inhaltsvorlage, für alle E-Mails mit demselben Design die Hauptvorlage. Setze diesen Platzhalter in die HTML-Fassung.
+<span id="installation"></span>Soll die Bewertung nur in einer Kampagne erscheinen, öffne deren Inhaltsvorlage. Für alle E-Mails mit demselben Design öffnest du die gemeinsame Hauptvorlage. Füge den folgenden Platzhalter in die HTML-Fassung ein.
 
 ```smarty
 {$content.rss.shopauskunft.html}
@@ -84,4 +84,4 @@ Für eine eigene Darstellung kannst du in der Vorlagenschleife auf die Bewertung
 {/section}
 ```
 
-<span id="anzeigeoptionen"></span>Lege die Anzahl und die Mindestbewertung (3–5 Sterne) fest. Wähle, ob die neuesten passenden Bewertungen erscheinen oder die Reihenfolge zufällig sein soll.
+<span id="anzeigeoptionen"></span>Lege fest, wie viele Bewertungen erscheinen sollen und wie viele Sterne sie mindestens haben müssen (drei bis fünf). Wähle, ob die neuesten passenden Bewertungen erscheinen oder die Reihenfolge zufällig sein soll.

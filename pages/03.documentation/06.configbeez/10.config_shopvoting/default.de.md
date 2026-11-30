@@ -38,7 +38,7 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Kundin bestellt sechs Weingläser. „Alles kam heil an, und die fehlende Grußkarte wurde sofort nachgeschickt.“ Wer selbst ein Geschenk bestellen möchte, kann mit dieser Erfahrung etwas anfangen. Dafür gibt es die Shopbewertung. Wie schwer das Glas ist und wie gut es in der Hand liegt, passt in eine [Produktbewertung](/mailbeez/review_advanced).
+„Alles kam heil an, und die fehlende Grußkarte wurde sofort nachgeschickt.“ So beschreibt eine Kundin den Einkauf in deinem Shop. Dafür gibt es die Shopbewertung. Möchte sie beschreiben, wie gut die Gläser in der Hand liegen, gehört das in eine [Produktbewertung](/mailbeez/review_advanced).
 
 ## Rückmeldungen zum Einkauf sammeln
 

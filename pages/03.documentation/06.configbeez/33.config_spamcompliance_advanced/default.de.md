@@ -37,6 +37,6 @@ metadata:
 #  last_modified: true
 ---
 
-Prüfe, was beim Klick auf einen Abmeldelink passiert. Öffne **System → Konfiguration → Anti-Spam & Einwilligung** und kontrolliere Abovoraussetzung und Reichweite einer Sperre. Teste eine Abmeldung für ein einzelnes Modul und prüfe, welche anderen Module die Testadresse noch erreichen können.
+Öffne **System → Konfiguration → Anti-Spam & Einwilligung**. Hier legst du fest, ob Kunden ein Newsletter-Abo brauchen und welche E-Mails sie über den Abmeldelink abbestellen. Melde eine Testadresse von einem einzelnen Modul ab. Prüfe anschließend, welche anderen Module noch an diese Adresse senden dürfen.
 
 Teste mit der tatsächlichen Einladungsnachricht. Am Text neben dem Abmeldelink erkennt der Empfänger, ob er eine Art von Nachricht oder alle E-Mails abbestellt.

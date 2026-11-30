@@ -51,7 +51,7 @@ metadata:
 #  last_modified: true
 ---
 
-Stell dir vor, du betreibst einen Kochgeschirr-Shop und einen separaten Shop für den Fachhandel. Ein Kunde bestellt eine gusseiserne Pfanne im Kochgeschirr-Shop. Öffnet er deine Einladung zu Trusted Shops, sollte er denselben Shopnamen sehen wie auf seiner Bestellbestätigung. Die hinterlegte Trusted-Shops-ID entscheidet, welchen Shop er bewertet.
+Du verkaufst Kochgeschirr in zwei Shops, einem für Privatkunden und einem für den Fachhandel. Bestellt jemand eine Pfanne für zu Hause, soll sich der Bewertungslink für den Privatkundenshop öffnen. Welches Profil die Einladung öffnet, legst du mit der Trusted-Shops-ID fest.
 
 ## Flow einrichten
 

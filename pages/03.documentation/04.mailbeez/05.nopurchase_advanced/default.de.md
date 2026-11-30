@@ -53,7 +53,7 @@ metadata:
 #  last_modified: true
 ---
 
-Jemand legt in deinem Weinshop ein Konto an, entscheidet sich aber noch für keine Flasche. Ein paar Tage später kann eine kurze Vorstellung deiner Probierpakete bei der ersten Bestellung helfen. Bleibt der Kauf aus, kannst du in einer zweiten E-Mail einen Gutschein anbieten.
+Ein neuer Kunde registriert sich in deinem Weinshop, bestellt aber noch nichts. Ein paar Tage später kann eine kurze Vorstellung deiner Probierpakete bei der ersten Bestellung helfen. Bleibt der Kauf aus, kannst du in einer zweiten E-Mail einen Gutschein anbieten.
 
 Für diesen Flow zählen das Datum der Registrierung und die Frage, ob der Kunde bereits bestellt hat. Wer schon ein Paket gekauft und danach länger nichts bestellt hat, passt zu [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced).
 
@@ -83,4 +83,4 @@ Nutzt du bereits [Warenkorberinnerungen](/mailbeez/abandoned_cart_advanced), akt
 
 ## Gutschein einrichten
 
-Wähle den Gutschein für den ersten Einkauf im jeweiligen Erinnerungsschritt. Ohne Gutscheinvorlage lädt die E-Mail zum Besuch im Shop ein. Prüfe Code und Gültigkeit in der Vorschau des Schritts mit Gutschein.
+Prüfe die Vorschau für den Schritt, in dem du den Rabatt anbietest. Findet der Kunde den Code und sieht er, bis wann er gilt? Für eine Einladung ohne Rabatt lässt du die Gutscheinvorlage in diesem Schritt leer.

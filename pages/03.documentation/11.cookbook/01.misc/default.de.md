@@ -20,7 +20,7 @@ taxonomy:
 
 ---
 
-Zwei Angaben aus dem Kundenkonto helfen bei der Empfängerauswahl. Die Kundengruppe zeigt, wer heute zur Gruppe gehört. Mit einem gespeicherten Geburtsdatum kann MailBeez Kunden finden, deren Geburtstag bevorsteht.
+Möchtest du nur deine Großhändler anschreiben, wähle ihre Kundengruppe aus. Für Geburtstagsgrüße braucht MailBeez das Geburtsdatum im Kundenkonto. So kannst du beide Fälle im Shop prüfen.
 
 ## Mitglieder einer Kundengruppe anschreiben
 

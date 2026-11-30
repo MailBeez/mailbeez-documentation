@@ -46,7 +46,7 @@ metadata:
 #  last_modified: true
 ---
 
-Dein Kaffeehandel möchte Geschäftskunden in einer E-Mail mit dem Namen ihres Cafés ansprechen. Privatkunden bestellen dieselben Bohnen, lassen das Firmenfeld aber meist leer. Das Zusatzmodul stellt der Vorlage die gespeicherten Kundendaten zur Verfügung. So kannst du den Text für beide Fälle passend formulieren.
+Du belieferst Cafés mit Kaffee und möchtest in deinen E-Mails den Namen des jeweiligen Cafés nennen. Privatkunden bestellen dieselben Bohnen, lassen das Firmenfeld aber meist leer. Das Zusatzmodul stellt der Vorlage die gespeicherten Kundendaten zur Verfügung. So kannst du den Text für beide Fälle passend formulieren.
 
 ## Ein Feld aus der Standardadresse verwenden
 

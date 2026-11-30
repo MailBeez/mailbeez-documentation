@@ -63,7 +63,7 @@ Ein Kaffeeabo und der zugehörige Zubehörshop haben ähnliche Namen auf Trustpi
 [doc-step]
 **Die öffentliche Feed-Adresse eingeben**
 
-Füge unter **URL des Trustpilot-RSS-Feeds** die vollständige öffentliche Adresse des RSS-Feeds ein. Verwende die Feed-Adresse. Die Profilseite und der Link zum Schreiben einer Bewertung haben andere Aufgaben.
+Füge unter **URL des Trustpilot-RSS-Feeds** die vollständige öffentliche Adresse des RSS-Feeds ein. Die Adresse findest du am RSS-Feed des Shops. Ein Link zum Profil oder zum Bewertungsformular eignet sich dafür nicht.
 [/doc-step]
 
 [doc-step]

@@ -53,7 +53,7 @@ metadata:
 Für einen aktuellen Shop wählst du den Flow unter [Automatisierung](/mailbeez). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Lege fest, welche Umfrage von Shopper Approved Käufer erhalten sollen und wann. Halte die Kontodaten deines Shops bereit und berücksichtige längere Lieferzeiten ins Ausland.
+Wähle die Umfrage in Shopper Approved aus und lege fest, wann deine Käufer die Einladung erhalten sollen. Halte die Kontodaten deines Shops bereit und berücksichtige längere Lieferzeiten ins Ausland.
 
 Folge einem Testlink bis zur Umfrage. So siehst du, welche Fragen Käufer erhalten und ob der Einladungstext den Ablauf zutreffend beschreibt.
 

@@ -53,4 +53,4 @@ Prüfe hier auch die Optionen für manuelle Läufe.
 ## Welche Bestellungen zählen zum Umsatz?
 
 - **Gültige Umsatz-Bestellstatus**<br>
-  Wähle mindestens einen Status für gültige Umsatz-Bestellungen. Stornos und Erstattungen nur einbeziehen, wenn sie mitzählen sollen. Teilrückerstattungen werden nicht automatisch abgezogen.
+  Wähle mindestens einen Bestellstatus, der in den Umsatz einfließen soll. Lass Stornos und Erstattungen aus der Auswahl, wenn sie nicht mitzählen sollen. Teilrückerstattungen zieht MailBeez nicht automatisch ab.

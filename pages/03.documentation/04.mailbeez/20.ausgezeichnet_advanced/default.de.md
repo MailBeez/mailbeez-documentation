@@ -59,7 +59,7 @@ Trage **Ihre Domain** und **Ihre PIN** aus demselben AUSGEZEICHNET.org-Konto ein
 [doc-step]
 **Den Versand für Inland und Ausland planen**
 
-Wähle unter **Bestell-Status für Bewertungen** deinen Versandstatus. Trage unter **Wartezeit nach dem Statuswechsel** sieben und unter **Zusätzliche Wartezeit bei Auslandslieferungen** vier zusätzliche Tage ein. Zwei am selben Tag verschickte Pakete kommen damit nach sieben beziehungsweise elf Tagen für die Einladung infrage. Wähle für **Höchstalter des Statuswechsels** einen längeren Zeitraum als die erste Wartezeit.
+Wähle unter **Bestell-Status für Bewertungen** deinen Versandstatus. Trage unter **Wartezeit nach dem Statuswechsel** sieben und unter **Zusätzliche Wartezeit bei Auslandslieferungen** vier zusätzliche Tage ein. Dann ist die Einladung bei einer Inlandslieferung nach sieben Tagen fällig, bei einer Auslandslieferung nach elf. Wähle für **Höchstalter des Statuswechsels** einen längeren Zeitraum als die erste Wartezeit.
 [/doc-step]
 [doc-step]
 **Abstand zwischen Einladungen lassen**

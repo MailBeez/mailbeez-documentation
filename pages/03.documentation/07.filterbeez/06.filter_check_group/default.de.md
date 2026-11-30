@@ -50,7 +50,7 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Rösterei beliefert Privathaushalte und Cafés zu Großhandelskonditionen. Der Gutschein für einen 500-g-Beutel passt zu den Privatkunden. Über die Kundengruppen deines Shops kannst du Großhandelskonten von genau diesem Flow ausnehmen. Ihre übrigen E-Mails bleiben davon unberührt.
+Eine Rösterei verkauft Kaffee an Privathaushalte. Cafés bestellen bei ihr zu Großhandelskonditionen. Der Gutschein für einen 500-g-Beutel passt zu den Privatkunden. Über die Kundengruppen deines Shops kannst du Großhandelskonten von genau diesem Flow ausnehmen. Welche anderen E-Mails die Cafés bekommen, legst du in den jeweiligen Flows fest.
 
 ## Die Kundengruppen je Flow auswählen
 
@@ -67,7 +67,7 @@ Eine Rösterei beliefert Privathaushalte und Cafés zu Großhandelskonditionen. 
 [doc-step]
 **Beide Fälle vergleichen**
 
-Wähle ein Privat- und ein Großhandelskonto mit ähnlichen Bestellungen. Nur das Privatkonto sollte diesen Filter für den Nachbestell-Flow passieren. Empfänger ohne zugehöriges Kundenkonto passieren den Filter ebenfalls. Sollen auch sie vom Angebot ausgenommen sein, grenze die Zielgruppe zusätzlich ein.
+Wähle ein Privat- und ein Großhandelskonto mit ähnlichen Bestellungen. Von diesen beiden Konten sollte nur das Privatkonto für die Erinnerung infrage kommen. Empfänger ohne zugehöriges Kundenkonto lässt der Filter ebenfalls zu. Sollen auch sie vom Angebot ausgenommen sein, grenze die Zielgruppe zusätzlich ein.
 [/doc-step]
 
 [/doc-steps]

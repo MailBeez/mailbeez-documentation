@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Wähle die installierte Erweiterung nach Name und Aufgabe. Ein Importmodul holt etwa Bewertungen in den Shop, ein Anzeigefilter bindet diese Bewertungen in eine E-Mail-Vorlage ein.
+Suche nach dem Namen deiner Erweiterung oder nach der Aufgabe, für die du sie verwendest. Ein Importmodul holt etwa Bewertungen in den Shop, ein Anzeigefilter bindet diese Bewertungen in eine E-Mail-Vorlage ein.
 
 ## Anleitungen
 

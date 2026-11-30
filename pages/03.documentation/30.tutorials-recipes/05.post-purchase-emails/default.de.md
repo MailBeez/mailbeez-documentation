@@ -21,7 +21,7 @@ Wähle unter [Kontakte → Listen und Segmente](/contacts/lists-segments) Kunden
 [doc-step]
 **Die erste Anleitung schreiben**
 
-Lege unter [Eigene Flows](/mailbeez/eigene-flows) einen Flow für die gespeicherte Zielgruppe an. Steige mit der Frage nach der Menge ein. Nenne die Kaffee- und Wassermenge aus dem Rezept für deinen Handfilter und verlinke zur vollständigen Anleitung. Schicke dir einen Test und öffne den Link auf deinem Smartphone.
+Lege unter [Eigene Flows](/mailbeez/eigene-flows) einen Flow für die gespeicherte Zielgruppe an. Steige mit der Frage nach der Menge ein. Nenne die Kaffee- und Wassermenge aus dem Rezept für deinen Handfilter und verlinke zur vollständigen Anleitung. Schick dir eine Testmail und öffne den Link auf deinem Smartphone.
 [/doc-step]
 [doc-step]
 **Zeit zum Ausprobieren lassen**
@@ -32,6 +32,6 @@ Lege unter [Eigene Flows](/mailbeez/eigene-flows) einen Flow für die gespeicher
 
 ## Mühle pflegen
 
-Lege für den Pflegehinweis eine eigene Zielgruppe aus Käufern mit Newsletter-Abo an, die genau dieses Mühlenmodell bestellt haben. Orientiere dich beim Zeitpunkt am Pflegeintervall in der Anleitung. Ist die erste Reinigung nach etwa einem Monat fällig, prüfe einen Käufer von vor einem Monat und einen von gestern. Nur der erste sollte in der Auswahl stehen.
+Lege für den Pflegehinweis eine eigene Zielgruppe aus Käufern mit Newsletter-Abo an, die genau dieses Mühlenmodell bestellt haben. Orientiere dich beim Zeitpunkt am Pflegeintervall in der Anleitung. Ist die erste Reinigung nach etwa einem Monat fällig, vergleiche zwei Bestellungen. Ein Kunde hat seine Mühle vor einem Monat gekauft, der andere erst gestern. Nur der erste sollte in der Auswahl stehen.
 
 Nenne in der E-Mail das Modell und verlinke direkt zu seiner Reinigungsanleitung. Öffne den Link und kontrolliere, ob er zum richtigen Handbuch führt. Bekommen dieselben Käufer schon eine E-Mail zur Reinigung der Mühle, ergänze die Anleitung dort.

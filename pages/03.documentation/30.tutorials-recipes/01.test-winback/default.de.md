@@ -13,7 +13,7 @@ taxonomy:
         - "Winback testen"
 ---
 
-Eine Kaffeerösterei möchte 90 Tage nach dem Versand an die nächste Bestellung erinnern. Probiere den Flow **Inaktive Kunden zurückgewinnen** zuerst in einem Testshop aus. Am aussagekräftigsten sind zwei Käufer. Bei einem ist die Erinnerung schon fällig, beim anderen noch nicht.
+Du möchtest Kunden deiner Rösterei anschreiben, wenn seit dem Versand ihrer letzten Bestellung mindestens 90 Tage vergangen sind. Teste den Flow **Inaktive Kunden zurückgewinnen** mit zwei Käufern im Testshop. Nur bei einem der beiden sollte die erste Erinnerung schon fällig sein.
 
 [doc-steps]
 [doc-step]
@@ -37,7 +37,7 @@ Starte den Flow in der Simulation. Vergleiche das Ergebnis mit dem Tag, an dem d
 - **Vor 95 Tagen** — Das ist dein Testkunde. Die Erinnerung ist fällig und die Bestellung liegt innerhalb des Rückblicks von 120 Tagen.
 - **Vor 125 Tagen** — Diese Bestellung liegt außerhalb des Rückblicks. Hast du einen solchen Fall im Testshop, sollte dieser Käufer im Ergebnis fehlen.
 
-Fehlt der Käufer mit der 95 Tage alten Bestellung, prüfe das Datum des Statuswechsels, die letzte Bestellung und frühere Aussendungen an diese Adresse. Kontrolliere Betreff und Link zur Nachbestellung in der E-Mail-Kopie.
+Fehlt der Käufer, dessen Bestellung vor 95 Tagen den Versandstatus erreicht hat, prüfe das Datum des Statuswechsels, die letzte Bestellung und frühere Aussendungen an diese Adresse. Kontrolliere Betreff und Link zur Nachbestellung in der E-Mail-Kopie.
 [/doc-step]
 [doc-step]
 **Den geplanten Lauf prüfen**

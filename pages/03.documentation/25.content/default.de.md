@@ -10,7 +10,7 @@ taxonomy:
 
 ## Inhalte für mehrere Kampagnen vorbereiten
 
-Brauchst du für mehrere Kampagnen eine neue Adresse in der Fußzeile, bearbeite unter **Inhalte** das gemeinsame E-Mail-Design. Ein wiederverwendbares Layout für Newsletter gehört in die Newsletter-Vorlagen. Den Wert eines Rabatts legst du in der Gutscheinvorlage fest.
+Hat sich deine Firmenanschrift geändert? Unter **Inhalte** kannst du die Fußzeile für alle Kampagnen anpassen, die dieselbe Hauptvorlage verwenden. Ein wiederverwendbares Layout für Newsletter gehört in die Newsletter-Vorlagen. Den Wert eines Rabatts legst du in der Gutscheinvorlage fest.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/content/main-templates" title="Haupt-Vorlagen" description="Ändere den gemeinsamen Kopf- und Fußbereich. Prüfe vor dem Übernehmen die Vorschau einer Kampagnen-E-Mail, die diese Vorlage verwendet." new-tab="false" /]

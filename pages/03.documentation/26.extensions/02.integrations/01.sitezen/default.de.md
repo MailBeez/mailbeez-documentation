@@ -15,7 +15,7 @@ taxonomy:
         - "Shop mit SiteZen verbinden"
 ---
 
-Eine Rösterei betreibt einen Liveshop und einen Testshop für Änderungen am Sortiment. Entscheide vor der Verbindung mit SiteZen, mit welchem Shop du arbeiten möchtest. Besorge den Token für genau diesen Shop. Mit dem Token des Testshops lässt sich die Verbindung zum Liveshop nicht prüfen.
+Nutzt du ein gehostetes MailBeez-Konto, frag bei MailBeez Services nach, ob sich dein Shop mit SiteZen verbinden lässt. Die Einstellung ist in deinem Konto ausgeblendet. Richtest du die Verbindung selbst ein, brauchst du den SiteZen-Token für den Shop, den du verbinden möchtest. Dein Testshop hat einen anderen Token als dein Liveshop.
 
 ## Wenn du die Verbindung selbst konfigurieren kannst
 

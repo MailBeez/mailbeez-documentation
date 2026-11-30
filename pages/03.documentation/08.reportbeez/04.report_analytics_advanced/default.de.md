@@ -31,9 +31,9 @@ author:
 In V5 kannst du unter [E-Mail-Performance](/mailbeez-results/email-performance) Versand, Öffnungen und Klicks vergleichen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Grenze eine Veränderung im früheren Bericht auf das zugehörige Modul oder die Nachricht ein. Wähle zuerst den Zeitraum und schränke dann die Auswahl ein. Angezeigte Bestellungen sind der E-Mail-Aktivität zugeordnet.
+Wähle im früheren Bericht zuerst den Zeitraum. Grenze die Anzeige dann auf das Modul oder die Nachricht ein, die du untersuchen möchtest.
 
-Eine zugeordnete Bestellung wurde im Bericht mit einer E-Mail-Aktivität verknüpft. Verwende beim Vergleich zweier Kampagnen denselben Zeitraum und dieselbe Auslegung dieser Zuordnung.
+Der Bericht zählt Bestellungen, die MailBeez mit einer E-Mail-Aktivität verknüpft hat. Ob ein Kunde auch ohne die E-Mail bestellt hätte, lässt sich daraus nicht ablesen.
 
 ## Datumsbereich wählen
 

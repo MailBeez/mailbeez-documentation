@@ -24,7 +24,7 @@ Verlinke zum richtigen Filter und erkläre, wo die Modellnummer auf der Maschine
 
 ## Passendes Zubehör
 
-Mit einer Waage lässt sich eine gute Tasse Filterkaffee ein zweites Mal genauso zubereiten. Wähle Kunden mit Newsletter-Abo, die den Handfilter vor zwei bis drei Wochen gekauft haben. Schließe Käufer der Waage aus, die du empfehlen möchtest. Prüfe, ob die Waage zum gezeigten Handfilter passt.
+Mit einer Kaffeewaage können Käufer bei der nächsten Tasse wieder dieselbe Menge Kaffee und Wasser verwenden. Wähle Kunden mit Newsletter-Abo, die den Handfilter vor zwei bis drei Wochen gekauft haben. Schließe Käufer der Waage aus, die du empfehlen möchtest. Prüfe, ob die Waage zum gezeigten Handfilter passt.
 
 Zeige in der E-Mail eine Anwendung, etwa wie sich das Wasser für die zweite Tasse abwiegen lässt. Suche zum Test eine Bestellung, die Handfilter und Waage enthält. Der Käufer sollte fehlen. Empfiehlst du dieselbe Waage bereits im Kaffeekurs, ergänze den Tipp dort. Eine weitere E-Mail kannst du dir dann sparen.
 

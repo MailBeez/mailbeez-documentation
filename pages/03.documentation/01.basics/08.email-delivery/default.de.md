@@ -8,7 +8,7 @@ taxonomy:
     tag: [SPF, DKIM, DMARC, Gmail, Yahoo, Gambio, SMTP, ESP, MailBeez.Email, List-Unsubscribe, Ein-Klick-Abmeldung, Zustellereignisse, Absenderdomain, Rückläufer, E-Mail-Versand]
 ---
 
-Dein Kaffeeshop erinnert Alex daran, Espresso nachzubestellen. Alex findet die E-Mail nicht. Wo kannst du nachsehen? Das hängt davon ab, welcher Dienst die Nachricht nach der Übergabe durch MailBeez verschickt hat.
+Alex wartet auf die Erinnerung, bei dir Espresso nachzubestellen. Im Postfach ist sie nicht zu finden. Wo du den Versand nachverfolgen kannst, hängt davon ab, wie dein Shop E-Mails verschickt.
 
 <span id="methodenvergleich"></span>
 
@@ -59,7 +59,7 @@ Alex sieht als Absender `hallo@kaffee.example`. Über Einträge im DNS kann der 
 - **SPF · Darf dieser Server senden?**<br>
   Die Domain der technischen Rücksendeadresse legt im DNS fest, welche Server für sie senden dürfen. Der empfangende Server gleicht die IP-Adresse des Versandservers mit diesen Angaben ab. Alex kann im Feld „Von“ eine andere Domain sehen.
 - **DKIM · Ist die Signatur gültig?**<br>
-  Der Versanddienst signiert Teile der Nachricht. Der Empfänger prüft die Signatur mit dem öffentlichen Schlüssel, den er im DNS der signierenden Domain findet. Ändert sich signierter Inhalt unterwegs, kann die Prüfung fehlschlagen.
+  Der Versanddienst signiert Teile der Nachricht. Der empfangende Mailserver prüft die Signatur mit dem öffentlichen Schlüssel aus dem DNS der signierenden Domain. Ändert sich signierter Inhalt unterwegs, kann die Prüfung fehlschlagen.
 - **DMARC · Passt die geprüfte Domain zum sichtbaren Absender?**<br>
   DMARC ist erfolgreich, wenn SPF oder DKIM erfolgreich ist **und** die dabei geprüfte Domain zur sichtbaren Absenderdomain passt. Beim gelockerten Abgleich kann etwa `bounce.kaffee.example` zu `kaffee.example` passen. Beim strengen Abgleich müssen die Domains identisch sein.
 
@@ -131,7 +131,7 @@ MailBeez übergibt die Erinnerung an den Versanddienst. Der Dienst versucht, sie
 
 | Beispiel in der App | Was die Meldung für diese E-Mail bedeutet |
 | --- | --- |
-| **Angenommen** | Der empfangende Server hat die E-Mail angenommen. Der Zielordner bleibt offen. Bitte Alex, nach dem Absender zu suchen und Spamordner und Postfachregeln zu prüfen. |
+| **Angenommen** | Der empfangende Server hat die E-Mail angenommen. Ob sie im Posteingang oder im Spamordner liegt, geht aus dieser Meldung nicht hervor. Bitte Alex, nach dem Absender zu suchen und Spamordner und Postfachregeln zu prüfen. |
 | **Verzögert** | Der empfangende Server bittet um einen späteren Versuch. Warte auf die nächste Meldung. MailBeez.Email versucht die Zustellung erneut. |
 | **Abgelehnt** | Der empfangende Server hat die E-Mail abgewiesen. Lies die Begründung. Eine Ablehnung wegen der Absenderdomain erfordert eine andere Korrektur als eine ungültige Adresse. |
 | **Hard Bounce** | Die Zustellung ist dauerhaft gescheitert, etwa weil es die Adresse nicht gibt. Kläre die Adresse mit dem Kunden, bevor du sie erneut verwendest. |

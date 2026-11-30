@@ -56,7 +56,7 @@ Für einen aktuellen Shop wählst du den Flow unter [Automatisierung](/mailbeez)
 
 <span id="problem"></span><span id="symptome"></span>Nutze diesen früheren Dienst, wenn Übersicht und Bearbeitung einer Bestellung verschiedene Status zeigen oder ein Modul eine extern bearbeitete Bestellung nicht findet.
 
-Bei einer Lieferanfrage sieht ein Mitarbeiter vielleicht einen Status in der Bestellliste und einen anderen in der geöffneten Bestellung. Halte vor der Reparatur fest, welche beiden Angaben voneinander abweichen.
+Notiere vor der Reparatur beide Angaben zum Bestellstatus, damit du sie anschließend vergleichen kannst.
 
 1. <span id="loesung"></span>Starte den Dienst in der Simulation. Sie listet die betroffenen Bestellungen auf, ohne sie zu ändern. Vergleiche einen Treffer mit den Daten im Shop und in der Warenwirtschaft.
 2. Lege fest, ob reparierte Bestellungen ihren bisherigen Status behalten oder einen bestimmten neuen Status erhalten. Prüfe, welche Kampagnen auf diesen Status reagieren.

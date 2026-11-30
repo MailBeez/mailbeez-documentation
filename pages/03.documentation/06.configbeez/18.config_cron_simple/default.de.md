@@ -50,7 +50,7 @@ metadata:
 #  last_modified: true
 ---
 
-In deinem Wollshop ist nachts wenig los. Um 7 Uhr wäre eine Bewertungsanfrage zu einem Strickset fällig. Der erste Kunde öffnet den Shop aber erst mittags. Starten Shopbesuche die Verarbeitung, kann die Anfrage bis dahin warten. Das passt, wenn es beim Versand auf einige Stunden Unterschied nicht ankommt.
+In deinem Wollshop ist nachts wenig los. Um 7 Uhr wäre eine Bewertungsanfrage zu einem Strickset fällig. Der erste Kunde öffnet den Shop aber erst mittags. Wenn Shopbesuche den Versand auslösen, kann die Anfrage frühestens bei diesem Besuch verschickt werden. Das passt, wenn es beim Versand auf einige Stunden Unterschied nicht ankommt.
 
 ## Festlegen, wie lange ein Lauf warten darf
 

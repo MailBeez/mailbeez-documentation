@@ -41,6 +41,4 @@ metadata:
 Für einen aktuellen Shop wählst du den Flow unter [Automatisierung](/mailbeez). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Der Entwurf für Brand Fans sah vor, wiederkehrende Käufer einer Marke über neue Produkte zu informieren. Die Auswahl sollte von der Zahl verschiedener Produkte oder der gekauften Stückzahl abhängen. Ein Mindestabstand war für die Nachrichten vorgesehen. Dokumentiert ist der Entwurfsstand.
-
-Im Entwurf wird zwischen einem einzelnen Kauf und wiederholtem Interesse an einer Marke unterschieden. Diese Unterscheidung ist wichtig, wenn du die früheren Konzeptnotizen liest.
+Brand Fans war als Modul für Käufer gedacht, die wiederholt Produkte derselben Marke bestellen. Sie sollten per E-Mail von neuen Produkten erfahren. Für die Auswahl sollte entweder die Zahl unterschiedlicher Produkte oder die gekaufte Stückzahl zählen. Zwischen den E-Mails sollte ein Mindestabstand liegen.

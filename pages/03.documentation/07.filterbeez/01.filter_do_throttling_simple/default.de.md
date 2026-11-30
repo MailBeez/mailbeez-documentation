@@ -45,7 +45,7 @@ metadata:
 #  last_modified: true
 ---
 
-Dein Versanddienst erlaubt 600 E-Mails pro Stunde. Eine Lieferung ist eingetroffen, und 300 Kunden warten auf eine Rückstandsmeldung. Bei einem einzelnen Lauf mit 600 E-Mails pro Stunde dauert der Versand ungefähr eine halbe Stunde. Laufen zwei Versandprozesse gleichzeitig, addieren sich ihre Raten.
+Dein Versanddienst erlaubt 600 E-Mails pro Stunde. Du möchtest 300 Kunden über einen Lieferrückstand informieren. Bei einem einzelnen Lauf mit 600 E-Mails pro Stunde dauert der Versand ungefähr eine halbe Stunde. Laufen zwei Versandprozesse gleichzeitig, addieren sich ihre Raten.
 
 ## Das Tempo eines Verarbeitungslaufs einstellen
 

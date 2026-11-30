@@ -65,7 +65,7 @@ Eine Floristin liefert am Freitag einen Strauß aus. Am Montag kann die Kundin b
 [doc-step]
 **Das Google-Profil auswählen**
 
-Kopiere den Bewertungslink des richtigen Google-Unternehmensprofils in **Ihre Google Reviews URL**. Öffne ihn auf dem Smartphone und kontrolliere Geschäftsname und Anschrift. Eine allgemeine Kartensuche nach dem Ort kann bei einem anderen Blumenladen landen.
+Kopiere den Bewertungslink des richtigen Google-Unternehmensprofils in **Ihre Google Reviews URL**. Öffne ihn auf dem Smartphone und kontrolliere Geschäftsname und Anschrift. Ein Link zur allgemeinen Kartensuche kann auch andere Blumenläden am selben Ort anzeigen.
 [/doc-step]
 [doc-step]
 **Die Einladung planen**

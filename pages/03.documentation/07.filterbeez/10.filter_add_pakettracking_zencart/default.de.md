@@ -33,9 +33,7 @@ metadata:
 Die Filter für deinen V5-Shop findest du unter [Zusatzmodule](/extensions/zusatzmodule). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Ergänze eine Bestell-E-Mail um Paketnummer und Sendungsverfolgung. Der frühere Filter liest die Felder der [Zen-Cart-Erweiterung zur Paketverfolgung](https://www.zen-cart-pro.at/forum/vbdownloads.php?do=download&downloadid=181). Prüfe die Vorlage mit einer Bestellung, die bereits eine Paketnummer hat.
-
-Teste mit einer versendeten Bestellung und einer echten Paketnummer. Öffne den Link und prüfe, ob du die Sendung direkt verfolgen kannst oder erst auf einer allgemeinen Suchseite landest.
+Ergänze eine Bestell-E-Mail um Paketnummer und Sendungsverfolgung. Der frühere Filter liest die Felder der [Zen-Cart-Erweiterung zur Paketverfolgung](https://www.zen-cart-pro.at/forum/vbdownloads.php?do=download&downloadid=181). Teste die Vorlage mit einer versendeten Bestellung, für die eine Paketnummer vorliegt. Öffne den Link und prüfe, ob du die Sendung direkt verfolgen kannst oder erst auf einer allgemeinen Suchseite landest.
 
 ## Trackingdaten in die Vorlage einfügen
 

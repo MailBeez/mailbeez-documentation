@@ -28,12 +28,12 @@ Lege eine zweite Zielgruppe mit der Quelle **Verlassene Warenkörbe** an. Wähle
 [doc-step]
 **Für jede Zielgruppe eine E-Mail schreiben**
 
-Öffne **Kampagnen → Automatisierung → Eigene Flows → Neue Automation** und wähle die Filter-Zielgruppe. Erkläre in der E-Mail, wo man die Modellnummer der Maschine findet, und verlinke die Liste der passenden Modelle. Lege eine zweite Automation für die Espresso-Zielgruppe an. Hier passt etwa die Frage „Wie dunkel ist unser Hausespresso geröstet?“ mit einem Link zum Geschmacksprofil.
+Öffne **Kampagnen → Automatisierung → Eigene Flows → Neue Automation** und wähle die Zielgruppe „Warenkorb mit Wasserfilter“. Erkläre in der E-Mail, wo man die Modellnummer der Maschine findet, und verlinke die Liste der passenden Modelle. Lege eine zweite Automation für die Espresso-Zielgruppe an. Hier passt etwa die Frage „Wie dunkel ist unser Hausespresso geröstet?“ mit einem Link zum Geschmacksprofil.
 [/doc-step]
 [/doc-steps]
 
 ## Die Empfängerauswahl prüfen
 
-Prüfe die gespeicherten Warenkörbe von Testkonten. Ein Warenkorb nur mit Filter sollte in der ersten Zielgruppe erscheinen, einer nur mit Bohnen in der zweiten. Bei beiden Produkten sollte nur die erste Zielgruppe greifen, bei anderen Artikeln keine der beiden. Prüfe vor der Aktivierung auch, ob die [vorgefertigte Warenkorberinnerung](/mailbeez/abandoned_cart_advanced) dieselben Kunden anschreiben würde.
+Prüfe die gespeicherten Warenkörbe von Testkonten. Ein Warenkorb nur mit Filter sollte in der ersten Zielgruppe erscheinen, einer nur mit Bohnen in der zweiten. Liegt beides im Warenkorb, sollte das Konto nur in der Zielgruppe für Wasserfilter erscheinen. Enthält der Warenkorb ausschließlich andere Artikel, sollte das Konto in beiden Gruppen fehlen. Prüfe vor der Aktivierung auch, ob die [vorgefertigte Warenkorberinnerung](/mailbeez/abandoned_cart_advanced) dieselben Kunden anschreiben würde.
 
 Prüfe in einem modified-Shop genau die Produkte, die du ausgewählt hast. Speichert der Shop eine mehrstellige Produktnummer ohne Zusätze im Warenkorb, kann die aktuelle Produktregel den Artikel übersehen. Fehlt ein erwarteter Warenkorb in der Zielgruppe, lass den Flow inaktiv, bis du die Auswahl geprüft hast.

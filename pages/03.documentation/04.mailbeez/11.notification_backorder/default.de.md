@@ -62,7 +62,7 @@ Der Flow kann den Rückstand melden, über einen geänderten Verfügbarkeitsterm
 [doc-step]
 **Festlegen, wer den Rückstand kennzeichnet**
 
-Wähle unter **Benachrichtigen bei** den Rückstandsstatus für Benachrichtigungen. Vergibt dein Team ihn von Hand, lass **Automatisch prüfen** leer. Für die automatische Prüfung wählst du die zu prüfenden Bestellstatus und unter **Bei Rückstand setzen** den Rückstandsstatus aus. Dieser muss auch unter **Benachrichtigen bei** ausgewählt sein.
+Wähle unter **Benachrichtigen bei** den Status, mit dem dein Shop Bestellungen im Rückstand kennzeichnet. Vergibt dein Team ihn von Hand, lass **Automatisch prüfen** leer. Für die automatische Prüfung wählst du die zu prüfenden Bestellstatus und unter **Bei Rückstand setzen** den Rückstandsstatus aus. Dieser muss auch unter **Benachrichtigen bei** ausgewählt sein.
 [/doc-step]
 [doc-step]
 **Zeitpunkte für Nachrichten wählen**

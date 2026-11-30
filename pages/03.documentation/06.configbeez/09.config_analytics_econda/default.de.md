@@ -21,7 +21,7 @@ metadata:
     author: admin
 ---
 
-Du kündigst einen neuen Wasserfilter an. Die Produktseite bekommt bereits Besuch über die Suche. Jetzt möchtest du in Econda sehen, wer über die E-Mail dorthin kam. Wähle einen Kampagnennamen, den dein Team wiedererkennt. Öffne dann den Produktlink in einer Testmail und suche diesen Besuch im Bericht.
+Du stellst einen neuen Wasserfilter per E-Mail vor. In Econda möchtest du die Besuche aus dieser E-Mail von denen über die Suche unterscheiden. Gib der Kampagne dafür einen Namen, den du im Bericht wiedererkennst.
 
 1. Öffne **System → Konfiguration → Tracking-Codes** und prüfe die Einstellungen des installierten Anbieters.
 2. Schicke dir eine Testmail und öffne einen Link zum Shop. Suche in der Zieladresse nach `newsletter`. MailBeez fasst Kampagne und Stichwort in diesem Parameter zusammen. An diesem Wert kannst du die Aussendung in Econda erkennen.

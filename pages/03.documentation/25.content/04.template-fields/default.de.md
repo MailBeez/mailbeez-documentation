@@ -50,11 +50,11 @@ taxonomy:
     category: [docs]
 ---
 
-Du möchtest jemanden bitten, den bestellten Kaffee zu bewerten. Im E-Mail-Editor kannst du die Person mit ihrem Vornamen begrüßen. Der Flow für Produktbewertungen liefert außerdem die Artikel, die sie bewerten kann. In der [Feldtabelle](#platzhalter-finden) siehst du, welche Angaben dein Modul im jeweiligen Versandschritt bereitstellt.
+In einer Bewertungseinladung kannst du den Käufer mit seinem Vornamen begrüßen und die Artikel aus seiner Bestellung verlinken. Beides fügst du im Editor über Platzhalter ein. Welche Felder für deine E-Mail verfügbar sind, siehst du in der [Feldtabelle](#platzhalter-finden).
 
 ## Ein Feld im E-Mail-Editor einsetzen
 
-Schreibe `[[$firstname]]` oder verwende die Kurzform `[[FIRSTNAME]]`. So passt die Begrüßung auch dann, wenn ein Gast keinen Vornamen angegeben hat:
+Für den Vornamen kannst du `[[$firstname]]` oder die Kurzform `[[FIRSTNAME]]` verwenden. Im folgenden Beispiel steht bei Gästen ohne Vornamen einfach „Hallo,“.
 
 ```smarty
 [[if $firstname]]Hallo [[$firstname|escape]],[[else]]Hallo,[[/if]]
@@ -64,7 +64,7 @@ Achte auf Groß- und Kleinschreibung. Der Editor kennt auch `[[LASTNAME]]`, `[[E
 
 ## Artikel in der Bewertungseinladung anzeigen
 
-Füge im HTML-Text von [Produktbewertungen](/de/mailbeez/review_advanced) die installierte Bewertungsliste ein. Jeder Artikel verlinkt auf sein eigenes Bewertungsformular.
+Füge im HTML-Text von [Produktbewertungen](/mailbeez/review_advanced) die installierte Bewertungsliste ein. Jeder Artikel verlinkt auf sein eigenes Bewertungsformular.
 
 ```smarty
 [[$list_engine.productlist_review_responsive_columns_v2]]
@@ -96,19 +96,21 @@ Fehlt das Foto, bleibt der Artikelname verlinkt. Eine leere Liste erzeugt keine 
 
 ## Platzhalter finden
 
-Wähle im Editor `[]`, um an der Cursorposition einen Platzhalter einzufügen. Das funktioniert auch bei deaktivierten Smileys. Suche nach dem Namen oder wähle eine Gruppe. Bei einer Produktliste kannst du das Schleifenbeispiel vor dem Einfügen aufklappen.
+Wähle im Editor `[]`, um an der Cursorposition einen Platzhalter einzufügen. Das funktioniert auch bei deaktivierten Smileys. Die Auswahl enthält derzeit Vorname, Nachname, E-Mail-Adresse und die für den jeweiligen Schritt verfügbaren Gutscheinfelder. Weitere unterstützte Platzhalter aus der Tabelle unten kannst du direkt in deine Vorlage eingeben.
 
 Wähle ein Modul oder suche nach einem Feldnamen. Schritte mit denselben Feldern haben einen gemeinsamen Eintrag. Klicke auf einen Platzhalter, um ihn mit seinen Klammern zu kopieren. Beim gesamten Modul siehst du die Felder aus allen Schritten. Die Beispieladressen sind gekürzt. Je nach Kunde, Bestellung und Shop kann ein Wert fehlen. Für das gemeinsame Layout der E-Mails findest du eigene Einträge für die Hauptvorlage.
 
 Zeigt die Tabelle eine Bedingung, ersetze die Auslassungspunkte zwischen Anfang und Ende der Bedingung durch deinen Text.
 
-Die [Willkommensmail](/de/mailbeez/create_account) liefert zum Beispiel einen Code, wenn unter **Willkommensgutschein** eine gültige Gutscheinvorlage ausgewählt ist. Setze dein Angebot zwischen `[[if !empty($coupon_code)]]` und `[[/if]]`. Bei einer Rechnungserinnerung gibt `[[$orders_total.ot_total.text]]` den formatierten Gesamtbetrag aus. Die Standardvorlage für Warenkorberinnerungen zeigt die Artikel über den Inhaltsbaustein `content_products_cart`. Installierte Filter können weitere Felder ergänzen.
+Die [Willkommensmail](/mailbeez/create_account) liefert zum Beispiel einen Code, wenn unter **Willkommensgutschein** eine gültige Gutscheinvorlage ausgewählt ist. Setze dein Angebot zwischen `[[if !empty($coupon_code)]]` und `[[/if]]`. Bei einer Rechnungserinnerung gibt `[[$orders_total.ot_total.text]]` den formatierten Gesamtbetrag aus. Die Standardvorlage für Warenkorberinnerungen zeigt die Artikel über den Inhaltsbaustein `content_products_cart`. Installierte Filter können weitere Felder ergänzen.
 
-Für einen Entwurf mit KI gibst du Modul, Schritt und die ausgewählten Platzhalter mit. Zum Beispiel: „Schreibe die zweite Einladung zur Produktbewertung. Verwende die installierte Bewertungsliste. Begrüße Gäste ohne Vornamen mit ‚Hallo‘.“
+Wenn du einen Entwurf mit KI erstellst, nenne das Modul, den Versandschritt und die Platzhalter, die du verwenden möchtest.
 
-Die Tabelle zeigt, welche Gutscheinfelder ein Schritt bereitstellen kann. Im Editor und in der Vorschau gilt die für diesen Schritt oder diese Newsletter-Ausgabe gewählte Vorlage. Setzen Sie bei einem optionalen Gutschein das gesamte Angebot in die Bedingung, auch ein Versprechen im Betreff oder Vorschautext. Die erste Nachricht bei Lieferverzug kann einen Kulanzgutschein pro Bestellung enthalten.
+> Schreib die zweite Einladung zur Produktbewertung. Verwende die installierte Bewertungsliste. Begrüße Gäste ohne Vornamen mit „Hallo“.
 
-Wenn für einen Schritt kein Gutschein verfügbar ist, weist der Editor auf gespeicherte Formulierungen wie „Ihr Gutschein wartet auf Sie“ hin und nennt den betroffenen Teil der E-Mail. Prüfen Sie Betreff, Vorschautext, HTML-Inhalt oder Textversion in dieser Sprache. Sie können die Formulierung anpassen, das Angebot in die Gutscheinbedingung setzen oder einen Gutschein für den Schritt konfigurieren. Der Hinweis lässt Ihren gespeicherten Text unverändert.
+Ob ein Gutschein im Editor und in der Vorschau erscheint, hängt von der Gutscheinvorlage ab, die du für den Schritt oder die Newsletter-Ausgabe ausgewählt hast. Ist der Gutschein optional, setze das ganze Angebot in die Bedingung. Das gilt auch für Betreff und Vorschautext. Bei Lieferverzug kannst du in der ersten Nachricht einen Kulanzgutschein pro Bestellung anbieten.
+
+Verspricht ein gespeicherter Text einen Gutschein, obwohl für den Schritt keiner verfügbar ist, zeigt der Editor die betroffene Stelle an. Das kann etwa der Betreff „Ihr Gutschein wartet auf Sie“ sein. Prüfe Betreff, Vorschautext, HTML- und Textversion in der jeweiligen Sprache. Du kannst das Versprechen streichen, es in die Gutscheinbedingung setzen oder für diesen Schritt einen Gutschein einrichten. Den gespeicherten Text ändert der Hinweis nicht.
 
 <!-- template-field-matrix -->
 

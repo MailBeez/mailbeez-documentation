@@ -37,56 +37,56 @@ module:
 Einstellungen in der aktuellen App findest du unter [System](/app-system). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Damit Kundentickets mehrerer Shops in BeezDesk CRM erscheinen, verbindest du jeden Shop und bestimmst einen Hauptshop. Für die frühere Integration waren ein BeezDesk-Abo und MailBeez in jedem beteiligten Shop erforderlich.
+Mit der früheren BeezDesk-Anbindung konntest du Anfragen aus mehreren Shops in einem Ticketsystem bearbeiten. Dafür brauchst du ein BeezDesk-Abo. Installiere MailBeez in jedem beteiligten Shop und wähle einen davon als Hauptshop (**Master**).
 
-Halte fest, welche Anbindung zu welchem Shop gehört. Das erleichtert in einer Umgebung mit mehreren Shops die Suche nach einem Ticket, das in der falschen Abteilung gelandet ist.
+Notiere für jeden Shop die zugehörige BeezDesk-Abteilung. So kannst du die Zuordnung prüfen, wenn ein Ticket bei der falschen Abteilung ankommt.
 
 ## Installation
 
-Kunden des BeezDesk CRM Ticketsystemes können dieses Modul mit Hilfe des MailBeez CloudLoaders installieren und aktualisieren. 
+Installiere und aktualisiere das Modul mit dem MailBeez CloudLoader. Jeder Shop braucht einen eigenen API-Schlüssel.
 
+1. Öffne deinen Kundenbereich auf <https://apps.mailbeez.de> und suche den API-Schlüssel für die jeweilige Shopdomain.
+2. Fehlt die Domain, lege sie unter `Übersicht > Tarife > BeezDesk > Details zeigen > Domain hinzufügen` an und kopiere ihren API-Schlüssel.
+3. Trage den Schlüssel im zugehörigen Shop unter `MailBeez > Konfiguration > MailBeez Cloudloader` ein. Prüfe, ob der passende Tarif in der Übersicht erscheint.
 
-In jedem Master- und Slave-Shop muss MailBeez installiert und der passende API-Key unter `MailBeez > Konfiguration > MailBeez Cloudloader` hinterlegt werden.
+<span id="integration-in-das-admin-"></span>
 
-Den API-Key für eine Master- oder Slave-Shop können Sie in Ihrem Kundenbereich auf <https://apps.mailbeez.de> finden bzw. erstellen. 
-Neue Domains dort bitte unter `Übersicht > Tarife > BeezDesk > Details zeigen > Domain hinzufügen` anlegen. Dann den API-Key kopieren und unter `MailBeez > Konfiguration > MailBeez Cloudloader` einfügen. Danach sollten Sie den passenden Tarif in der Übersicht finden.
+### Kundenansicht in die Shopverwaltung einbinden
 
-### Integration in das Admin-System
-
-Bitte folgen Sie der [Anleitung zur Einbindung von BeezDesk CRM Kunden Insight](/configbeez/config_customer_insight). Sobald das BeezDesk System erfolgreich installiert und konfiguiert ist, werden Sie die neuen Kommunikations-Funktionen im Kunden Insight finden.
+Öffne die [Anleitung für die Kundenansicht](/configbeez/config_customer_insight) und binde das Kundenpanel in die Shopverwaltung ein. Nach der Einrichtung von BeezDesk findest du die Kommunikationsfunktionen direkt im Panel.
 
 ### Cronjobs
 
-#### BeezDesk Service Aufgaben
+#### BeezDesk-Serviceaufgaben
 
-Im Installations-Verlauf wird Ihnen eine Cronjob-Url mitgeteilt, bitten richten Sie eine Cronjob ein, der diese Url z.B. alle 5Min aufruft.
+<span id="beezdesk-service-aufgaben"></span>
 
+Bei der Installation erhältst du eine URL für die BeezDesk-Serviceaufgaben. Richte einen Cronjob ein, der diese URL regelmäßig aufruft, zum Beispiel alle fünf Minuten.
 
 #### Synchronisierung von Nachrichten
-Neue Nachrichten in BeezDesk erscheinen erst nach Ausführung des BeezDesk Service Modules in der Shop-Administration.
+Neue BeezDesk-Nachrichten erscheinen in der Shopverwaltung, sobald das Servicemodul sie abgerufen hat.
 
-Bitte stellen Sie sicher, dass die **BeezDesk Service Module** unter `MailBeez > MailBeez Module` installiert sind.
+Prüfe unter `MailBeez > MailBeez Module`, ob die **BeezDesk Service Module** installiert sind.
 
-Die Cronjob-Url finden Sie im entsprechenden Modul, diese ist wie folgt aufgebaut.
+Die URL für den Nachrichtenabgleich findest du im jeweiligen Modul. Ersetze im folgenden Beispiel `<shop-url>` durch die Adresse deines Shops.
 
 `<shop-url>/mailhive.php?m=service_beezdesk_sync&ma=sync` 
 
-
-Bitte richten Sie einen Cronjob ein, der diese Service-Url alle 5Min aufruft. Die Einrichtung von Cronjobs ist bei den verschiedenen Hosting-Anbietern unterschiedlich gelöst - Bitte kontaktieren Sie ggf. den Support Ihres Hosting-Anbieters.
+Richte einen Cronjob ein, der diese URL alle fünf Minuten aufruft. Falls du die Cronjob-Einstellungen in deiner Hosting-Verwaltung nicht findest, frag beim Support deines Hosters nach.
 
 > [!WARNING]
-> **Wichtig:** In Crontab `\&` statt `&` nutzen, sonst wird der URL Parameter nicht korrekt übergeben:
+> Schreibe im folgenden Crontab-Befehl einen Rückstrich vor das `&`. So kommt auch der zweite URL-Parameter beim Modul an.
 
 `wget -O - -q -t 1 <shop-url>/mailhive.php?m=service_beezdesk_sync\&ma=sync`
 
+<span id="einbindung-des-kontakt-ch"></span>
 
-### Einbindung des Kontakt / Chat Widgets
+### Kontakt- und Chat-Widget einbinden
 
 > [!NOTE]
-> folgender Schritt ist nur bei Shop-Systemen ohne Vorintegration von MailBeez erforderlich
+> Diesen Schritt brauchst du nur, wenn MailBeez in deinem Shopsystem nicht bereits integriert ist.
 
-
-**Code-Block**
+Füge diesen Code in die zu deinem Shopsystem passende Datei ein.
 
 ```
 <?php
@@ -101,31 +101,30 @@ Bitte richten Sie einen Cronjob ein, der diese Service-Url alle 5Min aufruft. Di
 ?>
 ```
 
+<span id="zencart"></span>
 
-#### ZenCart
-Bitte den Code-Block in die Datei `/includes/modules/footer.php` einfügen
+#### Zen Cart
+Verwende die Datei `/includes/modules/footer.php`.
 
+<span id="andere-shop-systeme"></span>
 
-#### andere Shop-Systeme
-Bitte den Code-Block in die Datei `/includes/footer.php` einfügen
-
+#### Andere Shopsysteme
+Verwende die Datei `/includes/footer.php`.
 
 ## Konfiguration
 
-Wenn Sie nur einen Shop anbinden wollen, konfigurieren Sie diesen bitten als **Master**. 
- 
-Bei Anbindung mehrerer Shops, muss ein Shop als **Master** und alle anderen Shops als **Slave** konfiguriert werden.
+Bindest du einen einzelnen Shop an, wähle für ihn **Master**.
 
-Das Konfigurations-Modul finden Sie unter `MailBeez > Konfiguration > BeezDesk Anbindung`.
+Bei mehreren Shops wählst du für den Hauptshop **Master** und für jeden weiteren Shop **Slave**.
+
+Öffne dazu `MailBeez > Konfiguration > BeezDesk Anbindung`.
 
 ### Master
 
-Die Konfiguration das Master-Shops verbindet MailBeez mit BeezDesk. Bitten folgen Sie den Konfigurations-Möglichkeiten im Modul.
-
+Richte im Hauptshop die Verbindung zu BeezDesk ein. Folge dazu den Einstellungen im Modul.
 
 ### Slave
 
+Verbinde jeden weiteren Shop mit dem Hauptshop. Sobald die Verbindung steht, erscheint er im Hauptshop zur Freigabe.
 
-Die Slave-Shops werden mit dem Master-Shop verbunden. Nach erfolgreicher Konfiguration meldet sich der Slave-Shop zur Freigabe im Master-Shop an.
-
-Dann bitte im Master-Shop den Slaveshop freigeben und zuvor im BeezDesk konfigurierte Abteilungen zuweisen.
+Gib den Shop dort frei und weise ihm die Abteilungen zu, die du zuvor in BeezDesk eingerichtet hast.
