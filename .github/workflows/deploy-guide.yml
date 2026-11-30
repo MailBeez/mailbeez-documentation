@@ -3,56 +3,31 @@ name: Deploy MailBeez guide
 on:
   push:
     branches: [V5]
-
   workflow_dispatch:
 
-permissions: {}
+permissions:
+  contents: read
 
 concurrency:
   group: deploy-mailbeez-guide-v5
   cancel-in-progress: false
 
 jobs:
-  request-deployment:
-    runs-on: ubuntu-latest
+  deploy-guide:
     if: github.ref == 'refs/heads/V5'
-    timeout-minutes: 26
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
     steps:
-      - name: Identify the release currently live
-        run: |
-          status=$(curl -sS --retry 3 --max-time 20 -o before.json -w '%{http_code}' \
-            "https://guide.mailbeez.com/guide-release.json?before=${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}")
-          case "$status" in
-            200) jq -er '.release | select(test("^[0-9]+$"))' before.json > before-release ;;
-            404) echo unmarked > before-release ;;
-            *) echo "Cannot establish active release (HTTP $status)" >&2; exit 1 ;;
-          esac
-      - name: Request guide deployment from Forge
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Prepare Ollama, PHP and Chrome on the GitHub runner
+        run: bash .github/scripts/release-search.sh prepare
+      - name: Request a Forge candidate for this V5 revision
         env:
           FORGE_DEPLOY_URL: ${{ secrets.FORGE_GUIDE_DEPLOY_URL }}
-        run: |
-          status=$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' \
-            --proto '=https' --max-time 30 --request POST "${FORGE_DEPLOY_URL:?Missing Forge deployment secret}")
-          if [[ "$status" != 2?? ]]; then
-            echo "Forge returned HTTP $status" >&2
-            exit 1
-          fi
-          echo "Forge accepted the deployment request for V5 commit $GITHUB_SHA."
-      - name: Wait for this release and its English and German Helios popup checks
-        timeout-minutes: 23
-        run: |
-          before=$(cat before-release)
-          for ((i=1; i<=130; i++)); do
-            url="https://guide.mailbeez.com/guide-release.json?check=${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}-$i"
-            if curl -fsS --max-time 10 "$url" -o live.json && \
-               jq -e --arg sha "$GITHUB_SHA" --arg old "$before" \
-                 '.v5 == $sha and (.release | test("^[0-9]+$")) and .release != $old' live.json >/dev/null; then
-              case "$(jq -r .search_check live.json)" in
-                passed) jq . live.json; echo 'Both live popup checks passed.'; exit 0 ;;
-                failed) jq . live.json; echo 'Live search verification failed. Inspect the local worker log.' >&2; exit 1 ;;
-              esac
-            fi
-            sleep 10
-          done
-          echo "No newly verified release for $GITHUB_SHA. Inspect the Forge build and local worker logs." >&2
-          exit 1
+        run: bash .github/scripts/release-search.sh request
+      - name: Build and stage the candidate's English and German index
+        run: bash .github/scripts/release-search.sh build
+      - name: Verify both public Helios popups after Forge activates the candidate
+        run: bash .github/scripts/release-search.sh verify
