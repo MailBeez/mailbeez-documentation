@@ -4,6 +4,12 @@ on:
   push:
     branches: [V5]
   workflow_dispatch:
+    inputs:
+      index_builder:
+        description: Where to build the matching index
+        type: choice
+        default: forge
+        options: [forge, github-actions]
 
 permissions:
   contents: read
@@ -17,17 +23,27 @@ jobs:
     if: github.ref == 'refs/heads/V5'
     runs-on: ubuntu-24.04
     timeout-minutes: 35
+    env:
+      INDEX_BUILDER: ${{ inputs.index_builder || vars.GUIDE_INDEX_BUILDER || 'forge' }}
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
           persist-credentials: false
+      - name: Validate the index builder
+        run: |
+          case "$INDEX_BUILDER" in
+            forge|github-actions) echo "Building the search index on $INDEX_BUILDER" ;;
+            *) echo 'Set GUIDE_INDEX_BUILDER to forge or github-actions' >&2; exit 1 ;;
+          esac
       - name: Prepare Ollama, PHP and Chrome on the GitHub runner
+        if: env.INDEX_BUILDER == 'github-actions'
         run: bash .github/scripts/release-search.sh prepare
       - name: Request a Forge candidate for this V5 revision
         env:
           FORGE_DEPLOY_URL: ${{ secrets.FORGE_GUIDE_DEPLOY_URL }}
         run: bash .github/scripts/release-search.sh request
-      - name: Build and stage the candidate's English and German index
+      - name: Build and stage the candidate's English and German index on GitHub
+        if: env.INDEX_BUILDER == 'github-actions'
         run: bash .github/scripts/release-search.sh build
       - name: Verify both public Helios popups after Forge activates the candidate
         run: bash .github/scripts/release-search.sh verify
