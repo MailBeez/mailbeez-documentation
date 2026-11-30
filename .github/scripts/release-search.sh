@@ -30,10 +30,14 @@ prepare)
     ollama/bin/ollama pull embeddinggemma
     ;;
 request)
-    pub=$(awk '{print $2}' "$state/key.pub")
+    params=(--url-query "search_builder=$INDEX_BUILDER")
+    if [[ $INDEX_BUILDER == github-actions ]]; then
+        pub=$(awk '{print $2}' "$state/key.pub")
+        params+=(--url-query "search_key=$pub")
+    fi
     # Only the public key travels with the hook. Forge binds it to this candidate.
     curl --silent --show-error --fail --output /dev/null --proto '=https' --max-time 30 \
-        --request POST --url-query "search_key=$pub" --url-query "search_v5=$GITHUB_SHA" \
+        --request POST "${params[@]}" --url-query "search_v5=$GITHUB_SHA" \
         --url-query "search_run=$run" "${FORGE_DEPLOY_URL:?Missing deployment hook}"
     ;;
 build)
@@ -49,6 +53,21 @@ build)
     tar -czf - manifest.json search.sqlite | transfer upload
     ;;
 verify)
+    if [[ $INDEX_BUILDER == forge ]]; then
+        for ((i=0; i<120; i++)); do
+            if curl -fsS --max-time 8 "https://guide.mailbeez.com/guide-release.json?check=$run-$i" -o "$RUNNER_TEMP/active.json" &&
+                jq -e --arg sha "$GITHUB_SHA" --arg run "$run" \
+                    '.v5==$sha and .run==$run and .builder=="forge"' "$RUNNER_TEMP/active.json" >/dev/null; then
+                case "$(jq -r .search_check "$RUNNER_TEMP/active.json")" in
+                    passed) cat "$RUNNER_TEMP/active.json"; exit 0 ;;
+                    failed) cat "$RUNNER_TEMP/active.json"; echo 'Forge EN/DE browser checks failed' >&2; exit 1 ;;
+                esac
+            fi
+            sleep 6
+        done
+        echo 'No verified Forge release for this run and V5 revision' >&2
+        exit 1
+    fi
     cd "$state/candidate"
     release=$(jq -er '.release | select(test("^[0-9]+$"))' job.json)
     live=false
