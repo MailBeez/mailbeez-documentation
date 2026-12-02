@@ -47,10 +47,13 @@ author:
 ---
 
 [doc-callout type="note" title="Earlier MailBeez versions"]
-To change the shared email layout in V5, open [Main Templates](/content/main-templates). [Browse the legacy reference](/legacy).
-[/doc-callout]
+To change the shared email layout in V5, open [Main Templates](/content/main-templates). [Browse the legacy reference](/legacy).[/doc-callout]
 
-You’ve changed your logo and want the next birthday greeting and review invitation to use it. Use the older visual editor to change an email layout shared by several campaigns. Save a named copy first so you can restore it if a change affects another message.
+The earlier visual editor lets you edit a layout shared by several campaigns. Save a named copy before editing so you can restore the original layout.
+
+[doc-example]
+Your birthday greeting and review invitation use the same layout. Replace the logo once, then preview both messages to see how it fits.
+[/doc-example]
 
 Preview two campaigns that use the same layout, ideally one with a short message and one with a long product name. A layout change must accommodate both.
 

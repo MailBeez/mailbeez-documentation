@@ -26,7 +26,7 @@ metadata:
     author: admin
 ---
 
-A scheduled mailing seems to have stopped halfway through. Before starting it again, check whether MailBeez is still processing email. The processing controls keep two runs from working on the same job at once.
+Process control prevents two runs from processing the same emails at the same time. Check whether a run is still active before restarting it.
 
 A processing run can finish without creating a message if nobody qualifies. An unfinished run is a different case. Check which of the two you are investigating before retrying.
 

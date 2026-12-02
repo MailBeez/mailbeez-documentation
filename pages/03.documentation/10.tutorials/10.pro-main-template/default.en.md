@@ -16,11 +16,21 @@ taxonomy:
     tag: [pro]
 ---
 
-<span id="template-structure"></span>Suppose your birthday greetings and review invitations should share the same logo and colours. In MailBeez V5 Pro, you can assign the same main template to both emails. The main template provides the header, footer and shared styles. Edit the copy and content blocks in each email.
+<span id="template-structure"></span>In MailBeez V5 Pro, a main template sets the design for every email that uses it. Those emails share a header, footer and styles. You edit the text and content blocks in each email.
+
+[doc-example]
+Your shop has a new logo. Your birthday greeting and review invitation use the same main template. Replace the logo once in that template and both emails show the new logo.
+[/doc-example]
 
 ## Use one main template or several
 
-One main template is enough if you want your emails to look consistent. If your newsletter uses a different logo or colour palette, create a second main template for it. Open **Content → Main Templates**, create a template from the gallery and give it a name that tells you where to use it. In the email editor menu, choose the design for the message under **Main-Template**.
+Assign a separate main template to emails that need their own design.
+
+[doc-example]
+Your newsletter has its own colour palette, so you give it a second main template. Changing that palette updates the newsletter while the birthday greeting and review invitation keep their existing design.
+[/doc-example]
+
+Open **Content → Main Templates**, create a template from the gallery and give it a descriptive name. In the email editor menu, choose the design for each message under **Main-Template**.
 
 ## Change shared styles
 

@@ -17,11 +17,21 @@ taxonomy:
     tag: [pro]
 ---
 
-<span id="aufbau-der-vorlagen"></span>Du möchtest, dass Geburtstagsgrüße und Bewertungseinladungen dasselbe Logo und dieselben Farben verwenden. In MailBeez V5 Pro kannst du beiden E-Mails dieselbe Hauptvorlage zuweisen. Die Hauptvorlage gibt den Rahmen vor: Kopfbereich, Fußzeile und gemeinsame Stile. Den Text und die Inhaltsblöcke bearbeitest du in der jeweiligen E-Mail.
+<span id="aufbau-der-vorlagen"></span>In MailBeez V5 Pro legst du mit einer Hauptvorlage fest, wie deine E-Mails aussehen. Alle E-Mails, denen du diese Vorlage zuweist, übernehmen Kopfbereich, Fußzeile und gemeinsame Stile. Text und Inhaltsblöcke bearbeitest du in der jeweiligen E-Mail.
+
+[doc-example]
+Dein Shop bekommt ein neues Logo. Der Geburtstagsgruß und die Bewertungseinladung verwenden dieselbe Hauptvorlage. Du tauschst das Logo einmal in der Hauptvorlage aus. Beide E-Mails zeigen dann das neue Logo.
+[/doc-example]
 
 ## Eine oder mehrere Hauptvorlagen verwenden
 
-Eine Hauptvorlage reicht, wenn deine E-Mails einheitlich aussehen sollen. Nutzt du für deinen Newsletter ein anderes Logo oder eine andere Farbpalette, erstelle dafür eine zweite Hauptvorlage. Öffne **Inhalte → Haupt-Vorlagen**, erstelle eine Vorlage aus der Galerie und gib ihr einen Namen, an dem du ihren Zweck erkennst. Wähle im Menü des E-Mail-Editors unter **Haupt-Vorlage** das Design für die jeweilige Nachricht.
+Du kannst einer E-Mail eine andere Hauptvorlage zuweisen, wenn sie ein eigenes Design bekommen soll.
+
+[doc-example]
+Dein Newsletter hat eine eigene Farbpalette. Du verwendest dafür eine zweite Hauptvorlage. Änderst du dort die Farben, behalten Geburtstagsgruß und Bewertungseinladung ihr bisheriges Design.
+[/doc-example]
+
+Öffne **Inhalte → Haupt-Vorlagen**, erstelle eine Vorlage aus der Galerie und gib ihr einen aussagekräftigen Namen. Wähle im Menü des E-Mail-Editors unter **Haupt-Vorlage** das Design für die jeweilige Nachricht.
 
 ## Gemeinsame Stile ändern
 

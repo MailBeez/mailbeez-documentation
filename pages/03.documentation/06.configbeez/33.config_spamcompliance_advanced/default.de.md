@@ -37,6 +37,12 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Kunde möchte keine Bewertungsanfragen mehr bekommen, seinen Newsletter aber behalten. Was passiert, wenn der Kunde in einer Bewertungseinladung auf „Abmelden“ klickt? Unter **System → Konfiguration → Anti-Spam & Einwilligung** entscheidest du, welche Nachrichten eine Abmeldung betrifft und wann ein Newsletter-Abo für den Versand erforderlich ist. Melde eine Testadresse von einem einzelnen Modul ab und prüfe, welche anderen Nachrichten sie noch erhalten kann.
+Unter **System → Konfiguration → Anti-Spam & Einwilligung** entscheidest du, welche Nachrichten eine Abmeldung betrifft und wann ein Newsletter-Abo für den Versand erforderlich ist.
+
+[doc-example]
+Ein Kunde möchte seinen Newsletter behalten, aber keine Bewertungsanfragen mehr erhalten. Prüfe, ob die Abmeldung in der Bewertungseinladung genau diesen Wunsch abdeckt.
+[/doc-example]
+
+Melde eine Testadresse von einem einzelnen Modul ab und prüfe, welche anderen Nachrichten sie noch erhalten kann.
 
 Teste mit der tatsächlichen Einladungsnachricht. Am Text neben dem Abmeldelink erkennt der Empfänger, ob er eine Art von Nachricht oder alle E-Mails abbestellt.

@@ -50,7 +50,11 @@ metadata:
 #  last_modified: true
 ---
 
-In deinem Ersatzteilhandel soll die Buchhaltung antworten können, wenn ein Kunde eine Frage zur Zahlungserinnerung hat. Deshalb möchtest du diese E-Mails am Dienstagmorgen verschicken. Ein Zeitfenster von 8 bis 9 Uhr passt dazu. Ein Verarbeitungslauf um 8:30 Uhr kann die Erinnerung versenden. Um 9:30 Uhr ist das Zeitfenster bereits geschlossen.
+Mit einem Versandfenster legst du fest, an welchen Tagen und zu welchen Uhrzeiten ein Modul E-Mails verschicken darf. Fällige Nachrichten können verschickt werden, wenn ein Verarbeitungslauf in dieses Fenster fällt.
+
+[doc-example]
+Die Buchhaltung ist am Dienstagmorgen für Rückfragen erreichbar. Für Zahlungserinnerungen wählst du deshalb 8 bis 9 Uhr. Ein Lauf um 8:30 Uhr kann die Erinnerungen verschicken. Um 9:30 Uhr ist das Fenster geschlossen.
+[/doc-example]
 
 ## Ein Versandfenster für ein Modul festlegen
 

@@ -8,7 +8,11 @@ taxonomy:
     category: [docs]
 ---
 
-You have a new logo for your birthday greetings and newsletters. If both use the same main template, you only need to replace it once. Preview each message afterwards. A wide logo might look just right above a short greeting but push the first products out of view in a newsletter.
+Under **Content → Main Templates**, you manage the header and footer shared by campaign emails. Edits apply to every email that uses the same main template.
+
+[doc-example]
+You replace the logo used by birthday greetings and newsletters. Preview both emails. A wide logo can look right above a short greeting yet push the first products too far down in the newsletter.
+[/doc-example]
 
 1. Open **Content → Main Templates → Main Designs**. Choose the design your campaign uses and select **Preview**.
 2. Choose **Edit** to update the shared layout. Check the logo, header links and company details in each language your shop sends.

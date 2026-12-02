@@ -8,7 +8,11 @@ taxonomy:
     category: [docs]
 ---
 
-If your newsletter introduces one new product, a photo and a clear link to the product page may be all you need. With a collection, readers may want to compare a few items before choosing. Pick a layout with room to show those products together.
+A newsletter template provides the layout for a mailing. Choose one that fits the content and the number of products you want to show.
+
+[doc-example]
+For one new product, a large photo and a link to the product page may be enough. For a collection, a layout with several items helps readers compare them.
+[/doc-example]
 
 1. Open **Content → Newsletter Templates → Gallery**. Use **Modern** or **Responsive** to narrow the selection.
 2. Select **Preview** on a design and check whether it has room for your headline, products and main link.

@@ -17,11 +17,15 @@ taxonomy:
     tag: [pro]
 ---
 
-Deine Rösterei hat eine eigene Seite für den monatlichen Newsletter. Hier können Besucher neue Kaffees und Brühtipps abonnieren, auch ohne Kundenkonto. Du gestaltest das Formular passend zum Shop. MailBeez verschickt die E-Mail mit dem Bestätigungslink.
+Mit der Newsletter-API kannst du ein eigenes Anmeldeformular in deine Website einbinden. Besucher können sich ohne Kundenkonto anmelden. MailBeez verschickt die Bestätigungsmail.
 
 Möchtest du das fertige Formular verwenden, folge der Anleitung [Anmeldeformular einbinden](/contacts/signup-confirmation#anmeldeformular).
 
 Du brauchst Newsletter Profi ab Version 3.72 mit der öffentlichen [Newsletter-API](/configbeez/config_api/mb_newsletter_api) und Zugriff auf HTML und JavaScript der Anmeldeseite.
+
+[doc-example]
+Deine Rösterei verschickt einen monatlichen Newsletter über neue Kaffees und Brühtipps. Auf einer eigenen Seite können Besucher die Themen auswählen, über die sie lesen möchten.
+[/doc-example]
 
 <span id="vorab-berlegungen"></span>
 

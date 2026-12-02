@@ -20,7 +20,11 @@ metadata:
     author: admin
 ---
 
-You can preview a birthday greeting with your own test data before turning on live sending. Pick a test profile with a birthday inside the flow’s sending window. A simulation lets you check whether that profile qualifies and which greeting and coupon MailBeez prepares.
+Simulation mode shows which contacts a flow selects. Enable simulation copies to read the prepared email in your own test inbox.
+
+[doc-example]
+For a birthday greeting, use a test profile with a birthday inside the sending window. The copy shows the greeting and, if configured, the personal coupon.
+[/doc-example]
 
 Open **System → Configuration → Simulation Mode**.
 

@@ -8,7 +8,11 @@ taxonomy:
     category: [docs]
 ---
 
-Mit einer Liste legst du fest, wen du mit einem Newsletter oder einer Automatisierung erreichen möchtest. Die Quelle bestimmt, welche Kontakte zur Auswahl stehen. Mit Filtern kannst du die Zielgruppe weiter eingrenzen. Für einen Newsletter an Käufer eines bestimmten Produkts beginnst du zum Beispiel mit Kunden mit Newsletter-Abo und grenzt die Auswahl anhand der Käufe ein.
+Eine Liste legt fest, welche Kontakte du mit einem Newsletter oder einer Automatisierung erreichst. Die Quelle bestimmt die Ausgangsgruppe. Mit Filtern grenzt du sie weiter ein.
+
+[doc-example]
+Du möchtest Käufern ein passendes Zubehör vorstellen. Wähle Kunden mit Newsletter-Abo als Quelle und filtere nach dem gekauften Produkt.
+[/doc-example]
 
 ## Die passende Quelle wählen
 

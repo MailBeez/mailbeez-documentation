@@ -9,7 +9,7 @@ taxonomy:
     category: [docs]
 ---
 
-Deine Kundin sieht im Postfach zuerst, wer ihr schreibt. Wähle einen Namen, an dem sie deinen Shop erkennt. Überlege auch, wer ihre Antwort lesen soll. Beides kannst du unter **System → Konfiguration → Absenderadressen** prüfen.
+Unter **System → Konfiguration → Absenderadressen** verwaltest du den Namen, den Kunden im Postfach sehen, und die Adresse für Antworten.
 
 1. Wähle bei einem vorhandenen Absender **Verwendung anzeigen**. So siehst du vor einer Änderung, welche Aussendungen ihn verwenden.
 2. Wähle **Bearbeiten**, um den Absender anzupassen. Lege einen eigenen Absender an, wenn die Änderung nur für bestimmte Aussendungen gelten soll. Prüfe den Standardabsender für Newsletter und eigene Automatisierungen.

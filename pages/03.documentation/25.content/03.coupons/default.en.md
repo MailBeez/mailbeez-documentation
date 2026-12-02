@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-The coupon template sets the discount and determines which products qualify. If a buyer later says their coupon didn’t work, ask for the code from their email and the day they tried to redeem it. That lets you check the actual coupon they received.
+Coupon templates define the discount, validity and redemption terms. To find an issued coupon, use the code from the recipient’s email.
 
 1. Open **Content → Coupons → Templates** and choose the template that defines the discount.
 2. Check its value, restrictions and validity before using it in a campaign.

@@ -8,7 +8,11 @@ taxonomy:
     category: [docs]
 ---
 
-A list defines who you want to reach with a newsletter or automation. Choose a source to set the starting group, then use filters to narrow it down. For a newsletter about a product accessory, for example, start with customers who subscribe to your newsletter and filter for buyers of the matching product.
+A list defines the audience for a newsletter or automation. The source sets the starting group. Filters narrow it down.
+
+[doc-example]
+You want to introduce an accessory to customers who bought the matching product. Start with customers who subscribe to your newsletter and filter by the product they purchased.
+[/doc-example]
 
 ## Choose a list source
 

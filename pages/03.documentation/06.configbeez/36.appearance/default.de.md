@@ -9,7 +9,7 @@ taxonomy:
     category: [docs]
 ---
 
-Auf dem Laptop möchtest du vielleicht mehr Zeilen einer Kundenliste überblicken. Auf einem großen Bildschirm ist dir ein größerer Abstand womöglich angenehmer. Unter **System → Konfiguration → Erscheinungsbild** kannst du ausprobieren, was sich für dich besser lesen lässt.
+Unter **System → Konfiguration → Erscheinungsbild** kannst du das Farbschema und die Abstände in der Oberfläche einstellen.
 
 Probiere den Zeilenabstand an einer gut gefüllten Kundenliste aus.
 

@@ -41,10 +41,9 @@ metadata:
 ---
 
 [doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Externe Dienste](/extensions/integrationen) eine Bewertungsintegration auswählen. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
+In V5 kannst du unter [Externe Dienste](/extensions/integrationen) eine Bewertungsintegration auswählen. [Zur Referenz für ältere Versionen](/legacy).[/doc-callout]
 
-Ein Kunde hat in deinem Shop den schnellen Ersatz für einen beschädigten Artikel gelobt. Diese Erfahrung könnte auch für neue Käufer interessant sein. Zeige Bewertungen aus der Integration [Shopbewertungen im eigenen Shop erfassen](/configbeez/config_shopvoting) in E-Mails mit dem früheren Vorlagensystem. Prüfe zuerst, ob Bewertungen vorliegen. Installiere und aktiviere anschließend das Anzeigemodul.
+Zeige Bewertungen aus der Integration [Shopbewertungen im eigenen Shop erfassen](/configbeez/config_shopvoting) in E-Mails mit dem früheren Vorlagensystem. Prüfe zuerst, ob Bewertungen vorliegen. Installiere und aktiviere anschließend das Anzeigemodul.
 
 Ein kurzer Kundenkommentar zu Versand oder Service kann vor einem weiteren Kauf helfen. Die Shopbewertung sollte als Rückmeldung zum Einkaufserlebnis erkennbar bleiben.
 

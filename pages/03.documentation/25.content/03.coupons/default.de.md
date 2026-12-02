@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-In der Gutscheinvorlage legst du fest, wie viel Rabatt du anbietest und für welche Artikel der Gutschein gilt. Meldet sich später ein Käufer, weil sein Gutschein nicht funktioniert, bitte ihn um den Code aus seiner E-Mail und den Tag des Einlöseversuchs. Damit kannst du genau den Gutschein prüfen, den er vor sich hat.
+Gutscheinvorlagen bestimmen Rabatt, Gültigkeit und Einlösebedingungen. Einen bereits ausgestellten Gutschein findest du anhand des Codes aus der E-Mail.
 
 1. Öffne **Inhalte → Gutscheine → Vorlagen** und wähle die Vorlage für den Rabatt.
 2. Prüfe Wert, Einschränkungen und Gültigkeit, bevor du die Vorlage in einer Kampagne verwendest.

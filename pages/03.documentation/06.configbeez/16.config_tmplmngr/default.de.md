@@ -54,10 +54,13 @@ metadata:
 ---
 
 [doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen E-Mail-Rahmen ändern. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
+In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen E-Mail-Rahmen ändern. [Zur Referenz für ältere Versionen](/legacy).[/doc-callout]
 
-Dein neues Logo soll in den nächsten Geburtstagsgrüßen und Bewertungseinladungen erscheinen. Ändere mit dem früheren visuellen Editor ein gemeinsames E-Mail-Layout. Speichere zuerst eine Kopie unter einem eigenen Namen. So kannst du das bisherige Layout wieder laden, wenn die Änderung in einer anderen E-Mail nicht passt.
+Mit dem früheren visuellen Editor bearbeitest du das gemeinsame Layout mehrerer Kampagnen. Speichere vor einer Änderung eine Kopie unter einem eigenen Namen, damit du das bisherige Layout wiederherstellen kannst.
+
+[doc-example]
+Du möchtest im Geburtstagsgruß und in der Bewertungseinladung dasselbe neue Logo zeigen. Beide verwenden das gleiche Layout. Du ersetzt das Logo einmal und prüfst das Ergebnis in beiden Nachrichten.
+[/doc-example]
 
 Prüfe zwei Kampagnen mit demselben Layout, am besten eine kurze Nachricht und eine mit langem Produktnamen. Die Layoutänderung sollte für beide funktionieren.
 

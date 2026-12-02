@@ -21,7 +21,7 @@ metadata:
     author: admin
 ---
 
-You’ve bought a module, but it’s missing from the shop where you want to use it. Start with the licence for that shop. Have the domain and module name ready, especially if your test and live shops look alike.
+CloudLoader manages modules and licences for each shop. Have the shop domain and module name ready when checking a licence.
 
 Open **System → Configuration** and select **CloudLoader & licenses**.
 

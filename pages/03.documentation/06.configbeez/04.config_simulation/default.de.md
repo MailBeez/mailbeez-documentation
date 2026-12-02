@@ -20,7 +20,11 @@ metadata:
     author: admin
 ---
 
-Verwende im Probelauf ein Testprofil, dessen Geburtstag im gewählten Versandzeitraum liegt. Im Simulationsergebnis siehst du, ob MailBeez das Profil auswählt. Mit einer Kopie an dein Testpostfach kannst du auch den Gruß und einen gegebenenfalls enthaltenen Gutschein prüfen.
+Im Simulationsmodus kannst du prüfen, welche Kontakte ein Flow auswählt. Wenn du Simulationskopien aktivierst, kannst du auch die vorbereitete E-Mail in deinem Testpostfach lesen.
+
+[doc-example]
+Für einen Geburtstagsgruß wählst du ein Testprofil, dessen Geburtstag im Versandzeitraum liegt. In der Kopie siehst du die Anrede und, falls eingerichtet, den persönlichen Gutschein.
+[/doc-example]
 
 Öffne **System → Konfiguration → Simulationsmodus**.
 

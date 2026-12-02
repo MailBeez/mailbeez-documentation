@@ -46,7 +46,11 @@ metadata:
 #  last_modified: true
 ---
 
-Für Testbestellungen nutzt dein Team E-Mail-Adressen unter derselben Testdomain. Mit einer einzigen Regel kannst du diese Adressen vom Versand an Kunden ausschließen.
+Mit diesem Filter kannst du Adressen anhand eines gemeinsamen Textbestandteils vom Versand ausschließen.
+
+[doc-example]
+Dein Team verwendet für Testbestellungen eine eigene E-Mail-Domain. Mit einer Regel für diese Domain kannst du die Testadressen vom Kundenversand ausschließen.
+[/doc-example]
 
 ## Einen eindeutigen Adressbestandteil wählen
 

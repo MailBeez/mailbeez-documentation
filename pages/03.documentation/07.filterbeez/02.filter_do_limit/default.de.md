@@ -40,7 +40,11 @@ metadata:
 #  last_modified: true
 ---
 
-Nach dem Ausverkauf haben viele Bestellungen auf einmal das richtige Alter für eine Bewertungseinladung erreicht. Jetzt möchtest du die Einladungen verschicken. Solange dein Team die Rückfragen bearbeitet, möchtest du höchstens 100 Flow-E-Mails am Tag verschicken. Hat MailBeez heute bereits 80 solcher Nachrichten versendet, bleiben für alle weiteren Flows zusammen noch 20.
+Mit dem Tageslimit legst du fest, wie viele Flow-E-Mails dein Shop insgesamt pro Tag versenden darf. Die Flows teilen sich das verbleibende Kontingent.
+
+[doc-example]
+Nach einem Ausverkauf sind viele Bewertungseinladungen gleichzeitig fällig. Du setzt das Limit auf 100. Hat MailBeez heute schon 80 Flow-E-Mails verschickt, stehen für alle Flows zusammen noch 20 zur Verfügung.
+[/doc-example]
 
 ## Ein Tageslimit für Flows festlegen
 

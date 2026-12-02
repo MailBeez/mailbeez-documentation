@@ -52,10 +52,13 @@ metadata:
 ---
 
 [doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Gutscheine](/content/coupons) einen erzeugten Gutscheincode nachschlagen. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
+In V5 kannst du unter [Gutscheine](/content/coupons) einen erzeugten Gutscheincode nachschlagen. [Zur Referenz für ältere Versionen](/legacy).[/doc-callout]
 
-Ein Stammkunde empfiehlt deine Rösterei einem Freund. Wer von beiden soll welchen Rabatt bekommen? Gib einem Käufer einen Gutschein zum Weitergeben. Bestellen Freunde damit und erfüllen die Bedingungen, erhält der Käufer eine Prämie. Verwende für den geteilten Rabatt und die Prämie getrennte Vorlagen.
+Das frühere Empfehlungsmodul verwendet getrennte Gutscheinvorlagen für den Rabatt der eingeladenen Person und die Prämie des Empfehlenden.
+
+[doc-example]
+Ein Kunde gibt den Gutschein deiner Rösterei an einen Freund weiter. Der Freund nutzt den Rabatt bei seiner Bestellung. Erfüllt die Bestellung die Bedingungen, erhält der Kunde seine Prämie.
+[/doc-example]
 
 Nenne den Freunden den Rabatt und die Bedingungen für ihren Einkauf. Erkläre dem Kunden, der sie einlädt, wann er seine Prämie bekommt.
 

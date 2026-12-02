@@ -46,10 +46,13 @@ metadata:
 ---
 
 [doc-callout type="note" title="Earlier MailBeez versions"]
-To look up a generated coupon code in V5, open [Coupons](/content/coupons). [Browse the legacy reference](/legacy).
-[/doc-callout]
+To look up a generated coupon code in V5, open [Coupons](/content/coupons). [Browse the legacy reference](/legacy).[/doc-callout]
 
-A regular recommends your coffee to a friend. What should the friend receive, and when should you thank the person who introduced them? Give a buyer a coupon to share, then reward the buyer when friends use it for qualifying orders. Use separate templates for the shared discount and the referrer’s reward.
+The earlier referral module uses separate coupon templates for the invited buyer’s discount and the referrer’s reward.
+
+[doc-example]
+A customer shares your coffee shop’s coupon with a friend. The friend uses the discount on an order. When that order meets the reward conditions, the customer receives the referral reward.
+[/doc-example]
 
 Think of the offer as two promises. Tell the friend which discount they can use now. Explain to the customer who made the referral which of the friend’s purchases earns a reward.
 

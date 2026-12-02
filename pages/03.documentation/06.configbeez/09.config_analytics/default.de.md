@@ -41,7 +41,7 @@ metadata:
 #  last_modified: true
 ---
 
-Du möchtest nach dem nächsten Newsletter wissen, ob jemand auf das Angebot geklickt hat. Entscheide vor dem Versand, ob MailBeez Klicks erfassen soll. Für Öffnungen gibt es eine eigene Einstellung. Im Bericht siehst du die Ereignisse, die MailBeez bei eingeschaltetem Tracking erfasst hat.
+Du kannst das Tracking von Klicks und Öffnungen getrennt einstellen. Die Auswertung berücksichtigt nur Ereignisse, die bei eingeschaltetem Tracking erfasst wurden.
 
 Möchtest du wissen, ob jemand über eine E-Mail in den Shop kam, suche in deinem Analysedienst nach den Kampagnenparametern des Links.
 

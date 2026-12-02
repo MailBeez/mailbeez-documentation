@@ -44,10 +44,9 @@ metadata:
 ---
 
 [doc-callout type="note" title="Earlier MailBeez versions"]
-To choose a review integration in V5, open [External services](/extensions/integrations). [Browse the legacy reference](/legacy).
-[/doc-callout]
+To choose a review integration in V5, open [External services](/extensions/integrations). [Browse the legacy reference](/legacy).[/doc-callout]
 
-A new subscriber hasn’t shopped with you yet. You’d like them to see a buyer’s experience from Trustpilot in the welcome email. Display Trustpilot reviews in emails that use the earlier template system.
+Display Trustpilot reviews in emails that use the earlier template system.
 
 Check that reviews from [Import reviews from Trustpilot](/configbeez/integrations/config_trustpilot_rss_importer) are available first, then install and activate the display module.
 

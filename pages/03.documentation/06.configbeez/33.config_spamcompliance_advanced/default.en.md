@@ -23,8 +23,12 @@ metadata:
     
 ---
 
-A customer would like to stop review requests and keep the newsletter. What happens when the customer clicks “Unsubscribe” in a review invitation?
+Open **System → Configuration → Anti-Spam & Consent** to check which messages an opt-out covers and when a subscription is required.
 
-Open **System → Configuration → Anti-Spam & Consent** to check which messages an opt-out covers and when a subscription is required. Try opting a test address out of one module and check which other messages the address can still receive.
+[doc-example]
+A customer wants to keep the newsletter and stop review requests. Check whether the unsubscribe option in a review invitation covers that choice.
+[/doc-example]
+
+Try opting a test address out of one module and check which other messages the address can still receive.
 
 Use the invitation email itself for the test. The wording beside its unsubscribe link is what tells the recipient whether they are stopping one type of message or all mail.

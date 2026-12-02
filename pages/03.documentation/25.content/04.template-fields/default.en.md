@@ -50,7 +50,11 @@ taxonomy:
     category: [docs]
 ---
 
-Suppose you’re asking a customer to review the coffee they ordered. The email editor can insert their first name. The product review flow also supplies the items they can review. Use the [field table](#find-a-placeholder) to see what your module and sending step can supply.
+Placeholders insert recipient or order data when MailBeez prepares an email. Check [field table](#find-a-placeholder) to see which fields the selected email supports.
+
+[doc-example]
+In a review invitation, you greet the buyer by first name. The review links lead to the items in that buyer’s order.
+[/doc-example]
 
 ## Insert a field in the email editor
 

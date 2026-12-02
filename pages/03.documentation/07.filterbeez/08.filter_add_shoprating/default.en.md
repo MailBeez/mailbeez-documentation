@@ -41,10 +41,9 @@ metadata:
 ---
 
 [doc-callout type="note" title="Earlier MailBeez versions"]
-To choose a review integration in V5, open [External services](/extensions/integrations). [Browse the legacy reference](/legacy).
-[/doc-callout]
+To choose a review integration in V5, open [External services](/extensions/integrations). [Browse the legacy reference](/legacy).[/doc-callout]
 
-A buyer praised the way you replaced a damaged item. That review could be helpful to someone buying from you for the first time. Display store reviews in emails that use the earlier template system.
+Display store reviews in emails that use the earlier template system.
 
 Check that reviews from [Collect reviews in your store](/configbeez/config_shopvoting) are available first, then install and activate the display module.
 

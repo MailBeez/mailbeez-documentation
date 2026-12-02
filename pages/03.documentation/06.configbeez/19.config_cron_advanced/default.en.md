@@ -43,7 +43,11 @@ author:
     name: admin
 ---
 
-You run a parts business and want someone in accounts to be available when buyers reply to payment reminders. Tuesday morning works for your team. Give that module a Tuesday window from 8 to 9 a.m. A processing run at 8:30 can pick it up. A run at 9:30 is already outside the window.
+A sending window controls which days and hours a module may send email. Due messages can go out when a processing run falls inside that window.
+
+[doc-example]
+Your accounts team can answer payment questions on Tuesday mornings. You set the payment reminder window to 8–9 a.m. A run at 8:30 can send reminders. By 9:30 the window has closed.
+[/doc-example]
 
 ## Give a module a sending window
 

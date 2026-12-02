@@ -50,7 +50,11 @@ taxonomy:
     category: [docs]
 ---
 
-In einer Bewertungseinladung kannst du den Käufer mit seinem Vornamen begrüßen und die Artikel aus seiner Bestellung verlinken. Beides fügst du im Editor über Platzhalter ein. Welche Felder für deine E-Mail verfügbar sind, siehst du in der [Feldtabelle](#platzhalter-finden).
+Platzhalter fügen beim Erstellen einer E-Mail die Daten des jeweiligen Empfängers oder der Bestellung ein. Welche Felder die gewählte E-Mail unterstützt, siehst du in der [Feldtabelle](#platzhalter-finden).
+
+[doc-example]
+In einer Bewertungseinladung begrüßt du den Käufer mit seinem Vornamen. Die Links führen zu den Artikeln aus seiner Bestellung.
+[/doc-example]
 
 ## Ein Feld im E-Mail-Editor einsetzen
 

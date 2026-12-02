@@ -8,7 +8,11 @@ taxonomy:
     category: [docs]
 ---
 
-Du hast ein neues Logo und möchtest es im Geburtstagsgruß und im Newsletter verwenden. Nutzen beide dieselbe Hauptvorlage, brauchst du es nur dort auszutauschen. Schaue dir anschließend beide Nachrichten an. Über einem kurzen Gruß kann ein breites Logo gut aussehen, im Newsletter drängt es vielleicht die ersten Produkte aus dem Blick.
+Unter **Inhalte → Haupt-Vorlagen** verwaltest du den gemeinsamen Kopf- und Fußbereich deiner Kampagnen-E-Mails. Eine Änderung gilt für alle E-Mails, die dieselbe Hauptvorlage verwenden.
+
+[doc-example]
+Du ersetzt das Logo für Geburtstagsgrüße und Newsletter. Prüfe beide in der Vorschau. Ein breites Logo kann über einem kurzen Gruß gut aussehen und im Newsletter die ersten Produkte weit nach unten schieben.
+[/doc-example]
 
 1. Öffne **Inhalte → Haupt-Vorlagen**, wähle das verwendete Design und öffne **Vorschau**.
 2. Wähle **Bearbeiten**. Prüfe Logo, Links im Kopfbereich und Firmenangaben in jeder Versandsprache.

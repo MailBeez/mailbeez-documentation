@@ -9,7 +9,7 @@ taxonomy:
     category: [docs]
 ---
 
-On a laptop you might want to see more customer rows at once. On a larger screen, more space between them might make a list easier to read. Open **System → Configuration → Appearance** to try the settings on the screen you normally use.
+Under **System → Configuration → Appearance**, you can choose the colour scheme and the spacing between items.
 
 Try the spacing on a long customer list so you can see how many rows fit comfortably.
 

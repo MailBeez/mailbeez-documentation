@@ -46,7 +46,11 @@ metadata:
 #  last_modified: true
 ---
 
-Your team tests the spare-parts checkout with addresses reserved for test orders. How do you keep those addresses out of customer mailings? If all the test addresses use a dedicated domain, one address rule can exclude the whole domain.
+This filter excludes email addresses that contain a specified string.
+
+[doc-example]
+Your team uses a dedicated email domain for test orders. One rule for that domain can exclude those test addresses from customer mailings.
+[/doc-example]
 
 ## Match a distinctive piece of the address
 

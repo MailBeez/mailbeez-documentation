@@ -45,7 +45,11 @@ metadata:
 #  last_modified: true
 ---
 
-Angenommen, dein Versanddienst nimmt pro Stunde höchstens 600 E-Mails an. Wie schnell darf MailBeez dann die nächste Aussendung abarbeiten? Du möchtest 300 Kunden über einen Lieferrückstand informieren. Bei einem einzelnen Lauf mit 600 E-Mails pro Stunde dauert der Versand ungefähr eine halbe Stunde. Laufen zwei Versandprozesse gleichzeitig, addieren sich ihre Raten.
+Mit der Zielrate verteilst du den Versand eines Laufs über die Zeit. Wenn mehrere Läufe gleichzeitig senden, addieren sich ihre Versandraten.
+
+[doc-example]
+Dein Versanddienst erlaubt 600 E-Mails pro Stunde. Bei einer Zielrate von 600 braucht ein einzelner Lauf für 300 Rückstandsmeldungen ungefähr eine halbe Stunde.
+[/doc-example]
 
 ## Das Tempo eines Verarbeitungslaufs einstellen
 
