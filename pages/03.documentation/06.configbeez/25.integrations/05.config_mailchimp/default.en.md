@@ -48,7 +48,9 @@ metadata:
 For settings in the current app, start with [System](/app-system). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-<span id="the-mailbeez-for-mailchim"></span>Use this reference for a shop already running the historical MailChimp connector. It depends on the legacy MailChimp API. Check the available connection in that installation before trying to synchronize a list.
+<span id="the-mailbeez-for-mailchim"></span>Before changing an older newsletter connection, find out where your team maintains the recipient list.
+
+Use this reference for a shop already running the historical MailChimp connector. It depends on the legacy MailChimp API. Check the available connection in that installation before trying to synchronize a list.
 
 When maintaining a historical list, compare one known subscriber on both sides during simulation. That gives you a concrete record to check before synchronizing a larger list.
 

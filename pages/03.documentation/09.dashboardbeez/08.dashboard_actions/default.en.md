@@ -41,4 +41,4 @@ metadata:
 For the current workspace, open the [V5 dashboard guide](/dashboard). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Use a shortcut in the older dashboard to open its module, report, filter or settings page. In V5, find a campaign under [Automations](/mailbeez) and a filter under [Add-ons](/extensions/addons).
+Looking for a module or its report from the older dashboard? Its shortcuts take you directly to modules, reports, filters and settings. In V5, find a campaign under [Automations](/mailbeez) and a filter under [Add-ons](/extensions/addons).

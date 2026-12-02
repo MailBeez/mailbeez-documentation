@@ -47,9 +47,9 @@ metadata:
     author: admin
 ---
 
-A customer opened an account at your tea shop on 12 June last year. On 12 June this year you could thank them for a year with the shop and offer a discount on their next tin. Their registration date gives you an occasion to write even if their orders are months apart.
+On 12 June it’ll be a year since a customer opened an account at your tea shop. MailBeez can mark the occasion with a message from you, even if it’s been months since their last order. A few words of thanks might be all you want to send. You could also offer a discount on their next tin of tea.
 
-The anniversary comes from the customer account. MailBeez checks each year’s greeting separately. An account created this June won’t receive a first-anniversary email this June.
+MailBeez uses the date the customer registered and checks whether a greeting has already gone out for that year. If the customer opened the account this June, the first anniversary falls in June next year.
 
 ## Set up the flow
 
@@ -62,9 +62,9 @@ Open **Campaigns → Automations → MailBeez Flows → Celebrate customer anniv
 Use 0 under **Send before the registration anniversary** for the anniversary itself. Use 3 if the greeting can arrive up to three days early. **Allow belated greetings** lets a later scheduled run pick up a missed anniversary. Choose a window that still makes sense for your wording.
 [/doc-step]
 [doc-step]
-**Prepare a gift the customer can use**
+**Set up an anniversary discount**
 
-You need coupon support in the shop. Under **Coupon Template**, choose the template for the offer. Set **Coupon validity** to 14 for a two-week gift. The two weeks start when the email goes out. Mention any minimum spend or other restriction from the template.
+To offer a discount, your shop needs coupon support. Under **Coupon Template**, choose the [template for the offer](/tutorials/creating-template-coupons#personalized-coupons). Set **Coupon validity** to 14 if you want the coupon to be valid for two weeks. The two weeks start when the email goes out. Mention any minimum spend or other restriction from the template.
 [/doc-step]
 [doc-step]
 **Check the year, code and expiry**

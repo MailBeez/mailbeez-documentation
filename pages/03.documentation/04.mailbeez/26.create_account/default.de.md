@@ -51,9 +51,18 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Kunde legt in deinem Fahrradteile-Shop ein Konto an und sucht passende Bremsbeläge. Die Bestätigung der Registrierung verschickt dein Shop bereits. Eine Willkommensmail am nächsten Tag kann ihm bei seiner eigentlichen Frage helfen. Zeige, wo die Modellnummer der Bremse steht, und verlinke deinen Teilefinder.
+Mit MailBeez kannst du jeden neuen Kunden nach der Registrierung persönlich in deinem Shop begrüßen. Stelle deinen Shop und dein Team kurz vor und zeige, an wen sich der Kunde mit einer Frage wenden kann. Falls dein Shopsystem eine automatische Kontobestätigung verschickt, erhält der Kunde die Willkommensmail zusätzlich. Den Zeitpunkt für deinen Gruß legst du in MailBeez fest.
 
-Den Flow löst die Registrierung aus. Auch wer schon bestellt hat, kann die Willkommensmail bekommen. Für ein Angebot ausschließlich an Kunden ohne Bestellung nutze [Zum ersten Kauf einladen](/mailbeez/nopurchase_advanced).
+So könnte die Begrüßung aus einem Fahrradladen klingen:
+
+> Hallo Lea,
+>
+> schön, dass du zu uns gefunden hast! Ich bin Anna. Bei uns im Laden stehen mein Team und ich jeden Tag in der Fahrradwerkstatt. Suchst du ein Ersatzteil und bist dir unsicher, ob es an dein Rad passt? Antworte einfach auf diese E-Mail. Ein Foto vom alten Teil hilft uns oft schon weiter.
+>
+> Viele Grüße aus der Werkstatt<br>
+> Anna
+
+Die Registrierung löst den Flow aus. Auch wer direkt danach bestellt, kann den Gruß bekommen. Möchtest du gezielt Kunden vor ihrer ersten Bestellung anschreiben, nutze [Erstkauf fördern](/mailbeez/nopurchase_advanced).
 
 ## Flow einrichten
 
@@ -61,27 +70,21 @@ Den Flow löst die Registrierung aus. Auch wer schon bestellt hat, kann die Will
 
 [doc-steps]
 [doc-step]
-**Den Zeitpunkt wählen**
+**Den Zeitpunkt für den Gruß wählen**
 
-Trage für den Teilefinder unter **Wartezeit nach der Registrierung** einen Tag ein. Wähle unter **Höchstalter des Kundenkontos** einen längeren Zeitraum. Mit sieben Tagen erreichst du beim Start kürzlich angelegte Konten. Langjährige Kunden bekommen dann keinen Willkommensgruß.
+Mit **Wartezeit nach der Registrierung** auf 0 kann MailBeez die Begrüßung beim nächsten geplanten Lauf verschicken. Möchtest du einen Tag warten, trage 1 ein. Das **Höchstalter des Kundenkontos** muss größer als die Wartezeit sein. Mit 7 Tagen kommen beim Start nur Konten infrage, die vor weniger als einer Woche angelegt wurden.
 [/doc-step]
 [doc-step]
-**Dem Leser einen nächsten Schritt anbieten**
+**Die persönliche Begrüßung schreiben**
 
-Öffne die Willkommensmail. Setze den Link zum Teilefinder direkt zum Hinweis auf die Modellnummer. Lies die E-Mail zusammen mit der Registrierungsbestätigung deines Shops. So erhält der Kunde die Kontodaten in einer Nachricht und die Hilfe zum Einkauf in der anderen.
+Öffne die Willkommensmail im E-Mail-Editor. Füge bei der Anrede den Platzhalter für den Vornamen ein und unterschreibe mit dem Namen der Person, die deine Kunden begrüßt. Lädt die Nachricht zum Antworten ein, verwende eine Antwortadresse, die dein Team liest.
 [/doc-step]
 [/doc-steps]
 
-Vergleiche ein zwei Tage altes Testkonto mit einem, das vor einem Monat eröffnet wurde. Bei sieben Tagen Höchstalter kommt nur das zwei Tage alte Konto für den Gruß infrage. Unter [Den ersten Lauf prüfen](/quickstart/step-3-set-forget#den-ersten-lauf-pruefen) siehst du, wie du die Auswahl vor dem Versand kontrollierst.
+Öffne die Vorschau mit einem Testkonto. Steht der richtige Vorname in der Anrede? Schicke dir eine Testmail und antworte darauf, um zu sehen, ob die Antwort bei deinem Team ankommt. Unter [Den ersten Lauf prüfen](/quickstart/step-3-set-forget#den-ersten-lauf-pruefen) kannst du vor dem Versand auch die Empfängerauswahl kontrollieren.
 
 ## Einen Willkommensgutschein anbieten
 
-Unter **Willkommensgutschein** ist zunächst **Kein Gutschein** ausgewählt. Wähle eine Gutscheinvorlage und lege die **Gültigkeit in Tagen** fest. Voreingestellt sind 14 Tage ab dem Versand. Jede angeschriebene Person erhält einen eigenen Code. Auch Kunden, die bereits bestellt haben, können diese E-Mail erhalten.
+Möchtest du neuen Kunden einen Rabatt anbieten, wähle unter **Willkommensgutschein** eine Gutscheinvorlage. Jeder Empfänger erhält einen persönlichen Code. Unter **Gültigkeit in Tagen** sind 14 Tage ab Versand voreingestellt. Für eine Begrüßung ohne Rabatt lasse **Kein Gutschein** ausgewählt.
 
-Die aktuelle Willkommensvorlage zeigt Code und Ablaufdatum, sobald ein Gutschein zugewiesen ist. Erkennt der Flow in einer gespeicherten HTML-Version keinen Gutscheinplatzhalter, zeigt er einen Hinweis an. Prüfe die Vorschau für jede Sprache, auch bei Designs mit eingebundenen Inhalten. Ergänze bei Bedarf im Editor:
-
-```smarty
-[[if !empty($coupon_code)]]Dein Gutscheincode: [[$coupon_code|escape]]. Gültig bis [[$coupon_expire_date|escape]].[[/if]]
-```
-
-Die Vorschau verwendet einen Beispielcode. Mit **Kein Gutschein** versendest du die Begrüßung wieder ohne Angebot. Wenn die gewählte Vorlage gelöscht wurde oder das Gutscheinsystem fehlt, zeigt der Versandschritt den Grund an. Die [Platzhalterübersicht](/content/template-fields) enthält die weiteren Gutscheinfelder.
+Öffne die Willkommensmail im E-Mail-Editor. Fehlt der Gutschein im Entwurf, füge dort einen Gutscheinblock ein, wo du den Rabatt anbietest. In der Vorschau siehst du den Beispielcode und das Ablaufdatum.

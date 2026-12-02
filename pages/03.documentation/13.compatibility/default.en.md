@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-Choose your shop under **Platform** and enter part of a name under **Find a module**. Open the matching guide for prerequisites. For example, a birthday flow that sends a personal coupon needs a working coupon system in the shop. **Reset filters** brings back the full list.
+Choose your shop under **Platform** and enter part of a name under **Find a module**. Open the matching guide for prerequisites. For example, a birthday flow that sends a [personal coupon](/tutorials/creating-template-coupons#personalized-coupons) needs a working coupon system in the shop. **Reset filters** brings back the full list.
 
 The settings under [System → Configuration](/configbeez) apply to every supported shop system. For hosted shops, **Settings hidden** means MailBeez Services handles configuration changes.
 

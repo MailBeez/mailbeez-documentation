@@ -38,7 +38,7 @@ metadata:
 #  last_modified: true
 ---
 
-Start with your shop platform. GambioCloud includes an integration you can activate. For a self-hosted installation, your shop version determines whether you can activate MailBeez in the shop or need to install files.
+Find your shop platform below, then check whether your release includes MailBeez or needs a separate installer. GambioCloud includes an integration you can activate. For a self-hosted installation, your shop version determines whether you can activate MailBeez in the shop or need to install files.
 
 ## Install or activate MailBeez in your shop
 

@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Öffne **System → Erweiterungen → Externe Dienste**. Unter **Alle** findest du die installierten Verbindungen. Wähle den Anbieter passend zu deiner Aufgabe. Die Kategorien richten sich nach den Diensten in deinem Shop.
+Schaue unter **System → Erweiterungen → Externe Dienste**, ob dein Bewertungsanbieter schon angebunden ist. **Alle** zeigt die installierten Verbindungen. Welche Kategorien du siehst, hängt von den installierten Diensten ab.
 
 Im gehosteten Konto sind die Einstellungen für externe Dienste ausgeblendet. Wenn du zum Beispiel Bewertungen importieren möchtest, kläre mit MailBeez Services, welche Anbindung für deinen Shop möglich ist.
 

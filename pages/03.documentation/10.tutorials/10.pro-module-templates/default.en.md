@@ -20,7 +20,9 @@ taxonomy:
 To change the shared email layout in V5, open [Main Templates](/content/main-templates). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-<span id="template-structure"></span>Edit the module template when you want to change one campaign’s message. In the older editor, the shared main template inserts that message at `{$body}`. The module template can also include a product list, such as `{$list_engine.productlist}`. For the current [birthday flow](/mailbeez/coupon_birthday), open its V5 guide. For a change to the shared header, see [Edit a main template](/tutorials/setting-up-main-template).
+<span id="template-structure"></span>Edit the module template when you want to change one campaign’s message. In the older editor, the shared main template inserts that message at `{$body}`. The module template can also include a product list, such as `{$list_engine.productlist}`.
+
+For the current [birthday flow](/mailbeez/coupon_birthday), open its V5 guide. For a change to the shared header, see [Edit a main template](/tutorials/setting-up-main-template).
 
 Use real-length text when previewing a change. A line that looks fine with a short sample name can wrap differently for a buyer with a longer name.
 

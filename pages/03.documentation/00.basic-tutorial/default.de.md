@@ -29,7 +29,7 @@ metadata:
     author: admin
 ---
 
-Für deinen ersten Test brauchst du ein eigenes Postfach. Nutzt dein Shop den Willkommens-Flow, registriere dich mit der Testadresse. Anschließend kannst du im Versandprotokoll nachsehen, wann MailBeez die Begrüßung verschickt hat.
+Mit einem Testkonto kannst du die Begrüßung im eigenen Postfach lesen. Wenn dein Shop den Willkommens-Flow nutzt, lege ein Kundenkonto mit deiner eigenen Testadresse an. Im Versandprotokoll kannst du anschließend nachsehen, wann MailBeez die Begrüßung verschickt hat. Die drei Anleitungen begleiten dich von der Installation bis zu diesem ersten Versand.
 
 [doc-grid columns="1"]
 [doc-link-card href="/de/quickstart/step-1-download-install-mailhive" title="1. MailBeez installieren" description="Wähle die Anleitung für deine Shopversion und installiere oder aktiviere MailBeez." icon="heroicons/outline/arrow-down-tray.svg" new-tab="false" /]

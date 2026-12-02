@@ -8,11 +8,11 @@ taxonomy:
     category: [docs]
 ---
 
-Sind die Klicks gesunken, schau zuerst auf die Versandmenge. Bei weniger E-Mails sind auch weniger Klicks zu erwarten. Hast du etwa gleich viele E-Mails verschickt, vergleiche die erfassten Öffnungen und Klicks. Prüfe anschließend das Angebot und den wichtigsten Link.
+Die E-Mail-Performance zeigt, wie viele E-Mails MailBeez verschickt und wie viele Öffnungen und Klicks erfasst wurden. Vergleiche die Werte über gleich lange Zeiträume, um Veränderungen einzuordnen.
 
 1. Öffne **Auswertung → MailBeez → E-Mail-Performance → Übersicht**. Wähle einen Zeitraum, der den Versand einschließt.
 2. Vergleiche im **Beez-O-Graph** Versandmenge, erfasste Öffnungen und Klicks mit dem vorherigen Zeitraum. Die Klickrate bezieht sich hier auf die erfassten Öffnungen.
-3. Lies zugeordnete Bestellungen und Umsätze zusammen mit diesen Zahlen. Sie zeigen Käufe, die MailBeez mit E-Mail-Aktivität verknüpfen konnte. Für eine Schätzung der zusätzlich durch die Kampagne ausgelösten Käufe brauchst du eine Vergleichsgruppe.
+3. Lies zugeordnete Bestellungen und Umsätze zusammen mit diesen Zahlen. Die zugeordneten Bestellungen zeigen, welche Käufe MailBeez mit E-Mail-Aktivität verknüpfen konnte. Für eine Schätzung der zusätzlich durch die Kampagne ausgelösten Käufe brauchst du eine Vergleichsgruppe.
 
 ## Die Klickrate lesen
 

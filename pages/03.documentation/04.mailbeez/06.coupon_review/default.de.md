@@ -57,7 +57,7 @@ metadata:
 In V5 kannst du unter [Gutscheine](/content/coupons) einen erzeugten Gutscheincode nachschlagen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Bedanke dich für eine erfasste Produktbewertung mit einem persönlichen Gutschein. Die Bewertung muss zuerst im Shop vorliegen, damit sie für die Prämie zählt.
+Eine Käuferin hat sich die Zeit genommen, ihre neue Kaffeemühle zu bewerten. Sobald ihre Bewertung im Shop vorliegt, kannst du ihr als Dankeschön einen [persönlichen Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) schicken.
 
 1. Richte [Um Produktbewertungen bitten](/mailbeez/review_advanced) ein, damit die Bewertung erfasst wird.
 2. Lege fest, nach wie vielen Bewertungen ein Kunde einen Gutschein erhalten soll. Wähle das Angebot und prüfe den Gutscheinwert.
@@ -65,7 +65,7 @@ Bedanke dich für eine erfasste Produktbewertung mit einem persönlichen Gutsche
 
 ## Gutschein einrichten
 
-Wähle für die Bewertungsprämie eine Gutscheinvorlage aus deinem Shop. Wenn die E-Mail den Code direkt ausgibt und die Vorlage fehlt, hält MailBeez die E-Mail zurück. Für eine reine Dankesnachricht entferne das Gutscheinversprechen und die zugehörigen Platzhalter aus Betreff, Vorschautext und Inhalt.
+Wähle für die Prämie eine Gutscheinvorlage aus deinem Shop. Fehlt der Code im Entwurf, füge im E-Mail-Editor einen Gutscheinblock ein. Möchtest du dich ohne Rabatt bedanken, entferne den Gutscheinblock und alle Hinweise auf den Rabatt aus Betreff, Vorschautext und Nachricht.
 
 [plugin:content-inject](/content_blocks/pro_coupon)
 

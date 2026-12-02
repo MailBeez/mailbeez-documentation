@@ -47,9 +47,18 @@ metadata:
     author: admin
 ---
 
-A customer registers at your bike-parts shop to see which brake pads fit their bike. Your shop already confirms the registration. A welcome email the next day can do something more useful for this customer, such as showing where to find the brake model number and linking to the parts finder.
+Send each new customer a personal welcome when they register with your shop. Introduce the people behind the store and let the customer know who to ask for help. If your shop sends an automatic account confirmation, the customer receives your welcome email as a separate message. You choose when MailBeez sends it.
 
-The trigger is the creation of the customer account. Someone can qualify even if they’ve already ordered. For an offer meant only for people who have never bought, use [Encourage a first order](/mailbeez/nopurchase_advanced).
+Here’s how a bike shop might welcome a new customer:
+
+> Hi Lea,
+>
+> I’m Anna. Welcome to our bike shop! My team and I spend most of the day in the workshop. If you’re looking at a spare part and wondering whether it’ll fit your bike, just reply to this email. A photo of the old part is often all we need to point you in the right direction.
+>
+> Happy riding,<br>
+> Anna
+
+Registration triggers the flow, so a customer who orders straight away can still receive your welcome. To reach customers who have yet to place an order, use [Encourage a first order](/mailbeez/nopurchase_advanced).
 
 ## Set up the flow
 
@@ -57,27 +66,21 @@ Open **Campaigns → Automations → MailBeez Flows → Welcome new customers**,
 
 [doc-steps]
 [doc-step]
-**Choose how soon to write**
+**Choose when to send the welcome**
 
-Set **Wait after registration** to one day for the parts guide. Choose a longer **Maximum account age**. For example, seven days limits the first run to recently created accounts and keeps older customers out of a welcome campaign.
+Set **Wait after registration** to 0 so MailBeez can send the welcome on its next scheduled run. To wait a day, enter 1. Set **Maximum account age** higher than the wait. With a maximum age of 7 days, the first run only includes accounts opened less than a week ago.
 [/doc-step]
 [doc-step]
-**Give the reader one next step**
+**Write a personal greeting**
 
-Open the welcome email and put the parts-finder link next to the instructions for finding the model number. Read it alongside the shop’s registration confirmation so the customer gets the account details once and the buying advice separately.
+Open the welcome email in the email editor. Insert the first-name placeholder in the greeting and sign off with the name of the person welcoming your customers. If you invite replies, use a reply address your team reads.
 [/doc-step]
 [/doc-steps]
 
-Compare an eligible two-day-old account with one opened a month ago. With the settings above, only the newer account falls inside the window. The [first-run guide](/quickstart/step-3-set-forget#check-the-first-run) explains how to check the result before sending.
+Preview the email with a test account. Does the greeting use the right first name? Send yourself a test email and reply to it to make sure the reply reaches your team. To check which accounts qualify before sending, see [Check the first run](/quickstart/step-3-set-forget#check-the-first-run).
 
 ## Offer a welcome coupon
 
-**Welcome coupon** defaults to **No coupon**. Select a coupon template and set **Coupon validity in days**. The default is 14 days from sending. Each recipient gets a personal code. Customers who have already ordered can also receive this email.
+To offer new customers a discount, select a template under **Welcome coupon**. Each recipient gets a personal code. **Coupon validity in days** defaults to 14 days from sending. To send a welcome message without a discount, leave **No coupon** selected.
 
-The current welcome design shows the code and expiry date when a coupon is assigned. The flow also flags a saved HTML body when it can verify that the body has no coupon placeholder. Check the preview for each language, including designs that use shared content. To add it to your own design, use:
-
-```smarty
-[[if !empty($coupon_code)]]Your welcome code is [[$coupon_code|escape]]. Valid until [[$coupon_expire_date|escape]].[[/if]]
-```
-
-Preview uses a sample code. Choose **No coupon** to send the welcome message without the offer again. If the selected template is deleted or the shop coupon system is unavailable, the flow step shows the reason. See [Email template placeholders](/content/template-fields) for the other coupon fields.
+Open the welcome email in the email editor. If the design doesn’t already show the coupon, add a coupon block where you mention the offer. The preview shows a sample code and its expiry date.

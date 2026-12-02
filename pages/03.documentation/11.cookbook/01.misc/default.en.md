@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Two details from a shop account can help you choose whom to contact. The customer group tells you who belongs to a group today. A recorded date of birth lets MailBeez find customers whose birthday is approaching.
+For a wholesale offer and a birthday greeting, you’d pick recipients in two different ways. The customer group tells you who belongs to a group today. A recorded date of birth lets MailBeez find customers whose birthday is approaching.
 
 ## Contact members of a customer group
 

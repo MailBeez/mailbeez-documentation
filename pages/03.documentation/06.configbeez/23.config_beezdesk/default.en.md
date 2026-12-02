@@ -37,7 +37,7 @@ module:
 For settings in the current app, start with [System](/app-system). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-To see customer tickets from several shops in BeezDesk CRM, connect each shop first and designate one as the master. The historical integration required a BeezDesk subscription and MailBeez in every participating shop.
+Your support team looks after two shops. When a buyer asks about a delivery, the team needs to find the ticket for the right shop. To see customer tickets from several shops in BeezDesk CRM, connect each shop first and designate one as the master. The historical integration required a BeezDesk subscription and MailBeez in every participating shop.
 
 Write down which shop owns each connection. In a multi-shop setup, that makes it easier to trace a ticket that reached the wrong department.
 

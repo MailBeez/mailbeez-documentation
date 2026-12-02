@@ -20,7 +20,7 @@ metadata:
     author: admin
 ---
 
-Suppose you want to test a birthday greeting before customers receive it. Pick a test profile with a birthday inside the flow’s sending window. A simulation lets you check whether that profile qualifies and which greeting and coupon MailBeez prepares.
+You can preview a birthday greeting with your own test data before turning on live sending. Pick a test profile with a birthday inside the flow’s sending window. A simulation lets you check whether that profile qualifies and which greeting and coupon MailBeez prepares.
 
 Open **System → Configuration → Simulation Mode**.
 

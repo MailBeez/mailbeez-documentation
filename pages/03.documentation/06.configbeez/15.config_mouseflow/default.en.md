@@ -24,7 +24,7 @@ metadata:
     author: admin
 ---
 
-A refill offer gets clicks, yet buyers keep asking which filter fits their machine. Follow the link in a test email and visit the product selector. A recognizable session in Mouseflow can help you find the point where visitors get stuck.
+Mouseflow helps you see how visitors use your shop after following a link in a MailBeez email. Choose which visits to record.
 
 <span id="settings-to-check"></span>
 

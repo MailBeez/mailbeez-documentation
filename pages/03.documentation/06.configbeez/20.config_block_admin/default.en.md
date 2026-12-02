@@ -46,10 +46,12 @@ metadata:
 ---
 
 [doc-callout type="note" title="Earlier MailBeez versions"]
-To review opt-outs and blocks in V5, open [Contacts](/mailbeez-results/contacts). [Browse the legacy reference](/legacy).
+To look up a block on one address in V5, open the [global email blocks guide](/filterbeez/filter_check_block_all). This page covers the older opt-out administration. [Legacy reference](/legacy).
 [/doc-callout]
 
-<span id="about-this-module"></span>Check an address in the former opt-out administration before changing a preference. A recipient can have a block for one module or for all MailBeez mail. Confirm the intended scope with the recipient before unblocking it.
+<span id="about-this-module"></span>A customer asks to receive birthday greetings again while keeping other offers turned off.
+
+Check an address in the former opt-out administration before changing a preference. A recipient can have a block for one module or for all MailBeez mail. Confirm the intended scope with the recipient before unblocking it.
 
 Start with what the recipient asked to stop. A customer who only wants fewer review requests may still want other messages they signed up for.
 

@@ -50,6 +50,8 @@ author:
 To investigate an individual delivery in V5, open [Sending & status](/sending-status). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
+One mailbox is full and another address no longer exists. Both emails bounce. The mail server’s reply helps you tell them apart.
+
 When the shop sends through SMTP with PHPMailer, BounceHive can read returned messages from a dedicated IMAP mailbox. Use this guide to distinguish a permanent rejection from a temporary delay. MailBeez.Email has its own delivery-event handling.
 
 Look at the type of failure before deciding what to do about an address. A full mailbox and a permanently unknown address call for different handling.

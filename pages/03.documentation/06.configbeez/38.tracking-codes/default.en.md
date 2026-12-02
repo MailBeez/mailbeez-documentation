@@ -11,7 +11,7 @@ taxonomy:
 
 To find visits from a campaign in your analytics service, add the provider’s tracking parameters to email links. Open **System → Configuration → Tracking Codes**.
 
-Plan a consistent name for each campaign before applying tracking codes. That lets your analytics team compare traffic from multiple emails that link to the same shop page.
+If two emails link to the same tasting case, give the campaigns distinct names, such as “Spring newsletter” and “Refill reminder”. You can then tell which email brought a reader to that product page.
 
 1. Choose **Shop links only** if only links to your shop should carry the parameters. Choose **All links** if other destinations should carry them too.
 2. Review **Tracking query parameters** and **Tag plain-text links**. If a provider integration is installed, check its settings below.

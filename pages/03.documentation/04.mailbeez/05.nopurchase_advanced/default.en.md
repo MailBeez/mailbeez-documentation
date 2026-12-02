@@ -50,9 +50,13 @@ metadata:
     author: admin
 ---
 
-Someone opens an account in your wine shop but leaves before choosing a bottle. A few days later, a short guide to your tasting cases could help them place their first order. You could follow up with a first-order coupon if they still haven’t bought anything.
+Imagine you run a wine shop. Someone opens an account but leaves without placing an order. They might still be choosing a bottle. You can have MailBeez send them a short email a few days later offering a hand. You could ask, “Are you looking for a wine for a particular occasion? Tell me what you have in mind and I’ll suggest a bottle.”
 
-This flow starts from the registration date and checks whether the customer has placed an order. A shopper who bought a case and hasn’t returned belongs in [Win back inactive customers](/mailbeez/winback_advanced).
+One invitation may be enough. If the customer still hasn’t ordered, you can follow up. You can also include a [personal coupon](/tutorials/creating-template-coupons#personalized-coupons) in whichever email suits the offer. Once the customer places an order through their account, MailBeez stops sending them invitations from this series.
+
+[doc-callout type="note" title="Consent for marketing email in Germany"]
+Opening a shop account does not in itself give you permission to send marketing emails. If you collected the address at registration and the customer has never bought anything, the existing-customer exception does not apply to this situation. Send the invitation only with the recipient’s prior express consent to these emails. See [section 7 of the German UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html) and the [MailBeez guide to email advertising in Germany](https://www.mailbeez.de/uber/rechtssicher-email-werbung-ohne-ausdruckliche-einwilligung-senden).
+[/doc-callout]
 
 ## Set up the flow
 
@@ -60,24 +64,26 @@ Open **Campaigns → Automations → MailBeez Flows → Encourage a first order*
 
 [doc-steps]
 [doc-step]
-**Choose when to welcome a first order**
+**Give the customer time to browse**
 
-Set **First email: waiting period** to three days for the tasting guide. Use **Maximum age for starting the sequence** to decide how far back the first run should look for registrations. For example, with 14 days it can also find accounts opened last week.
+To give someone three days to choose a wine, set **First email: waiting period** to three days. **Maximum age for starting the sequence** lets you decide how far back to look for accounts. With a limit of 14 days, someone who registered last week can still receive a first invitation. An account opened a month ago falls outside that window.
 [/doc-step]
 [doc-step]
-**Decide how much help to offer**
+**Decide whether to follow up**
 
-Under **Number of emails**, choose one email for the guide alone or two for the guide and coupon. Set **Wait before email 2** to seven days for the second email. That week starts when the first email goes out. Choose **Coupon Template - Second Nopurchase Email** if you want that email to include an offer.
+For a single invitation, set **Number of emails** to one. To check in once more, choose two. If you set **Wait before email 2** to seven days, the follow-up can go out a week or more after the first email was sent.
 [/doc-step]
 [doc-step]
-**Keep cart reminders separate**
+**Account for shoppers with items in their cart**
 
-If you already send [cart reminders](/mailbeez/abandoned_cart_advanced), enable **Require an empty cart** here. A shopper with wine in their cart can then receive a message about that selection.
+If you already send [cart reminders](/mailbeez/abandoned_cart_advanced), enable **Require an empty cart**. MailBeez skips the general invitation when there are bottles in the cart, so your cart reminder can refer to the wines the shopper actually chose.
 [/doc-step]
 [/doc-steps]
 
-[Check the first run](/quickstart/step-3-set-forget#check-the-first-run)
-
 ## Coupon settings
 
-Select the first-purchase coupon on the individual reminder. Leave a step without a coupon for a simple invitation to visit the shop. Preview the step that includes the offer to check the code and expiry.
+To offer a discount in the second email, create a coupon template and select it under **Coupon Template - Second Nopurchase Email**. Leave the template empty on any step where you want to send an invitation without a discount. Preview the email with the offer. Can the customer find the code and tell when it expires?
+
+[Check the first run in a test shop](/quickstart/step-3-set-forget#check-the-first-run) using two otherwise eligible accounts opened within your chosen window. The account without an order should appear in the selection. The one that has already ordered should be absent.
+
+To reach someone who bought from you before and hasn’t been back for a while, use [Win back inactive customers](/mailbeez/winback_advanced).

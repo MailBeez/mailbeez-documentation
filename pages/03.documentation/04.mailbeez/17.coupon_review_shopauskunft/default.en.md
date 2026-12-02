@@ -47,9 +47,7 @@ author:
 To look up a generated coupon code in V5, open [Coupons](/content/coupons). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Reward a Shopauskunft review with a personal coupon once the review has reached your shop. Check the import before setting up the reward.
-
-If a buyer can see their review on Shopauskunft but has no reward yet, check when the shop last received that review from the provider.
+A buyer can already see their review on Shopauskunft and wants to know when their coupon will arrive. MailBeez can issue the reward only after the review reaches your shop. Check the last import to see whether it has come through.
 
 1. Set up [Import reviews from Shopauskunft](/configbeez/integrations/config_shopauskunft_integration) so the review can be recorded.
 2. Choose how many reviews a customer must submit to qualify. Select the coupon offer and check its value.
@@ -57,7 +55,7 @@ If a buyer can see their review on Shopauskunft but has no reward yet, check whe
 
 ## Coupon settings
 
-Choose a shop coupon template for a review reward. If the email displays the code directly and the selected template is missing, MailBeez holds the email. To send a simple thank-you, remove the reward copy and coupon fields from the subject, preheader and body.
+Choose a coupon template for the reward. If the draft doesn’t show the code, add a coupon block in the email editor. For a simple thank-you, remove the block and any mention of the discount from the subject, preview text and message.
 
 [plugin:content-inject](/content_blocks/pro_coupon)
 

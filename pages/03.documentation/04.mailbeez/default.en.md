@@ -38,12 +38,12 @@ metadata:
 
 ## Guides
 
-Under **Campaigns → Automations**, choose a flow based on what prompts the email. A coffee shop might send two different kinds of reminders.
+MailBeez can send emails automatically when customers create an account, leave items in their cart or go a while without ordering. Under **Campaigns → Automations**, you can choose a ready-made MailBeez Flow or build a custom flow.
 
-- Use [MailBeez Flows](#mailbeez-flows) to invite customers back when some time has passed since their last order. In **Win back inactive customers**, you choose how long to wait and what the email says.
-- Use [Custom Flows](/mailbeez/custom-flows) to reach buyers of a particular coffee machine when its water filter is due for replacement six months later. Choose an audience for that machine.
+- [**MailBeez Flows**](#mailbeez-flows) come with sending rules for common tasks. Choose **Win back inactive customers**, for example, and adjust the wait and message to suit your shop.
+- With [**Custom Flows**](/mailbeez/custom-flows), you define the audience, trigger and sequence. For example, you can remind buyers of a particular coffee machine to replace the water filter six months after purchase.
 
-To announce a new roast on a particular date, use a [newsletter](/mailbeez/newsletter).
+For an announcement on a fixed date, schedule a [newsletter](/mailbeez/newsletter).
 
 ## Custom Flows
 

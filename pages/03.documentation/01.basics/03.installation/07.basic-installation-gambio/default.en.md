@@ -11,10 +11,10 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Installation for earlier shop releases"]
-Check the version in your shop admin. For a different release, look under [Installation](/basics/installation) or in the [legacy reference](/legacy).
+Use the installer for Gambio GX 1.x. If your shop runs a different version, choose the matching [installation guide](/basics/installation). For older packages and modules, see the [legacy reference](/legacy).
 [/doc-callout]
 
-Use the installer for Gambio GX 1.x. MailBeez creates its own tables.
+MailBeez creates its own tables.
 
 The GX 1.x procedure adds the menu entry by hand. Save a copy of the edited file so you can recover that entry after a shop update.
 

@@ -8,8 +8,16 @@ taxonomy:
     category: [docs]
 ---
 
-Fragt jemand ohne Kundenkonto nach seiner Newsletter-Anmeldung, suche nach der Adresse aus dem Anmeldeformular. Im Eintrag siehst du, ob die Person ihre Anmeldung bestätigt hat.
+Ein Interessent ist jemand, dessen E-Mail-Adresse du bereits kennst und der noch kein Kundenkonto in deinem Shop hat. Das kann zum Beispiel jemand sein, der deinen Newsletter abonniert, um von neuen Produkten zu erfahren.
 
-1. Öffne **Kontakte → Interessenten** und suche nach Name, E-Mail-Adresse oder Interessenten-ID. Grenze die Treffer bei Bedarf nach Status und Quelle ein.
-2. Prüfe den Bestätigungsstatus, bevor du die Adresse für einen Newsletter auswählst. Ist die Person inzwischen Kunde, sieh auch unter [Kunden](/contacts/customers) nach.
-3. Fehlt der Eintrag, wähle **Neuer Interessent** für eine einzelne Person oder **Import** für eine Datei. Prüfe bei neuen Adressen die Herkunft und den Anmeldestatus.
+## Interessenten erfassen
+
+- **Anmeldeformular:** Besucher können ihre E-Mail-Adresse selbst eintragen. Im Kontakt siehst du, ob die Anmeldung bereits bestätigt wurde.
+- **CSV-Import:** Liegen dir mehrere Adressen in einer CSV-Datei vor, öffne **Kontakte → Interessenten** und wähle **Import**.
+- **Manuell:** Um eine einzelne Adresse zu erfassen, wähle unter **Kontakte → Interessenten** die Aktion **Neuer Interessent**.
+
+Unter **Kontakte → Interessenten** kannst du nach Name, E-Mail-Adresse oder Interessenten-ID suchen und die Treffer nach Quelle und Status eingrenzen. Prüfe vor einem Newsletter den Anmeldestatus auch bei importierten und manuell erfassten Adressen.
+
+## Wenn ein Interessent ein Kundenkonto eröffnet
+
+Eröffnet ein Interessent später mit derselben E-Mail-Adresse ein Kundenkonto, erkennt MailBeez den Wechsel zum Kunden automatisch. Das Kundenprofil findest du unter [Kunden](/contacts/customers). Schon die Registrierung zählt, auch wenn die erste Bestellung noch aussteht.

@@ -38,9 +38,9 @@ metadata:
 ---
 
 [doc-callout type="note" title="Earlier module settings"]
-For settings in the current app, start with [System](/app-system). [Browse the legacy reference](/legacy).
+To set subscription requirements or the scope of an unsubscribe link in V5, open [Anti-Spam & Consent](/configbeez/config_spamcompliance_advanced). The settings below belong to the older version. [Legacy reference](/legacy).
 [/doc-callout]
 
-In this older configuration, first choose which recipients need a newsletter subscription to qualify. Then decide the scope of the unsubscribe link. A module-level block stops mail from that module. A global block applies across MailBeez modules. Check the choice using a test address before changing a live campaign.
+A regular customer orders from you but hasn’t subscribed to the newsletter. Should this campaign consider their address? In this older configuration, first choose which recipients need a newsletter subscription to qualify. Then decide the scope of the unsubscribe link. A module-level block stops mail from that module. A global block applies across MailBeez modules. Check the choice using a test address before changing a live campaign.
 
 Think through what a customer expects after using an unsubscribe link on a review invitation. Your wording should match the scope of the preference the link actually saves.

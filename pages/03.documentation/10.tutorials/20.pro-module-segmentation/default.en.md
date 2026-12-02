@@ -17,7 +17,7 @@ author: admin
   
 ---
 
-A bicycle shop wants to offer replacement tyres to people who bought a touring bike. Someone who already bought the tyres should drop out of the audience. This example uses the earlier Newsletter Advanced list editor with product segmentation installed. For the current interface, see [Lists and Segments](/contacts/lists-segments).
+Replacement tyres have arrived for a touring bike you sell. To reach the right subscribers, start with buyers of that bike. Someone who already bought the tyres should drop out of the audience. This example uses the earlier Newsletter Advanced list editor with product segmentation installed. For the current interface, see [Lists and Segments](/contacts/lists-segments).
 
 1. In Newsletter Advanced, open **Edit Lists** and create a list for subscribed shop customers. Name it *Touring bikes without replacement tyres*. Using a customer list gives you a purchase history to filter.
 2. Choose **Edit Segmentation**. Include the touring bike under **Products purchased** and exclude the replacement tyres under **Products NOT purchased**. To limit the offer to a region, add its countries or states. If you filter on the last order date, that date refers to the customer's last order, which may be later than the bicycle purchase.

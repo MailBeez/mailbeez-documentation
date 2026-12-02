@@ -5,7 +5,7 @@ taxonomy:
     category: docs
 ---
 
-Suche vor der Installation die Anleitung für dein Shopsystem und deine Version. Läuft MailBeez bereits im Shop, kannst du hier ein Update vorbereiten oder prüfen, wie deine E-Mails auf unterschiedlichen Bildschirmen aussehen.
+Wenn du einen Shop neu einrichtest, schaue zuerst nach, welches Shopsystem und welche genaue Version du vor dir hast. Damit findest du hier die richtige Installationsanleitung. Läuft MailBeez bereits im Shop, kannst du hier ein Update vorbereiten oder prüfen, wie deine E-Mails auf unterschiedlichen Bildschirmen aussehen.
 
 Selbst zwei Shops mit demselben Shopsystem können unterschiedliche Pakete benötigen. Halte die vollständige Versionsnummer bereit, bei Bedarf auch die Revision.
 

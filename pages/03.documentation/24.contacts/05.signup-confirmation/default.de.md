@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Wer deinen Newsletter abonniert, trägt seine Adresse im Formular ein und bestätigt die Anmeldung über einen Link per E-Mail. Probiere beide Schritte mit einer eigenen Adresse aus. Interessenten und Personen mit Kundenkonto können dabei unterschiedliche Nachrichten erhalten.
+Teste die Newsletter-Anmeldung mit einer Adresse, deren Postfach du öffnen kannst. Trage deine eigene Testadresse ins Formular ein. Öffne die E-Mail, die daraufhin ankommt, und folge dem Bestätigungslink. MailBeez kann für Interessenten und Personen mit Kundenkonto unterschiedliche Nachrichten verwenden. Teste den Weg, den deine Leser nehmen.
 
 1. Öffne **Kontakte → Anmeldung** und beginne beim **Anmeldeformular**.
 2. Wähle unter **DOI-E-Mail** den Pfad **Interessenten** oder **Kunden**. Prüfe die Nachricht mit dem Bestätigungslink. DOI steht für Double-Opt-in.
@@ -20,7 +20,7 @@ Wer deinen Newsletter abonniert, trägt seine Adresse im Formular ein und bestä
 Binde das Newsletter-Formular dort ein, wo sich Besucher anmelden möchten, etwa im Fußbereich oder auf einer eigenen Newsletter-Seite.
 Dein Shop braucht dafür die Formularintegration (Profi-Modul) und muss Newsletter-Abonnenten verwalten können.
 
-Schreib ans Formular, welche E-Mails du verschickst und wie oft. Für eine Rösterei passt zum Beispiel „Einmal im Monat stellen wir dir unsere neuen Kaffees vor.“
+Schreibe ans Formular, welche E-Mails du verschickst und wie oft. Für eine Rösterei passt zum Beispiel „Einmal im Monat stellen wir dir unsere neuen Kaffees vor.“
 
 1. Öffne **Kontakte → Anmeldung** und suche im Ablauf das **Anmeldeformular**.
 2. Wähle im Menü des Anmeldeauslösers **Integrationscode**.

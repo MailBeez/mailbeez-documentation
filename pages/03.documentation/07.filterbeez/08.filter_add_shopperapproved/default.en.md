@@ -40,7 +40,7 @@ metadata:
 #  last_modified: true
 ---
 
-A customer buying fragile ceramics might appreciate hearing how well another order was packed. You can include a short selection of Shopper Approved reviews in the email. First [import reviews for your shop](/configbeez/integrations/config_shopperapproved_integration) so the template has comments to choose from.
+You can include Shopper Approved reviews in emails. [Import your store reviews first](/configbeez/integrations/config_shopperapproved_integration) so the email template has comments to choose from.
 
 ## Choose which reviews the email can show
 

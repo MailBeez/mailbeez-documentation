@@ -47,7 +47,7 @@ metadata:
     author: admin
 ---
 
-A repair shop has finished servicing a customer’s espresso machine. The customer needs to know when the workshop is open and whether to bring their collection receipt. When your team marks the order ready for pickup, MailBeez can send those details using the same message each time.
+“Is my espresso machine ready to collect?” When the repair is finished, your workshop can save the customer a call. As soon as your team marks the order ready for collection, MailBeez can email the customer the pickup details, including whether to bring the collection slip.
 
 Use a status that has a clear meaning in your shop. A message promising collection today only works if the machine is actually on the pickup shelf.
 

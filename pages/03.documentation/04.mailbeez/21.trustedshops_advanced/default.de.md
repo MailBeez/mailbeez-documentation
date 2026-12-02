@@ -51,7 +51,7 @@ metadata:
 #  last_modified: true
 ---
 
-Du verkaufst Kochgeschirr in zwei Shops, einem für Privatkunden und einem für den Fachhandel. Bestellt jemand eine Pfanne für zu Hause, soll sich der Bewertungslink für den Privatkundenshop öffnen. Welches Profil die Einladung öffnet, legst du mit der Trusted-Shops-ID fest.
+Betreibst du einen Kochgeschirrshop für Privatkunden und einen zweiten für den Fachhandel, sollen die Bewertungen beim jeweiligen Shop landen. Bestellt jemand eine Pfanne für zu Hause, soll sich der Bewertungslink für den Privatkundenshop öffnen. Welches Profil die Einladung öffnet, legst du mit der Trusted-Shops-ID fest.
 
 ## Flow einrichten
 

@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-If your average rating drops, open **Reports → Shop → Reviews** and look at the number of reviews behind it. One disappointed buyer can move the average in a quiet week. Several comments about the same damaged item give you a specific product or parcel to check.
+Under **Reports → Shop → Reviews**, you can see how many reviews buyers submitted, how the star ratings are distributed and what buyers wrote. When comparing periods, check how many reviews each one contains.
 
 The **Reviews** report is hidden in hosted accounts. You can still [ask for product reviews](/mailbeez/review_advanced) if that automation is set up for your shop. Follow the steps below when the report is available.
 
@@ -18,4 +18,4 @@ The **Reviews** report is hidden in hosted accounts. You can still [ask for prod
 
 [doc-image src="rating-distribution-en.jpg" alt="Product reviews showing an average of 3.2 out of 5 and review counts for each star rating" /]
 
-In this example, 524 of 4,163 reviews gave one star. Open that row to check whether buyers describe the same issue. A period with no reviews has no average rating.
+A period with no reviews has no average rating.

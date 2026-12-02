@@ -46,7 +46,7 @@ navigation:
 ## Common tasks
 
 [doc-grid columns="2"]
-[doc-link-card href="/tutorials/setting-up-main-template" title="Design a main template" description="Customize the logo, header and footer shared by your emails." icon="heroicons/outline/paint-brush.svg" new-tab="false" /]
+[doc-link-card href="/tutorials/setting-up-main-template" title="Design a main template" description="Update a logo or address once for all emails that use the same main template." icon="heroicons/outline/paint-brush.svg" new-tab="false" /]
 [doc-link-card href="/configbeez/automatic-processing" title="Automate email sending" description="Set up scheduled processing and check the first run." icon="heroicons/outline/clock.svg" new-tab="false" /]
 [doc-link-card href="/tutorials/creating-template-coupons" title="Create a coupon template" description="Set the discount and test a coupon code." icon="heroicons/outline/ticket.svg" new-tab="false" /]
 [doc-link-card href="/mailbeez#install-automation-modules" title="Install automation modules" description="Add a ready-made flow for reviews, birthdays or winback emails." icon="heroicons/outline/puzzle-piece.svg" new-tab="false" /]

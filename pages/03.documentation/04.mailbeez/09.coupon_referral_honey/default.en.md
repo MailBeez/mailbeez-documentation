@@ -49,9 +49,9 @@ metadata:
 To look up a generated coupon code in V5, open [Coupons](/content/coupons). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Give a buyer a coupon to share, then reward the buyer when friends use it for qualifying orders. Use separate templates for the shared discount and the referrer’s reward.
+A regular recommends your coffee to a friend. What should the friend receive, and when should you thank the person who introduced them? Give a buyer a coupon to share, then reward the buyer when friends use it for qualifying orders. Use separate templates for the shared discount and the referrer’s reward.
 
-Think of the offer as two promises. Tell the friend what they can redeem now and tell the original buyer which purchase will qualify them for their reward.
+Think of the offer as two promises. Tell the friend which discount they can use now. Explain to the customer who made the referral which of the friend’s purchases earns a reward.
 
 1. Set the order status that starts the invitation and the status that recognises a friend’s order. Set the processing cutoff later than the invitation delay.
 2. Select a share-coupon template. Leave its usage limit open or allow enough uses for the group. The original customer consumes one use so only friends can redeem the shared offer.

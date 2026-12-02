@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Start with a product you can name and a reason its buyer would want to hear from you. In [Custom Flows](/mailbeez/custom-flows), the audience decides who gets the message. These three recipes use the last purchase of a particular product as their starting point. Adjust the example intervals to match your customers’ buying habits.
+Think of the last product a customer bought. Would a refill reminder help, or would they get more out of a tip about using it? In [Custom Flows](/mailbeez/custom-flows), the audience decides who gets the message. These three recipes use the last purchase of a particular product as their starting point. Adjust the example intervals to match your customers’ buying habits.
 
 ## Coffee refills
 

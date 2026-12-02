@@ -31,7 +31,7 @@ metadata:
     author: admin
 ---
 
-To give each recipient a separate code, start with a coupon template for the discount and restrictions. The campaign step controls how long its code can be used.
+To give each recipient a separate code, start with a [coupon template](/tutorials/creating-template-coupons#personalized-coupons) for the discount and restrictions. The campaign step controls how long its code can be used.
 
 For a birthday offer, decide the discount in the template and the redemption period in the birthday flow. Then check one generated code against both choices.
 
@@ -43,11 +43,13 @@ Select a template supported by your shop’s coupon system and check the discoun
 
 Open the template under **Content → Coupons → Templates**. If your birthday offer applies only to coffee beans, select the eligible products and enter “Valid on coffee beans only” in **Description**. If your template has a description for each language, fill it in for every language you send in.
 
-Each coupon generated from the template carries its description. To show those terms in a [coupon expiry reminder](/mailbeez/coupon_expire), add `[[$coupon_description]]` next to the coupon code in the email.
+Each coupon generated from the template carries its description. See [Coupon expiry reminder](/mailbeez/coupon_expire) to display those terms beside the code.
 
 ## Test a personalized coupon
 
-Use a template such as `template_birthday` for the discount and restrictions. Set the validity for the campaign step, for example 14 days from sending. A simulation can create a real, redeemable code. Check its value and expiry with your test address. A shop with many existing codes may need a longer code length to avoid repeated attempts to generate a unique code.
+Use a template such as `template_birthday` for the discount and restrictions. Set the validity for the campaign step, for example 14 days from sending. A simulation can create a real, redeemable code.
+
+Check its value and expiry with your test address. A shop with many existing codes may need a longer code length to avoid repeated attempts to generate a unique code.
 
 ## Identify an older osCommerce coupon system
 

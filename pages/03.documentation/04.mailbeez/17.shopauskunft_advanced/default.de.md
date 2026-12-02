@@ -44,7 +44,7 @@ metadata:
 
 ---
 
-Ein Möbelshop verschickt einen zerlegten Eichentisch per Spedition. Erst wenn die Kartons angekommen sind, kann der Käufer Lieferung und Verpackung beurteilen. Dauert die Lieferung etwa eine Woche, kannst du ihn zum Beispiel zehn Tage nach dem Versand um eine Bewertung bei Shopauskunft bitten.
+Du verschickst einen zerlegten Eichentisch per Spedition. Am Versandtag kann der Käufer noch kaum sagen, wie die Lieferung gelaufen ist. Braucht die Spedition etwa eine Woche, könntest du MailBeez die Einladung zu Shopauskunft zum Beispiel nach zehn Tagen schicken lassen. Dann hatte der Käufer auch Zeit, die Kartons zu öffnen.
 
 MailBeez erstellt den Link für deinen Shopauskunft-Zugang. Bei hinterlegter Shop-ID enthält er Bestellnummer, Kundennummer und E-Mail-Adresse aus der Bestellung. Verwende zum Prüfen einen Testkunden.
 
@@ -66,7 +66,7 @@ Wähle unter **Bestell-Status für Bewertungen** deinen Versandstatus und trage 
 [doc-step]
 **Den Abstand zwischen Einladungen wählen**
 
-Lege mit **Mindestabstand zwischen Einladungen** fest, wie viel Zeit zwischen Einladungen an denselben Käufer liegen soll. Lies Betreff und Einstieg zusammen mit der Liefernachricht. Frag etwa, wie die Terminabsprache geklappt hat oder ob alle Kartons angekommen sind.
+Lege mit **Mindestabstand zwischen Einladungen** fest, wie viel Zeit zwischen Einladungen an denselben Käufer liegen soll. Lies Betreff und Einstieg zusammen mit der Liefernachricht. Frage etwa, wie die Terminabsprache geklappt hat oder ob alle Kartons angekommen sind.
 [/doc-step]
 [/doc-steps]
 

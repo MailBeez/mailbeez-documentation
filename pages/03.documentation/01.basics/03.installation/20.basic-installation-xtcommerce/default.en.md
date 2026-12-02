@@ -37,10 +37,10 @@ metadata:
 ---
 
 [doc-callout type="note" title="Installation for earlier shop releases"]
-Check the version in your shop admin. For a different release, look under [Installation](/basics/installation) or in the [legacy reference](/legacy).
+Use the installer for xt:Commerce 3.04. If your shop runs a different version, choose the matching [installation guide](/basics/installation). For older packages and modules, see the [legacy reference](/legacy).
 [/doc-callout]
 
-Use the installer for xt:Commerce 3.04. The historical package specified PHP 5.3 or later. MailBeez creates its own tables.
+The historical package specified PHP 5.3 or later. MailBeez creates its own tables.
 
 Two shops on this release may use different menu files. Identify the file used by your admin area before applying either historical example.
 

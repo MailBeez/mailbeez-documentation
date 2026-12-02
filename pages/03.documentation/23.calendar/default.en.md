@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Check what else is scheduled before choosing a day for your newsletter. If Friday already has a sale announcement, look at the adjacent days too. The same subscribers could receive both mailings.
+The calendar shows when newsletters and automations are scheduled, so you can see which mailings overlap.
 
 1. Open **Campaigns → Calendar** and choose **Week**, **Month**, **3 Months** or **Year**. Filter by **Newsletter** or **Automations** and go to your planned date.
 2. Select a newsletter entry and check its details and sending status.

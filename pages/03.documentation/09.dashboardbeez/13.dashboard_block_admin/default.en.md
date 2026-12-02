@@ -38,9 +38,11 @@ metadata:
 ---
 
 [doc-callout type="note" title="Earlier MailBeez versions"]
-To review opt-outs and blocks in V5, open [Contacts](/mailbeez-results/contacts). [Browse the legacy reference](/legacy).
+If a customer asks about a global block in V5, use the [email blocks guide](/filterbeez/filter_check_block_all). This page describes the earlier dashboard widget. [Legacy reference](/legacy).
 [/doc-callout]
 
-Search for the address in the old opt-out widget. Check the scope of its block before changing it at the recipient’s request. Use [Opt-Out List Viewer](/reportbeez/report_block) to review recorded blocks and [Advanced Opt-Out with Admin](/configbeez/config_block_admin) for the administration procedure.
+When someone asks about a missing email, start with the address they used to sign up. Search for the address in the old opt-out widget.
+
+Check the scope of its block before changing it at the recipient’s request. Use [Opt-Out List Viewer](/reportbeez/report_block) to review recorded blocks and [Advanced Opt-Out with Admin](/configbeez/config_block_admin) for the administration procedure.
 
 When someone asks to resume mail, check which address and which type of message they mean. The saved preference may cover more than the campaign they mentioned.

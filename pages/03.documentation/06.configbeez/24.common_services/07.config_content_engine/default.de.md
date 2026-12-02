@@ -35,7 +35,7 @@ metadata:
 Einstellungen in der aktuellen App findest du unter [System](/app-system). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Füge den Baustein `Live Content` ein, wenn eine Kampagne Produkte empfehlen soll. Wähle eine Quelle passend zur Nachricht. Eine Warenkorberinnerung kann die Artikel im Warenkorb zeigen, eine Nachbestell-E-Mail passende Produkte zu einem früheren Kauf.
+Welche Produkte passen zu der Nachricht, die dein Kunde gerade liest? Füge den Baustein `Live Content` ein, wenn eine Kampagne Produkte empfehlen soll. Wähle eine Quelle passend zur Nachricht. Eine Warenkorberinnerung kann die Artikel im Warenkorb zeigen, eine Nachbestell-E-Mail passende Produkte zu einem früheren Kauf.
 
 ![Einstellungen für die Quelle der Produktempfehlungen](Screen_config.de.png)
 
@@ -48,4 +48,6 @@ Füge den Baustein `Live Content` ein, wenn eine Kampagne Produkte empfehlen sol
 
 Bei bestellbasierten Quellen wählst du Bestellstatus und Zeitraum. Ein kürzerer Zeitraum gewichtet das jüngere, saisonale Kaufverhalten stärker. Zen Cart benötigt für Cross-Selling-Quellen [Cross Sell Advanced](https://www.zen-cart.com/downloads.php?do=file&id=400).
 
-<span id="keine-doppelten-produkte"></span><span id="fsk18-und-gruppen-check"></span>Mit **Bereits gezeigte Produkte ausschliessen** vermeidest du doppelte Artikel in mehreren Bausteinen. Modified-Shop und Gambio berücksichtigen standardmäßig FSK18- und Gruppenberechtigungen. Prüfe diese Vorgaben, bevor du die optionale Prüfung änderst. Auf anderen Plattformen ist die Option ausgeblendet.
+<span id="keine-doppelten-produkte"></span><span id="fsk18-und-gruppen-check"></span>Mit **Bereits gezeigte Produkte ausschliessen** vermeidest du doppelte Artikel in mehreren Bausteinen. Modified-Shop und Gambio berücksichtigen standardmäßig FSK18- und Gruppenberechtigungen.
+
+Prüfe diese Vorgaben, bevor du die optionale Prüfung änderst. Auf anderen Plattformen ist die Option ausgeblendet.

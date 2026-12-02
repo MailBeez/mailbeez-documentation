@@ -47,7 +47,7 @@ metadata:
 In V5 kannst du unter [Externe Dienste](/extensions/integrationen) eine Bewertungsintegration auswählen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Zeige Bewertungen aus der Integration [Bewertungen von Trustpilot importieren](/configbeez/integrations/config_trustpilot_rss_importer) in E-Mails mit dem früheren Vorlagensystem. Prüfe zuerst, ob Bewertungen vorliegen. Installiere und aktiviere anschließend das Anzeigemodul.
+Ein Interessent kennt deinen Shop noch nicht. In der Willkommensmail möchtest du ihn eine Erfahrung von Trustpilot lesen lassen. Zeige Bewertungen aus der Integration [Bewertungen von Trustpilot importieren](/configbeez/integrations/config_trustpilot_rss_importer) in E-Mails mit dem früheren Vorlagensystem. Prüfe zuerst, ob Bewertungen vorliegen. Installiere und aktiviere anschließend das Anzeigemodul.
 
 Prüfe, ob die gespeicherten Trustpilot-Bewertungen zum Shopnamen in der E-Mail gehören. Gerade bei zwei Shops mit demselben Layout übersieht man diese Zuordnung leicht.
 

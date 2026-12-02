@@ -41,6 +41,6 @@ metadata:
 To review opt-outs and blocks in V5, open [Contacts](/mailbeez-results/contacts). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Look up the recipient address when an expected email is missing. Check whether the block names one module or applies to all modules. If the recipient has requested a change, use [Advanced Opt-Out with Admin](/configbeez/config_block_admin) to manage the preference.
+A customer still gets birthday greetings but has stopped receiving reorder reminders. Look up their address in the opt-out list to see whether a block applies just to the reorder reminder or to every module. If the recipient has requested a change, use [Advanced Opt-Out with Admin](/configbeez/config_block_admin) to manage the preference.
 
 If the customer still receives other mail, a module-level preference can explain the difference. Read its scope before assuming the opt-out was lost.

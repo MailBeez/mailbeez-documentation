@@ -49,7 +49,7 @@ metadata:
 In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen E-Mail-Rahmen ändern. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Lege fest, wo der frühere visuelle Editor Bilder sucht, wo der Bildgenerator Dateien zwischenspeichert und mit welchen Breiten du Vorlagen prüfst. Die Einstellungen gelten für die Module, die diesen Editor nutzen.
+Fehlt ein Bild im früheren visuellen Editor, schaue nach, in welchem Ordner er sucht. Hier legst du auch das Verzeichnis für zwischengespeicherte Bilder und die Bildschirmbreiten für die Vorschau fest. Die Einstellungen gelten für die Module, die diesen Editor nutzen.
 
 Prüfe vor dem Aufräumen, in welchem Ordner die Originalbilder liegen und in welchem der Bildgenerator seine Kopien speichert.
 
@@ -62,6 +62,6 @@ Prüfe vor dem Aufräumen, in welchem Ordner die Originalbilder liegen und in we
 
 ## Platzhalter einfügen
 
-Setze den Cursor in ein Textfeld und wähle **Platzhalter einfügen…**. Suche nach dem Namen oder grenze die Auswahl über eine Gruppe ein. Ein Klick auf den Treffer fügt den Platzhalter am Cursor ein. Ist Text markiert, wird er ersetzt. Das funktioniert auch in der Quelltextansicht.
+Setze den Cursor in ein Textfeld und wähle **Platzhalter einfügen…**. Suche nach dem Namen oder grenze die Auswahl über eine Gruppe ein. Ein Klick auf den Treffer fügt den Platzhalter am Cursor ein. Hast du Text markiert, ersetzt der Platzhalter die markierte Stelle. Das funktioniert auch in der Quelltextansicht.
 
 Wähle für eine Bewertungsanfrage **Produkte und Listen**. Unter `products` kannst du dir das **Schleifenbeispiel ansehen**. Ein Klick auf die Produktliste fügt eine Schleife ein, die jeden Produktnamen ausgibt. Speichere das Feld und öffne die Vorschau. Die [Platzhalterübersicht](/content/template-fields) zeigt, welche Felder dein Modul im jeweiligen Versandschritt bereitstellt.

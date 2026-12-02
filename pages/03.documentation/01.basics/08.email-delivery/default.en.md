@@ -8,7 +8,7 @@ taxonomy:
     tag: [SPF, DKIM, DMARC, Gmail, Yahoo, Gambio, SMTP, ESP, MailBeez.Email, List-Unsubscribe, one-click unsubscribe, delivery events, sender authentication, hard bounce, soft bounce]
 ---
 
-Your coffee shop sends Alex a reminder to reorder espresso. When Alex asks where it went, the first question is who handled the email after MailBeez sent it. Your sending method determines where you can look for the answer.
+The sending method determines how MailBeez hands emails to the mail server and where you can trace delivery.
 
 <span id="compare-methods"></span>
 
@@ -42,7 +42,7 @@ server, port, encryption setting and login. You can also choose
 If your coffee newsletter outgrows your shop host’s sending limit,
 MailBeez.Email gives it a separate route. MailBeez sends through EU-based
 mail servers reserved for verified MailBeez customers. The service monitors
-delivery and processes bounces automatically. If Alex’s address stops
+delivery and processes bounces automatically. If an address stops
 accepting email, your support team can look up the reported reason under
 **Bounces**.
 
@@ -52,18 +52,22 @@ quote for your shop on the [MailBeez.Email service page](https://www.mailbeez.co
 
 ## Authenticate your sending domain
 
-Alex sees a message from `hello@coffee.example`. The receiving server can check who sent it using records published in DNS. Three checks answer different questions.
+For a message from `hello@coffee.example`, the receiving server can check who sent it using records published in DNS. Three checks answer different questions.
 
 - **SPF · Is this server allowed to send?**<br>
-  The receiver looks up the domain used for the technical return address (the envelope sender) and checks whether it authorizes the sending server’s IP address. That domain can differ from the address Alex sees.
+  The receiver looks up the domain used for the technical return address (the envelope sender) and checks whether it authorizes the sending server’s IP address. That domain can differ from the visible From address.
 - **DKIM · Is the signature valid?**<br>
   The sending service signs parts of the message. The receiver uses the signing domain’s public key in DNS to verify the signature. Changing signed content in transit can break it.
 - **DMARC · Does a verified domain match the From address?**<br>
   DMARC passes when either SPF or DKIM passes **and** its domain aligns with the visible From domain. Under relaxed alignment, a subdomain such as `bounce.coffee.example` can align with `coffee.example`. Strict alignment requires an exact match.
 
-Suppose your provider uses its own return domain. SPF can pass for that domain while DKIM passes for `coffee.example`. Alex’s server can still report `dmarc=pass` because the DKIM signature aligns with the From address. If both checks pass only for the provider’s unrelated domain, ask the provider how to enable DKIM signing for your shop domain.
+Suppose your provider uses its own return domain. SPF can pass for that domain while DKIM passes for `coffee.example`. The receiving server can still report `dmarc=pass` because the DKIM signature aligns with the From address.
 
-The domain owner also publishes a policy for messages that fail DMARC. **none** requests monitoring, **quarantine** asks the receiver to treat the message as suspicious, and **reject** asks it to refuse the message. A reporting address in the DMARC record (`rua`) tells receivers where to send aggregate reports. Before tightening a policy, review reports for every service that sends as your domain, including your shop and support mailbox. The receiving service decides where an accepted message goes.
+If both checks pass only for the provider’s unrelated domain, ask the provider how to enable DKIM signing for your shop domain.
+
+The domain owner also publishes a policy for messages that fail DMARC. **none** requests monitoring, **quarantine** asks the receiver to treat the message as suspicious, and **reject** asks it to refuse the message. A reporting address in the DMARC record (`rua`) tells receivers where to send aggregate reports.
+
+Before tightening a policy, review reports for every service that sends as your domain, including your shop and support mailbox. The receiving service decides where an accepted message goes.
 
 ### When do Gmail and Yahoo require DMARC?
 
@@ -124,7 +128,7 @@ MailBeez hands the reminder to the sending service. The service attempts deliver
 
 | Example in the app | What it means for this email |
 | --- | --- |
-| **Accepted** | The receiving server took the email. Inbox placement is still unknown. Ask Alex to search for the sender and check spam or mailbox rules. |
+| **Accepted** | The receiving server took the email. Inbox placement is still unknown. Ask the recipient to search for the sender and check spam or mailbox rules. |
 | **Delayed** | The receiving server asked the sender to try later. Wait for the next update. MailBeez.Email retries delivery. |
 | **Rejected** | The receiving server refused the message. Read its reason. A sender-policy rejection calls for a different fix than an invalid address. |
 | **Hard bounce** | Delivery failed permanently, for example because the address does not exist. Check the address with the customer before using it again. |
@@ -133,4 +137,4 @@ MailBeez hands the reminder to the sending service. The service attempts deliver
 
 You may also see **Queued** before a delivery attempt, or a **Complaint** or **Unsubscribe** afterwards. A complaint or unsubscribe is a reason to stop marketing to that address. Opens and clicks are separate engagement signals.
 
-To investigate Alex’s actual reminder, find the address and send date under [Sending & status](/sending-status). Start with the send time and any handoff error. If the handoff succeeded, look for the latest provider update to see how far the message got.
+To trace a sent message, find the address and send date under [Sending & status](/sending-status). Start with the send time and any handoff error. If the handoff succeeded, look for the latest provider update to see how far the message got.

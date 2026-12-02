@@ -52,7 +52,7 @@ metadata:
 #  last_modified: true
 ---
 
-Verkaufst du über zwei Shops, hat jeder sein eigenes Profil bei Trusted Shops. Möchtest du im Privatkundenshop Bewertungen anzeigen, brauchst du die ID dieses Shops. Suche dir zum Vergleich eine aktuelle Bewertung aus seinem Profil.
+Über die Trusted-Shops-ID wählst du das Profil aus, dessen Bewertungen dein Shop anzeigen soll. Mit einer aktuellen Bewertung aus diesem Profil kannst du die Verbindung prüfen.
 
 ## Das passende Trusted-Shops-Profil anbinden
 
@@ -63,7 +63,7 @@ Verkaufst du über zwei Shops, hat jeder sein eigenes Profil bei Trusted Shops. 
 [doc-step]
 **Den Shop auswählen**
 
-Trage die Kennung deines Privatkundenshops unter **Trusted-Shops-ID** ein. Speichere und wähle **Feed testen**. Vergleiche den Shop und eine aktuelle Bewertung mit dem Privatkundenprofil, bevor du die Bewertungen in E-Mails verwendest.
+Trage die Kennung deines Shops unter **Trusted-Shops-ID** ein. Speichere und wähle **Feed testen**. Vergleiche den Shop und eine aktuelle Bewertung mit dem Profil bei Trusted Shops, bevor du die Bewertungen in E-Mails verwendest.
 [/doc-step]
 
 [doc-step]

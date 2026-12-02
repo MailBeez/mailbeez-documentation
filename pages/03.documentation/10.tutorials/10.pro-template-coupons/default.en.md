@@ -17,19 +17,16 @@ taxonomy:
     tag: [pro]
 ---
 
-<span id="personalized-coupons"></span>Define the discount once and let the campaign issue a separate code to each recipient. Your shop needs a supported coupon system. Some older osCommerce installations need an additional coupon module.
+<span id="personalized-coupons"></span>The MailBeez V5 coupon engine uses a coupon template to generate a unique code for each recipient. The template sets the discount, how long the code is valid and the rules for redeeming it. Your shop needs a supported coupon system.
 
-Decide what a recipient can buy with the coupon before choosing its discount. A fixed amount off selected products and a percentage off an entire order are different offers.
+A clear expiry date gives customers a reason to use the offer before it ends. MailBeez can remind customers when their coupons are about to expire. Available redemption limits, such as one use per code, depend on your shop’s coupon system. [Coupon expiry reminder](/mailbeez/coupon_expire)
 
-1. Open **Content → Coupons → Templates** and choose **New Template Coupon**.
-2. Set the discount, validity and restrictions for the offer.
-3. <span id="assigning-the-template-coupon"></span>In the campaign, select the template for the email step that should offer the discount. Check the generated message in simulation before sending to customers.
-4. Open **Content → Coupons → Generated** to look up the issued codes. The template is the rule used to create them.
+## Use a coupon template in an email
 
-## Template codes in the earlier coupon system
+1. Open **Content → Coupons → Templates** and choose **New Template Coupon**. Set the discount, validity and redemption rules.
+2. <span id="assigning-the-template-coupon"></span>Select the template for the email step that should offer the coupon. If the draft doesn’t display the coupon, add a coupon block in the email editor.
+3. Preview the email and check that the code and expiry date are easy to find.
 
-<span id="creating-a-template-coupon"></span>Create a coupon in the shop’s own coupon administration. Enter `template_birthday` in the coupon code field. The earlier selector recognises the `template_` prefix in the code itself. A coupon name with that prefix is insufficient. Save the discount and select the template in the birthday module.
+## Track redemptions
 
-<span id="how-it-works"></span><span id="find-out-more"></span><span id="testing-coupon-generation"></span>When the module runs, it copies the template into a personal code with its own expiry date. The earlier module marks simulated codes with `[SIM]`. Those codes can still be redeemed, so check one in a test shop.
-
-<span id="deleting-simulation-coupons"></span><span id="deleting-old-coupons"></span><span id="find-coupons"></span>The earlier coupon tools distinguish simulated codes from expired coupons. Check which set you have selected before cleaning it up. In the earlier dashboard coupon search, look for `template_` to find your templates again.
+Open **Content → Coupons → Generated** to find issued codes. Look up the code from the email to check the details of that coupon. If your shop records redemptions, you can see whether the recipient’s code was used.

@@ -28,7 +28,9 @@ Füge in der `.htaccess` des Shops diese Bedingung unmittelbar vor der Regel ein
 RewriteCond %{REQUEST_URI} !^/mailhive [NC]
 ```
 
-Erscheint die Nachricht in einer zusätzlichen Zen-Cart-Vorlage, sah diese Installation zwei Wege vor. Richte SMTP im MailBeez-E-Mail-System ein, um die Zen-Cart-Mailfunktion zu umgehen. Möchtest du diese weiterverwenden, suche in `includes/functions/functions_email.php` die Zeile `$email_html = zen_build_html_email_from_template($module, $block);` und prüfe die versionsspezifische Anpassung. [Anpassung für diese Version](http://www.zen-cart.com/showthread.php?158085-Mailbeez-After-Sales-Modules&p=1170912#post1170912) · [Zen-Cart-FAQ](/antworten-auf-haeufig-gestellte-fragen#zen-cart).
+Erscheint die Nachricht in einer zusätzlichen Zen-Cart-Vorlage, sah diese Installation zwei Wege vor. Richte SMTP im MailBeez-E-Mail-System ein, um die Zen-Cart-Mailfunktion zu umgehen.
+
+Möchtest du diese weiterverwenden, suche in `includes/functions/functions_email.php` die Zeile `$email_html = zen_build_html_email_from_template($module, $block);` und prüfe die versionsspezifische Anpassung. [Anpassung für diese Version](http://www.zen-cart.com/showthread.php?158085-Mailbeez-After-Sales-Modules&p=1170912#post1170912) · [Zen-Cart-FAQ](/antworten-auf-haeufig-gestellte-fragen#zen-cart).
 
 [plugin:content-inject](/content_blocks/run_installer)
 

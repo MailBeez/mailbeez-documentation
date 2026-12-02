@@ -10,7 +10,7 @@ taxonomy:
 
 ## Set up sending and investigate delivery
 
-If several campaigns have stopped sending, check the shared sender and delivery settings under **System**. If one buyer is missing one email, start with their address and the approximate send time. You can also manage extensions here, including connections to external services.
+If birthday greetings and review invitations both stop arriving, start under **System** with the sender and delivery settings the campaigns share. If one buyer is missing one email, start with their address and the approximate send time. You can also manage extensions here, including connections to external services.
 
 [doc-grid columns="2"]
 [doc-link-card href="/configbeez" title="Configuration" description="Before your first send, check the sender, delivery service and simulation settings." new-tab="false" /]

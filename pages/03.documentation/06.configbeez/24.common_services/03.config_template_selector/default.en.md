@@ -33,6 +33,6 @@ metadata:
 To change the shared email layout in V5, open [Main Templates](/content/main-templates). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Choose the email design for a single older module. Its available designs depend on the installed template files. Check which campaign uses the module before selecting a different template.
+You might want your birthday greeting to look quite different from your payment reminder. Choose the email design for a single older module. Its available designs depend on the installed template files. Check which campaign uses the module before selecting a different template.
 
 If two campaigns need different branding, check the template selected for each module before editing a shared design that both campaigns may use.

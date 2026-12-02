@@ -47,7 +47,7 @@ metadata:
     author: admin
 ---
 
-A florist delivers a bouquet on Friday. By Monday the customer can say whether the flowers arrived on time and in good condition. A short email linking to the florist’s Google review page gives them a place to share that experience. If you operate several branches, check which business profile your link opens.
+You deliver a bouquet on Friday. By Monday, “Did your flowers arrive fresh and on time?” is a question the customer can answer from experience. MailBeez can send a short invitation with a link to your Google business profile. If you have several branches, open the link yourself to check which one the customer will review.
 
 ## Set up the flow
 

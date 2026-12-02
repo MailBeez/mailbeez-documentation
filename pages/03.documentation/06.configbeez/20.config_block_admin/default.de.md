@@ -51,10 +51,12 @@ metadata:
 ---
 
 [doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Kontakte](/mailbeez-results/contacts) Abmeldungen und Sperren auswerten. [Zur Referenz für ältere Versionen](/legacy).
+Suchst du die Sperre für eine einzelne Adresse in V5, öffne [Globale E-Mail-Sperren](/filterbeez/filter_check_block_all). Hier geht es um die frühere Verwaltung von Abmeldungen. [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-<span id="erweitertes-opt-out"></span>Eine Sperre in der früheren Abmeldeverwaltung kann ein einzelnes Modul oder alle MailBeez-E-Mails betreffen. Prüfe den Eintrag und kläre mit dem Empfänger, welche Nachrichten er wieder bekommen möchte, bevor du die Sperre aufhebst.
+<span id="erweitertes-opt-out"></span>Ein Kunde möchte wieder Geburtstagsgrüße erhalten, aber weiterhin keine anderen Angebote bekommen. Eine Sperre in der früheren Abmeldeverwaltung kann ein einzelnes Modul oder alle MailBeez-E-Mails betreffen.
+
+Prüfe den Eintrag und kläre mit dem Empfänger, welche Nachrichten er wieder bekommen möchte, bevor du die Sperre aufhebst.
 
 Kläre zuerst, welche Nachricht der Empfänger abbestellen wollte. Wer keine Bewertungsanfragen mehr möchte, kann weiterhin an anderen abonnierten Nachrichten interessiert sein.
 

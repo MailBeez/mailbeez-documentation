@@ -41,6 +41,6 @@ metadata:
 In V5 kannst du unter [Versand & Status](/sending-status) eine einzelne Zustellung prüfen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Im früheren Dashboard-Widget siehst du die jüngsten Verarbeitungsvorgänge. Öffne für den gesamten Ablauf [Ereignis Protokoll](/reportbeez/report_event_log) und suche Start und Ende desselben Laufs.
+Du hast gerade einen Lauf gestartet und möchtest wissen, ob MailBeez ihn erfasst hat. Die jüngsten Vorgänge siehst du im früheren Dashboard-Widget. Öffne für den gesamten Ablauf [Ereignis Protokoll](/reportbeez/report_event_log) und suche Start und Ende desselben Laufs.
 
 Das jüngste Ereignis kann zu einem anderen Modul gehören als dem gesuchten. Gleiche Modulnamen und Uhrzeit ab, bevor du im Protokoll weiterliest.

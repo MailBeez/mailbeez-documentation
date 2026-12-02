@@ -26,9 +26,9 @@ metadata:
     author: admin
 ---
 
-Before connecting an integration, find out which endpoint it calls. A protected request needs the shop’s API key. Public requests are subject to the configured limits unless the IP address is exempt.
+Look up the endpoint for your integration task in the API module’s instructions. A protected request needs the shop’s API key. Public requests are subject to the configured limits unless the IP address is exempt.
 
-When several tools use the shop API, identify which ones use the same key. They will each need the new value if you replace it.
+When several tools use the shop API, identify which ones use the same key. If you replace that key, update it in every tool that uses it.
 
 Open **System → Configuration** and select **API Access**.
 

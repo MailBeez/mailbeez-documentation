@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-Use one shop and one test address for this walkthrough. Pick an event you can trigger there, such as registering an account. After setup, you’ll look for that address in the send record to see what happened to the first email.
+Use a shop where you can try the steps and an email address whose inbox you can open yourself. Pick an event you can trigger there, such as registering an account. After setup, you’ll look for that address in the send record to see what happened to the first email.
 
 1. [Install MailBeez](/quickstart/step-1-download-install-mailhive)
 2. [Choose an automation](/quickstart/step-2-choose-your-mailbeez)

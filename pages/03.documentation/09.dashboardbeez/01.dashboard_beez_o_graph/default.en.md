@@ -41,6 +41,6 @@ metadata:
 To compare sends, opens and clicks in V5, open [Email performance](/mailbeez-results/email-performance). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Use the older Beez-O-Graph to locate the day when sends, opens or clicks changed. Select the relevant legend entry to open [Email Tracking Report](/reportbeez/report_track) with the matching filter.
+When did clicks start to fall? Find that day in the older Beez-O-Graph and look at the number of emails sent and opens recorded alongside it. Select the relevant legend entry to open [Email Tracking Report](/reportbeez/report_track) with the matching filter.
 
 A spike in clicks is easier to interpret alongside the number of sends that day. A larger mailing can produce more clicks even if individual engagement is similar.

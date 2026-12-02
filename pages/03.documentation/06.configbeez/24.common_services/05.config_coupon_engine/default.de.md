@@ -48,7 +48,7 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Gutscheinvorlage legt fest, wie viel Rabatt ein Kunde bekommt und wofür er den Code einlösen kann. Wie lange sein persönlicher Code gültig ist, stellst du im Versandschritt der Kampagne ein.
+Eine [Gutscheinvorlage](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) legt fest, wie viel Rabatt ein Kunde bekommt und wofür er den Code einlösen kann. Wie lange sein persönlicher Code gültig ist, stellst du im Versandschritt der Kampagne ein.
 
 Öffne **System → Konfiguration** und wähle **Gutschein-Engine**.
 
@@ -58,11 +58,13 @@ Wähle eine Vorlage, die dein Gutscheinsystem unterstützt, und prüfe Rabatt, E
 
 Öffne die Vorlage unter **Inhalte → Gutscheine → Vorlagen**. Gilt dein Geburtstagsangebot nur für Kaffeebohnen, wähle die passenden Artikel aus und trage unter **Beschreibung** „Nur für Kaffeebohnen gültig“ ein. Hat deine Vorlage für jede Sprache ein eigenes Beschreibungsfeld, fülle es für alle Sprachen aus, in denen du E-Mails verschickst.
 
-Jeder aus der Vorlage erzeugte Gutschein übernimmt die Beschreibung. Damit die Bedingungen auch in der [Ablauferinnerung](/mailbeez/coupon_expire) stehen, füge `[[$coupon_description]]` neben dem Gutscheincode in die E-Mail ein.
+Jeder aus der Vorlage erzeugte Gutschein übernimmt die Beschreibung. Wie du die Beschreibung in der E-Mail anzeigst, steht unter [Gutschein läuft ab](/mailbeez/coupon_expire).
 
 ## Persönlichen Gutschein testen
 
-Nutze eine Vorlage wie `template_birthday` für Rabatt und Einschränkungen. Lege die Gültigkeit im Kampagnenschritt fest, zum Beispiel 14 Tage ab Versand. Bei einer Simulation kann ein echter, einlösbarer Gutscheincode entstehen. Prüfe mit deiner Testadresse den Wert und das Ablaufdatum. Sind bereits viele Codes vergeben, erleichtern längere Codes die Erzeugung eines eindeutigen Gutscheins.
+Nutze eine Vorlage wie `template_birthday` für Rabatt und Einschränkungen. Lege die Gültigkeit im Kampagnenschritt fest, zum Beispiel 14 Tage ab Versand. Bei einer Simulation kann ein echter, einlösbarer Gutscheincode entstehen.
+
+Prüfe mit deiner Testadresse den Wert und das Ablaufdatum. Sind bereits viele Codes vergeben, erleichtern längere Codes die Erzeugung eines eindeutigen Gutscheins.
 
 ## Früheres osCommerce-Gutscheinsystem erkennen
 

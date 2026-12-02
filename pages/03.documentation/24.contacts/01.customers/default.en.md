@@ -8,10 +8,8 @@ taxonomy:
     category: [docs]
 ---
 
-When a buyer asks about a particular order or email, start with their customer profile. Have the order date or approximate send time ready.
+Under **Contacts → Customers**, you’ll find the customer accounts from your shop. If you host MailBeez on your own server, MailBeez reads customer records automatically from your shop database. With the hosted version (SaaS), the shop connection synchronises customer records with MailBeez.
 
-Two people can share a surname, and one person may have used different email addresses. Match the order reference or address before interpreting a customer’s history.
+Open a customer profile to see the orders and emails associated with that account. When a customer asks about an order, use their email address and order number to find the matching profile and purchase.
 
-1. Open **Contacts → Customers** and search for the customer. Open the matching profile.
-2. Check the available purchase and communication history. Match the order or message to the date in the customer’s question.
-3. If a particular email is missing, look up the recipient under [Sending & status](/sending-status). For trends across all buyers, use the [Customers report](/shop/customers).
+To look up a particular email, search for the recipient’s address under [Sending & status](/sending-status). For customer trends across your shop, open the [Customers report](/shop/customers).

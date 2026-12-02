@@ -8,7 +8,7 @@ taxonomy:
     tag: [SPF, DKIM, DMARC, Gmail, Yahoo, Gambio, SMTP, ESP, MailBeez.Email, List-Unsubscribe, Ein-Klick-Abmeldung, Zustellereignisse, Absenderdomain, Rückläufer, E-Mail-Versand]
 ---
 
-Alex wartet auf die Erinnerung, bei dir Espresso nachzubestellen. Im Postfach ist sie nicht zu finden. Wo du den Versand nachverfolgen kannst, hängt davon ab, wie dein Shop E-Mails verschickt.
+Die Versandmethode bestimmt, wie MailBeez E-Mails an den Mailserver übergibt und wo du den Versand nachverfolgen kannst.
 
 <span id="methodenvergleich"></span>
 
@@ -43,7 +43,7 @@ und Zugangsdaten aus diesen Einstellungen. Du kannst auch
 Erreicht dein Kaffee-Newsletter das Versandlimit deines Hosters, kannst du
 ihn über MailBeez.Email verschicken. Der Dienst nutzt Mailserver in der EU,
 die geprüften MailBeez-Kunden vorbehalten sind. MailBeez überwacht die
-Zustellung und verarbeitet Rückläufer automatisch. Nimmt Alex’ Adresse
+Zustellung und verarbeitet Rückläufer automatisch. Nimmt eine Adresse
 keine E-Mails mehr an, kann dein Support den gemeldeten Grund unter
 **Rückläufer** nachlesen.
 
@@ -54,18 +54,20 @@ verwaltet. Ein Angebot für deinen Shop kannst du auf der
 
 ## Die Absenderdomain prüfen
 
-Alex sieht als Absender `hallo@kaffee.example`. Über Einträge im DNS kann der empfangende Mailserver prüfen, woher die Nachricht stammt. Dabei haben SPF, DKIM und DMARC unterschiedliche Aufgaben.
+Im Postfach steht als Absender zum Beispiel `hallo@kaffee.example`. Über Einträge im DNS kann der empfangende Mailserver prüfen, woher die Nachricht stammt. Dabei haben SPF, DKIM und DMARC unterschiedliche Aufgaben.
 
 - **SPF · Darf dieser Server senden?**<br>
-  Die Domain der technischen Rücksendeadresse legt im DNS fest, welche Server für sie senden dürfen. Der empfangende Server gleicht die IP-Adresse des Versandservers mit diesen Angaben ab. Alex kann im Feld „Von“ eine andere Domain sehen.
+  Die Domain der technischen Rücksendeadresse legt im DNS fest, welche Server für sie senden dürfen. Der empfangende Server gleicht die IP-Adresse des Versandservers mit diesen Angaben ab. Im Feld „Von“ kann eine andere Domain stehen.
 - **DKIM · Ist die Signatur gültig?**<br>
   Der Versanddienst signiert Teile der Nachricht. Der empfangende Mailserver prüft die Signatur mit dem öffentlichen Schlüssel aus dem DNS der signierenden Domain. Ändert sich signierter Inhalt unterwegs, kann die Prüfung fehlschlagen.
 - **DMARC · Passt die geprüfte Domain zum sichtbaren Absender?**<br>
   DMARC ist erfolgreich, wenn SPF oder DKIM erfolgreich ist **und** die dabei geprüfte Domain zur sichtbaren Absenderdomain passt. Beim gelockerten Abgleich kann etwa `bounce.kaffee.example` zu `kaffee.example` passen. Beim strengen Abgleich müssen die Domains identisch sein.
 
-Angenommen, dein Versanddienst verwendet eine eigene Rücksendedomain. SPF kann für die Domain des Dienstes erfolgreich sein, DKIM für `kaffee.example`. Alex’ Mailserver kann dann `dmarc=pass` melden, weil die DKIM-Signatur zur sichtbaren Absenderdomain passt. Sind beide Prüfungen nur für die fremde Domain des Dienstes erfolgreich, frage deinen Anbieter, wie du DKIM für deine Shopdomain einrichtest.
+Angenommen, dein Versanddienst verwendet eine eigene Rücksendedomain. SPF kann für die Domain des Dienstes erfolgreich sein, DKIM für `kaffee.example`. Der empfangende Mailserver kann dann `dmarc=pass` melden, weil die DKIM-Signatur zur sichtbaren Absenderdomain passt. Sind beide Prüfungen nur für die fremde Domain des Dienstes erfolgreich, frage deinen Anbieter, wie du DKIM für deine Shopdomain einrichtest.
 
-Für Nachrichten, die DMARC nicht bestehen, gibt der Domaininhaber eine Richtlinie vor. **none** dient der Beobachtung, **quarantine** bittet um eine Behandlung als verdächtige Nachricht und **reject** um Ablehnung. Eine Berichtsadresse im DMARC-Eintrag (`rua`) gibt an, wohin die Sammelberichte gehen. Bevor du die Richtlinie verschärfst, prüfe anhand der Berichte alle Dienste, die unter deiner Domain senden. Dazu gehören etwa dein Shop und das Supportpostfach. Wo eine angenommene Nachricht landet, entscheidet der empfangende Dienst.
+Für Nachrichten, die DMARC nicht bestehen, gibt der Domaininhaber eine Richtlinie vor. **none** dient der Beobachtung, **quarantine** bittet um eine Behandlung als verdächtige Nachricht und **reject** um Ablehnung. Eine Berichtsadresse im DMARC-Eintrag (`rua`) gibt an, wohin die Sammelberichte gehen.
+
+Bevor du die Richtlinie verschärfst, prüfe anhand der Berichte alle Dienste, die unter deiner Domain senden. Dazu gehören etwa dein Shop und das Supportpostfach. Wo eine angenommene Nachricht landet, entscheidet der empfangende Dienst.
 
 ### Wann verlangen Gmail und Yahoo DMARC?
 
@@ -110,7 +112,7 @@ Versandfunktion des Shops.
 
 Gmail und Yahoo verlangen von Massenversendern die Ein-Klick-Abmeldung
 für Werbe-E-Mails wie deinen Kaffee-Newsletter. Eine reine
-Bestellbestätigung ist davon ausgenommen. Lass den Abmeldelink auch im
+Bestellbestätigung ist davon ausgenommen. Lasse den Abmeldelink auch im
 Newsletter selbst gut sichtbar. Wer die Abmeldung leicht findet, hat
 weniger Anlass, die Nachricht als Spam zu melden.
 [Gmail-Vorgaben zur Abmeldung](https://support.google.com/mail/answer/14229414?hl=de) · [Yahoo-Vorgaben zur Abmeldung](https://senders.yahooinc.com/faqs/)
@@ -131,7 +133,7 @@ MailBeez übergibt die Erinnerung an den Versanddienst. Der Dienst versucht, sie
 
 | Beispiel in der App | Was die Meldung für diese E-Mail bedeutet |
 | --- | --- |
-| **Angenommen** | Der empfangende Server hat die E-Mail angenommen. Ob sie im Posteingang oder im Spamordner liegt, geht aus dieser Meldung nicht hervor. Bitte Alex, nach dem Absender zu suchen und Spamordner und Postfachregeln zu prüfen. |
+| **Angenommen** | Der empfangende Server hat die E-Mail angenommen. Ob sie im Posteingang oder im Spamordner liegt, geht aus dieser Meldung nicht hervor. Bitte den Empfänger, nach dem Absender zu suchen und Spamordner und Postfachregeln zu prüfen. |
 | **Verzögert** | Der empfangende Server bittet um einen späteren Versuch. Warte auf die nächste Meldung. MailBeez.Email versucht die Zustellung erneut. |
 | **Abgelehnt** | Der empfangende Server hat die E-Mail abgewiesen. Lies die Begründung. Eine Ablehnung wegen der Absenderdomain erfordert eine andere Korrektur als eine ungültige Adresse. |
 | **Hard Bounce** | Die Zustellung ist dauerhaft gescheitert, etwa weil es die Adresse nicht gibt. Kläre die Adresse mit dem Kunden, bevor du sie erneut verwendest. |
@@ -140,4 +142,4 @@ MailBeez übergibt die Erinnerung an den Versanddienst. Der Dienst versucht, sie
 
 Vor einem Zustellversuch kann **In Warteschlange** erscheinen, später auch eine **Beschwerde** oder **Abmeldung**. Stelle bei einer Beschwerde oder Abmeldung den Werbeversand an diese Adresse ein. Öffnungs- und Klicksignale werden getrennt von der Zustellung erfasst.
 
-Um die tatsächliche Erinnerung an Alex zu finden, suche unter [Versand & Status](/sending-status) nach Adresse und Versanddatum. Prüfe zuerst die Versandzeit und ob bei der Übergabe ein Fehler auftrat. War die Übergabe erfolgreich, zeigt dir die letzte Meldung des Versanddienstes, wie weit die Nachricht gekommen ist.
+Um eine versendete Nachricht zu finden, suche unter [Versand & Status](/sending-status) nach Adresse und Versanddatum. Prüfe zuerst die Versandzeit und ob bei der Übergabe ein Fehler auftrat. War die Übergabe erfolgreich, zeigt dir die letzte Meldung des Versanddienstes, wie weit die Nachricht gekommen ist.

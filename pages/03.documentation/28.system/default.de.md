@@ -10,7 +10,7 @@ taxonomy:
 
 ## Versand einrichten und die Zustellung prüfen
 
-Wenn mehrere Kampagnen keine E-Mails mehr verschicken, prüfe unter **System** die gemeinsamen Absender- und Versandeinstellungen. Fehlt einem Käufer eine einzelne Nachricht, suche nach seiner Adresse und dem ungefähren Versandzeitpunkt. Hier verwaltest du auch die Erweiterungen und Verbindungen zu externen Diensten.
+Bleiben Geburtstagsgrüße und Bewertungseinladungen gleichzeitig aus, schaue unter **System** zuerst nach dem gemeinsamen Absender und dem Versandweg beider Kampagnen. Fehlt einem Käufer eine einzelne Nachricht, suche nach seiner Adresse und dem ungefähren Versandzeitpunkt. Hier verwaltest du auch die Erweiterungen und Verbindungen zu externen Diensten.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/configbeez" title="Konfiguration" description="Prüfe vor dem ersten Versand den Absender, den Versanddienst und die Simulationseinstellungen." new-tab="false" /]

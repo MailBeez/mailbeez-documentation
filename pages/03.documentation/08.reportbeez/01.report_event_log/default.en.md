@@ -41,7 +41,9 @@ metadata:
 To investigate an individual delivery in V5, open [Sending & status](/sending-status). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Match the start and end of a run before investigating a missing email. A normal run starts with `MAILHIVE_RUN_INIT` and finishes with `MAILHIVE_RUN_COMPLETE`. For a test email, look for `MAILHIVE_TEST_INIT` and `MAILHIVE_TEST_COMPLETE`. If the start has no corresponding end, check the log at that time.
+The log shows a run, yet the email you expected is missing. Did the run actually finish? Look for a matching pair of entries in the log. A normal run starts with `MAILHIVE_RUN_INIT` and finishes with `MAILHIVE_RUN_COMPLETE`.
+
+For a test email, look for `MAILHIVE_TEST_INIT` and `MAILHIVE_TEST_COMPLETE`. If the start has no corresponding end, check the log at that time.
 
 Read the events immediately before and after the gap you are investigating. That context helps distinguish an unfinished run from a completed run with no eligible recipients.
 

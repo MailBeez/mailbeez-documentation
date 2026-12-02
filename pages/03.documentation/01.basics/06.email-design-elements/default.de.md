@@ -14,7 +14,7 @@ taxonomy:
 [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Wenn eine ältere Vorlage in zwei Postfächern unterschiedlich aussieht, öffne dieselbe Nachricht in beiden Programmen. Die damaligen Litmus-Tests umfassten Apple Mail 8–10, Outlook 2010–2016, Windows 10 Mail, Thunderbird, iOS ab Version 7 sowie Webmail von AOL, Gmail, GMX, Mail.ru, Outlook.com und Web.de.
+In einem Postfach sitzt das Produktbild neben dem Text, im anderen rutscht es darunter. Öffne zum Vergleich genau dieselbe Nachricht in beiden E-Mail-Programmen. Die damaligen Litmus-Tests umfassten Apple Mail 8–10, Outlook 2010–2016, Windows 10 Mail, Thunderbird, iOS ab Version 7 sowie Webmail von AOL, Gmail, GMX, Mail.ru, Outlook.com und Web.de.
 
 Bewahre die ursprüngliche Nachricht zum Vergleich auf. Tritt das Problem nur in einem Mailprogramm auf, kannst du gezielt das Element testen, das dort anders dargestellt wird.
 

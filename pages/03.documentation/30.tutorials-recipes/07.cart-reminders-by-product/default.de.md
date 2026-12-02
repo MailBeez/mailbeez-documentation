@@ -8,9 +8,11 @@ taxonomy:
     category: [docs]
 ---
 
-Wer einen Wasserfilter im Warenkorb liegen lässt, fragt sich vielleicht, ob er in die eigene Espressomaschine passt. Bei einem Beutel Bohnen interessiert eher der Röstgrad. Mit zwei eigenen Flows kannst du für jede dieser Zielgruppen eine passende Erinnerung schreiben.
+Wer einen Wasserfilter im Warenkorb liegen lässt, fragt sich vielleicht, ob der Filter in die eigene Espressomaschine passt. Bei einem Beutel Bohnen interessiert eher der Röstgrad. Mit zwei eigenen Flows kannst du für jede dieser Zielgruppen eine passende Erinnerung schreiben.
 
-Das Rezept setzt einen selbst gehosteten Shop voraus, in dem die Zielgruppenquelle **Verlassene Warenkörbe** und die Produktregeln für den Warenkorb verfügbar sind. In der gehosteten Version ist diese Quelle derzeit ausgeblendet. Für einen gemeinsamen Erinnerungstext mit den Artikeln aus dem jeweiligen Warenkorb gibt es die [Warenkorberinnerung](/mailbeez/abandoned_cart_advanced).
+Das Rezept setzt einen selbst gehosteten Shop voraus, in dem die Zielgruppenquelle **Verlassene Warenkörbe** und die Produktregeln für den Warenkorb verfügbar sind. In der gehosteten Version ist diese Quelle derzeit ausgeblendet.
+
+Für einen gemeinsamen Erinnerungstext mit den Artikeln aus dem jeweiligen Warenkorb gibt es die [Warenkorberinnerung](/mailbeez/abandoned_cart_advanced).
 
 ## Zwei Zielgruppen anlegen
 
@@ -18,7 +20,9 @@ Das Rezept setzt einen selbst gehosteten Shop voraus, in dem die Zielgruppenquel
 [doc-step]
 **Warenkörbe mit dem Wasserfilter auswählen**
 
-Öffne [Kontakte → Listen und Segmente](/contacts/lists-segments), wähle **Neue Zielgruppe** und dann **Verlassene Warenkörbe**. Gib der Zielgruppe einen Namen wie „Warenkorb mit Wasserfilter“ und speichere sie. Öffne **Segmentierung konfigurieren** und wähle unter **Produkte - im Warenkorb** den passenden Ersatzfilter aus. Speichere die Regel.
+Öffne [Kontakte → Listen und Segmente](/contacts/lists-segments), wähle **Neue Zielgruppe** und dann **Verlassene Warenkörbe**. Gib der Zielgruppe einen Namen wie „Warenkorb mit Wasserfilter“ und speichere sie.
+
+Öffne **Segmentierung konfigurieren** und wähle unter **Produkte - im Warenkorb** den passenden Ersatzfilter aus. Speichere die Regel.
 [/doc-step]
 [doc-step]
 **Warenkörbe mit den Espressobohnen auswählen**
@@ -34,6 +38,8 @@ Lege eine zweite Zielgruppe mit der Quelle **Verlassene Warenkörbe** an. Wähle
 
 ## Die Empfängerauswahl prüfen
 
-Prüfe die gespeicherten Warenkörbe von Testkonten. Ein Warenkorb nur mit Filter sollte in der ersten Zielgruppe erscheinen, einer nur mit Bohnen in der zweiten. Liegt beides im Warenkorb, sollte das Konto nur in der Zielgruppe für Wasserfilter erscheinen. Enthält der Warenkorb ausschließlich andere Artikel, sollte das Konto in beiden Gruppen fehlen. Prüfe vor der Aktivierung auch, ob die [vorgefertigte Warenkorberinnerung](/mailbeez/abandoned_cart_advanced) dieselben Kunden anschreiben würde.
+Prüfe die gespeicherten Warenkörbe von Testkonten. Ein Warenkorb nur mit Filter sollte in der ersten Zielgruppe erscheinen, einer nur mit Bohnen in der zweiten. Liegt beides im Warenkorb, sollte das Konto nur in der Zielgruppe für Wasserfilter erscheinen. Enthält der Warenkorb ausschließlich andere Artikel, sollte das Konto in beiden Gruppen fehlen.
 
-Prüfe in einem modified-Shop genau die Produkte, die du ausgewählt hast. Speichert der Shop eine mehrstellige Produktnummer ohne Zusätze im Warenkorb, kann die aktuelle Produktregel den Artikel übersehen. Fehlt ein erwarteter Warenkorb in der Zielgruppe, lass den Flow inaktiv, bis du die Auswahl geprüft hast.
+Prüfe vor der Aktivierung auch, ob die [vorgefertigte Warenkorberinnerung](/mailbeez/abandoned_cart_advanced) dieselben Kunden anschreiben würde.
+
+Prüfe in einem modified-Shop genau die Produkte, die du ausgewählt hast. Speichert der Shop eine mehrstellige Produktnummer ohne Zusätze im Warenkorb, kann die aktuelle Produktregel den Artikel übersehen. Fehlt ein erwarteter Warenkorb in der Zielgruppe, lasse den Flow inaktiv, bis du die Auswahl geprüft hast.

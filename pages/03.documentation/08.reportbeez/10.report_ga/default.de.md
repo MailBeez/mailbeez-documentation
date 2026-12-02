@@ -15,7 +15,7 @@ taxonomy:
 In V5 kannst du unter [Tracking-Codes](/configbeez/tracking-codes) Kampagnenparameter für Links einrichten. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Der frühere Bericht las Kampagnenbesuche aus einem verbundenen Google-Analytics-Profil. Dafür nutzte er das Autorisierungstoken des Dashboard-Widgets.
+Wolltest du in einem älteren Shop nachsehen, wie viele Besuche über deine Kampagne kamen, brauchte der Bericht das zugehörige Google-Analytics-Profil. Dafür nutzte er das Autorisierungstoken des Dashboard-Widgets.
 
 Wähle zunächst einen Zeitraum, in dem das verbundene Profil Shopzugriffe erfasst hat. Sonst kann eine Datenlücke wie eine Kampagne ohne Besuche aussehen.
 

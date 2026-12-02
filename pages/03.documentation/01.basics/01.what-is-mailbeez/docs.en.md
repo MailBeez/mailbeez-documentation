@@ -4,9 +4,7 @@ taxonomy:
     category: docs
 ---
 
-Imagine you run an online coffee shop. Someone buys an espresso machine for the first time. This week, a guide to pulling the first shot could help. Six months from now, a reminder about the right replacement filter might be welcome. A regular who buys only beans might appreciate a reminder when their usual bag is running low.
-
-MailBeez uses information from your shop to send emails when they make sense for each customer. A useful tip, a review request or a greeting on an anniversary can bring your shop back to mind between purchases. Start with one occasion you can explain from the buyer’s point of view.
+MailBeez connects your shop with your email campaigns. A flow can welcome a customer after signup, ask for a product review after a purchase or send a reorder reminder later. The trigger and delay determine when the message is due.
 
 ## Choose how a message starts
 

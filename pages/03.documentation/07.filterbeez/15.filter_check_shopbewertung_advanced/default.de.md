@@ -46,7 +46,7 @@ metadata:
 In V5 kannst du unter [Um Bewertungen im eigenen Shop bitten](/mailbeez/shoprating_advanced) Einladungen zur Shopbewertung einrichten. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Beim Umstieg auf die Profi-Ausgabe prüfte der Filter, wem das einfache Modul schon geschrieben hatte und wer sich abgemeldet hatte. Diese Kunden sollten dieselbe Nachricht nach dem Wechsel nicht noch einmal erhalten.
+Dein Shop wechselt zur Profi-Ausgabe. Für einen Kunden, der gerade um eine Shopbewertung gebeten wurde, bleibt es dieselbe Anfrage. Beim Umstieg auf die Profi-Ausgabe prüfte der Filter, wem das einfache Modul schon geschrieben hatte und wer sich abgemeldet hatte.
 
 Teste den Übergang mit einer früheren Einladung zur Shopbewertung. Eine Anfrage zur Produktbewertung beim selben Kunden gehört zu einem anderen Kampagnenverlauf.
 

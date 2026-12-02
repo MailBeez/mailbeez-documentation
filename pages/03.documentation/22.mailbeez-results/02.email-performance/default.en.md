@@ -8,11 +8,11 @@ taxonomy:
     category: [docs]
 ---
 
-When clicks fall, check the sends first. Fewer clicks are easier to explain if you also sent fewer emails. If you sent about as many as before, compare recorded opens and clicks, then inspect the offer and its main link.
+Email performance shows send volume, recorded opens and clicks. Compare periods of equal length to see how engagement changes alongside the number of emails sent.
 
 1. Open **Reports → MailBeez → Email performance → Overview**. Select a reporting period that includes the send.
-2. In **Beez-O-Graph**, compare sends, recorded opens and clicks with the previous period. Its click percentage uses recorded opens as the denominator.
-3. Check attributed orders and revenue alongside the engagement figures. They show purchases MailBeez linked to email activity. To estimate additional sales caused by a campaign, you would need a comparison group.
+2. In **Beez-O-Graph**, compare sends, recorded opens and clicks with the previous period. The graph shows clicks as a percentage of recorded opens.
+3. Check attributed orders and revenue alongside the engagement figures. The attributed orders show which purchases MailBeez linked to email activity. To estimate additional sales caused by a campaign, you would need a comparison group.
 
 ## Read the click rate
 

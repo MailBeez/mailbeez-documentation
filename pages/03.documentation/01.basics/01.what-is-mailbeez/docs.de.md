@@ -8,9 +8,7 @@ taxonomy:
     category: docs
 ---
 
-Eine Kundin kauft bei dir ihre erste Espressomaschine. In den ersten Tagen hilft ihr eine Anleitung für den ersten Espresso. Sechs Monate später braucht sie vielleicht einen Ersatzfilter. Wer regelmäßig Bohnen kauft, freut sich eher über eine Erinnerung, wenn der Kaffee zur Neige geht.
-
-Mit MailBeez kannst du solche E-Mails automatisch verschicken. Welche Nachricht jemand bekommt und wann sie fällig wird, hängt zum Beispiel vom gekauften Artikel oder vom Datum der letzten Bestellung ab.
+MailBeez verbindet deinen Shop mit deinen E-Mail-Kampagnen. Ein Flow kann Kunden nach der Registrierung begrüßen, nach dem Kauf um eine Bewertung bitten oder später an eine Nachbestellung erinnern. Der Anlass und die eingestellte Wartezeit bestimmen, wann die Nachricht fällig wird.
 
 ## Den Anlass für eine Nachricht wählen
 
@@ -19,9 +17,9 @@ Mit MailBeez kannst du solche E-Mails automatisch verschicken. Welche Nachricht 
 - **Einen eigenen Flow für eine Zielgruppe aufbauen**<br>
   Auch wer gestern Bohnen bestellt hat, kann einen Ersatzfilter brauchen. Wähle Käufer des passenden Maschinenmodells und schließe diejenigen aus, die den Filter schon haben. Du kannst neue Besitzer auch mit einem kurzen E-Mail-Kurs begleiten oder passendes Zubehör empfehlen. Unter [Eigene Flows](/mailbeez/eigene-flows) findest du Beispiele für Käufe und offene Warenkörbe.
 - **Einen Newsletter zu einem festen Termin verschicken**<br>
-  Schick den Abonnenten, die sich für Espresso interessieren, am Freitag einen Newsletter zur neuen Röstung. Bei einem Produktupdate oder einem Problem mit einem Modell wählst du gezielt die betroffenen Käufer. [Newsletter planen](/tutorials-und-rezepte/newsletter-planen) zeigt, wie du Empfänger und Termin prüfst.
+  Schicke den Abonnenten, die sich für Espresso interessieren, am Freitag einen Newsletter zur neuen Röstung. Bei einem Produktupdate oder einem Problem mit einem Modell wählst du gezielt die betroffenen Käufer. [Newsletter planen](/tutorials-und-rezepte/newsletter-planen) zeigt, wie du Empfänger und Termin prüfst.
 
-Schau vor einer weiteren Aussendung, welche E-Mails derselbe Kunde in dieser Woche schon bekommt. Erklärt dein Kaffeekurs bereits den Filterwechsel, hilft ein Link an dieser Stelle oft mehr als eine zusätzliche Nachricht.
+Schaue vor einer weiteren Aussendung, welche E-Mails derselbe Kunde in dieser Woche schon bekommt. Erklärt dein Kaffeekurs bereits den Filterwechsel, hilft ein Link an dieser Stelle oft mehr als eine zusätzliche Nachricht.
 
 ## Nach dem Versand die Ergebnisse prüfen
 

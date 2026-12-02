@@ -27,7 +27,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Frühere Moduleinstellungen"]
-Einstellungen in der aktuellen App findest du unter [System](/app-system). [Zur Referenz für ältere Versionen](/legacy).
+Die [V5-Anleitung zum Dashboard](/dashboard) zeigt dir den Weg zum passenden Bericht. Diese Einstellungen betreffen die früheren Widgets. [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 Fehlt auf einem früheren Dashboard ein Widget, prüfe in der Dashboard-Konfiguration die Auswahl. Öffne anschließend das Dashboard erneut. Die damaligen Widgets findest du unter [Frühere Dashboard-Widgets](/dashboardbeez).

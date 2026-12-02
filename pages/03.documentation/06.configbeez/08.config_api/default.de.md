@@ -26,7 +26,7 @@ metadata:
     author: admin
 ---
 
-Kläre vor der Anbindung, welchen Endpunkt die Integration aufruft. Für einen geschützten Aufruf braucht sie den API-Schlüssel des Shops. Für öffentliche Aufrufe gelten die eingestellten Limits, sofern die IP-Adresse nicht ausgenommen ist.
+Den Endpunkt für deine Integration findest du in der Anleitung des API-Moduls. Für einen geschützten Aufruf braucht die Anbindung den API-Schlüssel des Shops. Für öffentliche Aufrufe gelten die eingestellten Limits, sofern die IP-Adresse nicht ausgenommen ist.
 
 Nutzen mehrere Werkzeuge die Shop-API, kläre, welche denselben Schlüssel verwenden. Bei einem Schlüsselwechsel musst du den neuen Wert in jedem dieser Werkzeuge hinterlegen.
 

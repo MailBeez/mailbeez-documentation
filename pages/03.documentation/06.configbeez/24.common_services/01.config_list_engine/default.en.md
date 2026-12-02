@@ -31,7 +31,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Earlier MailBeez versions"]
-To build an audience for a mailing in V5, open [Lists and Segments](/contacts/lists-segments). [Browse the legacy reference](/legacy).
+These settings control the product grid in the older template system. To see which product data a V5 email can display, check the [template field reference](/content/template-fields). [Legacy reference](/legacy).
 [/doc-callout]
 
 <span id="display-product-images-in"></span>Change the number of product images and columns in an email’s product grid. The installed module must use the List Engine, and its product-list template must support those settings.

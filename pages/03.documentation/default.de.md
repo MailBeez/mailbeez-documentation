@@ -46,7 +46,7 @@ navigation:
 ## Häufige Aufgaben
 
 [doc-grid columns="2"]
-[doc-link-card href="/de/tutorials/anpassung-der-hauptvorlage" title="Hauptvorlage gestalten" description="Passe Logo, Kopfzeile und Fußzeile für deine E-Mails an." icon="heroicons/outline/paint-brush.svg" new-tab="false" /]
+[doc-link-card href="/de/tutorials/anpassung-der-hauptvorlage" title="Hauptvorlage gestalten" description="Ändere das Logo oder die Anschrift einmal für alle E-Mails, die diese Vorlage verwenden." icon="heroicons/outline/paint-brush.svg" new-tab="false" /]
 [doc-link-card href="/de/configbeez/automatische-verarbeitung" title="E-Mail-Versand automatisieren" description="Lege fest, wie oft MailBeez fällige E-Mails verschickt, und prüfe den ersten Versandlauf." icon="heroicons/outline/clock.svg" new-tab="false" /]
 [doc-link-card href="/de/tutorials/erstellen-von-vorlagen-gutscheinen" title="Gutscheinvorlage erstellen" description="Lege den Rabatt fest und teste einen Gutscheincode." icon="heroicons/outline/ticket.svg" new-tab="false" /]
 [doc-link-card href="/de/mailbeez#automatisierungsmodule-installieren" title="Automatisierungsmodule installieren" description="Füge einen fertigen Flow für Bewertungen, Geburtstage oder Rückgewinnung hinzu." icon="heroicons/outline/puzzle-piece.svg" new-tab="false" /]

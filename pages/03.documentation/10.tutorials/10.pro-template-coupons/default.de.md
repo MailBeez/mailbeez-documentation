@@ -17,17 +17,16 @@ taxonomy:
     tag: [pro]
 ---
 
-<span id="personalisierte-gutscheine"></span>Lege den Rabatt einmal fest und lass die Kampagne für jeden Empfänger einen eigenen Code erzeugen. Dein Shop braucht ein unterstütztes Gutscheinsystem. Bei älteren osCommerce-Installationen kann dafür eine zusätzliche Erweiterung nötig sein.
+<span id="personalisierte-gutscheine"></span>Die Gutschein-Engine von MailBeez V5 erstellt aus einer Gutscheinvorlage für jeden Empfänger einen eigenen Code. In der Vorlage legst du fest, welchen Rabatt der Code gewährt, wie lange er gilt und unter welchen Bedingungen er eingelöst werden kann. Dein Shop braucht dafür ein unterstütztes Gutscheinsystem.
 
-1. Öffne **Inhalte → Gutscheine → Vorlagen** und wähle **Neue Vorlage**.
-2. Lege fest, welchen Rabatt der Gutschein gibt, wie lange er gilt und wofür er eingelöst werden kann. Zum Beispiel kannst du einen festen Betrag für ausgewählte Artikel oder einen prozentualen Rabatt auf die Bestellung anbieten.
-3. <span id="zuordnen-des-vorlagen-gutscheines"></span>Wähle in der Kampagne die Gutscheinvorlage für den gewünschten E-Mail-Schritt. Prüfe die erzeugte E-Mail in der Simulation, bevor du an Kunden versendest.
-4. Bereits erzeugte Codes findest du unter **Inhalte → Gutscheine → Generierte**. Die Vorlage gibt die Regeln für diese Codes vor.
+Mit einem klaren Ablaufdatum wissen Kunden, bis wann sie den Rabatt nutzen können. Läuft der Gutschein bald ab, kann MailBeez den Kunden rechtzeitig daran erinnern. Welche Einlösegrenzen du festlegen kannst, etwa eine Einlösung pro Code, hängt vom Gutscheinsystem deines Shops ab. [Gutscheinablauf-Erinnerung](/mailbeez/coupon_expire)
 
-## Vorlagencodes im früheren Gutscheinsystem
+## Gutscheinvorlage in einer E-Mail verwenden
 
-<span id="anlegen-eines-vorlagen-gutscheines"></span>Lege im Gutscheinbereich der Shopverwaltung einen Gutschein an. Gib `template_birthday` in das Feld für den Gutscheincode ein. Die frühere Auswahl erkennt Vorlagen am Präfix `template_` im Code. Ein Name mit diesem Präfix genügt nicht. Speichere den Rabatt und weise die Vorlage im Geburtstagsmodul zu.
+1. Öffne **Inhalte → Gutscheine → Vorlagen** und wähle **Neue Vorlage**. Lege Rabatt, Gültigkeit und Einlösebedingungen fest.
+2. <span id="zuordnen-des-vorlagen-gutscheines"></span>Wähle die Vorlage für den E-Mail-Schritt, der den Gutschein anbieten soll. Fehlt der Gutschein im Entwurf, füge im E-Mail-Editor einen Gutscheinblock ein.
+3. Prüfe in der Vorschau, ob Code und Ablaufdatum gut zu finden sind.
 
-<span id="funktionsweise"></span><span id="wissenswertes"></span><span id="testen-des-gutschein-generators"></span>Beim Lauf erzeugt MailBeez aus der Vorlage einen persönlichen Code mit eigenem Ablaufdatum. Das frühere Modul kennzeichnet simulierte Codes mit `[SIM]`. Auch solche Codes können einlösbar sein. Prüfe sie in einem Testshop.
+## Einlösungen nachvollziehen
 
-<span id="lschen-von-simulations-gutscheinen"></span><span id="lschen-alter-gutscheine"></span><span id="finden-von-gutscheinen"></span>Die frühere Gutscheinverwaltung unterscheidet zwischen Simulationscodes und abgelaufenen Gutscheinen. Prüfe vor dem Aufräumen, welche Gruppe ausgewählt ist. Mit der Gutscheinsuche im früheren Dashboard findest du unter `template_` die Vorlagen wieder.
+Unter **Inhalte → Gutscheine → Generierte** findest du die ausgestellten Codes. Suche nach dem Code aus der E-Mail, um die Daten des einzelnen Gutscheins zu prüfen. Wenn dein Shopsystem Einlösungen erfasst, kannst du nachvollziehen, ob der persönliche Code verwendet wurde.

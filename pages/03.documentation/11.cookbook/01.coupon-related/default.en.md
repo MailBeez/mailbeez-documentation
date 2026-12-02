@@ -51,4 +51,6 @@ taxonomy:
 
 <span id="requirement-1"></span><span id="solution-1"></span><span id="create-a-gift-voucher-product"></span><span id="create-a-dynamic-list-of-recipients-1"></span>In an older shop with Newsletter Advanced, create a €25 gift voucher as a shop product. Select buyers of that product in the list, then assign a €25 coupon template to the voucher email. Check which order statuses your setup accepts before treating an order as paid.
 
-<span id="create-the-voucher-email"></span>Try one paid voucher order and one ordinary order in a test shop. Only the voucher buyer should receive a redeemable €25 code. The original recipe supports one voucher per customer and purchase. Test a quantity of two before offering multiple vouchers on one order. For a second denomination, use a separate product and a matching template.
+<span id="create-the-voucher-email"></span>Try one paid voucher order and one ordinary order in a test shop. Only the voucher buyer should receive a redeemable €25 code. The original recipe supports one voucher per customer and purchase.
+
+Test a quantity of two before offering multiple vouchers on one order. For a second denomination, use a separate product and a matching template.

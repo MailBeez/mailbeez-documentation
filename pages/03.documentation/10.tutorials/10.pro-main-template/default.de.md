@@ -17,18 +17,16 @@ taxonomy:
     tag: [pro]
 ---
 
-<span id="aufbau-der-vorlagen"></span>Soll ein neues Logo oder eine neue Fußzeile in mehreren Kampagnen erscheinen, bearbeite die Hauptvorlage. Sie gibt deinen E-Mails den gemeinsamen Rahmen. Den Text der jeweiligen Nachricht pflegst du in der Kampagne.
+<span id="aufbau-der-vorlagen"></span>Du möchtest, dass Geburtstagsgrüße und Bewertungseinladungen dasselbe Logo und dieselben Farben verwenden. In MailBeez V5 Pro kannst du beiden E-Mails dieselbe Hauptvorlage zuweisen. Die Hauptvorlage gibt den Rahmen vor: Kopfbereich, Fußzeile und gemeinsame Stile. Den Text und die Inhaltsblöcke bearbeitest du in der jeweiligen E-Mail.
 
-1. Öffne **Inhalte → Haupt-Vorlagen** und wähle die Vorlage deiner Kampagne. Für den visuellen Editor brauchst du die entsprechenden Pro-Funktionen.
-2. Aktualisiere Logo, Links im Kopfbereich und Unternehmensangaben in der Fußzeile. Prüfe jede Versandsprache.
-3. Öffne eine Kampagnen-E-Mail mit dem neuen Logo und einem längeren Text. Ist der Anfang der Nachricht auf dem Handy gut zu sehen? Prüfe auch die Textversion.
+## Eine oder mehrere Hauptvorlagen verwenden
 
-Pflegst du eine eigene Smarty-Vorlage, behalte den Platzhalter `{$body}` bei. Er fügt den Kampagneninhalt in das gemeinsame Layout ein.
+Eine Hauptvorlage reicht, wenn deine E-Mails einheitlich aussehen sollen. Nutzt du für deinen Newsletter ein anderes Logo oder eine andere Farbpalette, erstelle dafür eine zweite Hauptvorlage. Öffne **Inhalte → Haupt-Vorlagen**, erstelle eine Vorlage aus der Galerie und gib ihr einen Namen, an dem du ihren Zweck erkennst. Wähle im Menü des E-Mail-Editors unter **Haupt-Vorlage** das Design für die jeweilige Nachricht.
 
-## Die gemeinsame Vorlage im V4-Editor
+## Gemeinsame Stile ändern
 
-<span id="gemeinsame-hauptvorlage-zum-bearbeiten-ffnen"></span><span id="laden-einer-vorlage"></span><span id="anpassung-der-kopf-bilder"></span><span id="anpassung-der-firmen-angaben-im-fussbereich"></span><span id="anpassung-der-men-eintrge"></span>Öffne **MailBeez → Konfiguration → Template Verwaltung → Gemeinsame Hauptvorlage bearbeiten**. Unter **Layout-Vorlage wählen** kannst du das Layout **responsive Email** laden. Einträge mit `@480` steuern das Kopfbild für schmale Bildschirme. Klicke direkt auf die Navigation oder die Firmenangaben in der Fußzeile, um sie zu bearbeiten.
+Öffne die Hauptvorlage zur Bearbeitung. Passe im Styling-Editor zum Beispiel die Schrift, Hintergrundfarben oder Schaltflächenfarben an. E-Mails, die diese Hauptvorlage verwenden, übernehmen die gemeinsamen Stile. Eine Schaltfläche, die ihre Farben aus der Hauptvorlage bezieht, übernimmt deren neue Farben. Hast du für eine Schaltfläche im E-Mail-Editor eine eigene Farbe gewählt, behält sie diese Farbe.
 
-<span id="testen-der-vorlage"></span><span id="text-version"></span>Prüfe die Vorschau bei **320px** und **480px**. Ragt der Inhalt über den Rand, suche nach einem Bild mit fester Breite oder einem langen Linktext. Mit **TXTMODE** kontrollierst du auch die Textfassung.
+## Die E-Mail in der Vorschau prüfen
 
-<span id="speichern-einer-vorlage"></span><span id="aufpasst-nerd-mode"></span>Gib deiner Vorlage einen Namen und wähle **als Layout-Vorlage speichern**. Unter **Layout-Vorlage wählen → User** kannst du ihn erneut laden. Das ist besonders hilfreich, bevor du im **Nerd-Mode** den Quelltext bearbeitest.
+Öffne nach einer Änderung die Vorschau einer E-Mail, die die Hauptvorlage verwendet. Prüfe auf dem Handy, ob das Logo, der Anfang der Nachricht und die Schaltfläche gut zu sehen sind. Wenn du dieselbe Vorlage sowohl für kurze Grüße als auch für Newsletter nutzt, prüfe je eine Nachricht.

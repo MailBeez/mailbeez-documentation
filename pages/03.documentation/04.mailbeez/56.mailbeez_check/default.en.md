@@ -51,9 +51,9 @@ metadata:
 ---
 
 [doc-callout type="note" title="Earlier campaign module"]
-Choose a flow for a current shop under [Automations](/mailbeez). [Browse the legacy reference](/legacy).
+To find what changed in a particular release, open the [changelog](/changelog). The earlier module described here sent notices by email. [Legacy reference](/legacy).
 [/doc-callout]
 
-Receive an email when the older update service identifies a new version or module. If no notice arrives, check that scheduled processing runs and that the configured notification address receives email.
+When you maintain an older shop, an update notice can save you a trip to the release list. The module emails you when the older update service identifies a new version or module. If no notice arrives, check that scheduled processing runs and that the configured notification address receives email.
 
 Record the installed version when reviewing an update notice. It gives you the starting point for finding relevant changes in the release notes.

@@ -8,7 +8,9 @@ taxonomy:
     category: [docs]
 ---
 
-Hier kannst du einen Newsletter für Freitag planen, eine Rückgewinnung mit zwei Testbestellungen prüfen oder herausfinden, warum ein Newsletter weniger Klicks bekommen hat. Die Rezepte zeigen dir außerdem, wie du nach einem Kauf passende Erinnerungen und Tipps verschickst.
+Bereitest du einen Newsletter vor, begleitet dich der Lernpfad von der Empfängerauswahl bis zur Auswertung.
+
+Willst du vor dem Einschalten einer Rückgewinnung wissen, wer die Erinnerung bekommt, nimm das Tutorial mit den beiden Testbestellungen. Die Rezepte helfen dir, passende Nachrichten für einzelne Produkte zu schreiben.
 
 ## Lernpfad
 

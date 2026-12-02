@@ -46,7 +46,7 @@ metadata:
 #  last_modified: true
 ---
 
-Du belieferst Cafés mit Kaffee und möchtest in deinen E-Mails den Namen des jeweiligen Cafés nennen. Privatkunden bestellen dieselben Bohnen, lassen das Firmenfeld aber meist leer. Das Zusatzmodul stellt der Vorlage die gespeicherten Kundendaten zur Verfügung. So kannst du den Text für beide Fälle passend formulieren.
+Das Zusatzmodul stellt gespeicherte Kundendaten in der E-Mail-Vorlage bereit. Damit kannst du etwa den Firmennamen aus der Standardadresse übernehmen. Berücksichtige beim Schreiben auch Kundenkonten, in denen das Feld leer ist.
 
 ## Ein Feld aus der Standardadresse verwenden
 
@@ -54,4 +54,4 @@ Du belieferst Cafés mit Kaffee und möchtest in deinen E-Mails den Namen des je
 
 Der Firmenname steht der Vorlage als `$data.customer.company` zur Verfügung. Er stammt aus der Standardadresse des Kundenkontos. Ein Paket kann an eine andere Firma oder Filiale gehen. Verwende dieses Feld deshalb dort, wo es um den Kontoinhaber geht.
 
-Wähle unter [Vorschau & Testdaten](/configbeez/vorschau-testdaten) nacheinander das Café und einen Privatkunden. Prüfe, ob der Firmenname beim Café erscheint und ob der Satz beim Privatkunden auch ohne Namen vollständig ist.
+Wähle unter [Vorschau & Testdaten](/configbeez/vorschau-testdaten) nacheinander ein Konto mit Firmennamen und eines ohne Firmennamen. Prüfe, ob der gespeicherte Firmenname erscheint und der Satz auch ohne Firmennamen vollständig ist.

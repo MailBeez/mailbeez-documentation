@@ -38,7 +38,7 @@ metadata:
 #  last_modified: true
 ---
 
-A buyer orders six wine glasses. “Everything arrived in one piece, and you replaced a missing gift card the next day” would help another shopper decide whether to order a gift from you. A store review gives that feedback a home. For comments about the weight or shape of a glass, use [product reviews](/mailbeez/review_advanced).
+Store reviews collect feedback about the shopping experience and service. For feedback on a particular item, ask for a [product review](/mailbeez/review_advanced).
 
 ## Collect feedback about the shopping experience
 

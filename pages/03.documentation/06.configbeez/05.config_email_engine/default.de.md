@@ -42,7 +42,7 @@ metadata:
 #  last_modified: true
 ---
 
-Öffne im selbst betriebenen Shop **System → Konfiguration → Versandmethode**. Wähle **Shop** für die Mailfunktion deines Shops, **SMTP** für deinen eigenen Versanddienst oder **MailBeez.Email**, wenn du Zustellmeldungen in MailBeez sehen möchtest. Der [Vergleich der drei Versandmethoden](/grundlagen/e-mail-zustellung#methodenvergleich) hilft dir bei der Auswahl.
+Unter **System → Konfiguration → Versandmethode** kannst du den Versandweg wählen. Wähle **Shop** für die Mailfunktion deines Shops, **SMTP** für deinen eigenen Versanddienst oder **MailBeez.Email**, wenn du Zustellmeldungen in MailBeez sehen möchtest. Der [Vergleich der drei Versandmethoden](/grundlagen/e-mail-zustellung#methodenvergleich) zeigt dir, wie du Datumsfelder und Gutscheincodes einfügst.
 
 - **Gambio-Archiv.** Bei der Versandmethode **Shop** speichert Gambio jede MailBeez-Nachricht in der Tabelle `emails`.
   Mit **SMTP** oder **MailBeez.Email** kannst du [das Archiv umgehen](/grundlagen/e-mail-zustellung#wie-gambio-e-mails-beim-v).

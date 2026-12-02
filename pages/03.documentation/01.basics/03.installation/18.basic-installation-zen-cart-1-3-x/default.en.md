@@ -37,10 +37,10 @@ metadata:
 ---
 
 [doc-callout type="note" title="Installation for earlier shop releases"]
-Check the version in your shop admin. For a different release, look under [Installation](/basics/installation) or in the [legacy reference](/legacy).
+For Zen Cart 1.3.8 / 1.3.9x, use the v4.xx integration package. If your shop runs a different version, choose the matching [installation guide](/basics/installation). For older packages and modules, see the [legacy reference](/legacy).
 [/doc-callout]
 
-For Zen Cart 1.3.8 / 1.3.9x, use the v4.xx integration package. It creates MailBeez’s own tables. The historical package for this shop release specified PHP 5.3+.
+The package creates separate tables for MailBeez. The historical package for this shop release specified PHP 5.3+.
 
 Check the name of the actual admin directory before uploading the package. The destination in a customized Zen Cart shop can differ from the folder name in the archive.
 
@@ -59,6 +59,8 @@ In the shop’s `.htaccess`, add this condition immediately before the rule that
 RewriteCond %{REQUEST_URI} !^/mailhive [NC]
 ```
 
-If Zen Cart wraps the message in a second email template, the historical installation offered two options. Configure SMTP in the MailBeez email system to bypass the Zen Cart mail function, or keep that function and apply the version-specific layout adjustment. For the latter, locate `$email_html = zen_build_html_email_from_template($module, $block);` in `includes/functions/functions_email.php`. [Zen Cart adjustment for this release](http://www.zen-cart.com/showthread.php?158085-Mailbeez-After-Sales-Modules&p=1170912#post1170912) · [Zen Cart FAQ](/frequently-asked-questions#zen-cart).
+If Zen Cart wraps the message in a second email template, the historical installation offered two options. Configure SMTP in the MailBeez email system to bypass the Zen Cart mail function, or keep that function and apply the version-specific layout adjustment.
+
+For the latter, locate `$email_html = zen_build_html_email_from_template($module, $block);` in `includes/functions/functions_email.php`. [Zen Cart adjustment for this release](http://www.zen-cart.com/showthread.php?158085-Mailbeez-After-Sales-Modules&p=1170912#post1170912) · [Zen Cart FAQ](/frequently-asked-questions#zen-cart).
 
 [plugin:content-inject](/content_blocks/run_installer)

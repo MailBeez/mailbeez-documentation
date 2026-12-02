@@ -30,7 +30,7 @@ metadata:
     author: admin
 ---
 
-You remind a buyer to change a water filter. They still have two unopened filters. “Was this reminder useful?” gives them a way to tell you the email came too soon. If several buyers give the same feedback, revisit the delay before changing the offer.
+A feedback link lets recipients tell you what they thought of an email. Their responses can help you judge whether the content and timing suited them.
 
 ## Ask about the email itself
 

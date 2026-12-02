@@ -41,6 +41,6 @@ metadata:
 To check repeat purchases across the shop in V5, open [Customers](/shop/customers). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Read the date range before comparing orders from returning customers with all orders. Both counts need the same period.
+Did most of November’s orders come from new customers or people who had bought from you before? Read the date range before comparing orders from returning customers with all orders. Both counts need the same period.
 
 A busy week can bring more returning orders and more first orders at the same time. Compare the returning share as well as the counts.

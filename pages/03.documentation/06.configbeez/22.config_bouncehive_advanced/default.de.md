@@ -60,7 +60,7 @@ metadata:
 In V5 kannst du unter [Versand & Status](/sending-status) eine einzelne Zustellung prüfen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Verschickt der Shop E-Mails per SMTP mit PHPMailer, kann BounceHive Rückläufer aus einem eigenen IMAP-Postfach lesen. Die Verarbeitung unterscheidet dauerhafte Ablehnungen und vorübergehende Verzögerungen. MailBeez.Email verarbeitet Zustellereignisse separat.
+Ein Postfach ist voll, eine andere Adresse existiert nicht mehr. Beide E-Mails kommen zurück. Die Rückmeldung des Mailservers hilft dir, sie auseinanderzuhalten. Verschickt der Shop E-Mails per SMTP mit PHPMailer, kann BounceHive Rückläufer aus einem eigenen IMAP-Postfach lesen. Die Verarbeitung unterscheidet dauerhafte Ablehnungen und vorübergehende Verzögerungen. MailBeez.Email verarbeitet Zustellereignisse separat.
 
 Prüfe die Art des Fehlers, bevor du über eine Adresse entscheidest. Ein volles Postfach und eine dauerhaft unbekannte Adresse müssen unterschiedlich behandelt werden.
 

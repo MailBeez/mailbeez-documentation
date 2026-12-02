@@ -11,10 +11,8 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Installation for earlier shop releases"]
-Check the version in your shop admin. For a different release, look under [Installation](/basics/installation) or in the [legacy reference](/legacy).
+Find the GX release in the shop administration before choosing an installer. The [installation overview](/basics/installation) lists the supported shops. For an existing installation on an older platform, see the [legacy reference](/legacy).
 [/doc-callout]
-
-Find the GX release in the shop administration before choosing an installer.
 
 The release determines both how you get the integration and where you open it. Look up the full GX version if the menu in a guide differs from yours.
 

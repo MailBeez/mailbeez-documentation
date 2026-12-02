@@ -35,7 +35,7 @@ metadata:
 For settings in the current app, start with [System](/app-system). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Add a `Live Content` block when a campaign should recommend products. Choose a source that matches the email. A cart reminder can show products in the cart, while a reorder email can suggest items bought with the customer’s previous purchase.
+Which products would make sense alongside the message your customer is reading? Add a `Live Content` block when a campaign should recommend products. Choose a source that matches the email. A cart reminder can show products in the cart, while a reorder email can suggest items bought with the customer’s previous purchase.
 
 Match the recommendation to the reason for the email. A reminder about an unfinished purchase should still make sense when the customer reads the product list below it.
 

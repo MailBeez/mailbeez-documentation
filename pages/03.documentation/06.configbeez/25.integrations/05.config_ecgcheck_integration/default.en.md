@@ -30,7 +30,7 @@ metadata:
     author: admin
 ---
 
-Your outdoor shop is preparing a seasonal mailing and wants to screen its addresses against the ECG list. First establish that MailBeez can reach the service with your saved credentials. Checking customer addresses is a separate decision because matching recipients can be blocked across all MailBeez mailings.
+You’re getting a seasonal newsletter ready for your outdoor shop and want to check its intended recipients against the ECG list before sending. First establish that MailBeez can reach the service with your saved credentials. Checking customer addresses is a separate decision because matching recipients can be blocked across all MailBeez mailings.
 
 <span id="settings-to-check"></span>
 

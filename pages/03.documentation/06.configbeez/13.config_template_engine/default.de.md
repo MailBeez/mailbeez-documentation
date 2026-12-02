@@ -37,7 +37,7 @@ metadata:
 #  last_modified: true
 ---
 
-Logo, Anschrift und Fußzeile teilen sich oft mehrere Kampagnen. Ändere sie in der gemeinsamen Hauptvorlage, wenn die Änderung für alle diese E-Mails gelten soll.
+In der Hauptvorlage pflegst du das gemeinsame Erscheinungsbild deiner E-Mails. Wenn du dort das Logo oder die Fußzeile änderst, gilt die Änderung für alle Kampagnen, die diese Vorlage verwenden.
 
 Möchtest du den Text einer einzelnen Einladung ändern, öffne die E-Mail in der zugehörigen Kampagne.
 

@@ -42,7 +42,7 @@ metadata:
 #  last_modified: true
 ---
 
-Lege fest, welche Bestellstatus beim Umsatz zählen. Soll eine stornierte Bestellung aus der Summe fallen, lass den Stornostatus aus der Auswahl. Bei unterschiedlichen Statusregeln können zwei Berichte für dieselben Bestellungen verschiedene Umsätze ausweisen.
+Die ausgewählten Bestellstatus bestimmen, ob der Bericht stornierte Bestellungen zum Umsatz zählt. Soll das Storno aus der Summe fallen, lasse diesen Status weg. Vergleiche bei unterschiedlichen Umsatzzahlen zuerst die Statusauswahl beider Berichte.
 
 Öffne **System → Konfiguration** und wähle **Grundeinstellungen**.
 
@@ -53,4 +53,4 @@ Prüfe hier auch die Optionen für manuelle Läufe.
 ## Welche Bestellungen zählen zum Umsatz?
 
 - **Gültige Umsatz-Bestellstatus**<br>
-  Wähle mindestens einen Bestellstatus, der in den Umsatz einfließen soll. Lass Stornos und Erstattungen aus der Auswahl, wenn sie nicht mitzählen sollen. Teilrückerstattungen zieht MailBeez nicht automatisch ab.
+  Wähle mindestens einen Bestellstatus, der in den Umsatz einfließen soll. Lasse Stornos und Erstattungen aus der Auswahl, wenn sie nicht mitzählen sollen. Teilrückerstattungen zieht MailBeez nicht automatisch ab.

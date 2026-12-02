@@ -46,7 +46,7 @@ metadata:
     author: admin
 ---
 
-Your parts shop is holding a replacement pump while a customer arranges a bank transfer. Three days later the order is still awaiting payment. An email with the amount, account details and payment reference lets the customer finish the transfer without searching for their order confirmation.
+You’ve set aside a replacement pump for a customer who chose to pay by bank transfer. Three days later, the shop is still waiting for payment. MailBeez can send the amount, bank details and payment reference again, so the customer can make the transfer without digging out their order confirmation.
 
 MailBeez relies on the outstanding payment status in the shop. Allow enough time to reconcile bank receipts. Once the order leaves the reminder statuses, the customer should no longer receive payment requests for it.
 

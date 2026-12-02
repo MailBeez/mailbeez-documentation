@@ -5,7 +5,7 @@ taxonomy:
     category: docs
 ---
 
-Wähle unter [Installation](/grundlagen/installation) dein Shopsystem. Für Shopify, WooCommerce, JTL-Shop und Shopware ist die gehostete Anbindung vorgesehen. MailBeez Services klärt mit dir die Voraussetzungen für den Connector. Die folgenden PHP-Angaben gelten, wenn MailBeez auf deinem Shopserver läuft.
+Welche Voraussetzungen für deinen Shop gelten, hängt davon ab, wo MailBeez läuft. Wähle zunächst unter [Installation](/grundlagen/installation) dein Shopsystem. Für Shopify, WooCommerce, JTL-Shop und Shopware ist die gehostete Anbindung vorgesehen. MailBeez Services klärt mit dir die Voraussetzungen für den Connector. Die folgenden PHP-Angaben gelten, wenn MailBeez auf deinem Shopserver läuft.
 
 ## MailBeez auf dem Shopserver
 

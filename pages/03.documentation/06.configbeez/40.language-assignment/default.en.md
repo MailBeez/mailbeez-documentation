@@ -9,7 +9,7 @@ taxonomy:
     category: [docs]
 ---
 
-If customers receive email in an unexpected language, check how the shop assigns a language to their country or order text. Where available, open **System → Configuration → Language & assignment**.
+If a customer receives an invitation in the wrong language, check how MailBeez maps the country or order text to an email language. Where available, open **System → Configuration → Language & assignment**.
 
 For a multilingual country, check an order whose expected email language you know. The country alone may tell you too little about the language that buyer uses.
 

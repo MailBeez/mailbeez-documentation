@@ -27,4 +27,4 @@ metadata:
 For settings in the current app, start with [System](/app-system). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-In an installation with interactive tours, enable the **Guided Tour** tab if users should see walkthroughs in the administration. The indicator shows how many new tours are available.
+When a colleague is learning the older admin interface, an on-screen walkthrough can help them find their way. In an installation with interactive tours, enable the **Guided Tour** tab if users should see walkthroughs in the administration. The indicator shows how many new tours are available.

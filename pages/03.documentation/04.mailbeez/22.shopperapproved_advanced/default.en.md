@@ -48,7 +48,7 @@ metadata:
 Choose a flow for a current shop under [Automations](/mailbeez). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Choose which Shopper Approved survey buyers should receive and when it should arrive. Have your shop’s account details ready and allow enough time for international delivery.
+A buyer who has just opened the parcel can tell you about delivery. To answer a question about using the product, they may need a few more days. Choose which Shopper Approved survey buyers should receive and when it should arrive. Have your shop’s account details ready and allow enough time for international delivery.
 
 Follow a test link as far as the survey itself. That shows you which questions buyers will see and whether your email describes the experience accurately.
 

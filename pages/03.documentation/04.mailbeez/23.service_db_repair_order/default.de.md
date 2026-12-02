@@ -54,7 +54,7 @@ metadata:
 Für einen aktuellen Shop wählst du den Flow unter [Automatisierung](/mailbeez). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-<span id="problem"></span><span id="symptome"></span>Nutze diesen früheren Dienst, wenn Übersicht und Bearbeitung einer Bestellung verschiedene Status zeigen oder ein Modul eine extern bearbeitete Bestellung nicht findet.
+<span id="problem"></span><span id="symptome"></span>Zeigt eine Bestellung in der Übersicht „Versendet“, beim Öffnen aber einen anderen Status? Oder findet ein Modul die Bestellung nach einer Änderung durch ein externes System nicht mehr? Für solche Fälle gab es diesen Reparaturdienst.
 
 Notiere vor der Reparatur beide Angaben zum Bestellstatus, damit du sie anschließend vergleichen kannst.
 

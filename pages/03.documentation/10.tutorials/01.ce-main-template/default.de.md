@@ -21,7 +21,7 @@ taxonomy:
 In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen E-Mail-Rahmen ändern. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Für Kopfbereich, Fußzeile oder Logo im früheren Editor folge der Anleitung [Eine Haupt-Vorlage bearbeiten](/tutorials/anpassung-der-hauptvorlage).
+Soll dein neues Logo auch im nächsten Geburtstagsgruß erscheinen? Für Logo, Kopfbereich und Fußzeile im früheren Editor folge [Eine Haupt-Vorlage bearbeiten](/tutorials/anpassung-der-hauptvorlage).
 
 Nimm eine E-Mail mit dem gemeinsamen Kopfbereich als Beispiel. Prüfe nach der Änderung zusätzlich eine zweite Kampagne, die dieselbe Vorlage verwendet.
 

@@ -42,7 +42,7 @@ metadata:
 #  last_modified: true
 ---
 
-A café buys filters as a guest, then opens a trade account using the same email address. Its orders may now sit under several customer records. MailBeez can find accounts that share an address and bring their records together. If several people use the café’s mailbox, inspect the proposed matches especially carefully.
+MailBeez can find guest and customer accounts that share an email address and merge their records. Review the matches first, especially when several people use the same inbox.
 
 ## Review matches before allowing a merge
 
@@ -53,7 +53,7 @@ Open **System → Extensions → Add-ons → Customer data and content** and sel
 [doc-step]
 **Inspect the shop tables and a sample match**
 
-Choose **Check tables** to see whether the add-on recognizes the tables in your shop. Enable **Simulate account aggregation**. Compare a proposed match with the café’s guest purchases and customer account before allowing changes.
+Choose **Check tables** to see whether the add-on recognizes the tables in your shop. Enable **Simulate account aggregation**. Compare a proposed match with the guest purchases and customer account for that address before allowing changes.
 [/doc-step]
 
 [doc-step]

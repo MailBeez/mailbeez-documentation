@@ -47,7 +47,7 @@ metadata:
 In V5 kannst du unter [Externe Dienste](/extensions/integrationen) eine Bewertungsintegration auswählen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Zeige Bewertungen aus der Integration [Bewertungen von Trusted Shops importieren](/configbeez/integrations/config_trustedshops_rss_importer) in E-Mails mit dem früheren Vorlagensystem. Prüfe zuerst, ob Bewertungen vorliegen. Installiere und aktiviere anschließend das Anzeigemodul.
+In der Bestellung bestätigt dein Shop, welche Artikel unterwegs sind. In einer späteren Nachricht möchtest du auch eine Bewertung von Trusted Shops zeigen. Zeige Bewertungen aus der Integration [Bewertungen von Trusted Shops importieren](/configbeez/integrations/config_trustedshops_rss_importer) in E-Mails mit dem früheren Vorlagensystem. Prüfe zuerst, ob Bewertungen vorliegen. Installiere und aktiviere anschließend das Anzeigemodul.
 
 Vergleiche eine angezeigte Bewertung mit dem verbundenen Trusted-Shops-Profil. So kannst du einen Fehler bei Feed oder Shopzuordnung von einem Darstellungsproblem in der Vorlage unterscheiden.
 

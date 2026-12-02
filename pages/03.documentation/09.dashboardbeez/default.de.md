@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-Gehe von dem Widget aus, das du auf dem früheren Dashboard siehst. Eine Kennzahlenanzeige vergleicht eine Kampagne mit ihrem Ziel, das Ereignisprotokoll zeigt einzelne Vorgänge. Aktuelle Ergebnisse findest du unter [MailBeez](/mailbeez-results).
+Wenn du eine Anzeige auf dem früheren Dashboard einordnen möchtest, suche unten den Namen des Widgets, das du gerade vor dir hast. Eine Kennzahlenanzeige vergleicht eine Kampagne mit ihrem Ziel, das Ereignisprotokoll zeigt einzelne Vorgänge. Aktuelle Ergebnisse findest du unter [MailBeez](/mailbeez-results).
 
 ## Anleitungen
 

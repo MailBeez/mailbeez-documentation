@@ -41,7 +41,7 @@ metadata:
 To configure campaign link parameters in V5, open [Tracking Codes](/configbeez/tracking-codes). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Read visits attributed to a campaign in the historical Google Analytics profile linked to this widget. It needs the earlier Analytics integration and its storefront tracking. The following steps describe that generation of the Google API Console.
+To trace a visit attributed to one of your campaigns, start with the Google Analytics profile the older widget was connected to. It needs the earlier Analytics integration and its storefront tracking. The following steps describe that generation of the Google API Console.
 
 Use the date and campaign name from an actual email when reading the chart. Several messages may point to the same shop landing page.
 

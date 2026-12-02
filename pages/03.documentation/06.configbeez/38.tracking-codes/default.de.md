@@ -11,7 +11,7 @@ taxonomy:
 
 Ergänze Kampagnenlinks um die Parameter deines Analysedienstes. So kannst du dort die Besuche aus einer E-Mail wiederfinden. Öffne **System → Konfiguration → Tracking-Codes**.
 
-Gib jeder Kampagne einen eindeutigen Namen. So kann dein Team Zugriffe aus mehreren E-Mails auf dieselbe Shopseite unterscheiden.
+Verlinken zwei E-Mails auf dasselbe Probierpaket, gib den Kampagnen unterschiedliche Namen, etwa „Frühjahrsnewsletter“ und „Nachbestellung“. Im Bericht kannst du dann erkennen, über welche E-Mail jemand auf die Produktseite kam.
 
 1. Wähle **Nur Shop-Links**, wenn ausschließlich Links zum Shop die Parameter erhalten sollen. Mit **Alle Links** beziehst du andere Ziele ein.
 2. Prüfe die Abfrageparameter und **Links in Text-E-Mails kennzeichnen**. Ist eine Anbieterintegration installiert, findest du ihre Einstellungen darunter.

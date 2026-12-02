@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Under **System → Extensions → External services**, **All** shows the connections installed in your shop. Choose the provider for the task at hand. The categories depend on the services installed.
+Look under **System → Extensions → External services** to see whether your review provider is connected. **All** lists the installed connections. The categories you see depend on which services are installed.
 
 External service settings are hidden in a hosted account. If you want to import reviews, for example, ask MailBeez Services which connection is available for your shop.
 

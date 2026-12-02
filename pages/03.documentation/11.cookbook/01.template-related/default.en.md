@@ -20,7 +20,7 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Earlier MailBeez versions"]
-[Browse the legacy reference](/legacy).
+To insert a date or coupon code into a V5 email, find the field in the [template field reference](/content/template-fields). The examples below are for earlier templates. [Legacy reference](/legacy).
 [/doc-callout]
 
 <span id="date-format"></span><span id="issue"></span>To show a coupon expiry date consistently in an older Smarty template, format the supplied date field where the voucher appears. A numeric format works even when the server locale changes.

@@ -9,7 +9,7 @@ taxonomy:
 [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Look under `mailhive/` in an older shop installation. Use the directory for the task you are maintaining.
+Looking for the template behind one campaign, or for the files that run MailBeez itself? Look under `mailhive/` in an older shop installation. Use the directory for the task you are maintaining.
 
 When tracking down a change, start with what it affects. A change to one campaign points to its module folder, while shared behavior can involve several modules.
 

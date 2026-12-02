@@ -27,10 +27,8 @@ metadata:
 ---
 
 [doc-callout type="note" title="Installation für frühere Shopversionen"]
-Vergleiche die Version in deiner Shopverwaltung mit der hier genannten. Weicht sie ab, suche dein Installationspaket unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
+Prüfe zuerst die GX-Version in der Shopverwaltung. Die Übersicht [Installation](/grundlagen/installation) führt dich zu den unterstützten Shops. Vorhandene ältere Installationen sind in der [Referenz für ältere Versionen](/legacy) beschrieben.
 [/doc-callout]
-
-Prüfe zuerst die GX-Version in der Shopverwaltung.
 
 Die GX-Version bestimmt, ob du Dateien brauchst und über welches Menü du MailBeez öffnest. Weicht dein Menü von der Anleitung ab, prüfe die vollständige GX-Version.
 

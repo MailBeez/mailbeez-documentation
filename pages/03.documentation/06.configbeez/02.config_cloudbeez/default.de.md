@@ -21,7 +21,7 @@ metadata:
     author: admin
 ---
 
-Fehlt dir ein Modul, für das du eine Lizenz hast? Prüfe, auf welche Shopdomain die Lizenz ausgestellt ist. Halte Domain und Modulnamen bereit. An der Domain erkennst du, ob die Lizenz zum Testshop oder zum Live-Shop gehört.
+Du hast ein Modul gekauft, findest es aber in deinem Shop nicht wieder. Gehe von genau dem Shop aus, in dem du es einsetzen möchtest. Prüfe, auf welche Shopdomain die Lizenz ausgestellt ist. Halte Domain und Modulnamen bereit. An der Domain erkennst du, ob die Lizenz zum Testshop oder zum Live-Shop gehört.
 
 Öffne **System → Konfiguration** und wähle **CloudLoader & Lizenzen**.
 

@@ -40,7 +40,7 @@ metadata:
 [doc-step]
 **Installationsanleitung auswählen**
 
-Ist dein Shop bereits mit MailBeez verbunden, öffne direkt das Dashboard wie in Schritt 3 beschrieben. Andernfalls wähle unter [Installation](/grundlagen/installation) dein Shopsystem.
+Wenn sich MailBeez in deinem Shop bereits öffnen lässt, kannst du direkt beim Dashboard in Schritt 3 einsteigen. Andernfalls wähle unter [Installation](/grundlagen/installation) dein Shopsystem.
 
 Für [Shopify](/grundlagen/installation/shopify), [WooCommerce](/grundlagen/installation/woocommerce), [JTL-Shop](/grundlagen/installation/jtl-shop) und [Shopware](/grundlagen/installation/shopware) ist eine gehostete Anbindung geplant. Über die jeweilige Anleitung kannst du Beratung und ein Angebot anfragen. MailBeez Services bestätigt die Verfügbarkeit und liefert nach der Beauftragung den Connector.
 

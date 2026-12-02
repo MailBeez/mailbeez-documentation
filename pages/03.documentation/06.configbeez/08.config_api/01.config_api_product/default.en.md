@@ -9,10 +9,10 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Earlier module settings"]
-For settings in the current app, start with [System](/app-system). [Browse the legacy reference](/legacy).
+If you’re connecting a new system to V5, check your shop’s [API settings](/configbeez/config_api) first. The endpoint below belongs to the earlier product API. [Legacy reference](/legacy).
 [/doc-callout]
 
-Display reviews beside a product mentioned on another page of your shop. The private product-reviews endpoint can return review records or HTML rendered by a shop template. Call it from your server so the API key stays out of the page source.
+A buying guide introduces one of your products. Showing a review beside it can answer a reader’s question without sending them to another page. The private product-reviews endpoint can return review records or HTML rendered by a shop template. Call it from your server so the API key stays out of the page source.
 
 Choose HTML when the shop should control the review layout. Choose review records when the page calling the endpoint already has its own presentation for reviews.
 

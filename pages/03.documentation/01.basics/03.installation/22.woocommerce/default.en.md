@@ -6,7 +6,7 @@ taxonomy:
     category: docs
 ---
 
-A connector is planned to link your WooCommerce store to MailBeez.io. MailBeez Services can confirm availability for your WordPress installation during the consultation.
+To invite a WooCommerce buyer to review their order, MailBeez.io needs the order details from your store. A connector is planned for that purpose. MailBeez Services can confirm availability for your versions of WordPress and WooCommerce.
 
 ## Request a connection
 

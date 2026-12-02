@@ -38,7 +38,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Earlier dashboard widget"]
-For the current workspace, open the [V5 dashboard guide](/dashboard). [Browse the legacy reference](/legacy).
+Opening MailBeez for the first time? The [getting started guide](/quickstart) takes you through a first test. This widget provided the introduction in older versions. [Legacy reference](/legacy).
 [/doc-callout]
 
 The introduction widget linked to tutorials for the earlier dashboard. If you are setting up a V5 shop, follow [Getting started](/guide-to-getting-started) from installation through to the first recorded send.

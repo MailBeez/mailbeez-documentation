@@ -37,10 +37,10 @@ metadata:
 ---
 
 [doc-callout type="note" title="Installation für frühere Shopversionen"]
-Vergleiche die Version in deiner Shopverwaltung mit der hier genannten. Weicht sie ab, suche dein Installationspaket unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
+Verwende das Installationspaket für Gambio GX 1.x. Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Verwende das Installationspaket für Gambio GX 1.x. MailBeez legt eigene Tabellen an.
+MailBeez legt eigene Tabellen an.
 
 Bei GX 1.x ergänzt du den Menüeintrag von Hand. Bewahre die geänderte Datei auf, damit du den Eintrag nach einem Shopupdate wiederherstellen kannst.
 

@@ -41,6 +41,6 @@ metadata:
 Choose a flow for a current shop under [Automations](/mailbeez). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-The Brand Fans proposal described emailing repeat buyers when a brand added products. It defined repeat buying by the number of different products or units purchased from that brand and proposed an interval between updates. The available material documents the design stage only.
+If someone keeps coming back for the same brand, they might like a note when it releases something new. That was the idea behind the Brand Fans proposal. It defined repeat buying by the number of different products or units purchased from that brand and proposed an interval between updates. The available material documents the design stage only.
 
 The proposal makes a distinction between buying a brand once and showing repeated interest in it. Keep that distinction in mind when interpreting the older design notes.

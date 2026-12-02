@@ -14,7 +14,7 @@ taxonomy:
 For mailings you prepare in V5, use the [Newsletter guide](/mailbeez/newsletter). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Choose the system where the historical newsletter was prepared before editing its audience or content. An existing Newsletter2Go connection could deliver a MailBeez mailing or supply shop data to a mailing created in Newsletter2Go.
+With an older newsletter, first establish where your team prepared that edition. That’s where you should check its audience and content before making changes. An existing Newsletter2Go connection could deliver a MailBeez mailing or supply shop data to a mailing created in Newsletter2Go.
 
 - **Mailing prepared in MailBeez**<br>
   MailBeez generated the email and handed it to Newsletter2Go for delivery. The integration processed bounce information.

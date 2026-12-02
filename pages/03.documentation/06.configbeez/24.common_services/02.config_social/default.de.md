@@ -36,7 +36,7 @@ metadata:
 Einstellungen in der aktuellen App findest du unter [System](/app-system). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-<span id="social-sharing-in-emails"></span>Ergänze bei jedem Produkt einer früheren E-Mail-Vorlage einen Link zum Teilen. Das Modul erzeugte Links für die damals eingerichteten Dienste, darunter Facebook, Twitter und Google+. Prüfe das heute noch verwendete Ziel.
+<span id="social-sharing-in-emails"></span>Eine Kundin entdeckt in deiner E-Mail ein Produkt, das sie einer Freundin zeigen möchte. Ergänze bei jedem Produkt einer früheren E-Mail-Vorlage einen Link zum Teilen. Das Modul erzeugte Links für die damals eingerichteten Dienste, darunter Facebook, Twitter und Google+. Prüfe das heute noch verwendete Ziel.
 
 Öffne den Teilen-Link zu einem gut erkennbaren Produkt. Auf der Zielseite oder im Dialog sollte sichtbar sein, welchen Artikel der Empfänger gerade teilen möchte.
 

@@ -50,7 +50,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Kunde bestellt ein Ersatzventil für seine Kaffeemaschine. Dein Lieferant erwartet das Teil erst in zwei Wochen. Eine kurze Nachricht mit Artikel, voraussichtlichem Termin und Kontaktmöglichkeit erspart dem Kunden eine Nachfrage.
+Ein Kunde wartet auf ein Ersatzventil für seine Kaffeemaschine. Dein Lieferant erwartet das Teil erst in zwei Wochen. Bevor der Kunde nachfragen muss, kann MailBeez ihm schreiben, welches Teil fehlt und wann du damit rechnest. Gib dem Kunden die Möglichkeit zu antworten, falls zwei Wochen zu lang sind.
 
 Der Flow kann den Rückstand melden, über einen geänderten Verfügbarkeitstermin informieren und regelmäßig schreiben, solange die Bestellung im Rückstand ist. Für den Termin in der E-Mail zählt das beim Artikel hinterlegte Datum.
 
@@ -62,7 +62,9 @@ Der Flow kann den Rückstand melden, über einen geänderten Verfügbarkeitsterm
 [doc-step]
 **Festlegen, wer den Rückstand kennzeichnet**
 
-Wähle unter **Benachrichtigen bei** den Status, mit dem dein Shop Bestellungen im Rückstand kennzeichnet. Vergibt dein Team ihn von Hand, lass **Automatisch prüfen** leer. Für die automatische Prüfung wählst du die zu prüfenden Bestellstatus und unter **Bei Rückstand setzen** den Rückstandsstatus aus. Dieser muss auch unter **Benachrichtigen bei** ausgewählt sein.
+Wähle unter **Benachrichtigen bei** den Status, mit dem dein Shop Bestellungen im Rückstand kennzeichnet. Setzt dein Team den Rückstandsstatus von Hand, lasse **Automatisch prüfen** leer.
+
+Für die automatische Prüfung wählst du die zu prüfenden Bestellstatus und unter **Bei Rückstand setzen** den Rückstandsstatus aus. Wähle denselben Rückstandsstatus auch unter **Benachrichtigen bei**.
 [/doc-step]
 [doc-step]
 **Zeitpunkte für Nachrichten wählen**

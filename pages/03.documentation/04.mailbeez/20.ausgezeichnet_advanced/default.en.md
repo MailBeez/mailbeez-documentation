@@ -46,7 +46,7 @@ metadata:
     author: admin
 ---
 
-You ship ceramic mixing bowls at home and abroad. A local buyer may have unpacked the bowls a week after dispatch while an international parcel is still in transit. Give both buyers time to receive the goods before inviting them to review your shop on AUSGEZEICHNET.org.
+If you ship ceramic mixing bowls, the right time to ask for a review depends partly on how far the parcel has to travel. A local buyer may have unpacked the bowls a week after dispatch while an international parcel is still in transit. Give both buyers time to receive the goods before inviting them to review your shop on AUSGEZEICHNET.org.
 
 ## Set up the flow
 

@@ -49,7 +49,7 @@ metadata:
     author: admin
 ---
 
-A buyer received a voucher for their next order of coffee beans. It expires next week, and the code is buried in an old email. A reminder can put the original code, expiry date and reorder link together so they can use the offer in time.
+“Didn’t I have a coupon for those beans?” If the code expires next week, MailBeez can save your customer a search through their inbox. Send a reminder with the original code, the expiry date and a link to the beans.
 
 MailBeez looks for issued coupons with time left to redeem them. It checks the permitted uses for the code and recipient. Sending a reminder leaves the original discount and expiry in place.
 
@@ -68,7 +68,7 @@ For a reminder about a week ahead, enter 5 under **Minimum remaining validity** 
 
 If the coupon is valid only on coffee beans, enter “Valid on coffee beans only” in the **Description** field of the [coupon template](/configbeez/common_services/config_coupon_engine). Each coupon generated from that template carries this text.
 
-Add `[[$coupon_description]]` next to the code and expiry date in the reminder email. The shopper will see the terms for their own coupon there.
+In the email editor, insert the coupon description field next to the code so the customer can see which products the discount covers.
 [/doc-step]
 [doc-step]
 **Preview the reminder**

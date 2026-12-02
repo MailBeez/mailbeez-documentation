@@ -46,7 +46,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Kochgeschirrshop bittet einen Teil seiner Käufer um eine Bewertung bei Google, den anderen bei AUSGEZEICHNET.org. Erfüllt eine Bestellung die Bedingungen beider Einladungsflows, könnte der Käufer zwei E-Mails bekommen. Mit einer Verteilungsregel legst du fest, welcher Anteil der Bestellungen an welchen Dienst geht.
+Mit einer Verteilungsregel legst du fest, welcher Anteil der Bestellungen eine Einladung für welchen Bewertungsdienst auslöst. So kannst du mehrere Dienste nutzen, wenn dieselbe Bestellung für mehrere Einladungen infrage kommt.
 
 ## Festlegen, was beim selben Dienst bleiben soll
 

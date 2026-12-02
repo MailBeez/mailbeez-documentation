@@ -51,10 +51,10 @@ metadata:
 ---
 
 [doc-callout type="note" title="Früheres Kampagnenmodul"]
-Für einen aktuellen Shop wählst du den Flow unter [Automatisierung](/mailbeez). [Zur Referenz für ältere Versionen](/legacy).
+Richtest du einen Geburtstagsgruß in V5 ein, wähle den [Geburtstagsflow](/mailbeez/coupon_birthday). Hier findest du die Einstellungen für das frühere Modul. [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Für einen Gruß am Geburtstag brauchst du ein Kundenkonto mit Geburtsdatum und ein passendes Versandfenster. Mit einem größeren Zeitfenster sind auch frühere oder nachträgliche Grüße möglich.
+Soll dein Gruß am Geburtstag selbst ankommen, oder darf er schon ein paar Tage vorher kommen, damit noch Zeit zum Einlösen eines Gutscheins bleibt? Für einen Gruß am Geburtstag brauchst du ein Kundenkonto mit Geburtsdatum und ein passendes Versandfenster. Mit einem größeren Zeitfenster sind auch frühere oder nachträgliche Grüße möglich.
 
 Verschickt dein Team Geburtstagsgrüße nur werktags, entscheide zuerst, ob du zu einem Geburtstag am Samstag noch am Montag gratulieren möchtest.
 

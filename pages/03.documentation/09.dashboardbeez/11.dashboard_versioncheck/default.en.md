@@ -41,6 +41,6 @@ metadata:
 To look up release notes in V5, open [Changelog](/changelog). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Compare the installed framework and add-on versions with the versions in the older update widget. Before changing the framework, check [Updating the MailBeez Core System](/basics/updates) for that installation. For license and package details in V5, see [CloudLoader & licenses](/configbeez/config_cloudbeez).
+Is the available update for the framework or for an add-on? Match the package named in the older update widget to the version of that package in your shop. Before changing the framework, check [Updating the MailBeez Core System](/basics/updates) for that installation. For license and package details in V5, see [CloudLoader & licenses](/configbeez/config_cloudbeez).
 
 In a shop with several add-ons, write down the particular component named by the widget. The framework and an individual module can have different version numbers.

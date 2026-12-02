@@ -23,7 +23,7 @@ metadata:
     author: admin
 ---
 
-If a logo or footer appears in several campaigns, check which shared template those emails use before editing an individual message.
+The main template controls the appearance shared by your emails. Changing its logo or footer updates every campaign that uses that template.
 
 For example, change a shared footer once if several campaigns need a new address. To change the wording of a single invitation, look at that campaign’s message.
 

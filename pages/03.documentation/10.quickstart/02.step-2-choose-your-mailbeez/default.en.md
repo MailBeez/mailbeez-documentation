@@ -36,9 +36,9 @@ metadata:
 #  last_modified: true
 ---
 
-Choose an event you can reproduce, such as a new registration or a test order reaching the shipped status. A test email lets you check the message itself. To check whether the flow selects the right recipient, you’ll also need a matching event in the shop.
+Start with a ready-made MailBeez flow. Choose [Welcome new customers](/mailbeez/create_account) to introduce your shop when someone opens an account. Choose [Win back inactive customers](/mailbeez/winback_advanced) to invite past buyers back after a break between orders.
 
-1. Open **Campaigns → Automations → MailBeez Flows**. Choose the matching flow. If it is missing, **Add Automation** shows modules available for your shop.
-2. Check who qualifies and when the first email can go out. For a review request, allow time for the order to reach the buyer.
-3. Preview the email, send a test to your own inbox and try its main link.
-4. Before triggering the event, check the mode and inbox for the scheduled run in [Simulation Mode](/configbeez/config_simulation). Trigger the event in your shop and note the time. Once the wait ends, [check the next scheduled run](/quickstart/step-3-set-forget).
+1. **Choose your flow.** Open **Campaigns → Automations → MailBeez Flows** and select one of the two flows. **Add Automation** shows other flows available for your shop.
+2. **Set the timing.** Open **Options → Configure**. For a welcome email, set the wait after registration to 0 if you want MailBeez to send the greeting on the next scheduled run. For a win-back email, choose an interval that fits how often customers reorder, such as 90 days after their last order shipped.
+3. **Customise the email template.** Open the message in the email editor and edit the subject line and text. In a welcome email, introduce your team and tell new customers how to get in touch. In a win-back email, you might link to products your customers regularly reorder.
+4. **Check the message.** Send a test email to your inbox, read it and try the link. Then check which inbox is set in [Simulation Mode](/configbeez/config_simulation) before you [verify the next scheduled run](/quickstart/step-3-set-forget).

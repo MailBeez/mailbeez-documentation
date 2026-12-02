@@ -46,7 +46,7 @@ metadata:
     author: admin
 ---
 
-Imagine you operate a cookware shop and a separate trade storefront. A buyer orders a cast-iron pan from the cookware shop. When they open your Trusted Shops invitation, they should recognise the same store name they saw at checkout. The configured Trusted Shops ID determines which store they review.
+If you sell cookware through a retail shop and a separate trade storefront, you’ll want each buyer’s review to reach the shop they actually used. A buyer orders a cast-iron pan from the cookware shop. When they open your Trusted Shops invitation, they should recognise the same store name they saw at checkout. The configured Trusted Shops ID determines which store they review.
 
 ## Set up the flow
 

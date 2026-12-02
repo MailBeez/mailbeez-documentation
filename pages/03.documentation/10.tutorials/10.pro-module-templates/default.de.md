@@ -21,7 +21,9 @@ taxonomy:
 In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen E-Mail-Rahmen ändern. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-<span id="aufbau-der-vorlagen"></span>Bearbeite die Modulvorlage, wenn sich der Inhalt einer einzelnen Kampagne ändern soll. Im früheren Editor fügt die gemeinsame Hauptvorlage diese Nachricht bei `{$body}` ein. Die Modulvorlage kann eine Produktliste einbinden, etwa mit `{$list_engine.productlist}`. Den heutigen [Geburtstagsflow](/mailbeez/coupon_birthday) beschreibt die V5-Anleitung. Für Änderungen am gemeinsamen Kopfbereich siehe [Eine Haupt-Vorlage bearbeiten](/tutorials/anpassung-der-hauptvorlage).
+<span id="aufbau-der-vorlagen"></span>Bearbeite die Modulvorlage, wenn sich der Inhalt einer einzelnen Kampagne ändern soll. Im früheren Editor fügt die gemeinsame Hauptvorlage diese Nachricht bei `{$body}` ein. Die Modulvorlage kann eine Produktliste einbinden, etwa mit `{$list_engine.productlist}`. Den heutigen [Geburtstagsflow](/mailbeez/coupon_birthday) beschreibt die V5-Anleitung.
+
+Für Änderungen am gemeinsamen Kopfbereich siehe [Eine Haupt-Vorlage bearbeiten](/tutorials/anpassung-der-hauptvorlage).
 
 Verwende in der Vorschau Text in realistischer Länge. Eine Zeile mit kurzem Beispielnamen kann bei einem langen Kundennamen ganz anders umbrechen.
 

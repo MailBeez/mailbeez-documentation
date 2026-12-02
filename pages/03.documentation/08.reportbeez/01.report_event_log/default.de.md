@@ -41,7 +41,7 @@ metadata:
 In V5 kannst du unter [Versand & Status](/sending-status) eine einzelne Zustellung prüfen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Suche nach Start und Ende desselben Laufs, bevor du eine fehlende E-Mail untersuchst. Ein regulärer Lauf beginnt mit `MAILHIVE_RUN_INIT` und endet mit `MAILHIVE_RUN_COMPLETE`. Bei einer Test-E-Mail heißen die Ereignisse `MAILHIVE_TEST_INIT` und `MAILHIVE_TEST_COMPLETE`. Fehlt der Abschluss, prüfe das Protokoll für diesen Zeitpunkt.
+Ein Lauf ist im Protokoll aufgetaucht, aber der erwartete Versand fehlt. Hat MailBeez den Lauf überhaupt beendet? Suche im Protokoll nach dem passenden Paar von Einträgen. Ein regulärer Lauf beginnt mit `MAILHIVE_RUN_INIT` und endet mit `MAILHIVE_RUN_COMPLETE`. Bei einer Test-E-Mail heißen die Ereignisse `MAILHIVE_TEST_INIT` und `MAILHIVE_TEST_COMPLETE`. Fehlt der Abschluss, prüfe das Protokoll für diesen Zeitpunkt.
 
 Lies die Ereignisse unmittelbar vor und nach der auffälligen Stelle. So lässt sich ein abgebrochener Lauf von einem abgeschlossenen Lauf ohne passende Empfänger unterscheiden.
 

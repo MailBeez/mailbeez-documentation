@@ -46,6 +46,8 @@ metadata:
 Choose a flow for a current shop under [Automations](/mailbeez). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Credit a Zen Cart customer after a qualifying review. This earlier module needs Numinix Store Credit & Reward Points. For periodic messages about credit that remains unused, see [Numinix Store Credit: Balance Reminder](/mailbeez/numinix-store-credit-balance-reminder).
+A customer expects to see credit in their account after leaving a review. Start by checking whether the shop has recorded that review. This earlier module needs Numinix Store Credit & Reward Points.
+
+For periodic messages about credit that remains unused, see [Numinix Store Credit: Balance Reminder](/mailbeez/numinix-store-credit-balance-reminder).
 
 Look at the customer’s store credit balance when checking a reward. That is where the customer would use the value on a later purchase.

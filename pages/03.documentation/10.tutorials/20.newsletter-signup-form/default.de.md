@@ -17,7 +17,9 @@ taxonomy:
     tag: [pro]
 ---
 
-Deine Rösterei hat eine eigene Seite für den monatlichen Newsletter. Hier können Besucher neue Kaffees und Brühtipps abonnieren, auch ohne Kundenkonto. Du gestaltest das Formular passend zum Shop. MailBeez verschickt die E-Mail mit dem Bestätigungslink. Möchtest du das fertige Formular verwenden, folge der Anleitung [Anmeldeformular einbinden](/contacts/signup-confirmation#anmeldeformular).
+Deine Rösterei hat eine eigene Seite für den monatlichen Newsletter. Hier können Besucher neue Kaffees und Brühtipps abonnieren, auch ohne Kundenkonto. Du gestaltest das Formular passend zum Shop. MailBeez verschickt die E-Mail mit dem Bestätigungslink.
+
+Möchtest du das fertige Formular verwenden, folge der Anleitung [Anmeldeformular einbinden](/contacts/signup-confirmation#anmeldeformular).
 
 Du brauchst Newsletter Profi ab Version 3.72 mit der öffentlichen [Newsletter-API](/configbeez/config_api/mb_newsletter_api) und Zugriff auf HTML und JavaScript der Anmeldeseite.
 
@@ -25,7 +27,7 @@ Du brauchst Newsletter Profi ab Version 3.72 mit der öffentlichen [Newsletter-A
 
 ## Themen und Bestätigungsmail vorbereiten
 
-1. Öffne **Kontakte → Themen**. Suche die beiden Themen, die du im Formular anbietest, oder lege sie an. Notiere ihre IDs. Im Beispiel steht `1,3` für neue Kaffees und Brühtipps. Ersetze die Zahlen durch deine IDs. Verschickst du einen Newsletter ohne Themenauswahl, lass das Feld `topic_ids` weg.
+1. Öffne **Kontakte → Themen**. Suche die beiden Themen, die du im Formular anbietest, oder lege sie an. Notiere ihre IDs. Im Beispiel steht `1,3` für neue Kaffees und Brühtipps. Ersetze die Zahlen durch deine IDs. Verschickst du einen Newsletter ohne Themenauswahl, lasse das Feld `topic_ids` weg.
 2. Öffne **Kontakte → Anmeldung** und prüfe die Bestätigungsmail für Interessenten und Kunden. An der E-Mail-Adresse erkennt MailBeez, welcher Ablauf passt. Frage im Formular nur nach der Adresse und der Einwilligung. Nach der Bestätigung können Interessenten auf der Standardseite ihren Namen ergänzen. Bei Kunden gelten die Angaben im Shopkonto.
 
 <span id="erstellen-eines-anmeldeformulares"></span>

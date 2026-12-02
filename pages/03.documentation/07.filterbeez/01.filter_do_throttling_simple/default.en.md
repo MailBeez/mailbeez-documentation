@@ -45,7 +45,7 @@ metadata:
 #  last_modified: true
 ---
 
-Your delivery provider allows 600 emails per hour. You have 300 backorder updates to send after a shipment arrives. With one run and a target of 600 an hour, allow roughly half an hour for those messages. If two runs send at the same time, their rates add up.
+Suppose your provider accepts up to 600 emails an hour. How quickly can MailBeez work through your next mailing? You have 300 backorder updates to send after a shipment arrives. With one run and a target of 600 an hour, allow roughly half an hour for those messages. If two runs send at the same time, their rates add up.
 
 ## Pace one processing run
 

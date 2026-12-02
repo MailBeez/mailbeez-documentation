@@ -30,7 +30,7 @@ metadata:
 In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen E-Mail-Rahmen ändern. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Begrenze die Bildauswahl auf den Ordner, den du für E-Mails nutzt. Bei vielen Shopbildern kann die Auswahl dadurch schneller laden.
+Dauert es lange, bis du beim Bearbeiten eines Newsletters das richtige Bild findest? Begrenze die Bildauswahl auf den Ordner, den du für E-Mails nutzt. Bei vielen Shopbildern kann die Auswahl dadurch schneller laden.
 
 - **Ausgangsverzeichnis für Bilderverwaltung**<br>
   Gib einen Pfad relativ zum Shopverzeichnis ein. Öffne anschließend die Bildverwaltung und prüfe, ob die gewünschten Bilder erreichbar sind.

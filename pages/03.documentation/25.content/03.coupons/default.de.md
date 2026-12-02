@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-In der Gutscheinvorlage legst du Wert und Bedingungen eines Angebots fest. Kann ein Käufer seinen Gutschein nicht einlösen, frag nach dem Code und dem Tag, an dem er ihn verwenden wollte. So kannst du genau diesen Gutschein nachschlagen und seine Gültigkeit prüfen.
+In der Gutscheinvorlage legst du fest, wie viel Rabatt du anbietest und für welche Artikel der Gutschein gilt. Meldet sich später ein Käufer, weil sein Gutschein nicht funktioniert, bitte ihn um den Code aus seiner E-Mail und den Tag des Einlöseversuchs. Damit kannst du genau den Gutschein prüfen, den er vor sich hat.
 
 1. Öffne **Inhalte → Gutscheine → Vorlagen** und wähle die Vorlage für den Rabatt.
 2. Prüfe Wert, Einschränkungen und Gültigkeit, bevor du die Vorlage in einer Kampagne verwendest.

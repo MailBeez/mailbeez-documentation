@@ -49,7 +49,7 @@ metadata:
     author: admin
 ---
 
-A buyer unpacks a set of wine glasses. All six survived the journey, and support answered their delivery question the same afternoon. That’s useful feedback for someone deciding whether to buy from your shop. This flow invites the buyer to leave a store review on your own site.
+A buyer orders six wine glasses from you. The glasses arrive intact, and your team answers a delivery question the same afternoon. If you’d like to hear how the purchase went from the buyer’s side, MailBeez can email an invitation linking to the store review form on your website.
 
 Set up [store reviews](/configbeez/config_shopvoting) first so there is a form to receive the feedback. For comments on the glasses themselves, use [Ask for product reviews](/mailbeez/review_advanced).
 

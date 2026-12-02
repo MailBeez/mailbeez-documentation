@@ -20,7 +20,7 @@ taxonomy:
 To change the shared email layout in V5, open [Main Templates](/content/main-templates). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-To change the message inside one campaign, follow [Setting up the module templates](/tutorials/setting-up-module-templates).
+To reword a review invitation while keeping its usual header and footer, edit the content of that campaign. Follow [Setting up the module templates](/tutorials/setting-up-module-templates) in the earlier editor.
 
 > [!TIP]
 > [content-inject path="/content_blocks/pro_template_manager" /]

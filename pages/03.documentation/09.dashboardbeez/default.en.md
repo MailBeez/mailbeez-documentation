@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-Start with the widget you see on the historical dashboard. A gauge compares one campaign with its target, while the event log shows individual processing events. For current results, see [MailBeez](/mailbeez-results).
+If you’re trying to make sense of a figure on the older dashboard, look below for the name of the widget you’re looking at. A gauge compares one campaign with its target, while the event log shows individual processing events. For current results, see [MailBeez](/mailbeez-results).
 
 ## Guides
 

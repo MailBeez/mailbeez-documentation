@@ -43,7 +43,7 @@ author:
     name: admin
 ---
 
-A parts supplier sends payment reminders on Tuesday mornings while its accounts team is available to answer replies. Give that module a Tuesday window from 8 to 9 a.m. A processing run at 8:30 can pick it up. A run at 9:30 is already outside the window.
+You run a parts business and want someone in accounts to be available when buyers reply to payment reminders. Tuesday morning works for your team. Give that module a Tuesday window from 8 to 9 a.m. A processing run at 8:30 can pick it up. A run at 9:30 is already outside the window.
 
 ## Give a module a sending window
 

@@ -11,10 +11,10 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Installation for earlier shop releases"]
-Check the version in your shop admin. For a different release, look under [Installation](/basics/installation) or in the [legacy reference](/legacy).
+Use the installer for Gambio GX 2.x before 2.3. If your shop runs a different version, choose the matching [installation guide](/basics/installation). For older packages and modules, see the [legacy reference](/legacy).
 [/doc-callout]
 
-Use the installer for Gambio GX 2.x before 2.3. MailBeez creates its own tables. From 2.3 onwards, use the bundled integration described in [Gambio](/basics/installation/common-gambio).
+MailBeez creates its own tables. From 2.3 onwards, use the bundled integration described in [Gambio](/basics/installation/common-gambio).
 
 [plugin:content-inject](/content_blocks/download_installer)
 

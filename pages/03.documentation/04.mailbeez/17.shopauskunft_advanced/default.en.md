@@ -46,7 +46,7 @@ metadata:
     author: admin
 ---
 
-A furniture shop sends a flat-packed oak table by freight. The buyer can review the delivery and packaging once the boxes have arrived. A Shopauskunft invitation ten days after dispatch may suit that order better than an email on the day it leaves the warehouse.
+You’re sending a flat-packed oak table by freight. On dispatch day the buyer has little to say about the delivery. If transit usually takes a week, you might have MailBeez send the Shopauskunft invitation ten days after dispatch. That also gives the buyer time to open the boxes.
 
 MailBeez builds the link for your Shopauskunft account. With a configured shop ID, it includes the order number, customer number and order email in the link. Use a test customer when checking the destination.
 

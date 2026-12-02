@@ -45,6 +45,8 @@ metadata:
 In V5 kannst du unter [Flows & Newsletter](/mailbeez-results/flows-newsletters) Ergebnisse verschiedener Kampagnen vergleichen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Verfolge eine Empfehlung von der Einladung über die Bestellung des Freundes bis zur Prämie. Fehlt eine erwartete Bestellung, vergleiche ihren Status mit den Bedingungen in [Neukunden-Gewinnungssystem "ReferralHoney"](/mailbeez/coupon_referral_honey).
+Eine Käuferin hat deinen Shop weiterempfohlen. Ihr Freund hat bestellt, doch die erwartete Prämie fehlt. Verfolge eine Empfehlung von der Einladung über die Bestellung des Freundes bis zur Prämie.
 
-Ist die Einladung erfasst, aber die Prämie fehlt? Schau nach, ob die Bestellung des Freundes schon den nötigen Status erreicht hat.
+Fehlt eine erwartete Bestellung, vergleiche ihren Status mit den Bedingungen in [Neukunden-Gewinnungssystem "ReferralHoney"](/mailbeez/coupon_referral_honey).
+
+Ist die Einladung erfasst, aber die Prämie fehlt? Schaue nach, ob die Bestellung des Freundes schon den nötigen Status erreicht hat.

@@ -47,7 +47,7 @@ author:
     name: admin
 ---
 
-A buyer opens your brewing guide in an email app that hides images. A browser link lets them read a copy of the message you sent, including their own coupon and order details. Use a message addressed to yourself whenever you show someone how the link works.
+A browser link lets recipients open the email outside their inbox. The browser version includes personal content such as coupons and order details. Use an email addressed to yourself for demonstrations.
 
 ## Decide how long a browser link should work
 

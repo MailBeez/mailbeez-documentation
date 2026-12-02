@@ -33,7 +33,7 @@ metadata:
 To change the shared email layout in V5, open [Main Templates](/content/main-templates). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Configure where the older visual editor finds images, writes cached files and previews mobile layouts. These settings apply to the modules that share the editor.
+If a photo is missing in the older visual editor, check which image folder it uses. You can also set where it caches generated files and which screen widths to use for previews. These settings apply to the modules that share the editor.
 
 An original image and a generated preview serve different purposes. Identify the source folder before cleaning up or changing any directory used for cached images.
 

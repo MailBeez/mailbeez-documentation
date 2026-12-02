@@ -49,7 +49,7 @@ Wähle zuerst dein Shopsystem. Bei GambioCloud aktivierst du die mitgelieferte A
 
 ## Geplante SaaS-Anbindungen
 
-Für diese Shopsysteme ist eine Anbindung an MailBeez.io geplant. Frag bei MailBeez Services nach, ob die Anbindung für deinen Shop verfügbar ist. Du erhältst eine Beratung und ein Angebot. Nach der Beauftragung bekommst du den passenden Connector.
+Für diese Shopsysteme ist eine Anbindung an MailBeez.io geplant. Frage bei MailBeez Services nach, ob die Anbindung für deinen Shop verfügbar ist. Du erhältst eine Beratung und ein Angebot. Nach der Beauftragung bekommst du den passenden Connector.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/grundlagen/installation/shopify" title="Shopify" icon="platforms/shopify.svg" new-tab="false" /]
@@ -60,7 +60,9 @@ Für diese Shopsysteme ist eine Anbindung an MailBeez.io geplant. Frag bei MailB
 
 [doc-details title="Installationsanleitung als MailBeez-Partner teilen"]
 
-Kopiere die Adresse der passenden Anleitung und hänge `?a=DEIN_CODE` an. Ersetze `DEIN_CODE` durch deinen Partnercode. Für die deutsche Übersicht lautet der Link zum Beispiel `https://guide.mailbeez.com/de/grundlagen/installation?a=DEIN_CODE`. Enthält die Adresse bereits ein `?`, hänge `&a=DEIN_CODE` an. Ein Sprungziel mit `#` bleibt am Ende der Adresse.
+Kopiere die Adresse der passenden Anleitung und hänge `?a=DEIN_CODE` an. Ersetze `DEIN_CODE` durch deinen Partnercode.
+
+Für die deutsche Übersicht lautet der Link zum Beispiel `https://guide.mailbeez.com/de/grundlagen/installation?a=DEIN_CODE`. Enthält die Adresse bereits ein `?`, hänge `&a=DEIN_CODE` an. Ein Sprungziel mit `#` bleibt am Ende der Adresse.
 
 Öffnet dein Kunde den Link, merkt sich die Dokumentation den gültigen Code für diesen Browser-Tab und entfernt ihn aus der Adressleiste. Links zu weiteren Anleitungen und zu MailBeez-Downloads enthalten den Code auch nach einem Sprachwechsel. Kopiere zur Kontrolle einen Downloadlink aus der Anleitung und prüfe, ob seine Adresse `a=DEIN_CODE` enthält.
 

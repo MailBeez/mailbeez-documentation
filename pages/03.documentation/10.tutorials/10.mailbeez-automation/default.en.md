@@ -24,7 +24,7 @@ metadata:
 
 ---
 
-Use this guide if your older, self-hosted shop runs MailBeez Auto-run or MailBeez Auto-run Advanced. A review invitation may be due at 8 a.m., but something still has to start processing. Choose how that happens before narrowing the hours for an individual module.
+If you maintain an older self-hosted shop, use this guide to see how MailBeez Auto-run or MailBeez Auto-run Advanced starts a mailing. A review invitation may be due at 8 a.m., but something still has to start processing. Choose how that happens before narrowing the hours for an individual module.
 
 ## Choose what starts a run
 

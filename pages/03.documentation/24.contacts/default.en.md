@@ -10,7 +10,7 @@ taxonomy:
 
 ## Find a person or build an audience
 
-If someone asks about an order, look for their customer account under **Contacts**. If they signed up for the newsletter without creating an account, look for them under prospects using the address from the signup form. To choose recipients for a mailing, open the lists and segments instead.
+Under **Contacts**, you can find customers with shop accounts and prospects whose email addresses you already have. Lists and segments let you choose the audience for a mailing.
 
 [doc-grid columns="2"]
 [doc-link-card href="/contacts/customers" title="Customers" description="Look up someone with a shop account." new-tab="false" /]

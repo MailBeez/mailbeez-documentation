@@ -54,7 +54,7 @@ metadata:
 In V5 kannst du unter [Sprache & Zuordnung](/configbeez/sprachzuordnung) prüfen, welche Sprachfassung Kunden erhalten. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-<span id="betreiben-sie-ihren-onlin"></span><span id="der-erste-schritt-hello-z"></span><span id="einfache-anwendung"></span>Mit der mehrsprachigen Ausgabe von [Responsive Template Manager](/configbeez/config_tmplmngr) bereitest du pro Shopsprache eine E-Mail vor. Die Erweiterung erkennt die eingerichteten Sprachen. Die Übersetzungen für die einzelnen Module mit MailBeez-Vorlagen hinterlegst du selbst.
+<span id="betreiben-sie-ihren-onlin"></span><span id="der-erste-schritt-hello-z"></span><span id="einfache-anwendung"></span>Verschickst du denselben Geburtstagsgruß auf Deutsch und Englisch, braucht jede Sprache ihren eigenen Text. Dafür kannst du mit der mehrsprachigen Ausgabe von [Responsive Template Manager](/configbeez/config_tmplmngr) pro Shopsprache eine E-Mail vorbereiten. Die Erweiterung erkennt die eingerichteten Sprachen. Die Übersetzungen für die einzelnen Module mit MailBeez-Vorlagen hinterlegst du selbst.
 
 Bereite für jede verwendete Sprache ein Testprofil vor. So kannst du prüfen, ob der Shop die gewünschte Fassung auswählt und ob ihr Text stimmig ist.
 

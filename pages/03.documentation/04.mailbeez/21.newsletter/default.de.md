@@ -53,7 +53,7 @@ metadata:
 #  last_modified: true
 ---
 
-Deine neue Kollektion erscheint am Freitag. Den Newsletter dafür kannst du schon heute schreiben und den Versand für Freitag planen. Du brauchst das Newsletter-Modul und eine Zielgruppe, der du diesen Newsletter schicken darfst.
+Deine Frühjahrskollektion erscheint am Freitag. Du kannst die Einladung schon heute schreiben und einstellen, wann MailBeez sie verschicken soll. Dafür brauchst du das Newsletter-Modul und eine Zielgruppe, der du diesen Newsletter schicken darfst. Öffne den Link zur Kollektion vor dem Planen einmal aus deiner eigenen Testmail.
 
 ## Newsletter vorbereiten
 
@@ -70,4 +70,6 @@ Der Lernpfad [Einen Newsletter planen und auswerten](/tutorials-und-rezepte/news
 
 ## Gutschein einrichten
 
-Eine Newsletter-Ausgabe übernimmt die Gutscheinvorlage ihrer Sammlung. Wähle in der Ausgabe eine andere Vorlage, wenn du ein anderes Angebot machen möchtest. Prüfe Code und Gültigkeit in der Vorschau der Ausgabe. Reguläre Anmeldebestätigungen enthalten keinen Gutschein. Für die Gutschein-E-Mail nach der Anmeldung gilt deren eigene Einstellung.
+Eine Newsletter-Ausgabe übernimmt die Gutscheinvorlage ihrer Sammlung. Wähle in der Ausgabe eine andere Vorlage, wenn du ein anderes Angebot machen möchtest.
+
+Prüfe Code und Gültigkeit in der Vorschau der Ausgabe. Reguläre Anmeldebestätigungen enthalten keinen Gutschein. Für die Gutschein-E-Mail nach der Anmeldung gilt deren eigene Einstellung.

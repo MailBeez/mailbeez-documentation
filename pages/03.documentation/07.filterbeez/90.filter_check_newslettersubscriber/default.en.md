@@ -51,7 +51,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Earlier MailBeez versions"]
-To review the newsletter confirmation flow in V5, open [Signup Confirmation](/contacts/signup-confirmation). [Browse the legacy reference](/legacy).
+If a V5 campaign skips an address because of its subscription status, check the [anti-spam and consent settings](/configbeez/config_spamcompliance_advanced). The standalone filter below belongs to older installations. [Legacy reference](/legacy).
 [/doc-callout]
 
 For MailBeez 2.6 and later, check the framework’s subscription settings when investigating a recipient exclusion. Older installations used a separate filter for this check. In V5, see [Anti-Spam & Consent](/configbeez/config_spamcompliance_advanced).

@@ -4,7 +4,7 @@ taxonomy:
     category: docs
 ---
 
-Before you install MailBeez, find the guide for your shop and version. If MailBeez already runs in your shop, start with the update guide or check how your email design looks on different screens.
+Setting up a new shop? Find the platform and exact release in your shop admin, then use those details to choose the installation guide. If MailBeez already runs in your shop, start with the update guide or check how your email design looks on different screens.
 
 Two shops on the same platform can need different packages. Have the full version number ready, including the revision if your shop shows one.
 

@@ -33,7 +33,7 @@ taxonomy:
 Für einen aktuellen Shop wählst du den Flow unter [Automatisierung](/mailbeez). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Erinnere Zen-Cart-Kunden an ungenutztes Guthaben. Dafür benötigt der Shop die Erweiterung [Numinix Store Credit & Reward Points](https://www.numinix.com/plugins/zen-cart-plugins/taxes-order-totals/store-credit-and-reward-dollars).
+Hat ein Kunde bei dir noch Guthaben, hilft ihm eine Erinnerung vor dem nächsten Einkauf. Dafür benötigt der Shop die Erweiterung [Numinix Store Credit & Reward Points](https://www.numinix.com/plugins/zen-cart-plugins/taxes-order-totals/store-credit-and-reward-dollars).
 
 Die Erinnerung hilft, wenn ein Kunde sein Guthaben vergessen hat. Nenne den Betrag deutlich, damit er ihn beim nächsten Einkauf einplanen kann.
 

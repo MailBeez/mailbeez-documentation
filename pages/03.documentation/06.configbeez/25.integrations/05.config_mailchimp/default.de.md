@@ -60,7 +60,7 @@ metadata:
 Einstellungen in der aktuellen App findest du unter [System](/app-system). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-<span id="die-mailbeez-fuer-mailchi"></span>Diese Referenz gilt für einen Shop mit dem früheren MailChimp-Connector. Er setzt die damalige MailChimp-API voraus. Prüfe die vorhandene Verbindung, bevor du eine Liste abgleichst.
+<span id="die-mailbeez-fuer-mailchi"></span>Bevor du eine ältere Newsletter-Anbindung änderst, kläre, in welchem System dein Team die Empfängerliste pflegt. Diese Referenz gilt für einen Shop mit dem früheren MailChimp-Connector. Er setzt die damalige MailChimp-API voraus. Prüfe die vorhandene Verbindung, bevor du eine Liste abgleichst.
 
 Teste den Abgleich zuerst in der Simulation. Wähle einen bekannten Abonnenten und vergleiche seinen Eintrag in MailBeez mit dem in MailChimp.
 

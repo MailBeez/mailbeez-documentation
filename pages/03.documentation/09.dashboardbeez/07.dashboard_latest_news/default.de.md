@@ -38,7 +38,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Änderungsprotokoll](/changelog) Versionshinweise nachschlagen. [Zur Referenz für ältere Versionen](/legacy).
+Im [Änderungsprotokoll](/changelog) kannst du die installierte Version nachschlagen. Hier geht es um das Nachrichten-Widget des früheren Dashboards. [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 Auf dem früheren Dashboard zeigte das Widget Meldungen aus dem MailBeez-Newsfeed. Suchst du Änderungen einer bestimmten Version, wähle unter [Changelog](/changelog) das Veröffentlichungsjahr.

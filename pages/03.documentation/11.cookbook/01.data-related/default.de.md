@@ -21,7 +21,7 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Frühere MailBeez-Versionen"]
-[Zur Referenz für ältere Versionen](/legacy).
+Suchst du den Zustellstatus einer bestimmten Nachricht in V5, öffne [Versand & Status](/sending-status). Das frühere Rezept unten behandelt Rückläufer aus einer ganzen Aussendung. [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 <span id="email-adressen-eines-alten-kundenstammes-prfen"></span><span id="email-adressen-eines-alte"></span><span id="problem"></span>Nutze Rückläufer einer Aussendung, um nicht erreichbare Adressen zu erkennen. Das frühere Beispiel verwendete Newsletter Profi und eine bestehende Newsletter2Go-Anbindung. Prüfe zuerst, zu welcher Aussendung, Zielgruppe und Versandzeit die Rückmeldungen gehören.

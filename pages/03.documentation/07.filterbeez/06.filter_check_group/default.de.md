@@ -50,7 +50,7 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Rösterei verkauft Kaffee an Privathaushalte. Cafés bestellen bei ihr zu Großhandelskonditionen. Der Gutschein für einen 500-g-Beutel passt zu den Privatkunden. Über die Kundengruppen deines Shops kannst du Großhandelskonten von genau diesem Flow ausnehmen. Welche anderen E-Mails die Cafés bekommen, legst du in den jeweiligen Flows fest.
+Mit dem Kundengruppenfilter legst du für jeden Flow fest, welche Kundengruppen aus deinem Shop eine E-Mail erhalten dürfen. So kannst du Angebote für Privatkunden auf die passende Gruppe beschränken.
 
 ## Die Kundengruppen je Flow auswählen
 
@@ -67,7 +67,7 @@ Eine Rösterei verkauft Kaffee an Privathaushalte. Cafés bestellen bei ihr zu G
 [doc-step]
 **Beide Fälle vergleichen**
 
-Wähle ein Privat- und ein Großhandelskonto mit ähnlichen Bestellungen. Von diesen beiden Konten sollte nur das Privatkonto für die Erinnerung infrage kommen. Empfänger ohne zugehöriges Kundenkonto lässt der Filter ebenfalls zu. Sollen auch sie vom Angebot ausgenommen sein, grenze die Zielgruppe zusätzlich ein.
+Wähle ein Privat- und ein Großhandelskonto mit ähnlichen Bestellungen. Von diesen beiden Konten sollte nur das Privatkonto für die Erinnerung infrage kommen. Empfänger ohne zugehöriges Kundenkonto lässt der Filter ebenfalls zu. Möchtest du auch Empfänger ohne Kundenkonto vom Angebot ausschließen, grenze die Zielgruppe zusätzlich ein.
 [/doc-step]
 
 [/doc-steps]

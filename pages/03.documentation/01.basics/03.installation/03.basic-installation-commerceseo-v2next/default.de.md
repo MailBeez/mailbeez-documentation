@@ -37,10 +37,10 @@ metadata:
 ---
 
 [doc-callout type="note" title="Installation für frühere Shopversionen"]
-Vergleiche die Version in deiner Shopverwaltung mit der hier genannten. Weicht sie ab, suche dein Installationspaket unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
+Verwende das Installationspaket für Commerce:SEO V2Next 2.4.x CE. Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Verwende das Installationspaket für Commerce:SEO V2Next 2.4.x CE. MailBeez legt eigene Tabellen an.
+MailBeez legt eigene Tabellen an.
 
 Entscheide vor der Dateiänderung, wie du das Adminmenü ergänzen möchtest. Das Menü-Add-on ist hilfreich, wenn Shopupdates deine Anpassungen regelmäßig überschreiben.
 

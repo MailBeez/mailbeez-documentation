@@ -10,9 +10,7 @@ taxonomy:
 
 ## Was dir die Shopberichte zeigen
 
-Haben diesen Monat mehr Kunden erneut bei dir bestellt? Öffne **Auswertung → Shop → Kunden** und vergleiche die Zahl unter **Wiederkäufer** mit dem Vorzeitraum. Wenn die Karte den Link **Kunden ansehen** zeigt, kannst du dort die zugehörigen Konten öffnen.
-
-Melden Käufer beschädigte Pakete, öffne **Bewertungen**, sofern der Bericht in deinem Shop verfügbar ist. Lies die Kommentare aus dem Lieferzeitraum. So kannst du einschätzen, ob du die Verpackung prüfen solltest oder ob es um eine einzelne Lieferung geht.
+Die Shopberichte zeigen dir, wie sich das Kaufverhalten deiner Kunden entwickelt. Du siehst zum Beispiel, ob mehr Kunden als im Vormonat für eine weitere Bestellung zurückkehren. An den Produktbewertungen erkennst du, wie sich die Sternebewertungen im Laufe der Zeit verändern und welche Stärken oder Probleme Käufer immer wieder erwähnen.
 
 ## Den passenden Bericht wählen
 

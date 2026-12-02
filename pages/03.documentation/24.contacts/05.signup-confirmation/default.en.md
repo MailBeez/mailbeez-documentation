@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-A shopper submits the signup form, receives an email and clicks the confirmation link. Walk through those steps with a test address. MailBeez can show different messages to a prospect and to someone who already has a shop account.
+Test the newsletter signup with an inbox you can open. Enter your own test address on the form, open the email that arrives and follow its confirmation link. MailBeez can use different messages for prospects and people who already have a shop account. Try the route your readers will take.
 
 1. Open **Contacts → Signup Confirmation** and start at **Signup Form**.
 2. Under **DOI Email**, open **Prospects** or **Customers** and check the message containing the confirmation link. DOI stands for double opt-in.

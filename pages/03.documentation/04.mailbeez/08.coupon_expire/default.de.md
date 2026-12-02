@@ -43,7 +43,7 @@ metadata:
 
 ---
 
-Eine Kundin hat einen Gutschein für Kaffeebohnen bekommen. Er läuft nächste Woche ab, doch die E-Mail mit dem Code liegt weit unten im Postfach. Eine Erinnerung mit Code, Ablaufdatum und Link zu den Bohnen macht das Einlösen einfacher.
+„Ich hatte doch noch einen Gutschein für die Kaffeebohnen …“ Läuft der Code nächste Woche ab, kann MailBeez deiner Kundin die Suche im Postfach ersparen. Schicke ihr eine Erinnerung mit dem vorhandenen Code, dem Ablaufdatum und einem Link zu den Bohnen.
 
 MailBeez sucht nach ausgestellten Gutscheinen, die bald ablaufen. Dabei berücksichtigt es, wie oft der Code insgesamt und pro Empfänger eingelöst werden darf. Rabatt und Ablaufdatum des ursprünglichen Gutscheins gelten weiter.
 
@@ -62,7 +62,7 @@ Für eine Erinnerung rund eine Woche vorher trägst du unter **Verbleibende Gül
 
 Gilt der Gutschein nur für Kaffeebohnen, trage „Nur für Kaffeebohnen gültig“ in die **Beschreibung** der [Gutscheinvorlage](/configbeez/common_services/config_coupon_engine) ein. Jeder aus der Vorlage erzeugte Gutschein übernimmt diesen Text.
 
-Füge `[[$coupon_description]]` neben dem Code und dem Ablaufdatum in die Erinnerungs-E-Mail ein. Dort liest die Kundin die Bedingungen ihres Gutscheins.
+Füge im E-Mail-Editor neben dem Gutscheincode das Feld für die Gutscheinbeschreibung ein. So sieht die Kundin, für welche Artikel ihr Code gilt.
 [/doc-step]
 [doc-step]
 **Die Erinnerung in der Vorschau prüfen**

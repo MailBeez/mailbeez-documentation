@@ -102,13 +102,13 @@ Choose a module or search by field name. Steps with the same fields share one en
 
 When a row shows a condition, replace the ellipsis between the opening and closing tags with the text you want to show.
 
-For example, [Welcome email](/mailbeez/create_account) supplies a code when **Welcome coupon** has a valid assignment. Put the offer inside `[[if !empty($coupon_code)]]…[[/if]]`. In invoice reminders, select the formatted total with `[[$orders_total.ot_total.text]]`. For abandoned carts, the gallery uses the `content_products_cart` content block. Installed filters can add further fields.
+For example, [Welcome email](/mailbeez/create_account) supplies a code when **Welcome coupon** has a valid assignment. Put the offer inside `[[if !empty($coupon_code)]]…[[/if]]`. In invoice reminders, select the formatted total with `[[$orders_total.ot_total.text]]`.
+
+For abandoned carts, the gallery uses the `content_products_cart` content block. Installed filters can add further fields.
 
 For an AI-assisted draft, give the writer the module, the step and the placeholders you selected. For example, “Write a second product review invitation. Use the installed review list, and greet guests without a first name with ‘Hello’.”
 
-Coupon fields in the table describe what a step can supply. The editor and preview use the selected template for that step or newsletter item. Keep every part of an optional offer inside the condition, including any promise in the subject or preheader. The first shipping delay notice can include one goodwill coupon per order.
-
-When a step has no available coupon, the editor flags saved wording such as “Your coupon is inside” and names the affected part of the email. Review that language’s subject, preheader, HTML or plain text. You can edit the wording, put the offer inside the coupon condition, or configure a coupon for the step. The warning leaves your saved text as written.
+To display the coupon in the email, you can insert a coupon block in the editor. If you also use coupon fields in the subject or preview text, put the whole offer inside the condition. If the editor flags an offer without a coupon, check the template assigned to that step or remove the offer from the flagged text.
 
 <!-- template-field-matrix -->
 

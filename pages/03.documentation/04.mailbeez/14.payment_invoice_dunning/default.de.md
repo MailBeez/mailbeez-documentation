@@ -51,7 +51,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Café bestellt zwei Kartons Kaffeefilter auf Rechnung. Die Ware ist angekommen, doch die Rechnung steht im Shop noch als offen. Mit Rechnungsnummer, Betrag und Zahlungsdaten in der ersten Erinnerung kann das Café bezahlen oder dir mitteilen, dass es schon überwiesen hat.
+Ein Café hat bei dir zwei Kartons Kaffeefilter auf Rechnung bestellt. Die Filter sind angekommen, im Shop steht die Rechnung noch als offen. MailBeez kann dem Café eine freundliche Erinnerung mit Rechnungsnummer, Betrag und Zahlungsdaten schicken. Lasse in der Nachricht Raum für eine Antwort. Vielleicht hat die Buchhaltung die Überweisung schon veranlasst.
 
 MailBeez erkennt offene Rechnungen am Bestellstatus. Buche eingegangene Zahlungen vor dem nächsten Lauf im Shop. Sonst erhält das Café womöglich eine Erinnerung, obwohl es schon bezahlt hat.
 
@@ -68,7 +68,9 @@ Wähle unter **Bestellstatus für offene Rechnungen** den Status, den dein Shop 
 [doc-step]
 **Fristen für die Erinnerungen festlegen**
 
-Trage unter **Erste Erinnerung: Wartezeit** die Wartezeit ab dem Wechsel in den auslösenden Status ein. Passe sie an die Zahlungsfrist an, die du deinen Kunden einräumst. **Wartezeit vor E-Mail 2** zählt ab der ersten E-Mail. Möchtest du dem Café danach eine weitere Woche geben, trage sieben Tage ein. Prüfe auch den Bestellstatus nach jeder Mahnstufe.
+Trage unter **Erste Erinnerung: Wartezeit** die Wartezeit ab dem Wechsel in den auslösenden Status ein. Passe sie an die Zahlungsfrist an, die du deinen Kunden einräumst. **Wartezeit vor E-Mail 2** zählt ab der ersten E-Mail.
+
+Möchtest du dem Café danach eine weitere Woche geben, trage sieben Tage ein. Prüfe auch den Bestellstatus nach jeder Mahnstufe.
 [/doc-step]
 [doc-step]
 **Empfänger der letzten Benachrichtigung prüfen**

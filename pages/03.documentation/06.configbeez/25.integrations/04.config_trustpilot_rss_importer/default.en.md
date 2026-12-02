@@ -45,7 +45,7 @@ metadata:
     author: admin
 ---
 
-A coffee subscription shop and its equipment shop have similar names on Trustpilot. A comment about changing a delivery date belongs to the subscription shop. Use that comment to check you have connected the right public review feed before showing its ratings to subscribers.
+MailBeez reads reviews from your shop’s public Trustpilot feed. Check the connection against a recent review from the matching profile.
 
 ## Use the feed for the right shop
 
@@ -62,7 +62,7 @@ Paste the complete public RSS feed URL into **Trustpilot RSS feed URL**. Use the
 [doc-step]
 **Check the reviews after saving**
 
-Choose **Test feed** and look for the comment about the delivery date. Set **Review cache duration (minutes)** to control how long MailBeez reuses a downloaded feed. The first request after expiry refreshes it. The feed and display settings determine how many reviews appear.
+Choose **Test feed** and look for a recent review from your shop’s profile. Set **Review cache duration (minutes)** to control how long MailBeez reuses a downloaded feed. The first request after expiry refreshes it. The feed and display settings determine how many reviews appear.
 [/doc-step]
 
 [/doc-steps]

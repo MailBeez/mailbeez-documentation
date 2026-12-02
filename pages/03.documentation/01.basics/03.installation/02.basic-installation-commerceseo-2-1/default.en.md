@@ -11,10 +11,10 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Installation for earlier shop releases"]
-Check the version in your shop admin. For a different release, look under [Installation](/basics/installation) or in the [legacy reference](/legacy).
+Use the installer for Commerce:SEO 2.1.x CE. If your shop runs a different version, choose the matching [installation guide](/basics/installation). For older packages and modules, see the [legacy reference](/legacy).
 [/doc-callout]
 
-Use the installer for Commerce:SEO 2.1.x CE. MailBeez creates its own tables.
+MailBeez creates its own tables.
 
 Keep a copy of your existing admin menu before adding the entry. After a shop update you can compare the files if the entry disappears.
 

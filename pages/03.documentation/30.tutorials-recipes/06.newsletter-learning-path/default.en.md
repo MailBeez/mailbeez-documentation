@@ -22,4 +22,6 @@ Follow [Plan a newsletter for Friday](/tutorials-and-recipes/plan-a-newsletter).
 
 ## 3. Why did one edition get fewer clicks?
 
-After sending, follow [Investigate fewer newsletter clicks](/tutorials-and-recipes/investigate-newsletter-clicks) to compare two similar editions. If your results are still coming in, use the tutorial’s example. By the end, explain how clicks can halve while clicks as a share of recorded opens stay the same. Which figure would you check next?
+After sending, follow [Investigate fewer newsletter clicks](/tutorials-and-recipes/investigate-newsletter-clicks) to compare two similar editions.
+
+If your results are still coming in, use the tutorial’s example. By the end, explain how clicks can halve while clicks as a share of recorded opens stay the same. Which figure would you check next?

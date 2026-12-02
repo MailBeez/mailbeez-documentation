@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Du verkaufst Ersatzreifen für ein bestimmtes Tourenrad. Anschreiben möchtest du die Abonnenten, die das Rad bei dir gekauft haben und noch keine passenden Ersatzreifen bestellt haben. Das Beispiel verwendet die frühere Listenverwaltung im Newsletter-Profi-Modul mit installierter Produktsegmentierung. In V5 findest du die Zielgruppen unter [Listen und Segmente](/contacts/lists-segments).
+Für ein Tourenrad aus deinem Sortiment sind neue Ersatzreifen eingetroffen. Für wen wäre ein Hinweis darauf hilfreich? Anschreiben möchtest du die Abonnenten, die das Rad bei dir gekauft haben und noch keine passenden Ersatzreifen bestellt haben. Das Beispiel verwendet die frühere Listenverwaltung im Newsletter-Profi-Modul mit installierter Produktsegmentierung. In V5 findest du die Zielgruppen unter [Listen und Segmente](/contacts/lists-segments).
 
 1. Öffne im Newsletter-Profi-Modul **Listen bearbeiten** und lege eine Liste für Shopkunden mit Newsletter-Abo an. Nenne sie zum Beispiel *Tourenrad ohne Ersatzreifen*. Bei diesen Kunden kannst du die Bestellhistorie für die Auswahl nutzen.
 2. Wähle **Segmentierung bearbeiten**. Nimm das Tourenrad unter **Produkte - Kunde hat gekauft** auf und schließe die Ersatzreifen unter **Produkte - Kunde darf nicht gekauft haben** aus. Für ein regionales Angebot kannst du Länder oder Regionen eingrenzen. Ein Filter nach der letzten Bestellung bezieht sich auf den letzten Einkauf des Kunden. Der kann später liegen als der Fahrradkauf.

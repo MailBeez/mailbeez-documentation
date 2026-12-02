@@ -20,7 +20,7 @@ taxonomy:
 To change the shared email layout in V5, open [Main Templates](/content/main-templates). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-To change the shared header, footer or branding in the earlier editor, follow [Edit a main template](/tutorials/setting-up-main-template).
+For an updated logo to appear across emails, edit the shared design. The steps for the header, footer and branding in the earlier editor are in [Edit a main template](/tutorials/setting-up-main-template).
 
 Use an email that already shows the shared header as your example. After the edit, preview another campaign that uses the same template too.
 

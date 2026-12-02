@@ -6,7 +6,7 @@ taxonomy:
     category: docs
 ---
 
-To send a review invitation after a JTL-Shop order, ask MailBeez Services about the planned connection to MailBeez.io. The consultation is where you can confirm availability for your shop version and discuss that first campaign.
+A JTL-Shop connector for MailBeez.io is planned. MailBeez Services can check availability for your shop version.
 
 ## Request a connection
 

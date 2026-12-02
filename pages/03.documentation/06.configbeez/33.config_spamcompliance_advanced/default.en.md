@@ -23,6 +23,8 @@ metadata:
     
 ---
 
-Check what happens when a subscriber follows an unsubscribe link. Open **System → Configuration → Anti-Spam & Consent** and review the subscription requirement and the scope of a block. Test one module-level opt-out and check whether other modules can still send to that test address.
+A customer would like to stop review requests and keep the newsletter. What happens when the customer clicks “Unsubscribe” in a review invitation?
+
+Open **System → Configuration → Anti-Spam & Consent** to check which messages an opt-out covers and when a subscription is required. Try opting a test address out of one module and check which other messages the address can still receive.
 
 Use the invitation email itself for the test. The wording beside its unsubscribe link is what tells the recipient whether they are stopping one type of message or all mail.

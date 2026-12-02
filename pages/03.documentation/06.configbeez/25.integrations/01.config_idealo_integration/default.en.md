@@ -45,7 +45,7 @@ metadata:
 #  last_modified: true
 ---
 
-A replacement pump arrives before the weekend and the customer leaves an idealo review about the fast delivery. Your shop receives the review notification by email. MailBeez can read these notifications from an IMAP mailbox and move processed messages to a folder you choose.
+MailBeez imports idealo reviews from notifications in your IMAP inbox and moves processed messages to the designated folder.
 
 ## Read one notification from the right mailbox
 

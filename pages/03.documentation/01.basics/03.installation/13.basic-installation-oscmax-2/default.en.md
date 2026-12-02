@@ -37,10 +37,10 @@ metadata:
 ---
 
 [doc-callout type="note" title="Installation for earlier shop releases"]
-Check the version in your shop admin. For a different release, look under [Installation](/basics/installation) or in the [legacy reference](/legacy).
+Use the installer for osCMax 2.5 RC1. If your shop runs a different version, choose the matching [installation guide](/basics/installation). For older packages and modules, see the [legacy reference](/legacy).
 [/doc-callout]
 
-Use the installer for osCMax 2.5 RC1. The historical package specified PHP 5.3 or later.
+The historical package specified PHP 5.3 or later.
 
 When checking the installation, sign in with the admin group that will actually use MailBeez. Its file access can differ from that of the installer account.
 

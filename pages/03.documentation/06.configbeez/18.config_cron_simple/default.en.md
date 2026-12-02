@@ -43,7 +43,7 @@ metadata:
     author: admin
 ---
 
-Your yarn shop has a few visitors overnight. A knitting-kit review invitation becomes due at 7 a.m., but the first customer opens the shop at noon. If visits start processing, the invitation can wait until noon. This option suits a shop that can tolerate that variation.
+Visit-triggered processing lets a shop visit start an email run once the minimum interval has passed. If nobody visits, due messages wait until the next visit.
 
 ## Decide how long a run can wait
 

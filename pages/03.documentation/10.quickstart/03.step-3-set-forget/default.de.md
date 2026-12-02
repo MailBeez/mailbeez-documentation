@@ -36,11 +36,13 @@ metadata:
 #  last_modified: true
 ---
 
-Hast du für Bewertungsanfragen sieben Tage Wartezeit eingestellt? Markierst du eine Testbestellung heute als versendet, ist die Einladung erst in sieben Tagen fällig. Prüfe den ersten geplanten Lauf, der danach im Versandfenster liegt.
+In [Schritt 2](/quickstart/step-2-choose-your-mailbeez) hast du die Willkommensmail für neue Kunden eingerichtet. Lege jetzt im Shop ein Testkonto an. Beim nächsten automatischen Lauf soll MailBeez das neue Konto auswählen und die persönliche Begrüßung im Simulationsmodus vorbereiten.
 
 ## Den ersten Lauf prüfen
 
-1. **Einen passenden Kontakt auswählen.** Prüfe, was den Flow auslöst und wann die E-Mail fällig ist. Bei einer [Bewertungsanfrage](/mailbeez/review_advanced) zählst du ab dem Wechsel in den gewählten Bestellstatus. Suche einen zweiten Kontakt, für den es noch zu früh ist. Notiere, welche Adresse du im Ergebnis erwartest.
-2. **Die Auswahl testen.** Starte den Flow in einem Testshop im [Simulationsmodus](/configbeez/config_simulation). Die erste Adresse sollte im Ergebnis stehen, die zweite sollte fehlen. Möchtest du Betreff, Links und Angebot im Postfach prüfen, aktiviere die Simulationskopien und kontrolliere die Zieladresse. Ein in der Simulation erzeugter Gutschein kann im Shop einlösbar sein.
-3. **Den Zeitplan prüfen.** Öffne im selbst gehosteten Shop die [automatische Verarbeitung](/configbeez/automatische-verarbeitung) und schau nach, was den Lauf auslöst. Bei einem gehosteten Shop prüfst du den Zeitplan deines Kontos. Kontrolliere auch den Versandmodus für geplante Läufe. Eine manuelle Simulation zeigt dir die Empfängerauswahl zum Zeitpunkt des Tests.
-4. **Die erste Aussendung nachschlagen.** Suche nach dem erwarteten Produktivlauf unter [Versand & Status](/sending-status) nach der Adresse. Öffne den Versandeintrag, um die Rückmeldungen zur Zustellung zu sehen. Fehlt der Eintrag, prüfe, wann der Lauf stattgefunden hat und ob der Kontakt die Bedingungen noch erfüllt hat.
+1. **Den automatischen Lauf vorbereiten.** Stelle unter [Simulationsmodus](/configbeez/config_simulation) den Versandmodus für geplante Läufe auf Simulation. Möchtest du die Begrüßung auch lesen, aktiviere **Kopien bei Simulationen versenden** und trage unter **Empfänger für Simulationen** dein eigenes Postfach ein.
+2. **Ein Kundenkonto registrieren.** Öffne deinen Shop so, wie ihn ein neuer Kunde besucht. Registriere dich mit einer eigenen E-Mail-Adresse, für die es noch kein Kundenkonto gibt. Notiere die Adresse und die Uhrzeit. Für die Willkommensmail genügt die Registrierung.
+3. **Den geplanten Lauf abwarten.** Mit einer **Wartezeit nach der Registrierung** von 0 Tagen kommt das Konto beim nächsten automatischen Lauf im Versandfenster des Flows infrage. Hast du eine längere Wartezeit eingestellt, prüfe den ersten Lauf nach Ablauf dieser Frist.
+4. **Das Testkonto im Ergebnis finden.** Öffne nach dem Lauf das Simulationsergebnis für **Neue Kunden begrüßen**. Steht die Adresse des Testkontos unter den ausgewählten Empfängern, hat MailBeez die Registrierung erfasst. Wenn du Kopien aktiviert hast, öffne die Begrüßung im Simulationspostfach und prüfe Anrede und Text. Eine separate Kontobestätigung deines Shops kann schon bei der Registrierung eintreffen.
+
+Fehlt die Adresse, prüfe zuerst, ob seit der Registrierung ein automatischer Lauf stattgefunden hat. Bei einem selbst gehosteten Shop kannst du unter [Automatische Verarbeitung](/configbeez/automatische-verarbeitung) nachsehen, was den Lauf auslöst. Hat der Lauf stattgefunden, vergleiche den Zeitpunkt der Registrierung mit der Wartezeit und dem **Höchstalter des Kundenkontos** im [Willkommens-Flow](/mailbeez/create_account).

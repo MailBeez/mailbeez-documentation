@@ -42,7 +42,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Earlier MailBeez versions"]
-To change the shared email layout in V5, open [Main Templates](/content/main-templates). [Browse the legacy reference](/legacy).
+To see how a message reads on a phone, follow the [responsive email guide](/basics/responsive-emails). This reference covers the older Layout Optimizer. [Legacy reference](/legacy).
 [/doc-callout]
 
 If an old installation lists the Layout Optimizer, check the framework version before reinstalling the filter. Its layout function moved into the framework. Use [Responsive Emails with MailBeez](/basics/responsive-emails) to test the resulting email.

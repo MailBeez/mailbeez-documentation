@@ -53,7 +53,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Vier-Kilo-Sack Hundefutter reicht bei deinen Kunden meistens einen Monat. Erinnerst du sie 25 Tage nach dem Versand, bleibt Zeit zum Nachbestellen. Du kannst einen Gutschein beilegen oder die Erinnerung auf Kunden beschränken, die schon mehrfach bei dir bestellt haben.
+Verkaufst du Hundefutter, hast du vielleicht schon ein Gefühl dafür, wie lange ein Sack reicht. Bestellen deine Kunden einen Vier-Kilo-Sack ungefähr einmal im Monat, kannst du sie zum Beispiel 25 Tage nach dem Versand automatisch ans Nachbestellen erinnern. So bleibt noch Zeit für die Lieferung. Du kannst einen [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) beilegen und selbst entscheiden, ob auch Erstkäufer die Erinnerung bekommen sollen.
 
 Der fertige Flow prüft die letzte Bestellung des Kunden und ihren Status. Möchtest du gezielt an eine bestimmte Packungsgröße erinnern, nutze einen [eigenen Flow auf Basis des Produktkaufs](/tutorials-und-rezepte/wiederkaeufe#bohnen-nachbestellen).
 

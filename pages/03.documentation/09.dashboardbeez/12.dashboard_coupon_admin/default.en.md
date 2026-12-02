@@ -41,6 +41,6 @@ metadata:
 To look up a generated coupon code in V5, open [Coupons](/content/coupons). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Enter the issued coupon code in the older Coupon Engine widget and open its matching record. To look up a code in V5, open **Content → Coupons → Generated**. See [Coupons](/content/coupons) for templates and batches.
+A buyer says their personal coupon didn’t work yesterday. Ask for the exact code from the email. Enter the issued coupon code in the older Coupon Engine widget and open its matching record. To look up a code in V5, open **Content → Coupons → Generated**. See [Coupons](/content/coupons) for templates and batches.
 
 Ask for the code the customer actually received. A template name identifies the offer, while the issued code lets you find that individual coupon.

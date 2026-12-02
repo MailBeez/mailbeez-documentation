@@ -50,7 +50,7 @@ author:
 To change the shared email layout in V5, open [Main Templates](/content/main-templates). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Use the older visual editor to change an email layout shared by several campaigns. Save a named copy first so you can restore it if a change affects another message.
+You’ve changed your logo and want the next birthday greeting and review invitation to use it. Use the older visual editor to change an email layout shared by several campaigns. Save a named copy first so you can restore it if a change affects another message.
 
 Preview two campaigns that use the same layout, ideally one with a short message and one with a long product name. A layout change must accommodate both.
 

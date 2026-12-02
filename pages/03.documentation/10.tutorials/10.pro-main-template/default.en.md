@@ -16,20 +16,16 @@ taxonomy:
     tag: [pro]
 ---
 
-<span id="template-structure"></span>Change the shared design when a new logo or footer should appear in several campaigns. The main template surrounds the content supplied by each campaign, so choose a representative message for the preview.
+<span id="template-structure"></span>Suppose your birthday greetings and review invitations should share the same logo and colours. In MailBeez V5 Pro, you can assign the same main template to both emails. The main template provides the header, footer and shared styles. Edit the copy and content blocks in each email.
 
-Choose an example with both a logo and a longer body. It will show whether the shared header leaves enough room for the actual campaign message.
+## Use one main template or several
 
-1. Open **Content → Main Templates** and choose the template used by the campaign. The visual editor requires the relevant Pro features.
-2. Update your logo, header links and company information in the footer. Check each language you send.
-3. Preview a campaign email with real-length content. Check its plain-text version as well as its HTML layout.
+One main template is enough if you want your emails to look consistent. If your newsletter uses a different logo or colour palette, create a second main template for it. Open **Content → Main Templates**, create a template from the gallery and give it a name that tells you where to use it. In the email editor menu, choose the design for the message under **Main-Template**.
 
-If you maintain a custom Smarty template, keep the `{$body}` placeholder. It inserts the campaign content into the shared layout.
+## Change shared styles
 
-## The shared template in the V4 editor
+Open the main template for editing. In the styling editor, adjust settings such as fonts, background colours or button colours. Emails that use this main template inherit its shared styles. A button that takes its colours from the main template picks up the new colours. If you chose a custom colour for a button in the email editor, that button keeps its colour.
 
-<span id="open-common-template-for-editing"></span><span id="import-a-template"></span><span id="configure-the-header-images"></span><span id="edit-the-company-information-in-the-footer"></span><span id="edit-the-menu"></span>Open **MailBeez → configuration → Template Manager → Edit common main template**. Use **select Layout-Template** to load **responsive Email**. The `@480` settings control the narrow-screen header. Click the menu or the company details in the footer to edit them.
+## Preview the email
 
-<span id="test-your-template"></span><span id="text-version"></span>Try the **320px** and **480px** previews. If the email overflows, look for a fixed-width image or long link text. Use **TXTMODE** to check the plain-text version.
-
-<span id="saving-a-template"></span><span id="heads-up-nerd-mode"></span>Save a named copy with **save as Layout Template**. You can reload it under **select Layout-Template → User**. Keep that copy before editing the source in **Nerd-Mode**.
+After changing a main template, preview an email that uses it. On a phone, check that the logo, the start of the message and the button are easy to see. If the template serves both short greetings and newsletters, preview one of each.

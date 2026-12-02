@@ -50,7 +50,7 @@ metadata:
 #  last_modified: true
 ---
 
-A wine merchant writes a formal German invitation to a tasting. One customer has supplied the details for a personal greeting. Another registered with only a name and email address. Both should receive a first line you would be happy to write by hand.
+Use the information stored in the customer account to personalise the salutation. Provide a neutral greeting for contacts whose account lacks the relevant detail.
 
 ## Give the greeting a neutral fallback
 

@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Wähle das Layout danach aus, was die Leser tun sollen. Für ein einzelnes neues Produkt brauchst du Platz für ein Foto und den Link zur Produktseite. Für eine Kollektion eignet sich ein Layout, in dem mehrere Artikel nebeneinander oder untereinander stehen können.
+Für einen Newsletter über ein einzelnes Produkt reicht oft ein großes Foto mit einem gut sichtbaren Link zur Produktseite. Bei einer Kollektion möchten die Leser vielleicht erst einmal vergleichen. Wähle dafür ein Layout, in dem mehrere Artikel Platz haben.
 
 1. Öffne **Inhalte → Newsletter-Vorlagen → Galerie**. Grenze die Auswahl mit **Modern** oder **Responsive** ein.
 2. Wähle bei einem Design **Vorschau**. Prüfe, ob Überschrift, Produkte und der wichtigste Link gut zur Geltung kommen.

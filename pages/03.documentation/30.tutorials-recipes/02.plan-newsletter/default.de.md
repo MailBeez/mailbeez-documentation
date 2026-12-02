@@ -8,13 +8,15 @@ taxonomy:
     category: [docs]
 ---
 
-Am Freitag startet deine Frühjahrskollektion. Die Einladung soll an Newsletter-Abonnenten gehen, die noch kein Shopkonto haben. Du brauchst das Newsletter-Modul, den Link zur Kollektion und ein Postfach für die Testmail.
+Am Freitag erscheint deine Frühjahrskollektion. Du möchtest die Neuheiten den Menschen zeigen, die deinen Newsletter abonniert, aber noch kein Shopkonto haben. Damit am Freitag alles bereitsteht, brauchst du Zugriff auf das Newsletter-Modul, die Adresse der Kollektionsseite und ein Postfach, in dem du die Einladung selbst öffnen kannst.
 
 [doc-steps]
 [doc-step]
 **Die Zielgruppe eingrenzen**
 
-Öffne [Kontakte → Listen und Segmente](/contacts/lists-segments), wähle **Neue Zielgruppe** und lege eine Liste für Interessenten an. Grenze die Auswahl auf bestätigte Abonnenten ein und gib der Liste einen eindeutigen Namen. Prüfe zwei bekannte Adressen. Ein bestätigter Abonnent ohne Shopkonto sollte in der Liste stehen. Ein Abonnent mit Shopkonto sollte fehlen.
+Öffne [Kontakte → Listen und Segmente](/contacts/lists-segments), wähle **Neue Zielgruppe** und lege eine Liste für Interessenten an. Grenze die Auswahl auf bestätigte Abonnenten ein und gib der Liste einen eindeutigen Namen.
+
+Prüfe zwei bekannte Adressen. Ein bestätigter Abonnent ohne Shopkonto sollte in der Liste stehen. Ein Abonnent mit Shopkonto sollte fehlen.
 [/doc-step]
 [doc-step]
 **Die Freitagsausgabe anlegen**

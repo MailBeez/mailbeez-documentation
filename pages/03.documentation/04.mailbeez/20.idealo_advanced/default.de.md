@@ -52,7 +52,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Käufer findet bei idealo einen Ersatzfilter für seinen Staubsauger und bestellt ihn bei dir. Nach der Lieferung kannst du ihn nach seiner Erfahrung mit deinem Shop fragen. Die Einladung führt zum Bewertungsformular für deine Händler-ID. Du entscheidest, welche Angaben aus der Bestellung der Link mitgibt.
+Jemand findet deinen Shop über idealo und bestellt einen Ersatzfilter für seinen Staubsauger. Nach der Lieferung möchtest du wissen, wie der Einkauf gelaufen ist. MailBeez kann dem Käufer den Link zum idealo-Bewertungsformular deines Shops schicken. Deine Händler-ID sorgt dafür, dass der Link zum Bewertungsformular deines Shops führt. Welche Bestelldaten im Link stehen, entscheidest du.
 
 ## Flow einrichten
 
@@ -75,7 +75,7 @@ Wähle unter **Bestell-Status** deinen Versandstatus. Für eine Einladung eine W
 [doc-step]
 **Die Einladung aus Käufersicht öffnen**
 
-Folge dem Link einer Testmail. Prüfe den Händlernamen im Formular und vergleiche gegebenenfalls die vorbelegten Angaben mit der Bestellung. Frag in der E-Mail etwa, ob das Paket wie angekündigt eingetroffen ist.
+Folge dem Link einer Testmail. Prüfe den Händlernamen im Formular und vergleiche gegebenenfalls die vorbelegten Angaben mit der Bestellung. Frage in der E-Mail etwa, ob das Paket wie angekündigt eingetroffen ist.
 [/doc-step]
 [/doc-steps]
 

@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-The first question after buying a pour-over brewer is often “How much coffee do I use?” A week later, the same buyer may wonder why their coffee tastes bitter. Two short emails let them try the first lesson before you send the second. For a single task, such as cleaning a grinder, one email can be enough.
+Someone unpacking a pour-over brewer might ask, “How much coffee should I use for my first cup?” A week later, that same person might ask, “Why does my coffee taste bitter?” Two short emails let them try the first lesson before you send the second. For a single task, such as cleaning a grinder, one email can be enough.
 
 ## First-brew course
 

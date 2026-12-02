@@ -40,7 +40,7 @@ metadata:
 #  last_modified: true
 ---
 
-Nach einem gut besuchten Ausverkauf schaltest du Bewertungseinladungen ein. Solange dein Team die Rückfragen bearbeitet, möchtest du höchstens 100 Flow-E-Mails am Tag verschicken. Hat MailBeez heute bereits 80 solcher Nachrichten versendet, bleiben für alle weiteren Flows zusammen noch 20.
+Nach dem Ausverkauf haben viele Bestellungen auf einmal das richtige Alter für eine Bewertungseinladung erreicht. Jetzt möchtest du die Einladungen verschicken. Solange dein Team die Rückfragen bearbeitet, möchtest du höchstens 100 Flow-E-Mails am Tag verschicken. Hat MailBeez heute bereits 80 solcher Nachrichten versendet, bleiben für alle weiteren Flows zusammen noch 20.
 
 ## Ein Tageslimit für Flows festlegen
 

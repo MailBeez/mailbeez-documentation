@@ -10,7 +10,7 @@ taxonomy:
 
 ## Prepare what your campaigns reuse
 
-To put a new address in the footer of several campaigns, open **Content** and edit the main design they share. For a layout you’ll reuse in newsletters, choose a newsletter template. To change an offer, such as the value of a discount, start with the coupon template.
+Under **Content**, you manage templates for your campaigns. Main templates set the shared email design, newsletter templates provide reusable layouts, and coupon templates define discount terms.
 
 [doc-grid columns="2"]
 [doc-link-card href="/content/main-templates" title="Main Templates" description="Change the shared header and footer. Preview an email from a campaign that uses the template before applying changes." new-tab="false" /]

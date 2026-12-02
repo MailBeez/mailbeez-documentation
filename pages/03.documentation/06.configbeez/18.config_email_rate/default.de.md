@@ -30,7 +30,7 @@ metadata:
     author: admin
 ---
 
-Du erinnerst einen Kunden an den Wasserfilterwechsel. Er hat noch zwei ungeöffnete Filter. Frag in der E-Mail „Kam diese Erinnerung zur richtigen Zeit?“ Dann kann er dir direkt sagen, dass er noch keinen Nachschub braucht. Häufen sich solche Rückmeldungen, lohnt sich ein Blick auf die Wartezeit des Flows.
+Über einen Feedbacklink können Empfänger dir direkt sagen, wie sie eine E-Mail fanden. Die Rückmeldungen helfen dir einzuschätzen, ob Inhalt und Versandzeitpunkt passen.
 
 ## Nach der E-Mail fragen
 

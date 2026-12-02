@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-If fewer people can receive your next newsletter, open **Reports → MailBeez → Contacts**. Check whether fewer people signed up or more opted out. Use the same dates for both figures, then check the audience selected for that mailing.
+The contacts report shows how your customer and prospect base changes over time. Review signups, opt-outs and blocks for the selected period.
 
 - **Customers**<br>
   See the figures for customer accounts. Check the date beside **Current contacts** to see when that snapshot was taken.

@@ -21,7 +21,7 @@ taxonomy:
 Die Filter für deinen V5-Shop findest du unter [Zusatzmodule](/extensions/zusatzmodule). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Der frühere Entwicklungsstand sah vor, vorbereitete Inhalte anhand von Kunden- oder Bestell-Tags einzufügen. Prüfe, ob [Profilierungs-System](/configbeez/common_services/config_profiling_engine) und mehrsprachige Vorlagen mit Inhaltsbausteinen ([Erweiterung für Mehrsprachigkeit](/configbeez/config_tmplmngr_lng)) vorhanden sind.
+Käufer einer Kaffeemühle brauchen andere Pflegetipps als Käufer einer French Press. In der früheren Entwicklungsversion sollten Kunden- oder Bestell-Tags bestimmen, welcher vorbereitete Text in der E-Mail erscheint. Prüfe, ob [Profilierungs-System](/configbeez/common_services/config_profiling_engine) und mehrsprachige Vorlagen mit Inhaltsbausteinen ([Erweiterung für Mehrsprachigkeit](/configbeez/config_tmplmngr_lng)) vorhanden sind.
 
 Verfolge den früheren Ablauf an einem bekannten Tag. Prüfe, welcher Text dafür vorgesehen war und was Leser ohne dieses Tag sehen sollten.
 

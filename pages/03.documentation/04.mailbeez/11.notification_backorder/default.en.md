@@ -46,7 +46,7 @@ metadata:
     author: admin
 ---
 
-A buyer orders a replacement valve for a coffee machine. Your supplier now expects the part in two weeks. A short update with the part name, expected date and your contact details can answer the buyer’s question before they have to ask.
+A customer is waiting for a replacement valve for their coffee machine. Your supplier now expects it in two weeks. MailBeez can let the buyer know which part is holding up the order and when you expect it. Give the customer a way to reply if two weeks is too long to wait.
 
 This flow can send a first backorder notice, report a change in the expected availability date and send periodic updates while the order remains on backorder. The date in the message is only as reliable as the availability date on the product.
 

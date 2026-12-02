@@ -41,7 +41,7 @@ metadata:
 
 ---
 
-Du verschickst Rührschüsseln aus Keramik im Inland und ins Ausland. Eine Woche nach Versand sind die Schüsseln beim ersten Käufer vielleicht schon ausgepackt, während das Auslandspaket noch unterwegs ist. Stimme die Einladung zur Shopbewertung auf AUSGEZEICHNET.org auf die jeweilige Lieferzeit ab.
+Wenn du Keramikschüsseln verschickst, macht es für den Zeitpunkt deiner Bewertungsanfrage einen Unterschied, ob das Paket im Land bleibt oder über die Grenze geht. Eine Woche nach Versand sind die Schüsseln beim ersten Käufer vielleicht schon ausgepackt, während das Auslandspaket noch unterwegs ist. Stimme die Einladung zur Shopbewertung auf AUSGEZEICHNET.org auf die jeweilige Lieferzeit ab.
 
 ## Flow einrichten
 

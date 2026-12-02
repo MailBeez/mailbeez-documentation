@@ -47,9 +47,11 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Kundin legt in deinem Kaffeeshop Espressobohnen und einen Wasserfilter in ihren Warenkorb. Sie ist angemeldet, verlässt den Shop aber vor der Bestellung. Zwei Tage später bekommt sie deine E-Mail „Dein Warenkorb ist noch da“. Darin sieht sie ihre beiden Artikel und kann über einen Link in den Shop zurückkehren.
+Eine Kundin legt Espressobohnen und einen Wasserfilter in den Warenkorb deines Kaffeeshops. Sie ist angemeldet, verlässt den Shop aber vor dem Kauf.
 
-Für jede Erinnerungsstufe gibt es eine gemeinsame Vorlage. Du legst Text und Wartezeit fest und kannst einen Gutschein ergänzen. MailBeez fügt die Produkte aus dem jeweiligen Warenkorb ein. Dafür braucht der Flow ein Kundenkonto mit E-Mail-Adresse und gespeichertem Warenkorb.
+Möchtest du der Kundin die Rückkehr zum Warenkorb erleichtern, kann MailBeez zum Beispiel zwei Tage später eine Erinnerung schicken. „Möchtest du deine Auswahl noch einmal ansehen?“ Darunter findet die Kundin ihre Bohnen, den Filter und den Link zurück zum Shop.
+
+Für jede Erinnerungsstufe gibt es eine gemeinsame Vorlage. Du legst Text und Wartezeit fest und kannst einen [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) ergänzen. MailBeez fügt die Produkte aus dem jeweiligen Warenkorb ein. Dafür braucht der Flow ein Kundenkonto mit E-Mail-Adresse und gespeichertem Warenkorb.
 
 ## Flow einrichten
 
@@ -64,7 +66,9 @@ Unter **Erste E-Mail: Wartezeit** legst du für alle passenden Warenkörbe diese
 [doc-step]
 **Abstand zwischen den Nachrichten festlegen**
 
-Wähle unter **Anzahl der E-Mails** eine E-Mail oder ergänze eine weitere. Unter **Wartezeit vor E-Mail 2** kannst du etwa drei Tage eintragen. In der ersten E-Mail genügt eine kurze Erinnerung an den offenen Warenkorb. Möchtest du erst in der zweiten einen Rabatt anbieten, wähle dort **Gutschein Vorlage - Zweite Erinnerung**. Bei einer wiederkehrenden Erinnerung lassen sich die Wartezeit vor dem ersten Durchlauf und der Abstand zwischen den Wiederholungen getrennt einstellen.
+Wähle unter **Anzahl der E-Mails** eine E-Mail oder ergänze eine weitere. Unter **Wartezeit vor E-Mail 2** kannst du etwa drei Tage eintragen. In der ersten E-Mail genügt eine kurze Erinnerung an den offenen Warenkorb.
+
+Möchtest du erst in der zweiten einen Rabatt anbieten, wähle dort **Gutschein Vorlage - Zweite Erinnerung**. Bei einer wiederkehrenden Erinnerung lassen sich die Wartezeit vor dem ersten Durchlauf und der Abstand zwischen den Wiederholungen getrennt einstellen.
 [/doc-step]
 [doc-step]
 **Den Weg zurück in den Shop prüfen**

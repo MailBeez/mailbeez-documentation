@@ -51,6 +51,8 @@ metadata:
 In V5 kannst du unter [Flows & Newsletter](/mailbeez-results/flows-newsletters) Ergebnisse verschiedener Kampagnen vergleichen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Vergleiche im Widget die von ReferralHoney erfassten Einladungen und die zugehörigen Empfehlungsbestellungen. Öffne für eine einzelne Stufe [ReferralHoney Statistik](/reportbeez/report_coupon_referral_honey) und prüfe den konfigurierten Bestellstatus.
+Viele Einladungen, aber nur wenige Prämien? Schaue nach, bis zu welchem Schritt die Empfehlungen gekommen sind. Vergleiche im Widget die von ReferralHoney erfassten Einladungen und die zugehörigen Empfehlungsbestellungen.
+
+Öffne für eine einzelne Stufe [ReferralHoney Statistik](/reportbeez/report_coupon_referral_honey) und prüfe den konfigurierten Bestellstatus.
 
 Steigen die Einladungen bei unveränderter Prämienzahl, prüfe vor einer Änderung die vermittelten Bestellungen. Einige warten möglicherweise noch auf den maßgeblichen Bestellstatus.

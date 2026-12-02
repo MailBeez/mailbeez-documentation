@@ -20,7 +20,7 @@ metadata:
     author: admin
 ---
 
-Für einen Probelauf deines Geburtstagsgrußes brauchst du ein Testprofil, dessen Geburtstag in den Versandzeitraum fällt. Im Simulationsergebnis siehst du, ob MailBeez das Profil auswählt. Mit einer Kopie an dein Testpostfach kannst du auch den Gruß und einen gegebenenfalls enthaltenen Gutschein prüfen.
+Verwende im Probelauf ein Testprofil, dessen Geburtstag im gewählten Versandzeitraum liegt. Im Simulationsergebnis siehst du, ob MailBeez das Profil auswählt. Mit einer Kopie an dein Testpostfach kannst du auch den Gruß und einen gegebenenfalls enthaltenen Gutschein prüfen.
 
 Öffne **System → Konfiguration → Simulationsmodus**.
 

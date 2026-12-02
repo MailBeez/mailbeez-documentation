@@ -47,7 +47,9 @@ metadata:
 To choose a review integration in V5, open [External services](/extensions/integrations). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Display Shopauskunft reviews in emails that use the earlier template system. Check that reviews from [Import reviews from Shopauskunft](/configbeez/integrations/config_shopauskunft_integration) are available first, then install and activate the display module.
+You’d like the next welcome email to include a buyer’s Shopauskunft comment about delivery. Display Shopauskunft reviews in emails that use the earlier template system.
+
+Check that reviews from [Import reviews from Shopauskunft](/configbeez/integrations/config_shopauskunft_integration) are available first, then install and activate the display module.
 
 Preview a recent Shopauskunft review in the email where it will appear. Check that a reader can tell the review concerns your store and identify its source.
 

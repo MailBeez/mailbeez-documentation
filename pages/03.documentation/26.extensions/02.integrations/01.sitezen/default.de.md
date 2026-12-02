@@ -15,7 +15,7 @@ taxonomy:
         - "Shop mit SiteZen verbinden"
 ---
 
-Nutzt du ein gehostetes MailBeez-Konto, frag bei MailBeez Services nach, ob sich dein Shop mit SiteZen verbinden lässt. Die Einstellung ist in deinem Konto ausgeblendet. Richtest du die Verbindung selbst ein, brauchst du den SiteZen-Token für den Shop, den du verbinden möchtest. Dein Testshop hat einen anderen Token als dein Liveshop.
+Möchtest du SiteZen mit deinem gehosteten MailBeez-Konto verbinden, kläre bei MailBeez Services zuerst, ob die Anbindung für deinen Shop verfügbar ist. Die Einstellung ist in deinem Konto ausgeblendet. Richtest du die Verbindung selbst ein, brauchst du den SiteZen-Token für den Shop, den du verbinden möchtest. Dein Testshop hat einen anderen Token als dein Liveshop.
 
 ## Wenn du die Verbindung selbst konfigurieren kannst
 

@@ -46,12 +46,12 @@ metadata:
 #  last_modified: true
 ---
 
-Your coffee wholesaler wants account emails to mention the café’s company name. Retail customers buy the same beans, but their company field is usually empty. The add-on makes stored customer details available to the template so you can write a message that reads naturally in both cases.
+This add-on makes stored customer details available in email templates. You can include the company name from the default address when present and use wording that also works for accounts where the field is empty.
 
 ## Use a field from the customer’s default address
 
 Open **System → Extensions → Add-ons → Customer data and content** and select **Include more customer details in emails**.
 
-For the company name, the template field is `$data.customer.company`. It comes from the default address on the customer account. A parcel’s delivery address can be different. Use the saved company name only where the message concerns the customer account.
+For the company name, the template field is `$data.customer.company`. MailBeez reads the company name from the default address on the customer account. A parcel’s delivery address can be different. Use the saved company name only where the message concerns the customer account.
 
 Choose two profiles under [Preview & Test Data](/configbeez/preview-test-data). Preview the template with the café, then with a private customer. Check that the company appears for the café and that a missing name leaves a complete sentence for the private customer.

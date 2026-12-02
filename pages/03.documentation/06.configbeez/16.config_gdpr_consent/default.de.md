@@ -43,7 +43,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Teeshop bietet Neuigkeiten zu saisonalen Mischungen an und bittet Käufer gelegentlich um eine Bewertung. Wer sich anmeldet, soll erkennen können, welchen E-Mails er zustimmt. Mit der Einwilligungsart legst du fest, welche Auswahl im Formular zur jeweiligen Kampagne gehört.
+Mit Einwilligungsarten ordnest du die Auswahl im Anmeldeformular dem jeweiligen Versandzweck zu. So kannst du die Anmeldung zum Newsletter und die Zustimmung zu Bewertungsanfragen getrennt verwalten.
 
 ## Eine Einwilligung ihrem Zweck zuordnen
 

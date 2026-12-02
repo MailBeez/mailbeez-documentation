@@ -106,11 +106,9 @@ Die [Willkommensmail](/mailbeez/create_account) liefert zum Beispiel einen Code,
 
 Wenn du einen Entwurf mit KI erstellst, nenne das Modul, den Versandschritt und die Platzhalter, die du verwenden möchtest.
 
-> Schreib die zweite Einladung zur Produktbewertung. Verwende die installierte Bewertungsliste. Begrüße Gäste ohne Vornamen mit „Hallo“.
+> Schreibe die zweite Einladung zur Produktbewertung. Verwende die installierte Bewertungsliste. Begrüße Gäste ohne Vornamen mit „Hallo“.
 
-Ob ein Gutschein im Editor und in der Vorschau erscheint, hängt von der Gutscheinvorlage ab, die du für den Schritt oder die Newsletter-Ausgabe ausgewählt hast. Ist der Gutschein optional, setze das ganze Angebot in die Bedingung. Das gilt auch für Betreff und Vorschautext. Bei Lieferverzug kannst du in der ersten Nachricht einen Kulanzgutschein pro Bestellung anbieten.
-
-Verspricht ein gespeicherter Text einen Gutschein, obwohl für den Schritt keiner verfügbar ist, zeigt der Editor die betroffene Stelle an. Das kann etwa der Betreff „Ihr Gutschein wartet auf Sie“ sein. Prüfe Betreff, Vorschautext, HTML- und Textversion in der jeweiligen Sprache. Du kannst das Versprechen streichen, es in die Gutscheinbedingung setzen oder für diesen Schritt einen Gutschein einrichten. Den gespeicherten Text ändert der Hinweis nicht.
+Für den Gutschein in der E-Mail kannst du im Editor einen Gutscheinblock einfügen. Verwendest du Gutscheinfelder im Betreff oder Vorschautext, setze auch das Rabattversprechen in die Bedingung. Meldet der Editor ein Gutscheinversprechen ohne passenden Gutschein, prüfe die Vorlage für diesen Versandschritt oder streiche das Angebot aus dem markierten Text.
 
 <!-- template-field-matrix -->
 

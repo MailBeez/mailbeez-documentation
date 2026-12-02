@@ -39,6 +39,8 @@ metadata:
 In V5 kannst du unter [Gutscheine](/content/coupons) einen erzeugten Gutscheincode nachschlagen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Gib den ausgegebenen Gutscheincode im früheren Gutschein-Widget ein und öffne den passenden Eintrag. In V5 findest du ihn unter **Inhalte → Gutscheine → Generierte**. Den Unterschied zwischen Vorlagen und Serien erklärt [Gutscheine](/content/coupons).
+Ein Käufer fragt, warum sein persönlicher Gutschein gestern nicht funktioniert hat. Bitte den Käufer um den Code aus seiner E-Mail. Gib den ausgegebenen Gutscheincode im früheren Gutschein-Widget ein und öffne den passenden Eintrag.
+
+In V5 findest du den ausgestellten Gutschein unter **Inhalte → Gutscheine → Generierte**. Den Unterschied zwischen Vorlagen und Serien erklärt [Gutscheine](/content/coupons).
 
 Frage nach dem Code, den der Kunde erhalten hat. Der Vorlagenname bezeichnet das Angebot, mit dem ausgestellten Code findest du den einzelnen Gutschein.

@@ -37,7 +37,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Installation for earlier shop releases"]
-Check the version in your shop admin. For a different release, look under [Installation](/basics/installation) or in the [legacy reference](/legacy).
+WP Online Store was discontinued. The [installation overview](/basics/installation) lists the supported shops. For an existing installation on an older platform, see the [legacy reference](/legacy).
 [/doc-callout]
 
-WP Online Store was discontinued. To identify an existing install, check the shop and package versions before following an archived procedure.
+To identify an existing install, check the shop and package versions before following an archived procedure.

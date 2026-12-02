@@ -8,13 +8,15 @@ taxonomy:
     category: [docs]
 ---
 
-Your last newsletter recorded 30 clicks. The previous one had 60. Before changing the offer, find out whether fewer people opened the email or fewer of those readers clicked.
+Your previous newsletter recorded 60 clicks. This one has 30. Was the offer less appealing this time? Start by comparing how many messages you sent and how many opens MailBeez recorded for each edition. That helps you locate the change before rewriting the next newsletter.
 
 [doc-steps]
 [doc-step]
 **Find comparable mailings**
 
-Open [Reports → MailBeez → Flows & newsletters](/mailbeez-results/flows-newsletters) and choose **Newsletters**. Select each newsletter by name. If it is missing from the short list, open **Full leaderboard**. Record the send date and the counts for sends, recorded opens and clicks for each edition. Compare mailings with similar audiences and allow roughly the same time for readers to respond. A newsletter sent an hour ago has had little time to collect clicks.
+Open [Reports → MailBeez → Flows & newsletters](/mailbeez-results/flows-newsletters) and choose **Newsletters**. Select each newsletter by name.
+
+If either newsletter is missing from the short list, open **Full leaderboard**. Record the send date and the counts for sends, recorded opens and clicks for each edition. Compare mailings with similar audiences and allow roughly the same time for readers to respond. A newsletter sent an hour ago has had little time to collect clicks.
 [/doc-step]
 [doc-step]
 **Read the denominator**

@@ -26,7 +26,7 @@ metadata:
     author: admin
 ---
 
-A refill reminder and a winback email both link to the same bag of espresso beans. In Google Analytics you can tell which flow brought the buyer to that page. MailBeez puts the sending module’s identifier in `utm_campaign` and adds the source and medium configured for your shop.
+MailBeez adds tracking parameters to shop links for Google Analytics. The sending module’s ID appears in `utm_campaign`. Your settings supply the source and medium.
 
 1. Open **System → Configuration → Tracking Codes** and check the installed provider settings.
 2. Send yourself a test email and open a shop link. Look for `utm_source`, `utm_medium` and `utm_campaign` in the destination URL. Compare their values with the source, medium and campaign you expect to see in Google Analytics.

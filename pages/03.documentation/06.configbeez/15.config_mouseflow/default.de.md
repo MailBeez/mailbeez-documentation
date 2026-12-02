@@ -37,7 +37,7 @@ metadata:
 #  last_modified: true
 ---
 
-Viele Käufer klicken auf dein Angebot für Ersatzfilter und fragen dann beim Support nach, welcher Filter passt. Öffne den Produktfinder über eine Testmail. Kannst du diesen Besuch in Mouseflow wiederfinden, lässt sich später leichter nachvollziehen, an welcher Stelle Käufer hängen bleiben.
+Mit Mouseflow kannst du nachvollziehen, wie Besucher deinen Shop nutzen, nachdem sie einem Link in einer MailBeez-E-Mail gefolgt sind. Lege fest, welche Besuche aufgezeichnet werden sollen.
 
 <span id="diese-einstellungen-sind-"></span>
 

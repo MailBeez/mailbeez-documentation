@@ -46,7 +46,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Listen und Segmente](/contacts/lists-segments) eine Empfängerauswahl zusammenstellen. [Zur Referenz für ältere Versionen](/legacy).
+Hier stellst du die Darstellung einer Produktliste im früheren Vorlagensystem ein. Suchst du die verfügbaren Produktdaten für eine V5-E-Mail, öffne die [Platzhalterübersicht](/content/template-fields). [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 <span id="darstellung-von-produkten"></span>Lege im Listen-Dienst fest, wie viele Produktbilder und Spalten eine E-Mail zeigt. Dafür muss das Modul den Listen-Dienst nutzen und seine Produktlistenvorlage die Einstellungen unterstützen.

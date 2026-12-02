@@ -11,10 +11,10 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Frühere Moduleinstellungen"]
-Einstellungen in der aktuellen App findest du unter [System](/app-system). [Zur Referenz für ältere Versionen](/legacy).
+Verbindest du ein neues System mit V5, prüfe zuerst die [API-Einstellungen](/configbeez/config_api) für deinen Shop. Der hier beschriebene Endpunkt gehört zur früheren Produkt-API. [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Zeige neben einem Produkt auf einer anderen Shopseite die zugehörigen Bewertungen an. Der private Endpunkt liefert Bewertungsdaten oder mit einer Shopvorlage gerendertes HTML. Rufe ihn serverseitig auf, damit der API-Schlüssel nicht im Quelltext der Seite erscheint.
+Du stellst auf einer Themenseite einen Artikel vor. Ein Erfahrungsbericht direkt daneben kann eine Frage beantworten, für die Leser sonst zur Produktseite wechseln müssten. Der private Endpunkt liefert Bewertungsdaten oder mit einer Shopvorlage gerendertes HTML. Rufe ihn serverseitig auf, damit der API-Schlüssel nicht im Quelltext der Seite erscheint.
 
 Wähle HTML, wenn die Shopvorlage die Darstellung bestimmen soll. Nutze Bewertungsdaten, wenn die aufrufende Seite bereits eine eigene Ansicht für Bewertungen hat.
 

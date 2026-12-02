@@ -46,7 +46,7 @@ metadata:
 #  last_modified: true
 ---
 
-Your team orders spare parts with test addresses every time it checks the checkout. Those accounts should stay out of customer emails. If they all use a dedicated domain, one address rule can cover them without adding each tester individually.
+Your team tests the spare-parts checkout with addresses reserved for test orders. How do you keep those addresses out of customer mailings? If all the test addresses use a dedicated domain, one address rule can exclude the whole domain.
 
 ## Match a distinctive piece of the address
 

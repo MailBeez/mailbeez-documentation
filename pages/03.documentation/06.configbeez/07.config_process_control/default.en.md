@@ -26,7 +26,7 @@ metadata:
     author: admin
 ---
 
-After an interrupted run, check whether another sending process is still active. These settings prevent two runs from processing email at the same time.
+A scheduled mailing seems to have stopped halfway through. Before starting it again, check whether MailBeez is still processing email. The processing controls keep two runs from working on the same job at once.
 
 A processing run can finish without creating a message if nobody qualifies. An unfinished run is a different case. Check which of the two you are investigating before retrying.
 

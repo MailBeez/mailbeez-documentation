@@ -37,7 +37,7 @@ module:
 Einstellungen in der aktuellen App findest du unter [System](/app-system). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Mit der früheren BeezDesk-Anbindung konntest du Anfragen aus mehreren Shops in einem Ticketsystem bearbeiten. Dafür brauchst du ein BeezDesk-Abo. Installiere MailBeez in jedem beteiligten Shop und wähle einen davon als Hauptshop (**Master**).
+Dein Support betreut zwei Shops. Meldet sich ein Käufer wegen einer Lieferung, soll sein Team das passende Ticket finden können. Mit der früheren BeezDesk-Anbindung konntest du Anfragen aus mehreren Shops in einem Ticketsystem bearbeiten. Dafür brauchst du ein BeezDesk-Abo. Installiere MailBeez in jedem beteiligten Shop und wähle einen davon als Hauptshop (**Master**).
 
 Notiere für jeden Shop die zugehörige BeezDesk-Abteilung. So kannst du die Zuordnung prüfen, wenn ein Ticket bei der falschen Abteilung ankommt.
 
@@ -72,7 +72,7 @@ Die URL für den Nachrichtenabgleich findest du im jeweiligen Modul. Ersetze im 
 
 `<shop-url>/mailhive.php?m=service_beezdesk_sync&ma=sync` 
 
-Richte einen Cronjob ein, der diese URL alle fünf Minuten aufruft. Falls du die Cronjob-Einstellungen in deiner Hosting-Verwaltung nicht findest, frag beim Support deines Hosters nach.
+Richte einen Cronjob ein, der diese URL alle fünf Minuten aufruft. Falls du die Cronjob-Einstellungen in deiner Hosting-Verwaltung nicht findest, frage beim Support deines Hosters nach.
 
 > [!WARNING]
 > Schreibe im folgenden Crontab-Befehl einen Rückstrich vor das `&`. So kommt auch der zweite URL-Parameter beim Modul an.
@@ -125,6 +125,6 @@ Richte im Hauptshop die Verbindung zu BeezDesk ein. Folge dazu den Einstellungen
 
 ### Slave
 
-Verbinde jeden weiteren Shop mit dem Hauptshop. Sobald die Verbindung steht, erscheint er im Hauptshop zur Freigabe.
+Verbinde jeden weiteren Shop mit dem Hauptshop. Sobald die Verbindung steht, erscheint der neu angebundene Shop im Hauptshop zur Freigabe.
 
 Gib den Shop dort frei und weise ihm die Abteilungen zu, die du zuvor in BeezDesk eingerichtet hast.

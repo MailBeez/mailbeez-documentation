@@ -31,6 +31,6 @@ module:
 Die Filter für deinen V5-Shop findest du unter [Zusatzmodule](/extensions/zusatzmodule). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-<span id="stellt-sicher-dass-nur-au"></span>Aktiviere diesen Filter in der früheren Zen-Cart-Integration, wenn nur freigegebene Kunden MailBeez-E-Mails erhalten sollen. Der erforderliche Autorisierungsstatus lautet `approved`. Prüfe vor dem Kampagnenstart ein freigegebenes und ein noch nicht freigegebenes Konto.
+<span id="stellt-sicher-dass-nur-au"></span>In deinem Zen-Cart-Shop wartet ein neues Geschäftskonto noch auf Freigabe. Soll es bis dahin auch von Kampagnen ausgenommen bleiben? Aktiviere diesen Filter in der früheren Zen-Cart-Integration, wenn nur freigegebene Kunden MailBeez-E-Mails erhalten sollen. Der erforderliche Autorisierungsstatus lautet `approved`. Prüfe vor dem Kampagnenstart ein freigegebenes und ein noch nicht freigegebenes Konto.
 
 Beide Konten sollten die übrigen Bedingungen der Kampagne erfüllen. Dann sollte im Test nur die Adresse des freigegebenen Kontos erscheinen.

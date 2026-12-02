@@ -47,7 +47,7 @@ metadata:
 Die Filter für deinen V5-Shop findest du unter [Zusatzmodule](/extensions/zusatzmodule). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Mit dem damals geplanten Modul sollten Shops Produkte in ihren Kampagnen-E-Mails empfehlen können. Beispiele waren Neuheiten, Angebote, ausgewählte Produkte, Cross-Selling und häufig zusammen gekaufte Produkte. Welche Quellen zur Verfügung stehen, hängt von der installierten Version ab.
+Zu einer Kaffeemühle könnten passende Bohnen interessant sein. Solche Produktempfehlungen in Kampagnen-E-Mails waren für dieses Modul vorgesehen. Beispiele waren Neuheiten, Angebote, ausgewählte Produkte, Cross-Selling und häufig zusammen gekaufte Produkte. Welche Quellen zur Verfügung stehen, hängt von der installierten Version ab.
 
 Ordne in den Entwurfsbeispielen die Produktquelle dem Zweck der E-Mail zu. Eine Neuheitenliste spricht andere Kaufabsichten an als Zubehör zu einem bereits gekauften Artikel.
 

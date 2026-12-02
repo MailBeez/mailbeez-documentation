@@ -54,7 +54,7 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Kundin hat sechs Weingläser bestellt. Alle sind heil angekommen und ihre Frage zur Lieferung hast du noch am selben Nachmittag beantwortet. Mit diesem Flow bittest du sie, auf deiner Website zu bewerten, wie zufrieden sie mit dem Einkauf war.
+Eine Kundin hat bei dir sechs Weingläser bestellt. Die Gläser sind heil angekommen. Eine Frage zur Lieferung konntest du noch am selben Nachmittag beantworten. Möchtest du wissen, wie die Kundin den Einkauf erlebt hat? MailBeez kann ihr eine Einladung mit einem direkten Link zur Shopbewertung auf deiner Website schicken.
 
 Richte zuerst die [Shopbewertungen](/configbeez/config_shopvoting) ein, damit ein Formular für das Feedback bereitsteht. Sollen die Gläser selbst bewertet werden, nutze [Um Produktbewertungen bitten](/mailbeez/review_advanced).
 

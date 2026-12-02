@@ -25,7 +25,7 @@ metadata:
 
 ---
 
-These examples come from the original MailBeez cookbook. Some have a shorter route in V5, such as giving subscribers a coupon after signup. Where the editions differ, the recipe also points you to the original procedure.
+Looking for the original recipe for a coupon after newsletter signup? You’ll find it here alongside the other examples from the earlier MailBeez cookbook. Some of these recipes now take fewer steps in V5. Where the editions differ, the recipe also points you to the original procedure.
 
 <span id="guides"></span>
 

@@ -33,7 +33,7 @@ metadata:
 #  last_modified: true
 ---
 
-Welchen Editor zeigt dein Shop? In der Community Edition und im früheren Pro-Editor sehen die Werkzeuge unterschiedlich aus. Die Hauptvorlage bestimmt Kopf- und Fußbereich mehrerer E-Mails. In der Modulvorlage änderst du nur den Inhalt einer Kampagne.
+Bevor du eine Vorlagenanleitung öffnest, schaue nach, mit welchem Editor dein Shop arbeitet. In der Community Edition und im früheren Pro-Editor sehen die Werkzeuge unterschiedlich aus. Die Hauptvorlage bestimmt Kopf- und Fußbereich mehrerer E-Mails. In der Modulvorlage änderst du nur den Inhalt einer Kampagne.
 
 Bei den [V5-Tutorials und Rezepten](/tutorials-und-rezepte) kannst du einen aktuellen Ablauf Schritt für Schritt ausprobieren.
 

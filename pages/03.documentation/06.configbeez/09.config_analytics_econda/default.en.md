@@ -22,7 +22,7 @@ metadata:
     author: admin
 ---
 
-You’re announcing a new water filter. People already visit its shop page from search, and you’d like to find the visits from your email in Econda. Use a campaign name your team will recognize, then follow the link in a test email and look up that visit.
+A campaign name lets you identify visits that came from an email link in Econda.
 
 1. Open **System → Configuration → Tracking Codes** and check the installed provider settings.
 2. Send yourself a test email and open a shop link. Look for `newsletter` in the destination URL. MailBeez combines the campaign and keyword in that parameter, so one value can identify the mailing in Econda.

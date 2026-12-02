@@ -41,7 +41,7 @@ metadata:
 #  last_modified: true
 ---
 
-Dein Outdoor-Shop bereitet einen Saisonnewsletter vor und möchte Adressen mit der ECG-Liste abgleichen. Prüfe zuerst, ob MailBeez den Dienst mit den gespeicherten Zugangsdaten erreicht. Beim anschließenden Adressabgleich können Treffer für alle MailBeez-Mailings gesperrt werden.
+Bevor dein Outdoor-Shop den Saisonnewsletter verschickt, möchtest du die vorgesehenen Adressen mit der ECG-Liste abgleichen. Prüfe zuerst, ob MailBeez den Dienst mit den gespeicherten Zugangsdaten erreicht. Beim anschließenden Adressabgleich können Treffer für alle MailBeez-Mailings gesperrt werden.
 
 <span id="diese-einstellungen-sind-"></span>
 

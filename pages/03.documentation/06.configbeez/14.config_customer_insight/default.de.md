@@ -37,7 +37,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Blumenladen ruft wegen einer Vasenlieferung an. Zwei Kunden im Shop haben denselben Nachnamen. Der Support gleicht deshalb zuerst die E-Mail-Adresse der Bestellung ab. Dein Team kann die Kundendaten direkt in der geöffneten Bestellung nachsehen, wenn das Kundenpanel dort eingebunden ist.
+Das Kundenpanel zeigt deinem Supportteam die Kundendaten direkt in der geöffneten Bestellung. Über die E-Mail-Adresse lässt sich prüfen, ob das Profil zur Bestellung gehört.
 
 ## Das Panel für den Kundenservice einrichten
 
@@ -45,4 +45,4 @@ Ein Blumenladen ruft wegen einer Vasenlieferung an. Zwei Kunden im Shop haben de
 
 Öffne die Bestellung mit den Rechten deines Supportteams. Klappe das Kundenpanel auf und vergleiche die Adresse mit der Anfrage. Welche Informationen erscheinen, hängt von der Shopanbindung, den Zugriffsrechten und den installierten Modulen ab.
 
-Fehlt der Reiter auf einer bestimmten Seite, prüfe **Adminseiten ausschließen**. Verdeckt er dort eine Schaltfläche, passe **Abstand des Panel-Reiters** an und öffne die Bestellung erneut.
+Fehlt der Reiter auf einer bestimmten Seite, prüfe **Adminseiten ausschließen**. Verdeckt der Reiter dort eine Schaltfläche, passe **Abstand des Panel-Reiters** an und öffne die Bestellung erneut.

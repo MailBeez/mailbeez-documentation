@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-Für den ersten Test brauchst du einen Shop und ein eigenes Postfach. Wähle einen Anlass, den du selbst auslösen kannst, etwa die Registrierung eines Kundenkontos. Am Ende siehst du im Versandprotokoll nach, ob MailBeez die erste E-Mail verschickt hat.
+Nimm für den ersten Durchgang einen Shop, in dem du testen kannst, und eine Adresse, deren Postfach du selbst öffnen kannst. Wähle einen Anlass, den du selbst auslösen kannst, etwa die Registrierung eines Kundenkontos. Am Ende siehst du im Versandprotokoll nach, ob MailBeez die erste E-Mail verschickt hat.
 
 1. [MailBeez installieren](/quickstart/step-1-download-install-mailhive)
 2. [Automatisierung auswählen](/quickstart/step-2-choose-your-mailbeez)

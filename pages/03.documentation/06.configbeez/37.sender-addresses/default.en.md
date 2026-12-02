@@ -9,7 +9,7 @@ taxonomy:
     category: [docs]
 ---
 
-Set the sender your customers should recognize in their inbox, then check where their replies will go. Open **System → Configuration → Sender addresses**.
+Your customer sees the sender’s name before they open the email. Choose a name they’ll recognise, then consider who should receive their reply. Check both under **System → Configuration → Sender addresses**.
 
 Send a message to a mailbox you control and reply to it. This checks what buyers see as the sender and which inbox your team actually needs to monitor.
 

@@ -38,7 +38,7 @@ metadata:
 #  last_modified: true
 ---
 
-<span id="was-sind-responsive-email"></span><span id="wussten-sie"></span>Teste eine Kampagnen-E-Mail mit langem Produktnamen, Bild und einem Link, den Kunden tatsächlich nutzen. Auf einem schmalen Bildschirm siehst du, ob sich die Nachricht ohne seitliches Scrollen lesen und bedienen lässt.
+<span id="was-sind-responsive-email"></span><span id="wussten-sie"></span>Nimm für den Test eine E-Mail, wie sie ein Kunde wirklich bekommt. Ein langer Produktname, ein Bild und der Link zur Produktseite zeigen dir schnell, wo das Layout auf dem Handy eng wird. Auf einem schmalen Bildschirm siehst du, ob sich die Nachricht ohne seitliches Scrollen lesen und bedienen lässt.
 
 Öffne dieselbe Nachricht auch mit abgeschalteten Bildern. Erkennst du dann noch das Angebot und den Link, der zurück in den Shop führt?
 

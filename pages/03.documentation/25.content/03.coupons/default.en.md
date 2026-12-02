@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Use a coupon template to set the value and restrictions of a campaign offer. Later, if a buyer says their code didn’t work, ask for the code they received and the day they tried it. You can look up that specific coupon and check its validity.
+The coupon template sets the discount and determines which products qualify. If a buyer later says their coupon didn’t work, ask for the code from their email and the day they tried to redeem it. That lets you check the actual coupon they received.
 
 1. Open **Content → Coupons → Templates** and choose the template that defines the discount.
 2. Check its value, restrictions and validity before using it in a campaign.

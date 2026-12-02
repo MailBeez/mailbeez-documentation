@@ -35,7 +35,7 @@ metadata:
 For settings in the current app, start with [System](/app-system). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-<span id="social-sharing-links-in-e"></span>Add a sharing link to each product in an older email template. The module built links for the networks configured at the time, including Facebook, Twitter and Google+. Test the destination you still use.
+<span id="social-sharing-links-in-e"></span>A shopper spots something in your email that they’d like to share with a friend. Add a sharing link to each product in an older email template. The module built links for the networks configured at the time, including Facebook, Twitter and Google+. Test the destination you still use.
 
 Open a sharing link for one recognizable product. The page or sharing dialog should identify that item so a recipient can tell what they are about to share.
 

@@ -49,6 +49,6 @@ metadata:
 In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen E-Mail-Rahmen ändern. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Wähle das E-Mail-Design für ein einzelnes älteres Modul. Zur Auswahl stehen die dort installierten Vorlagen. Prüfe vor dem Wechsel, welche Kampagne dieses Modul verwendet.
+Deine Geburtstagspost darf anders aussehen als eine Zahlungserinnerung. Wähle das E-Mail-Design für ein einzelnes älteres Modul. Zur Auswahl stehen die dort installierten Vorlagen. Prüfe vor dem Wechsel, welche Kampagne dieses Modul verwendet.
 
 Brauchen zwei Kampagnen unterschiedliche Gestaltung, prüfe zuerst die Vorlagenauswahl beider Module. Sonst änderst du womöglich ein Design, das beide verwenden.

@@ -21,7 +21,9 @@ Ask one clear question in the invitation. A buyer can judge the speed of deliver
 
 ## Follow a test order
 
-If the order reached the shipped status on Monday, a five-day wait takes you to Saturday. Check when the next [processing run](/configbeez/automatic-processing) will pick up eligible orders. Open the test email on a phone. Does the review link lead to the correct shop or product? If you also offer customer support, give it a separate, clearly labelled link.
+If the order reached the shipped status on Monday, a five-day wait takes you to Saturday. Check when the next [processing run](/configbeez/automatic-processing) will pick up eligible orders.
+
+Open the test email on a phone. Does the review link lead to the correct shop or product? If you also offer customer support, give it a separate, clearly labelled link.
 
 If an invitation sent by MailBeez is missing, look up the order email address under [Sending & status](/sending-status). If a review service sends the invitation itself, check the invitation there.
 
@@ -49,6 +51,8 @@ order_id|mod:3|1,2|googlereviews_advanced
 [doc-step]
 **Check two orders before going live**
 
-Under **Try a customer/order ID**, enter each number in turn. The preview calculates a destination without looking up an order or sending an email. With these rules, order `1000` goes to AUSGEZEICHNET.org and order `1001` to Google. The groups are calculated from the order number, so consecutive orders can also go to the same service. Use [Simulation Mode](/configbeez/config_simulation) and check that each qualifying test order gets only its assigned invitation.
+Under **Try a customer/order ID**, enter each number in turn. The preview calculates a destination without looking up an order or sending an email. With these rules, order `1000` goes to AUSGEZEICHNET.org and order `1001` to Google. The groups are calculated from the order number, so consecutive orders can also go to the same service.
+
+Use [Simulation Mode](/configbeez/config_simulation) and check that each qualifying test order gets only its assigned invitation.
 [/doc-step]
 [/doc-steps]

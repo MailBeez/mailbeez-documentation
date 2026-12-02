@@ -10,18 +10,18 @@ taxonomy:
     category: [docs]
 ---
 
-Dein Kaffeeshop hat einen neuen entkoffeinierten Espresso. Du möchtest ihn
+Deine Rösterei nimmt einen entkoffeinierten Espresso ins Sortiment. Für welchen Teil deiner Kundschaft wäre das eine interessante Nachricht? Du möchtest den neuen Espresso
 Kunden vorstellen, die schon länger nicht bestellt haben. Mit **KI-Zugriff
 (MCP)** kannst du das künftig mit einem verbundenen Assistenten wie
 ChatGPT oder Claude vorbereiten. Das Model Context Protocol (MCP)
 verbindet den Assistenten mit deinem Shop.
-So kann er auf freigegebene Daten in MailBeez zugreifen und dort einen
+So kann der Assistent auf freigegebene Daten in MailBeez zugreifen und dort einen
 Newsletter-Entwurf anlegen.
 
 ## Einen Newsletter für frühere Käufer vorbereiten
 
 > Bei wie vielen Newsletter-Abonnenten liegt die letzte Bestellung
-> mindestens 60 Tage zurück? Zeig mir die Anzahl und die Auswahlkriterien.
+> mindestens 60 Tage zurück? Zeige mir die Anzahl und die Auswahlkriterien.
 
 Die Vorschau zählt die passenden Kontakte. Du kannst die Frist auf 90 Tage
 ändern und beide Ergebnisse vergleichen. Die einzelnen Adressen bleiben
@@ -30,7 +30,7 @@ der Assistent die Auswahl als Zielgruppe speichern. Eine vorhandene
 Zielgruppe findest du unter [Listen und Segmente](/contacts/lists-segments).
 
 > Entwirf für diese Zielgruppe einen Newsletter über unseren neuen
-> entkoffeinierten Espresso. Verwende die Kampagne „Kaffeeclub“. Zeig mir
+> entkoffeinierten Espresso. Verwende die Kampagne „Kaffeeclub“. Zeige mir
 > den Betreff und den Vorschautext für den Posteingang.
 
 „Kaffeeclub“ ist in diesem Beispiel eine Kampagne, die du bereits in
@@ -43,7 +43,7 @@ keine E-Mail verschickt. [Newsletter vorbereiten](/mailbeez/newsletter)
 ## Was kannst du fragen?
 
 - **„Welche drei Flows hatten in den letzten 30 Tagen die höchste Klickrate?“**<br>
-  Lass dir zu jeder Klickrate auch die Anzahl der versendeten E-Mails
+  Lasse dir zu jeder Klickrate auch die Anzahl der versendeten E-Mails
   zeigen. So siehst du, ob eine Rate auf 20 oder auf 2.000 E-Mails beruht.
   [Flows & Newsletter](/mailbeez-results/flows-newsletters)
 - **„Kann ein Neukunde mit gefülltem Warenkorb zwei Erinnerungen bekommen?“**<br>

@@ -43,7 +43,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Kunde erhält deinen Geburtstagsgruß und möchte künftig gar keine MailBeez-E-Mails aus deinem Shop bekommen. Schon am Link in der Fußzeile sollte er erkennen, dass seine Entscheidung auch für spätere Erinnerungen gilt. Ein möglicher Wortlaut ist „Alle MailBeez-E-Mails dieses Shops abbestellen“.
+Mit einem Abmeldelink in der Fußzeile können Empfänger mehrere MailBeez-Kampagnen auf einmal abbestellen. Beschreibe am Link, welche Nachrichten die Abmeldung umfasst.
 
 ## Den Link zur vollständigen Abmeldung einfügen
 

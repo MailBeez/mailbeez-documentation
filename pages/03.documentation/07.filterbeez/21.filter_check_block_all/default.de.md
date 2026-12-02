@@ -43,7 +43,7 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Kundin fragt, warum ihre Nachbestell-Erinnerung ausgeblieben ist. Die letzte Bestellung passt zum Flow, doch die Kundin hatte über einen Abmeldelink zuvor alle MailBeez-E-Mails abbestellt. Eine solche Sperre kann erklären, warum gleich mehrere Kampagnen ausbleiben.
+Eine Versandsperre kann eine Adresse aus mehreren Kampagnen ausschließen, auch wenn der Kontakt die Bedingungen eines Flows erfüllt. An der Adresse kannst du prüfen, für welche Module die Sperre gilt.
 
 ## Den Umfang einer Sperre prüfen
 

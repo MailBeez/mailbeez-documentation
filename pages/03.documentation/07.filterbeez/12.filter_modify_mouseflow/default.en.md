@@ -41,6 +41,6 @@ metadata:
 To manage Mouseflow recording in V5, open [View visits from emails in Mouseflow](/configbeez/config_mouseflow). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-<span id="track-email-link-results-"></span>The retired Mouseflow filter added an identifier to shop links so visits from an email could be recognized. In an older shop, check whether the filter is still installed or the framework already handles these links.
+<span id="track-email-link-results-"></span>Did a visitor come to your shop from a newsletter? In older installations, the Mouseflow filter marked shop links so you could identify visits from email. In an older shop, check whether the filter is still installed or the framework already handles these links.
 
 Use an email produced by the older installation when tracing the identifier. A new message created after migration may use the currently installed Mouseflow integration instead.

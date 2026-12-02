@@ -51,7 +51,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Kunde bestellt eine Ersatzpumpe per Vorkasse. Du reservierst die Pumpe für ihn, aber nach drei Tagen ist noch keine Zahlung im Shop verbucht. Eine E-Mail mit Betrag, Bankverbindung und Verwendungszweck hilft dem Kunden, die Überweisung zu erledigen, ohne die Bestellbestätigung suchen zu müssen.
+Dein Ersatzteilshop hat eine Pumpe für einen Kunden reserviert, der per Vorkasse zahlen möchte. Nach drei Tagen ist im Shop noch kein Zahlungseingang vermerkt. Jetzt kann MailBeez dem Kunden die Bankverbindung, den Betrag und den Verwendungszweck noch einmal schicken. So hat er alles für die Überweisung zur Hand.
 
 MailBeez orientiert sich am Status der offenen Vorkassebestellung. Plane Zeit für die Zuordnung der Zahlungseingänge ein. Sobald die Bestellung keinen der Erinnerungsstatus mehr hat, sollte der Kunde dazu keine Zahlungsaufforderung mehr erhalten.
 

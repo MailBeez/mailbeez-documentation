@@ -11,7 +11,7 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Installation für frühere Shopversionen"]
-Vergleiche die Version in deiner Shopverwaltung mit der hier genannten. Weicht sie ab, suche dein Installationspaket unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
+WP Online Store wurde eingestellt. Die Übersicht [Installation](/grundlagen/installation) führt dich zu den unterstützten Shops. Vorhandene ältere Installationen sind in der [Referenz für ältere Versionen](/legacy) beschrieben.
 [/doc-callout]
 
-WP Online Store wurde eingestellt. Prüfe bei einer bestehenden Installation die Shop- und Paketversion, bevor du eine Archiv-Anleitung anwendest.
+Prüfe bei einer bestehenden Installation die Shop- und Paketversion, bevor du eine Archiv-Anleitung anwendest.

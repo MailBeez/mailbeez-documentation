@@ -31,7 +31,7 @@ author:
 To compare sends, opens and clicks in V5, open [Email performance](/mailbeez-results/email-performance). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Find the email or module behind a change in the historical report. Choose the dates first, then inspect a narrower selection. The chart shows orders attributed to email activity.
+Orders picked up after a mailing. Which of them does the report attribute to that campaign? Find the email or module behind a change in the historical report. Choose the dates first, then inspect a narrower selection. The chart shows orders attributed to email activity.
 
 An attributed order is an order the report linked to email activity. To compare two campaigns, use the same dates and the same interpretation of that link for both.
 

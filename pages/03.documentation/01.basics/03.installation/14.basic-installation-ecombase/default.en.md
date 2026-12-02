@@ -37,10 +37,10 @@ metadata:
 ---
 
 [doc-callout type="note" title="Installation for earlier shop releases"]
-Check the version in your shop admin. For a different release, look under [Installation](/basics/installation) or in the [legacy reference](/legacy).
+Use the installer for ECB 1.08 (MailBeez 2.5). If your shop runs a different version, choose the matching [installation guide](/basics/installation). For older packages and modules, see the [legacy reference](/legacy).
 [/doc-callout]
 
-Use the installer for ECB 1.08 (MailBeez 2.5). The historical package specified PHP 5.3 or later. MailBeez creates its own tables.
+The historical package specified PHP 5.3 or later. MailBeez creates its own tables.
 
 Keep the original header from this shop. Comparing it with the example lets you add the MailBeez entry while retaining existing admin links.
 

@@ -52,7 +52,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Kaffeeabo und der zugehörige Zubehörshop haben ähnliche Namen auf Trustpilot. Ein Kommentar zur Verschiebung eines Liefertermins gehört zum Abo. An ihm kannst du erkennen, ob du den richtigen öffentlichen Bewertungsfeed angebunden hast, bevor du deinen Abonnenten die Bewertungen zeigst.
+MailBeez liest Bewertungen aus dem öffentlichen Trustpilot-Feed deines Shops. Prüfe die Verbindung anhand einer aktuellen Bewertung aus dem zugehörigen Profil.
 
 ## Den Feed des richtigen Shops verwenden
 
@@ -69,7 +69,7 @@ Füge unter **URL des Trustpilot-RSS-Feeds** die vollständige öffentliche Adre
 [doc-step]
 **Die Bewertungen nach dem Speichern prüfen**
 
-Wähle **Feed testen** und suche den Kommentar zum Liefertermin. Mit **Cache-Dauer für Bewertungen (Minuten)** legst du fest, wie lange MailBeez den geladenen Feed weiterverwendet. Die erste Anfrage nach Ablauf der Frist aktualisiert ihn. Wie viele Bewertungen erscheinen, hängt vom Feed und den Anzeigeeinstellungen ab.
+Wähle **Feed testen** und suche eine aktuelle Bewertung aus deinem Profil. Mit **Cache-Dauer für Bewertungen (Minuten)** legst du fest, wie lange MailBeez den geladenen Feed weiterverwendet. Die erste Anfrage nach Ablauf der Frist aktualisiert ihn. Wie viele Bewertungen erscheinen, hängt vom Feed und den Anzeigeeinstellungen ab.
 [/doc-step]
 
 [/doc-steps]

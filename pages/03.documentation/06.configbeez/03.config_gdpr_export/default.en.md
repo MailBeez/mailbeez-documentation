@@ -35,7 +35,7 @@ metadata:
 #  last_modified: true
 ---
 
-To prepare a data export, confirm the requester’s identity and the email address they used in this shop. If they ordered under more than one address, establish which address the export should cover before sharing the file.
+When someone asks for a copy of their data, first confirm who is making the request and which email address they used in your shop. If the customer ordered under more than one address, establish which address the export should cover before sharing the file.
 
 Open **System → Configuration** and select **GDPR Data Export**.
 

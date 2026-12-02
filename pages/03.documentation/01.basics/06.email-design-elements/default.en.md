@@ -38,7 +38,7 @@ metadata:
 [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-<span id="perfect-rendering-of-all-"></span><span id="email-clients"></span><span id="web-based-clients"></span>If an older template looks different in two inboxes, reproduce the issue with the same message in both programs. The historical Litmus tests covered Apple Mail 8–10, Outlook 2010–2016, Windows 10 Mail, Thunderbird, iOS 7 and later, and webmail from AOL, Gmail, GMX, Mail.ru, Outlook.com and Web.de.
+<span id="perfect-rendering-of-all-"></span><span id="email-clients"></span><span id="web-based-clients"></span>The product photo sits beside the description in one inbox and drops below it in another. Compare the same message in both email programs so the content itself stays constant. The historical Litmus tests covered Apple Mail 8–10, Outlook 2010–2016, Windows 10 Mail, Thunderbird, iOS 7 and later, and webmail from AOL, Gmail, GMX, Mail.ru, Outlook.com and Web.de.
 
 Keep the original message for comparison. If only one email program shows the issue, you can narrow your next test to the element that program renders differently.
 

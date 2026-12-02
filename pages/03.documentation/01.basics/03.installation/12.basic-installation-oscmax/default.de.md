@@ -11,10 +11,10 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Installation für frühere Shopversionen"]
-Vergleiche die Version in deiner Shopverwaltung mit der hier genannten. Weicht sie ab, suche dein Installationspaket unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
+Verwende das Installationspaket für osCMax 2.0.25. Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Verwende das Installationspaket für osCMax 2.0.25. Für dieses frühere Paket war PHP ab 5.3 angegeben.
+Für dieses frühere Paket war PHP ab 5.3 angegeben.
 
 Die Datei zu registrieren und der Gruppe Zugriff zu geben sind zwei eigene Schritte. Beide sind nötig, damit ein Mitarbeiter MailBeez in der Verwaltung öffnen kann.
 

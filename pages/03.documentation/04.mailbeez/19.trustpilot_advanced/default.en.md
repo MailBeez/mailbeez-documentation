@@ -46,7 +46,7 @@ metadata:
     author: admin
 ---
 
-Your coffee subscription shop wants to ask how the first delivery went. With Trustpilot’s Automatic Feedback Service, two emails are involved. MailBeez sends the trigger to Trustpilot. Trustpilot then sends the invitation the buyer sees. That distinction matters when choosing the send date or looking for a missing invitation.
+The first parcel from your coffee subscription has arrived, and you’d like to know how delivery went. With Trustpilot’s Automatic Feedback Service, two emails are involved. MailBeez sends the trigger to Trustpilot. Trustpilot then sends the invitation the buyer sees. That distinction matters when choosing the send date or looking for a missing invitation.
 
 ## Set up the flow
 

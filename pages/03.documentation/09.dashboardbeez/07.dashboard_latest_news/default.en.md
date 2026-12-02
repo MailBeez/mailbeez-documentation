@@ -38,7 +38,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Earlier dashboard widget"]
-For the current workspace, open the [V5 dashboard guide](/dashboard). [Browse the legacy reference](/legacy).
+To check what changed in an update, find your installed version in the [changelog](/changelog). This page describes the news widget on the older dashboard. [Legacy reference](/legacy).
 [/doc-callout]
 
 Read announcements from the MailBeez news feed on the older dashboard. If you need the changes for a particular version, choose its release year in [Changelog](/changelog).

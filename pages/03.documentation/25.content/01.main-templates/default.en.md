@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-To change a logo or footer in several emails, find the main template those campaigns share. Preview two messages that use it. A wide logo can look fine above a short greeting and crowd the products in a newsletter.
+You have a new logo for your birthday greetings and newsletters. If both use the same main template, you only need to replace it once. Preview each message afterwards. A wide logo might look just right above a short greeting but push the first products out of view in a newsletter.
 
 1. Open **Content → Main Templates → Main Designs**. Choose the design your campaign uses and select **Preview**.
 2. Choose **Edit** to update the shared layout. Check the logo, header links and company details in each language your shop sends.

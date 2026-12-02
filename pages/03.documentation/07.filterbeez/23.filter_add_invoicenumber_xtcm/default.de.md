@@ -27,7 +27,7 @@ module:
 
 ---
 
-Ein Café fragt, zu welcher Rechnung deine Zahlungserinnerung gehört. Die Buchhaltung sucht nach der Rechnungsnummer auf dem Beleg. Deine Bestellnummer kann ganz anders lauten. Ist das Rechnungsnummernmodul im Shop aktiv, kann MailBeez die vorhandene Nummer und das Datum in die Bestell-E-Mail übernehmen.
+Ist das Rechnungsnummernmodul in deinem Shop aktiv, kannst du die Rechnungsnummer und das Rechnungsdatum in Bestell-E-Mails einfügen. So können Kunden die Nachricht ihrem Beleg zuordnen.
 
 ## Die E-Mail mit dem Beleg abgleichen
 

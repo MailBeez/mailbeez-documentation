@@ -12,7 +12,7 @@ taxonomy:
 
 In einer älteren Shopinstallation liegen die MailBeez-Dateien unter `mailhive/`.
 
-Geht es um eine einzelne Kampagne, öffne zuerst ihren Modulordner. Betrifft eine Änderung mehrere Module, schau unter `common/` nach.
+Geht es um eine einzelne Kampagne, öffne zuerst ihren Modulordner. Betrifft eine Änderung mehrere Module, schaue unter `common/` nach.
 
 | Verzeichnis | Inhalt |
 | --- | --- |

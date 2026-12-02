@@ -47,7 +47,7 @@ author:
 To review email language assignments in V5, open [Language & assignment](/configbeez/language-assignment). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-<span id="do-you-run-a-store-with-m"></span><span id="become-a-global-seller-wi"></span><span id="plugin-development"></span>Use the multilingual edition of [Responsive Template Manager](/configbeez/config_tmplmngr) to prepare a separate email for each shop language. It discovers configured languages. You supply the translations for each module that uses the MailBeez template system.
+<span id="do-you-run-a-store-with-m"></span><span id="become-a-global-seller-wi"></span><span id="plugin-development"></span>If you send birthday greetings in German and English, each version needs its own wording. In the multilingual edition of [Responsive Template Manager](/configbeez/config_tmplmngr) you can prepare an email for each shop language. The template manager detects the languages configured in your shop. You supply the translations for each module that uses the MailBeez template system.
 
 Prepare a real test profile for each language you use. You can then check whether the shop selects the intended translation as well as whether that translation reads correctly.
 

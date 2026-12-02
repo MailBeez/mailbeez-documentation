@@ -44,7 +44,7 @@ metadata:
     author: admin
 ---
 
-A pet shop wants to put a customer’s comment about its first puppy-food delivery in a welcome email. First make sure the review reaches MailBeez. If it belongs to the shop’s second storefront, even a perfectly configured email template will show the wrong customer experience.
+You’re preparing a welcome email for your pet shop. A buyer’s account of their first puppy-food delivery would fit nicely alongside the introduction. First make sure the review reaches MailBeez. If it belongs to the shop’s second storefront, even a perfectly configured email template will show the wrong customer experience.
 
 ## Import reviews for one storefront
 

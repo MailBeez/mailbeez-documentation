@@ -53,7 +53,7 @@ metadata:
 #  last_modified: true
 ---
 
-To announce a new collection on Friday, start with a newsletter draft. You’ll need the newsletter module and an audience that can receive the mailing. Before you schedule it, send yourself a test and open the collection link from your inbox.
+Your spring collection launches on Friday. You can write the invitation today and have MailBeez send it when the collection opens. You’ll need the Newsletter module and subscribers you have permission to email. Before scheduling, send yourself a test and follow the collection link from your inbox.
 
 ## Prepare a newsletter
 

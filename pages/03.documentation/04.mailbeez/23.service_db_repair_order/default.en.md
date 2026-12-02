@@ -49,7 +49,7 @@ metadata:
 Choose a flow for a current shop under [Automations](/mailbeez). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-<span id="problem"></span><span id="symptom"></span>Use this historical service when an order shows different statuses in the order list and the order editor, or when a module cannot find an expected order after an external system updated it.
+<span id="problem"></span><span id="symptom"></span>Does an order show one status in the list and another when you open it? Can a module no longer find an order after an external system updated it? This repair service was built for those cases in earlier shops.
 
 For example, a colleague handling a delivery enquiry might read one status in the order list and another when opening the same order. Note which two records disagree before running the repair.
 

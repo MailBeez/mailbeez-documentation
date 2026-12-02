@@ -34,7 +34,7 @@ metadata:
 #  last_modified: true
 ---
 
-<span id="install-module"></span>GambioCloud includes the MailBeez integration. Open **Modules → Modules-Center** in the shop administration and activate **MailBeez**.
+<span id="install-module"></span>Your GambioCloud shop already has the MailBeez integration. You can start in the shop admin without downloading a package. Open **Modules → Modules-Center** in the shop administration and activate **MailBeez**.
 
 After activation, open the new MailBeez menu entry to start the installer in your shop admin.
 

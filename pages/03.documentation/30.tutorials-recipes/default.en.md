@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Work through a mailing from start to finish, test which customers a flow selects, or find out why clicks fell. Each tutorial follows one shop example. Pick a recipe below for a smaller task.
+If you’re preparing a newsletter, the learning path takes you from choosing recipients to reading the results. If you’re about to enable winback emails, the two-order tutorial shows you who would get the first reminder. For follow-ups about individual products, start with the recipes.
 
 ## Learning path
 

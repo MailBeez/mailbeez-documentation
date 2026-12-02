@@ -22,7 +22,7 @@ metadata:
     author: admin
 ---
 
-A cart reminder and a winback email can both lead a tea buyer back to the same tasting box. In Matomo, look up the campaign name configured in MailBeez. The keyword identifies the flow that sent the link. You can find both values in the address opened by a test email.
+In Matomo, the campaign name and keyword identify the mailing that brought a visitor to your shop. Both values appear in the destination URL of the email link.
 
 1. Open **System → Configuration → Tracking Codes** and check the installed provider settings.
 2. Send yourself a test email and open a shop link. Look for `pk_campaign` and `pk_kwd` in the destination URL. The first carries the campaign name, the second the keyword. Use those values when looking up the visit in Matomo.

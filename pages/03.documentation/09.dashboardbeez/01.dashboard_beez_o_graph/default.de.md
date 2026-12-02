@@ -41,6 +41,6 @@ metadata:
 In V5 kannst du unter [E-Mail-Performance](/mailbeez-results/email-performance) Versand, Öffnungen und Klicks vergleichen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Suche im früheren Beez-O-Graph den Tag, an dem sich Versandmenge, Öffnungen oder Klicks verändert haben. Ein Klick auf den Legendeneintrag öffnet [Auflistung Tracking Data](/reportbeez/report_track) mit dem passenden Filter.
+Wann sind die Klicks zurückgegangen? Suche im früheren Beez-O-Graph den betreffenden Tag und sieh dir auch die Versandmenge und die erfassten Öffnungen an. Ein Klick auf den Legendeneintrag öffnet [Auflistung Tracking Data](/reportbeez/report_track) mit dem passenden Filter.
 
 Vergleiche einen Anstieg der Klicks mit der Zahl der versendeten Nachrichten am selben Tag. Ein größerer Versand kann bei ähnlichem Empfängerverhalten mehr Klicks erzeugen.

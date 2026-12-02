@@ -69,7 +69,9 @@ Du möchtest die Abonnenten deines Kaffeeshops nach der ersten Lieferung um eine
 [doc-step]
 **Beide Wartezeiten zusammenrechnen**
 
-Wähle unter **Bestell-Status für Bewertungen** deinen Versandstatus. Stehen unter **Wartezeit nach dem Statuswechsel** drei Tage und wartet Trustpilot zwei weitere Tage, ist die Einladung ungefähr fünf Tage nach Versand fällig. Berücksichtige den nächsten geplanten Lauf. Wähle für **Höchstalter des Statuswechsels** einen längeren Zeitraum als die Wartezeit in MailBeez. Plane für Auslandssendungen bei Bedarf zusätzliche Tage ein.
+Wähle unter **Bestell-Status für Bewertungen** deinen Versandstatus. Stehen unter **Wartezeit nach dem Statuswechsel** drei Tage und wartet Trustpilot zwei weitere Tage, ist die Einladung ungefähr fünf Tage nach Versand fällig. Berücksichtige den nächsten geplanten Lauf.
+
+Wähle für **Höchstalter des Statuswechsels** einen längeren Zeitraum als die Wartezeit in MailBeez. Plane für Auslandssendungen bei Bedarf zusätzliche Tage ein.
 [/doc-step]
 [doc-step]
 **Stammkunden seltener einladen**
@@ -78,4 +80,4 @@ Lege für die Abo-Lieferungen unter **Mindestabstand zwischen Einladungen** eine
 [/doc-step]
 [/doc-steps]
 
-Fehlt die Einladung, prüfe zuerst den [Versand des Auslösers in MailBeez](/sending-status). Ging er an die Serviceadresse, schau im nächsten Schritt im Trustpilot-Konto nach der Einladung.
+Fehlt die Einladung, prüfe zuerst den [Versand des Auslösers in MailBeez](/sending-status). Ging der Auslöser an die Serviceadresse, schaue im nächsten Schritt im Trustpilot-Konto nach der Einladung.

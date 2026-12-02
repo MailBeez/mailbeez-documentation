@@ -41,7 +41,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen E-Mail-Rahmen ändern. [Zur Referenz für ältere Versionen](/legacy).
+Prüfst du heute die Lesbarkeit einer E-Mail auf dem Handy, folge der [Anleitung für responsive E-Mails](/grundlagen/responsive-emails). Hier geht es um den früheren Layout Optimizer. [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 Ist der Layout Optimizer in einer alten Installation aufgeführt, prüfe vor einer Neuinstallation die Version des Grundsystems. Die Layoutfunktion ging in das Grundsystem über. Wie du das Layout einer Testmail prüfst, zeigt [Responsive Emails mit MailBeez](/grundlagen/responsive-emails).

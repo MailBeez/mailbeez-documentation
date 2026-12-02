@@ -6,7 +6,7 @@ taxonomy:
     category: docs
 ---
 
-Want to send a welcome email when someone registers in Shopify? The planned connector links your store to MailBeez.io, the hosted version of MailBeez. Start by asking MailBeez Services when your shop can connect.
+A Shopify connector for MailBeez.io is planned. MailBeez Services can confirm when it will be available for your shop.
 
 ## Request a connection
 

@@ -51,7 +51,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Anmeldung](/contacts/signup-confirmation) die Newsletter-Bestätigung prüfen. [Zur Referenz für ältere Versionen](/legacy).
+Wird in V5 eine Adresse wegen ihres Abostatus ausgeschlossen, prüfe die [Einstellungen für Anti-Spam und Einwilligung](/configbeez/config_spamcompliance_advanced). Der hier beschriebene Filter gehört zu früheren Installationen. [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 Prüfe ab MailBeez 2.6 die Aboregeln des Grundsystems, wenn ein Empfänger ausgeschlossen wird. Frühere Installationen nutzten für die Prüfung einen eigenen Filter. In V5 findest du die Einstellungen unter [Anti-Spam & Einwilligung](/configbeez/config_spamcompliance_advanced).

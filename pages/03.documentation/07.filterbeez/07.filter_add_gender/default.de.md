@@ -43,7 +43,7 @@ metadata:
 #  last_modified: true
 ---
 
-Du lädst deine Kunden zu einer Weinverkostung ein. Bei manchen ist die passende Anrede im Kundenkonto hinterlegt, bei anderen kennst du nur Namen und E-Mail-Adresse. Bereite die Begrüßung für beide Fälle vor.
+Mit der im Kundenkonto hinterlegten Angabe kannst du die Anrede einer E-Mail personalisieren. Lege auch eine neutrale Begrüßung für Kontakte ohne passende Angabe fest.
 
 ## Eine neutrale Anrede vorsehen
 

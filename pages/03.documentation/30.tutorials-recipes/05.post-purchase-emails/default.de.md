@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Nach dem Kauf eines Handfilters fragen sich viele zuerst „Wie viel Kaffee brauche ich für eine Tasse?“ Eine Woche später möchten sie vielleicht wissen, warum der Kaffee bitter schmeckt. In zwei kurzen E-Mails kannst du beide Fragen dann beantworten, wenn sie beim Brühen auftauchen. Für eine einzelne Aufgabe wie das Reinigen der Mühle reicht oft eine E-Mail.
+Wer gerade einen Handfilter ausgepackt hat, fragt sich vielleicht: „Wie viel Kaffee nehme ich für die erste Tasse?“ Eine Woche später hat derselbe Käufer eine andere Frage: „Warum schmeckt mein Kaffee bitter?“ In zwei kurzen E-Mails kannst du beide Fragen dann beantworten, wenn sie beim Brühen auftauchen. Für eine einzelne Aufgabe wie das Reinigen der Mühle reicht oft eine E-Mail.
 
 ## Die erste Tasse
 
@@ -21,7 +21,7 @@ Wähle unter [Kontakte → Listen und Segmente](/contacts/lists-segments) Kunden
 [doc-step]
 **Die erste Anleitung schreiben**
 
-Lege unter [Eigene Flows](/mailbeez/eigene-flows) einen Flow für die gespeicherte Zielgruppe an. Steige mit der Frage nach der Menge ein. Nenne die Kaffee- und Wassermenge aus dem Rezept für deinen Handfilter und verlinke zur vollständigen Anleitung. Schick dir eine Testmail und öffne den Link auf deinem Smartphone.
+Lege unter [Eigene Flows](/mailbeez/eigene-flows) einen Flow für die gespeicherte Zielgruppe an. Steige mit der Frage nach der Menge ein. Nenne die Kaffee- und Wassermenge aus dem Rezept für deinen Handfilter und verlinke zur vollständigen Anleitung. Schicke dir eine Testmail und öffne den Link auf deinem Smartphone.
 [/doc-step]
 [doc-step]
 **Zeit zum Ausprobieren lassen**

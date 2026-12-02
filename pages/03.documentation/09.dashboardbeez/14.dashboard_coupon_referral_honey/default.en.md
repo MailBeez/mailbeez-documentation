@@ -51,6 +51,6 @@ metadata:
 To compare results across campaigns in V5, open [Flows & newsletters](/mailbeez-results/flows-newsletters). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Use the widget to compare the invitations and resulting referral orders recorded by ReferralHoney. To investigate one stage of the programme, open [ReferralHoney Statistics](/reportbeez/report_coupon_referral_honey) and check the configured order status.
+Seeing plenty of invitations but few rewards? Look at how far those referrals got. Use the widget to compare the invitations and resulting referral orders recorded by ReferralHoney. To investigate one stage of the programme, open [ReferralHoney Statistics](/reportbeez/report_coupon_referral_honey) and check the configured order status.
 
 If invitations increase while rewards stay flat, look at referred orders before changing the reward. Some of those orders may still be awaiting a qualifying status.

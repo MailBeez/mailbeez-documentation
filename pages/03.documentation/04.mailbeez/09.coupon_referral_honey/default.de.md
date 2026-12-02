@@ -55,12 +55,12 @@ metadata:
 In V5 kannst du unter [Gutscheine](/content/coupons) einen erzeugten Gutscheincode nachschlagen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Gib einem Käufer einen Gutschein zum Weitergeben. Bestellen Freunde damit und erfüllen die Bedingungen, erhält der Käufer eine Prämie. Verwende für den geteilten Rabatt und die Prämie getrennte Vorlagen.
+Ein Stammkunde empfiehlt deine Rösterei einem Freund. Wer von beiden soll welchen Rabatt bekommen? Gib einem Käufer einen Gutschein zum Weitergeben. Bestellen Freunde damit und erfüllen die Bedingungen, erhält der Käufer eine Prämie. Verwende für den geteilten Rabatt und die Prämie getrennte Vorlagen.
 
 Nenne den Freunden den Rabatt und die Bedingungen für ihren Einkauf. Erkläre dem Kunden, der sie einlädt, wann er seine Prämie bekommt.
 
 1. Wähle den Bestellstatus für die erste Einladung und den Status, ab dem die Bestellung eines Freundes zählt. Das Zeitfenster für die Verarbeitung muss länger sein als die Wartezeit vor der Einladung.
-2. Wähle die Gutscheinvorlage zum Teilen. Lass das Nutzungslimit offen oder erlaube ausreichend Einlösungen. Eine Nutzung wird dem werbenden Kunden zugerechnet, damit nur Freunde das Angebot einlösen können.
+2. Wähle die Gutscheinvorlage zum Teilen. Lasse das Nutzungslimit offen oder erlaube ausreichend Einlösungen. Eine Nutzung wird dem werbenden Kunden zugerechnet, damit nur Freunde das Angebot einlösen können.
 3. Lege Gültigkeit des geteilten Codes, Wartezeit nach Ablauf und Anzahl der nötigen Bestellungen je Prämienstufe fest. Jede der drei Stufen erhält eine eigene Gutscheinvorlage. Die Prämiengutscheine haben eine eigene Gültigkeit.
 4. Prüfe Einladung und Empfehlungsseite. Kopiere für eine eigene Seite die Vorlage aus `mailhive/mailbeez/coupon_referral_honey/templates/` und entferne in der Kopie den Präfix `default_`. Das Modul sucht zuerst die sprachspezifische, dann die allgemeine eigene Vorlage und danach die entsprechenden Standardvorlagen.
 

@@ -40,7 +40,7 @@ metadata:
 #  last_modified: true
 ---
 
-You’ve just enabled review invitations after a busy sale. You want to send at most 100 flow emails a day while your support team handles the replies. If MailBeez has already sent 80 qualifying flow emails today, 20 remain for the other flows that day.
+A busy sale has left you with a large group of buyers ready for a review invitation as soon as you enable the flow. You want to send at most 100 flow emails a day while your support team handles the replies. If MailBeez has already sent 80 qualifying flow emails today, 20 remain for the other flows that day.
 
 ## Set a daily allowance for flows
 

@@ -40,7 +40,7 @@ metadata:
 #  last_modified: true
 ---
 
-Wer empfindliches Keramikgeschirr bestellt, möchte vielleicht wissen, wie gut frühere Lieferungen verpackt waren. In der E-Mail kannst du dazu einige Erfahrungsberichte von Shopper Approved zeigen. [Importiere zuerst die Bewertungen deines Shops](/configbeez/integrations/config_shopperapproved_integration), damit die Vorlage Kommentare zur Auswahl hat.
+Du kannst Bewertungen von Shopper Approved in deine E-Mails einfügen. [Importiere zuerst die Bewertungen deines Shops](/configbeez/integrations/config_shopperapproved_integration), damit du Kommentare für die Vorlage auswählen kannst.
 
 ## Passende Bewertungen für die E-Mail auswählen
 

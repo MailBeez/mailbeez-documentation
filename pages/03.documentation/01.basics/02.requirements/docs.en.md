@@ -4,7 +4,7 @@ taxonomy:
     category: docs
 ---
 
-Choose your platform under [Installation](/basics/installation). Shopify, WooCommerce, JTL-Shop and Shopware use the planned hosted connection. MailBeez Services checks the connector requirements with you. The PHP versions below apply when MailBeez runs on your shop server.
+Start with your shop platform under [Installation](/basics/installation). The requirements depend on where MailBeez will run. Shopify, WooCommerce, JTL-Shop and Shopware use the planned hosted connection. MailBeez Services checks the connector requirements with you. The PHP versions below apply when MailBeez runs on your shop server.
 
 ## Running MailBeez on your shop server
 

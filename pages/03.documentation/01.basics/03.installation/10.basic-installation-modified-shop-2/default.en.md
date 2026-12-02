@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-<span id="integration-packs"></span>Choose the package for your installed modified-shop release and revision. For example, the 3.0.2 package below is for revision r15701 with PHP 8.2. Compare the revision in your shop before merging files.
+<span id="integration-packs"></span>Look up the modified-shop version and revision in your shop admin before choosing a package. You need both to pick the right files. For example, the 3.0.2 package below is for revision r15701 with PHP 8.2. Compare the revision in your shop before merging files.
 
 A revision number identifies a particular build within a release. Check it before merging files, especially if the shop already contains changes to reviews or the administration menu.
 

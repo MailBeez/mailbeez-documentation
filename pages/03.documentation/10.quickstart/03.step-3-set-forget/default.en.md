@@ -36,11 +36,13 @@ metadata:
 #  last_modified: true
 ---
 
-A scheduled run checks which emails are due. If you mark a test order as shipped today and your review invitation has a seven-day wait, today’s run can finish with no invitation. Look for the first run inside the sending window after those seven days have passed.
+In [step 2](/quickstart/step-2-choose-your-mailbeez), you set up the welcome email for new customers. Now register a test account in your shop. On the next automatic run, MailBeez should select the new account and prepare the welcome email in simulation mode.
 
 ## Check the first run
 
-1. **Choose a contact who should qualify.** Check the flow’s trigger and timing. For a [review invitation](/mailbeez/review_advanced), count from the day the order reached the selected status. Pick a second contact who is still too early. Write down which address you expect to see.
-2. **Test the selection.** In a test shop, run the flow in [Simulation Mode](/configbeez/config_simulation). Look for the first address in the results. The second should be absent. To check the subject, links and any offer in your inbox, enable simulation copies and check their destination. A coupon created in simulation can still be redeemable.
-3. **Check the schedule.** In a self-hosted shop, open [Automatic processing](/configbeez/automatic-processing) and check what starts each run. In a hosted shop, check your account’s schedule. Confirm which mode the scheduled run uses. A successful manual simulation tells you who matched at that moment.
-4. **Look up the first live send.** After the expected run, search for the address in [Sending & status](/sending-status). Open the send record to see which delivery events have arrived. If there’s no record, check when the run took place and whether the contact still met the flow’s conditions.
+1. **Prepare the automatic run.** In [Simulation Mode](/configbeez/config_simulation), set the mode for scheduled runs to simulation. To receive a copy of the welcome email, enable **Send copies during simulation** and enter your own inbox under **Simulation recipient**.
+2. **Register a customer account.** Visit your storefront as a new customer would. Register with an email address you control that has no existing shop account. Note the address and registration time. Registration alone triggers the welcome flow.
+3. **Wait for the scheduled run.** With the registration delay set to 0 days, the account qualifies on the next automatic run within the flow’s sending window. If you chose a longer delay, check the first run after that delay has passed.
+4. **Find the test account in the results.** After the run, open the simulation results for **Welcome new customers**. Finding the test account’s address among the selected recipients confirms that MailBeez picked up the registration. If you enabled copies, open the welcome email in the simulation inbox and check the greeting and text. Your shop may send its own account confirmation as soon as you register.
+
+If the address is missing, first check whether an automatic run took place after registration. For a self-hosted shop, [Automatic processing](/configbeez/automatic-processing) explains what starts the run. If it ran, compare the registration time with the delay and maximum account age in the [welcome flow](/mailbeez/create_account).

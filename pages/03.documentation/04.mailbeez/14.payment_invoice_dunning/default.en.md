@@ -46,7 +46,7 @@ metadata:
     author: admin
 ---
 
-A café orders two cases of filters on account. The goods have arrived, but the invoice still shows as unpaid in your shop. A first reminder with the invoice reference, amount and payment details makes it easy for the café to settle it or tell you that it has already paid.
+A café ordered two cases of filters on account. The filters have arrived, but your shop still shows an open invoice. MailBeez can send a reminder with the invoice reference, amount and payment details. Give the café a way to reply in case their bookkeeper has already made the transfer.
 
 MailBeez follows the order statuses your team uses for unpaid invoices. Record incoming payments in the shop before the next run. A bank transfer that has arrived but hasn’t been recorded can leave an order eligible for a reminder.
 
@@ -68,7 +68,9 @@ Set **First reminder: waiting period** from the change to the trigger status, in
 [doc-step]
 **Check who receives an escalation**
 
-If you use the debt collection stage, review **Debt collection notice: waiting period**, **Order Status for Debt Collection** and **Debt Collection Notification Email** with the colleague who handles overdue invoices. When the fourth email goes out, MailBeez changes the order to the status you chose for debt collection. The final notification goes to the configured email address. Check the recipient and contents using a test shop before enabling the sequence.
+If you use the debt collection stage, review **Debt collection notice: waiting period**, **Order Status for Debt Collection** and **Debt Collection Notification Email** with the colleague who handles overdue invoices.
+
+When the fourth email goes out, MailBeez changes the order to the status you chose for debt collection. The final notification goes to the configured email address. Check the recipient and contents using a test shop before enabling the sequence.
 [/doc-step]
 [/doc-steps]
 

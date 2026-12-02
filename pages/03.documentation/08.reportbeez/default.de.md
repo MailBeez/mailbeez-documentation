@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-Wähle den früheren Bericht nach deiner Frage. Das Ereignisprotokoll zeigt Verarbeitungsläufe, der Versandbericht einzelne E-Mails, die Abmeldeliste Empfängersperren. Die aktuellen Kampagnenberichte findest du unter [MailBeez](/mailbeez-results).
+Die frühere Verwaltung führt getrennte Berichte über Verarbeitungsläufe, versendete Nachrichten und Abmeldungen. Das Ereignisprotokoll zeigt Verarbeitungsläufe, der Versandbericht einzelne E-Mails, die Abmeldeliste Empfängersperren. Die aktuellen Kampagnenberichte findest du unter [MailBeez](/mailbeez-results).
 
 Halte Bestellnummer, Empfängeradresse und ungefähre Uhrzeit bereit. Damit kannst du dieselbe Nachricht in den verschiedenen Berichten wiederfinden.
 

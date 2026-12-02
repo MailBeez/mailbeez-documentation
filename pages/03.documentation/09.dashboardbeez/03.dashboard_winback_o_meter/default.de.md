@@ -41,6 +41,6 @@ metadata:
 In V5 kannst du unter [Flows & Newsletter](/mailbeez-results/flows-newsletters) Ergebnisse verschiedener Kampagnen vergleichen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Vergleiche den Zielwert für die Rückgewinnung mit dem Anteil angeschriebener Kunden, die wieder bestellt haben. Die Anzeige erfasst Käufe nach dem Kontakt. Wartezeiten und Angebot der Kampagne beschreibt [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced).
+Du hast länger inaktive Käufer angeschrieben. Wie viele von ihnen haben seitdem wieder bei dir bestellt? Vergleiche den Zielwert für die Rückgewinnung mit dem Anteil angeschriebener Kunden, die wieder bestellt haben. Die Anzeige erfasst Käufe nach dem Kontakt. Wartezeiten und Angebot der Kampagne beschreibt [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced).
 
 Nutze die Anzeige, um einen Zeitraum für eine genauere Prüfung auszuwählen. Ob der Kunde auch ohne die Erinnerung bestellt hätte, kannst du an der Anzeige nicht ablesen.

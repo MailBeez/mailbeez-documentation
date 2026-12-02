@@ -10,7 +10,7 @@ taxonomy:
     category: [docs]
 ---
 
-Your coffee shop has a new decaf. You’d like to tell customers who used
+Your roastery is adding a decaf espresso. Which customers might appreciate hearing about it? You’d like to tell customers who used
 to buy from you and haven’t ordered in a while. With **AI Access (MCP)**,
 you’ll be able to prepare that email in a connected assistant such as
 ChatGPT or Claude. The Model Context Protocol (MCP) lets the assistant

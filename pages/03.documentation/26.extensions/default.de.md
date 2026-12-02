@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Du möchtest Endkunden einen Gutschein für die nächste Packung Bohnen anbieten. Die Großhandelskunden haben eigene Konditionen. Unter **System → Erweiterungen → Zusatzmodule** kannst du die Aussendung mit einem Kundengruppenfilter eingrenzen. Möchtest du Bewertungen von Trusted Shops im Shop anzeigen, findest du die Verbindung unter **Externe Dienste → Integrationen**.
+Unter **System → Erweiterungen** findest du Zusatzmodule und Anbindungen an externe Dienste. Zusatzmodule erweitern die Funktionen deines Shops. Über Integrationen bindest du beispielsweise einen Bewertungsanbieter an.
 
 Bei den geplanten gehosteten Anbindungen für Shopify, WooCommerce, JTL-Shop und Shopware zeigt dein Konto nur einen Teil dieser Einstellungen. Prüfe unter [Kompatibilität](/kompatibilitat), welche Module du selbst verwalten kannst.
 

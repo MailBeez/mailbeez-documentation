@@ -47,7 +47,7 @@ metadata:
 Choose a flow for a current shop under [Automations](/mailbeez). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Remind Zen Cart customers of unused credit. The shop needs the [Numinix Store Credit & Reward Points add-on](https://www.numinix.com/plugins/zen-cart-plugins/taxes-order-totals/store-credit-and-reward-dollars).
+Someone with credit left in their account may appreciate a reminder before they place their next order. The shop needs the [Numinix Store Credit & Reward Points add-on](https://www.numinix.com/plugins/zen-cart-plugins/taxes-order-totals/store-credit-and-reward-dollars).
 
 A reminder is useful when someone has earned credit and may have forgotten it. Show the balance clearly so the buyer can decide whether to use it on their next order.
 

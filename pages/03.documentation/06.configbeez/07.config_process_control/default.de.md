@@ -26,7 +26,7 @@ metadata:
     author: admin
 ---
 
-Prüfe nach einem abgebrochenen Lauf, ob noch ein Versandprozess arbeitet. Diese Einstellungen verhindern, dass zwei Läufe gleichzeitig E-Mails verarbeiten.
+Ein geplanter Versand scheint mittendrin stehen geblieben zu sein. Bevor du ihn erneut startest, schaue nach, ob MailBeez noch E-Mails verarbeitet. Die Prozesskontrolle verhindert, dass zwei Läufe gleichzeitig dieselbe Arbeit übernehmen.
 
 Ist der Lauf abgeschlossen, obwohl keine E-Mail verschickt wurde? Das kann vorkommen, wenn kein Kunde die Bedingungen erfüllt.
 

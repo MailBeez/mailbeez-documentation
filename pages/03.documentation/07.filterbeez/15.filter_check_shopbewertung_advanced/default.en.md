@@ -47,7 +47,7 @@ metadata:
 To set up a shop-review invitation in V5, open [Ask for reviews on your store](/mailbeez/shoprating_advanced). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-If you moved from the simple module to the advanced edition, use this historical filter to check the earlier sending history and opt-outs. It prevents a buyer who already received or blocked the simple module’s message from receiving it again through the advanced module.
+You’re moving to the advanced edition. From the customer’s point of view, a second request to review the same shopping experience is still a duplicate. If you moved from the simple module to the advanced edition, use this historical filter to check the earlier sending history and opt-outs.
 
 Use an earlier store-review invitation when testing the transition. A product-review invitation from the same customer belongs to a different campaign history.
 

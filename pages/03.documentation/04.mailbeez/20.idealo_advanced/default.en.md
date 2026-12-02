@@ -46,7 +46,7 @@ metadata:
     author: admin
 ---
 
-A shopper finds a replacement vacuum filter on idealo and orders it from your store. Once the filter arrives, you can ask about their experience with you as a retailer. The invitation leads to the review form for your dealer ID. You decide whether the link carries information from the order.
+A shopper discovers your store on idealo and orders a vacuum filter. Once it arrives, you’d like to know how the purchase went. MailBeez can send the buyer a link to your idealo review form. Your dealer ID identifies your store in the link. You decide which order details to include.
 
 ## Set up the flow
 

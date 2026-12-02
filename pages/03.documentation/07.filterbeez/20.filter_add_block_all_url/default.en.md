@@ -43,7 +43,7 @@ metadata:
 #  last_modified: true
 ---
 
-A customer who receives your birthday greeting wants to stop all MailBeez mailings from your shop. The footer should make the scope clear before they click. A label such as “Unsubscribe from all MailBeez emails from this shop” tells them what will happen to future reminders, too.
+An unsubscribe link in the footer lets recipients opt out of multiple MailBeez campaigns at once. Use link text that explains which messages the opt-out covers.
 
 ## Add the global opt-out to a template
 

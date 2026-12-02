@@ -50,7 +50,7 @@ metadata:
 In V5 kannst du unter [Um Bewertungen im eigenen Shop bitten](/mailbeez/shoprating_advanced) Einladungen zur Shopbewertung einrichten. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Mit dem früheren einfachen Modul fragst du nach der Erfahrung mit dem Einkauf. Richte die Shopbewertungsseite ein und öffne sie über eine Testeinladung, bevor du das Modul aktivierst.
+„War deine Bestellung gut verpackt?“ ist eine Frage, die ein Käufer direkt nach der Lieferung beantworten kann. Mit dem früheren einfachen Modul fragst du nach der Erfahrung mit dem Einkauf. Richte die Shopbewertungsseite ein und öffne sie über eine Testeinladung, bevor du das Modul aktivierst.
 
 Frage nach etwas, das die gesamte Bestellung betrifft, etwa nach der Verpackung. So kannst du die Rückmeldung später dem Einkaufserlebnis zuordnen.
 

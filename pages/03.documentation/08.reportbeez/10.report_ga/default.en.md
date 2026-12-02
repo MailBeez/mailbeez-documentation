@@ -45,4 +45,6 @@ The legacy report read campaign visits from a connected Google Analytics reporti
 
 Start with a date when the connected profile was receiving shop traffic. An empty period can otherwise look like a campaign that attracted no visits.
 
-For an installation that already has the integration, enable the widget in the dashboard configuration, open it and choose the connected profile. Compare a known campaign and date there. See [The Google Analytics O'Pie](/dashboardbeez/dashboard_ga) for the original connection procedure or [Email performance](/mailbeez-results/email-performance) for MailBeez’s own email figures.
+For an installation that already has the integration, enable the widget in the dashboard configuration, open it and choose the connected profile.
+
+Compare a known campaign and date there. See [The Google Analytics O'Pie](/dashboardbeez/dashboard_ga) for the original connection procedure or [Email performance](/mailbeez-results/email-performance) for MailBeez’s own email figures.

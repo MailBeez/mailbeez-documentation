@@ -46,7 +46,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Earlier campaign module"]
-Choose a flow for a current shop under [Automations](/mailbeez). [Browse the legacy reference](/legacy).
+If Trustpilot sends the invitation on your behalf, follow the [automatic invitation service guide](/mailbeez/trustpilot_advanced). This page covers the older Unique Links edition. [Legacy reference](/legacy).
 [/doc-callout]
 
 <span id="why-trustpilot-unique-lin"></span>Use this historical edition only for a Trustpilot account approved for Unique Links. For invitations through the Automatic Feedback Service, see [Ask for reviews on Trustpilot](/mailbeez/trustpilot_advanced).

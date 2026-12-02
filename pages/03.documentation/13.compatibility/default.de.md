@@ -37,7 +37,7 @@ metadata:
 #  last_modified: true
 ---
 
-Wähle unter **Shopsystem** deinen Shop und gib bei **Module suchen** einen Teil des Namens ein. Die Anleitung zum Treffer nennt die Voraussetzungen. Soll etwa der Geburtstagsgruß einen persönlichen Gutschein enthalten, braucht dein Shop ein funktionierendes Gutscheinsystem. **Zurücksetzen** zeigt wieder die ganze Liste.
+Wähle unter **Shopsystem** deinen Shop und gib bei **Module suchen** einen Teil des Namens ein. Die Anleitung zum Treffer nennt die Voraussetzungen. Soll etwa der Geburtstagsgruß einen [persönlichen Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) enthalten, braucht dein Shop ein funktionierendes Gutscheinsystem. **Zurücksetzen** zeigt wieder die ganze Liste.
 
 Die Einstellungen unter [System → Konfiguration](/configbeez) gelten für alle unterstützten Shopsysteme. Bei gehosteten Shops bedeutet **Einstellungen ausgeblendet**, dass MailBeez Services Änderungen an der Konfiguration übernimmt.
 

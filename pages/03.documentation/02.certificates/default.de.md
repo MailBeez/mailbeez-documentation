@@ -41,7 +41,7 @@ metadata:
 [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Ein Zertifikat für ein früheres Premium-Modul gilt für genau eine Domain. Verwende bei der Bestellung den Hostnamen, den MailBeez im betreffenden Shop anzeigt.
+Ziehst du mit dem Shop auf eine andere Domain um, lohnt sich vorab ein Blick auf das Zertifikat. Ein Zertifikat für ein früheres Premium-Modul gilt für genau eine Domain. Verwende bei der Bestellung den Hostnamen, den MailBeez im betreffenden Shop anzeigt.
 
 1. Öffne in diesem Shop **MailBeez → Über MailBeez** und suche unten im rot umrandeten Feld **Domain for Certification:** den Hostnamen.
 2. Übernimm den Hostnamen einschließlich einer angezeigten Subdomain in die Bestellung.

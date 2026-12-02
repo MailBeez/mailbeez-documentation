@@ -8,9 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Sind die Klicks insgesamt zurückgegangen? Unter **Auswertung → MailBeez → Flows & Newsletter** kannst du nachsehen, bei welchen Kampagnen sich die Zahlen verändert haben.
-
-Vergleiche Kampagnen mit ähnlichem Zweck. Eine Ankündigung kann an einem Tag viele Menschen erreichen. Eine Warenkorberinnerung wird zu unterschiedlichen Zeiten für einzelne Käufer fällig.
+Unter **Auswertung → MailBeez → Flows & Newsletter** siehst du die Ergebnisse einzelner Aussendungen und die ihnen zugeordneten Bestellungen. Vergleiche Kampagnen mit ähnlichem Zweck im gleichen Zeitraum.
 
 1. Wähle **Flows** für automatisierte Abläufe oder **Newsletter** für einzelne Aussendungen.
 2. Wähle einen Zeitraum mit passenden Aussendungen. Prüfe zuerst die Versandmenge und vergleiche dann Klicks oder zugeordneten Umsatz. Ein täglich laufender Flow kann häufiger versenden als ein einzelner Newsletter.

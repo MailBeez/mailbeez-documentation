@@ -21,7 +21,7 @@ metadata:
     author: admin
 ---
 
-If a licensed module is missing, look up the license for the shop where you expect to see it. Have the domain and module name ready, especially if your test and live shops look alike.
+You’ve bought a module, but it’s missing from the shop where you want to use it. Start with the licence for that shop. Have the domain and module name ready, especially if your test and live shops look alike.
 
 Open **System → Configuration** and select **CloudLoader & licenses**.
 

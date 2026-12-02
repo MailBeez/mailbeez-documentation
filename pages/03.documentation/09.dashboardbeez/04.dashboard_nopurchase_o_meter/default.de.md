@@ -44,4 +44,4 @@ In V5 kannst du unter [Flows & Newsletter](/mailbeez-results/flows-newsletters) 
 
 Prüfe, welcher Anteil der angeschriebenen Kunden nach der Kampagne erstmals bestellt hat. Lege für diese Kampagne einen Zielwert in Prozent fest und vergleiche ihn mit dem beobachteten Ergebnis. Den V5-Flow beschreibt [Zum ersten Kauf einladen](/mailbeez/nopurchase_advanced).
 
-Betrachte neben dem Prozentsatz auch die Anzahl der kontaktierten Personen. Zwei Erstbestellungen nach zehn Einladungen sind anders einzuordnen als zwei nach tausend.
+Betrachte neben dem Prozentsatz auch die Anzahl der kontaktierten Personen. Zwei Erstbestellungen nach zehn Einladungen entsprechen 20 Prozent. Nach tausend Einladungen wären dieselben zwei Bestellungen 0,2 Prozent.

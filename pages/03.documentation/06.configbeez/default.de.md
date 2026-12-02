@@ -38,7 +38,7 @@ metadata:
 
 ## Die passende Einstellung finden
 
-Diese Einstellungen gelten für alle unterstützten Shopsysteme. Nutzt du ein gehostetes MailBeez-Konto, wende dich für Änderungen an [MailBeez Services](https://www.mailbeez.de/uber/kontakt).
+Ob du Absenderadressen einrichtest oder den Versandzeitpunkt prüfen möchtest: Die hier beschriebenen Einstellungen gelten für alle unterstützten Shopsysteme. Nutzt du ein gehostetes MailBeez-Konto, wende dich für Änderungen an [MailBeez Services](https://www.mailbeez.de/uber/kontakt).
 
 Betreibst du MailBeez auf deinem eigenen Server, öffne vor dem ersten Kampagnentest **System → Konfiguration**. Prüfe den Absender, den Versanddienst und die Adresse für Simulationen. Eine Änderung hier kann mehrere Kampagnen betreffen.
 

@@ -50,7 +50,7 @@ metadata:
 #  last_modified: true
 ---
 
-In deinem Wollshop ist nachts wenig los. Um 7 Uhr wäre eine Bewertungsanfrage zu einem Strickset fällig. Der erste Kunde öffnet den Shop aber erst mittags. Wenn Shopbesuche den Versand auslösen, kann die Anfrage frühestens bei diesem Besuch verschickt werden. Das passt, wenn es beim Versand auf einige Stunden Unterschied nicht ankommt.
+Mit **Versand bei Besuch** startet ein Shopbesuch die Verarbeitung fälliger E-Mails, sobald der eingestellte Mindestabstand erreicht ist. Bleiben die Besuche aus, wartet der Versand bis zum nächsten Besuch.
 
 ## Festlegen, wie lange ein Lauf warten darf
 

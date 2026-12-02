@@ -34,7 +34,9 @@ metadata:
 To build an audience for a mailing in V5, open [Lists and Segments](/contacts/lists-segments). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-The development version of the profiling engine described rules for tagging orders and customers. For example, the rule “has never bought product B” could assign the customer tag `upsell-B`. Check the installed edition before relying on these features.
+To find espresso-machine buyers again later, you need a way to identify them from the order. The development version of the profiling engine described rules for tagging orders and customers.
+
+For example, the rule “has never bought product B” could assign the customer tag `upsell-B`. Check the installed edition before relying on these features.
 
 A tag only helps another module if its meaning is clear. Record which rule assigned it before using the old proposal to interpret a customer group.
 

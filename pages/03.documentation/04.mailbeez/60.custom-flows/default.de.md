@@ -9,11 +9,13 @@ taxonomy:
     category: [docs]
 ---
 
-Eine Kundin bestellt jeden Monat Kaffeebohnen. Ein halbes Jahr nach dem Kauf ihrer Espressomaschine braucht sie vielleicht einen neuen Wasserfilter. Solange sie regelmäßig Bohnen kauft, greift die Rückgewinnung nach einer längeren Kaufpause bei ihr kaum. Mit einem eigenen Flow kannst du gezielt Käufer dieser Maschine anschreiben, denen der passende Filter noch fehlt. Auch wer gestern Bohnen bestellt hat, kommt dafür infrage.
+Eine Kundin bestellt jeden Monat Kaffeebohnen. Ein halbes Jahr nach dem Kauf ihrer Espressomaschine braucht sie vielleicht einen neuen Wasserfilter. Solange die Kundin regelmäßig Bohnen kauft, gibt es kaum eine Kaufpause, die eine Rückgewinnung auslösen würde. Mit einem eigenen Flow kannst du gezielt Käufer dieser Maschine anschreiben, denen der passende Filter noch fehlt. Auch wer gestern Bohnen bestellt hat, kommt dafür infrage.
 
 ## Zielgruppe auswählen
 
-Öffne [Kontakte → Listen und Segmente](/contacts/lists-segments). Wähle **Neue Zielgruppe** und erstelle für deine Automation eine Liste von Kunden mit Newsletter-Abo. Wähle für die Filtererinnerung die Maschine als gekauftes Produkt. Schließe Käufer aus, die den passenden Filter bereits bestellt haben. Berücksichtige die aktuellen Bestellstatus, die in deinem Shop als Kauf zählen. Der letzte Kauf dieser Maschine soll etwa sechs Monate zurückliegen.
+Öffne [Kontakte → Listen und Segmente](/contacts/lists-segments). Wähle **Neue Zielgruppe** und erstelle für deine Automation eine Liste von Kunden mit Newsletter-Abo.
+
+Wähle für die Filtererinnerung die Maschine als gekauftes Produkt. Schließe Käufer aus, die den passenden Filter bereits bestellt haben. Berücksichtige die aktuellen Bestellstatus, die in deinem Shop als Kauf zählen. Der letzte Kauf dieser Maschine soll etwa sechs Monate zurückliegen.
 
 Prüfe die Auswahl anhand von zwei Kunden. Wer die Maschine besitzt und kürzlich Bohnen bestellt hat, sollte weiterhin in der Liste stehen. Wer den Filter schon mit einem der ausgewählten Bestellstatus gekauft hat, sollte fehlen.
 

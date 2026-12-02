@@ -9,10 +9,10 @@ module:
     category: [mailbeez]
 ---
 
-Welche Bestellungen haben sich verspätet? Wähle die Bestellstatus, an denen dein Shop den Lieferverzug erkennt. Lege fest, wie lange MailBeez bis zur ersten Nachricht wartet und in welchem Abstand weitere Erinnerungen folgen.
+Eine Bestellung kommt später als angekündigt. Bevor dein Kunde nachfragen muss, kannst du ihn über die Verzögerung informieren. Wähle dafür die Bestellstatus, an denen MailBeez den Verzug erkennt. Du entscheidest, wie lange MailBeez bis zur ersten Nachricht wartet und wann es erneut schreibt.
 
 ## Einen Kulanzgutschein beilegen
 
-Standardmäßig enthält die erste Nachricht keinen Gutschein. Möchtest du dich mit einem Gutschein für die Geduld bedanken, wähle eine Gutscheinvorlage und gib an, wie viele Tage der Code gültig sein soll. Prüfe den Code in der Vorschau der ersten Nachricht. Setze in einer gespeicherten E-Mail-Vorlage `[[$coupon_code|escape]]` in die Bedingung `[[if !empty($coupon_code)]]…[[/if]]`.
+Möchtest du dich für die Wartezeit mit einem Rabatt bedanken, wähle für die erste Nachricht eine Gutscheinvorlage und lege die Gültigkeit in Tagen fest. Öffne diese Nachricht im E-Mail-Editor. Fehlt der Gutschein, füge einen Gutscheinblock ein und prüfe den Code in der Vorschau.
 
-MailBeez reserviert einen Code pro verspäteter Bestellung. Versucht MailBeez erneut, die Nachricht zu versenden, verwendet es denselben Code. Solange die Bestellung die Bedingungen erfüllt, folgen weitere Erinnerungen ohne zusätzlichen Gutschein.
+Pro verspäteter Bestellung gibt es einen Gutschein. Weitere Erinnerungen enthalten keinen neuen Code.

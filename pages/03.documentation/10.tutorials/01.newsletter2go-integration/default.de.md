@@ -21,7 +21,7 @@ taxonomy:
 Für Aussendungen aus V5 nutze die [Newsletter-Anleitung](/mailbeez/newsletter). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-<span id="funktionsumfang"></span><span id="mgliche-szenarien"></span>Prüfe vor einer Änderung an Empfängern oder Inhalt, wo die frühere Aussendung erstellt wurde. Die bestehende Newsletter2Go-Anbindung konnte eine MailBeez-Aussendung zustellen oder Shopdaten für einen in Newsletter2Go erstellten Newsletter liefern.
+<span id="funktionsumfang"></span><span id="mgliche-szenarien"></span>Hast du eine frühere Newsletter-Ausgabe vor dir, öffne sie zuerst dort, wo dein Team sie erstellt hat. In diesem System kannst du Empfänger und Text prüfen, bevor du etwas änderst. Die bestehende Newsletter2Go-Anbindung konnte eine MailBeez-Aussendung zustellen oder Shopdaten für einen in Newsletter2Go erstellten Newsletter liefern.
 
 - <span id="aus-sicht-von-mail-beez"></span>**Aussendung in MailBeez vorbereitet**<br>
   MailBeez erzeugte die E-Mail und übergab sie zum Versand an Newsletter2Go. Die Anbindung verarbeitete Rückläufermeldungen.

@@ -47,7 +47,7 @@ metadata:
 For the filters you can configure in V5, open [Add-ons](/extensions/addons). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-The development version used order or customer tags to insert prepared content into emails. Check that the shop has both [Profiling Engine](/configbeez/common_services/config_profiling_engine) and the multilingual template manager with reusable content blocks ([Multilanguage Extension with Template Manager](/configbeez/config_tmplmngr_lng)).
+Care instructions for a grinder would be out of place in an email about a French press. The development version used customer or order tags to choose which prepared content went into the email. Check that the shop has both [Profiling Engine](/configbeez/common_services/config_profiling_engine) and the multilingual template manager with reusable content blocks ([Multilanguage Extension with Template Manager](/configbeez/config_tmplmngr_lng)).
 
 Use an example with a known tag to trace the old design. Check which text should appear for that tag and what a reader would see without it.
 

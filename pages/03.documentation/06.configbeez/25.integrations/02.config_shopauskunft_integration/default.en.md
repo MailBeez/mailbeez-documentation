@@ -45,7 +45,7 @@ metadata:
     author: admin
 ---
 
-A customer praises the packaging of a framed print on Shopauskunft. You’d like to show the review in your shop, but yesterday’s reviews are still the newest ones you can see. MailBeez can reuse a downloaded feed for a set time. Check its age and the number requested before changing the connection.
+MailBeez imports reviews from your Shopauskunft feed. You can set how many reviews it retrieves and how long it uses the cached feed.
 
 ## Choose how many reviews to request and when to refresh them
 

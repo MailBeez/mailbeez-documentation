@@ -8,8 +8,14 @@ taxonomy:
     category: [docs]
 ---
 
-Give shoppers a choice they’ll recognize on the signup form, such as “New hiking gear”. Make it a public topic if subscribers should be able to choose it themselves. For a grouping that only your team uses, choose an internal segment.
+Topics work like tags. You can assign a topic to customers and prospects, then use it to filter an audience for a mailing.
 
-1. Open **Contacts → Topics**. Choose **Topics** for an interest subscribers can select. Choose **Internal Segments** for a grouping your team uses internally.
-2. To add a public interest, choose **New Topic**. Give it a name subscribers will recognize and check how it appears in your signup form.
-3. To select recipients for a mailing, open [Lists and Segments](/contacts/lists-segments).
+## Email the people you met at a trade fair
+
+At a cycling show, several visitors ask you to email them the bikes you’re exhibiting. A topic lets you find those visitors again when you’re ready to send the newsletter.
+
+1. Open **Contacts → Topics**, select **New Topic** and name it “Cycling Show”.
+2. At your stand, collect email addresses from visitors who want the show newsletter. Assign the “Cycling Show” topic to those contacts.
+3. Create an audience under [Lists and Segments](/contacts/lists-segments). Choose the contact source you need and filter by the “Cycling Show” topic. Selecting this audience for the newsletter limits the mailing to show contacts from that source.
+
+Visitors can select public topics themselves on your signup form. For a label that only your team should see, use **Internal Segments**.

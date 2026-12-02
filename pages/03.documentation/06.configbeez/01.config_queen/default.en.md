@@ -41,7 +41,7 @@ metadata:
 #  last_modified: true
 ---
 
-Choose which order statuses count towards reported revenue. If a cancelled order should drop out of the total, leave the cancelled status out of the selection. Two shops can report different revenue for the same orders if they count different statuses.
+The order statuses you select determine whether cancelled orders count towards revenue. Leave the cancelled status out if those orders should drop out of the total. If two reports disagree about revenue, compare the statuses they include.
 
 Open **System → Configuration** and select **Core Settings**.
 

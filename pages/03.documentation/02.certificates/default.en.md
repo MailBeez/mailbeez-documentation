@@ -41,7 +41,7 @@ metadata:
 [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-For an older Premium module, order the certificate for the exact hostname of the shop where it will run. A certificate belongs to one domain.
+If you’re moving your shop to another domain, check the certificate while you still have access to the old shop. For an older Premium module, order the certificate for the exact hostname of the shop where it will run. A certificate belongs to one domain.
 
 Check the hostname in the shop you intend to license. A staging site and the customer-facing shop can look identical while using different hostnames.
 

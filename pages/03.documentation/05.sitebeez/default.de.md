@@ -33,6 +33,6 @@ metadata:
 #  last_modified: true
 ---
 
-Hier findest du die Widgets, die in älteren Shops mit SiteBeez eingebunden wurden. Das Einbinden und Testen des heutigen Newsletter-Formulars beschreibt [Anmeldeformular einbinden](/contacts/signup-confirmation#anmeldeformular).
+Siehst du in einem älteren Shop noch ein Anmeldeformular von SiteBeez, findest du hier die Anleitung zum damaligen Widget. Das Einbinden und Testen des heutigen Newsletter-Formulars beschreibt [Anmeldeformular einbinden](/contacts/signup-confirmation#anmeldeformular).
 
 Suche die Stelle, an der das Widget eingebunden ist, etwa den Fußbereich einer Kategorieseite. Dort kannst du eine Konfigurationsänderung unmittelbar überprüfen.

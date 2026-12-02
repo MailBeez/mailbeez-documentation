@@ -41,7 +41,7 @@ metadata:
 In V5 kannst du unter [Tracking-Codes](/configbeez/tracking-codes) Kampagnenparameter für Links einrichten. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Lies die Kampagnenbesuche im früheren Google-Analytics-Profil ab, das mit diesem Widget verbunden ist. Dafür waren die damalige Analytics-Anbindung und das Tracking im Shop erforderlich. Die folgenden Schritte beziehen sich auf die damalige Google API Console.
+Um einen Besuch aus einer Kampagne nachzuvollziehen, brauchst du das Google-Analytics-Profil, mit dem dieses frühere Widget verbunden war. Dafür waren die damalige Analytics-Anbindung und das Tracking im Shop erforderlich. Die folgenden Schritte beziehen sich auf die damalige Google API Console.
 
 Suche im Diagramm nach dem Versanddatum und dem Kampagnennamen einer bestimmten E-Mail. Mehrere Nachrichten können auf dieselbe Zielseite im Shop führen.
 

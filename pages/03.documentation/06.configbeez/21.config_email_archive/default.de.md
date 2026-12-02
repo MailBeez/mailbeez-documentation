@@ -54,7 +54,7 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Kundin öffnet deine Brühanleitung in einem E-Mail-Programm, das Bilder ausblendet. Über den Browserlink kann sie die versendete Nachricht lesen, einschließlich ihres persönlichen Gutscheins und ihrer Bestelldaten. Nutze eine an dich selbst adressierte E-Mail, wenn du jemandem die Browseransicht zeigst.
+Über einen Browserlink können Empfänger ihre E-Mail auch außerhalb des Postfachs lesen. Die Browseransicht enthält persönliche Inhalte wie Gutscheine und Bestelldaten. Verwende für eine Vorführung eine an dich selbst adressierte Nachricht.
 
 ## Festlegen, wie lange ein Browserlink funktioniert
 

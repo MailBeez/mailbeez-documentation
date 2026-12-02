@@ -44,7 +44,7 @@ metadata:
 #  last_modified: true
 ---
 
-A roaster sells beans to households and to cafés on wholesale terms. A refill coupon for a 500 g bag makes sense for households. Use your shop’s customer groups to keep wholesale accounts out of this particular flow while leaving their other emails alone.
+The customer group filter lets you choose which shop customer groups are eligible for each flow. Use it to restrict a retail offer to retail customers.
 
 ## Choose the groups for each flow
 

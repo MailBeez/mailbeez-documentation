@@ -8,13 +8,15 @@ taxonomy:
     category: [docs]
 ---
 
-Beim letzten Newsletter hat MailBeez 30 Klicks erfasst, beim vorherigen 60. Gab es diesmal schon weniger erfasste Öffnungen? Oder gab es bei ähnlich vielen Öffnungen weniger Klicks? Vergleiche die beiden Ausgaben, bevor du das Angebot änderst.
+60 Klicks beim vorletzten Newsletter, nur 30 beim letzten. War das Angebot diesmal weniger interessant? Schaue zuerst nach, wie viele Nachrichten du verschickt hast und wie viele Öffnungen MailBeez für beide Ausgaben erfasst hat. So findest du heraus, an welcher Stelle sich die Zahlen verändert haben, bevor du den nächsten Newsletter umschreibst.
 
 [doc-steps]
 [doc-step]
 **Zwei passende Aussendungen auswählen**
 
-Öffne [Auswertung → MailBeez → Flows & Newsletter](/mailbeez-results/flows-newsletters) und wähle **Newsletter**. Öffne beide Newsletter über ihren Namen. Fehlt eine Ausgabe in der kurzen Liste, wähle **Vollständige Rangliste**. Notiere für jede Ausgabe den Versandtag, die Versandmenge, die erfassten Öffnungen und die Klicks. Vergleiche ähnliche Zielgruppen und lass nach beiden Aussendungen etwa gleich viel Zeit verstreichen. Eine erst vor einer Stunde versandte E-Mail konnte bisher nur wenige Klicks sammeln.
+Öffne [Auswertung → MailBeez → Flows & Newsletter](/mailbeez-results/flows-newsletters) und wähle **Newsletter**. Öffne beide Newsletter über ihren Namen.
+
+Fehlt eine Ausgabe in der kurzen Liste, wähle **Vollständige Rangliste**. Notiere für jede Ausgabe den Versandtag, die Versandmenge, die erfassten Öffnungen und die Klicks. Vergleiche ähnliche Zielgruppen und lasse nach beiden Aussendungen etwa gleich viel Zeit verstreichen. Eine erst vor einer Stunde versandte E-Mail konnte bisher nur wenige Klicks sammeln.
 [/doc-step]
 [doc-step]
 **Die Klickrate nachrechnen**

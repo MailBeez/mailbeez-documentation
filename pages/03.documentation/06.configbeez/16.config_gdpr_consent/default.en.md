@@ -45,7 +45,7 @@ metadata:
 #  last_modified: true
 ---
 
-A tea shop offers news about seasonal blends and, separately, asks buyers to review their orders. A subscriber should be able to recognize which messages they agreed to receive. A consent type gives that choice a name that your forms and MailBeez modules can use.
+Consent types connect the choices on your signup form to the emails they cover. You can manage newsletter subscriptions and consent to review invitations separately.
 
 ## Connect a consent type to its use
 

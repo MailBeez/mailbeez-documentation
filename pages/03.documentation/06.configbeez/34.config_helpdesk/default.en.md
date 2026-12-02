@@ -28,6 +28,8 @@ metadata:
 For settings in the current app, start with [System](/app-system). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-<span id="e-commerce-customer-servi"></span><span id="supported-communication-c"></span><span id="email"></span><span id="chat"></span><span id="forms"></span><span id="facebook"></span><span id="twitter"></span><span id="forum"></span><span id="feedback-suggestions"></span><span id="knowledgebase"></span>This earlier helpdesk brought customer conversations from email, chat, forms, Facebook, Twitter, forums and feedback boards into one service desk. It also included a knowledge base. Use [BeezDesk CRM Integration](/configbeez/config_beezdesk) for the shop connection, department assignment and message synchronization procedure.
+<span id="e-commerce-customer-servi"></span><span id="supported-communication-c"></span><span id="email"></span><span id="chat"></span><span id="forms"></span><span id="facebook"></span><span id="twitter"></span><span id="forum"></span><span id="feedback-suggestions"></span><span id="knowledgebase"></span>This earlier helpdesk brought customer conversations from email, chat, forms, Facebook, Twitter, forums and feedback boards into one service desk. It also included a knowledge base.
+
+Use [BeezDesk CRM Integration](/configbeez/config_beezdesk) for the shop connection, department assignment and message synchronization procedure.
 
 If you are tracing an old customer enquiry, identify its original channel and shop first. Those details help you find the conversation in a shared service desk.

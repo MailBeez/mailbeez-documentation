@@ -57,7 +57,7 @@ metadata:
 In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen E-Mail-Rahmen ändern. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Ändere mit dem früheren visuellen Editor ein gemeinsames E-Mail-Layout. Speichere zuerst eine Kopie unter einem eigenen Namen. So kannst du das bisherige Layout wieder laden, wenn die Änderung in einer anderen E-Mail nicht passt.
+Dein neues Logo soll in den nächsten Geburtstagsgrüßen und Bewertungseinladungen erscheinen. Ändere mit dem früheren visuellen Editor ein gemeinsames E-Mail-Layout. Speichere zuerst eine Kopie unter einem eigenen Namen. So kannst du das bisherige Layout wieder laden, wenn die Änderung in einer anderen E-Mail nicht passt.
 
 Prüfe zwei Kampagnen mit demselben Layout, am besten eine kurze Nachricht und eine mit langem Produktnamen. Die Layoutänderung sollte für beide funktionieren.
 

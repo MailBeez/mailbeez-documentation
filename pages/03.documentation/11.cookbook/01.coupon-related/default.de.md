@@ -49,6 +49,10 @@ taxonomy:
 
 ## Gekauften Geschenkgutschein versenden
 
-<span id="problem-1"></span><span id="lsung-1"></span><span id="anlegen-eines-produktes-geschenk-gutschein"></span><span id="erstellen-einer-dynamischen-empfngerliste-1"></span>Lege im älteren Shop mit Newsletter-Profi-Modul einen Geschenkgutschein über 25 € als eigenen Artikel an. Wähle in der Liste die Käufer dieses Artikels aus und ordne der Gutscheinmail die Vorlage über 25 € zu. Prüfe, welche Bestellstatus deine Einrichtung berücksichtigt, bevor du eine Bestellung als bezahlt behandelst.
+<span id="problem-1"></span><span id="lsung-1"></span><span id="anlegen-eines-produktes-geschenk-gutschein"></span><span id="erstellen-einer-dynamischen-empfngerliste-1"></span>Lege im älteren Shop mit Newsletter-Profi-Modul einen Geschenkgutschein über 25 € als eigenen Artikel an.
 
-<span id="erstellen-der-geschenk-gutschein-email"></span>Teste eine bezahlte Gutscheinbestellung und eine Bestellung mit gewöhnlichen Artikeln. Nur der Käufer des Gutscheins soll einen einlösbaren Code über 25 € erhalten. Das ursprüngliche Rezept unterstützt einen Gutschein je Kunde und Kauf. Prüfe eine Bestellmenge von zwei Stück, bevor du mehrere Gutscheine in einer Bestellung anbietest. Für einen anderen Nennwert verwendest du einen eigenen Artikel mit passender Vorlage.
+Wähle in der Liste die Käufer dieses Artikels aus und ordne der Gutscheinmail die Vorlage über 25 € zu. Prüfe, welche Bestellstatus deine Einrichtung berücksichtigt, bevor du eine Bestellung als bezahlt behandelst.
+
+<span id="erstellen-der-geschenk-gutschein-email"></span>Teste eine bezahlte Gutscheinbestellung und eine Bestellung mit gewöhnlichen Artikeln. Nur der Käufer des Gutscheins soll einen einlösbaren Code über 25 € erhalten. Das ursprüngliche Rezept unterstützt einen Gutschein je Kunde und Kauf.
+
+Prüfe eine Bestellmenge von zwei Stück, bevor du mehrere Gutscheine in einer Bestellung anbietest. Für einen anderen Nennwert verwendest du einen eigenen Artikel mit passender Vorlage.

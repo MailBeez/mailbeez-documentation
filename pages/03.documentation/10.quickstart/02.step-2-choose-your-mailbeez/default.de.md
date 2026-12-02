@@ -36,9 +36,9 @@ metadata:
 #  last_modified: true
 ---
 
-Wähle einen Anlass, den du mit einem Testkonto auslösen kannst, etwa eine Registrierung oder den Versand einer Testbestellung. In der Testmail siehst du, was der Kunde lesen würde. Ob MailBeez ihn für den Flow auswählt, prüfst du mit dem passenden Ereignis im Shop.
+Beginne mit einem fertigen MailBeez Flow. Mit [Neue Kunden begrüßen](/mailbeez/create_account) stellst du deinen Shop nach der Registrierung persönlich vor. Mit [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced) lädst du frühere Käufer nach einer längeren Bestellpause wieder in deinen Shop ein.
 
-1. Öffne **Kampagnen → Automatisierung → MailBeez Flows**. Wähle den passenden Flow. Fehlt er, siehst du unter **Automation hinzufügen**, welche Module für den Shop verfügbar sind.
-2. Prüfe, wer die Bedingungen erfüllt und wann die erste E-Mail versendet werden darf. Plane bei einer Bewertungsanfrage die Lieferzeit ein.
-3. Öffne die Vorschau, schicke die Testmail an dein eigenes Postfach und prüfe den wichtigsten Link.
-4. Kontrolliere unter [Simulationsmodus](/configbeez/config_simulation) den Versandmodus für geplante Läufe und die Adresse des Simulationspostfachs. Löse den Vorgang im Shop aus und notiere die Uhrzeit. [Prüfe nach der Wartezeit den nächsten Lauf](/quickstart/step-3-set-forget).
+1. **Flow auswählen.** Öffne **Kampagnen → Automatisierung → MailBeez Flows** und wähle einen der beiden Flows. Unter **Automation hinzufügen** findest du weitere für deinen Shop verfügbare Flows.
+2. **Zeitpunkt festlegen.** Öffne **Optionen → Konfigurieren**. Für die Willkommensmail kannst du die **Wartezeit nach der Registrierung** auf 0 setzen. Dann kann MailBeez die Begrüßung beim nächsten geplanten Lauf verschicken. Für die Rückgewinnung wählst du einen Abstand, der zum Kaufverhalten deiner Kunden passt, zum Beispiel 90 Tage nach dem Versand der letzten Bestellung.
+3. **E-Mail-Vorlage anpassen.** Öffne die Nachricht im E-Mail-Editor. Passe Betreff und Text an deinen Shop an. Stelle in der Willkommensmail dein Team vor und zeige neuen Kunden, wie sie dich bei Fragen erreichen. Für die Rückgewinnung kannst du auf Produkte verlinken, die Kunden regelmäßig nachbestellen.
+4. **Nachricht prüfen.** Schicke dir eine Testmail. Lies die Nachricht in deinem Postfach und öffne den Link. Prüfe anschließend im [Simulationsmodus](/configbeez/config_simulation) das Simulationspostfach und kontrolliere im nächsten Schritt den [automatischen Versandlauf](/quickstart/step-3-set-forget).

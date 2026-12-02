@@ -46,7 +46,7 @@ metadata:
 For the filters you can configure in V5, open [Add-ons](/extensions/addons). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Use the development version of [Profiling Engine](/configbeez/common_services/config_profiling_engine) to read assigned customer and order tags in an older Smarty template. Read `$data.profiles.order.profiles` or `$data.profiles.customer.profiles` for the comma-separated IDs. Each matching ID also has an entry in its parent array.
+If part of a Smarty template depends on an order or customer tag, the development version of [Profiling Engine](/configbeez/common_services/config_profiling_engine) lets the template read the tags assigned to that record. Read `$data.profiles.order.profiles` or `$data.profiles.customer.profiles` for the comma-separated IDs. Each matching ID also has an entry in its parent array.
 
 Look at one known order and its customer separately. A tag assigned to the order may explain that purchase without describing the customer’s other orders.
 

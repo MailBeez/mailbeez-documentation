@@ -52,7 +52,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Tierbedarfsshop möchte in der Willkommensmail einen Kunden zitieren, der seine erste Futterlieferung für den Welpen bewertet hat. Prüfe zuerst, ob die Bewertung in MailBeez ankommt und zum richtigen Shop gehört. Gerade bei zwei Shops unter derselben Marke ist das leicht zu übersehen.
+Du willst neue Kunden in deinem Tierbedarfsshop willkommen heißen. Dazu passt der Erfahrungsbericht eines Käufers, der bei euch das erste Futter für seinen Welpen bestellt hat. Prüfe zuerst, ob die Bewertung in MailBeez ankommt und zum richtigen Shop gehört. Gerade bei zwei Shops unter derselben Marke ist das leicht zu übersehen.
 
 ## Bewertungen für einen Shop importieren
 
@@ -69,7 +69,7 @@ Trage die **Shopper-Approved-Site-ID** und den **Shopper-Approved-API-Token** f�
 [doc-step]
 **Einen bekannten Kommentar prüfen**
 
-Speichere und wähle **Bewertungen importieren**, oder warte auf den nächsten geplanten Import. Lass **Bei normaler MailBeez-Verarbeitung ausführen** aktiv, sofern kein eigener Cronjob den Import übernimmt. Siehst du die Bewertung zur ersten Futterlieferung, legst du unter [Bewertungen in E-Mails](/filterbeez/filter_add_shopperapproved) die Auswahl für die Willkommensmail fest.
+Speichere und wähle **Bewertungen importieren**, oder warte auf den nächsten geplanten Import. Lasse **Bei normaler MailBeez-Verarbeitung ausführen** aktiv, sofern kein eigener Cronjob den Import übernimmt. Siehst du die Bewertung zur ersten Futterlieferung, legst du unter [Bewertungen in E-Mails](/filterbeez/filter_add_shopperapproved) die Auswahl für die Willkommensmail fest.
 [/doc-step]
 
 [/doc-steps]

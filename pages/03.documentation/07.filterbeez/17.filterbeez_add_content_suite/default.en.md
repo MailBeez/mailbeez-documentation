@@ -47,7 +47,7 @@ metadata:
 For the filters you can configure in V5, open [Add-ons](/extensions/addons). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-This development version described inserting product recommendations into campaign emails. Examples included new products, special offers, featured products, cross-sells and products commonly bought together. The installed version determines which sources you can use.
+A buyer looking at a grinder might also be interested in beans to try with it. The proposed module was designed to add product recommendations like these to campaign emails. Examples included new products, special offers, featured products, cross-sells and products commonly bought together. The installed version determines which sources you can use.
 
 When reading the prototype examples, match the product source to the purpose of the email. A new-arrivals list and accessories for a purchased item serve different readers.
 

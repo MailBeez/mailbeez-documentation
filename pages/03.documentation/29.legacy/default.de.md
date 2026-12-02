@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Prüfe Shopversion und Modulausgabe, bevor du eine ältere Installation änderst. Pfade und Menünamen in diesen Anleitungen gehören zur jeweils beschriebenen Version. Wenn du Shopdateien ersetzt, beginne mit der Installationsanleitung.
+Bevor du Dateien oder Einstellungen in einem älteren Shop änderst, notiere die genaue Shopversion und die Ausgabe des MailBeez-Moduls. Pfade und Menünamen in diesen Anleitungen gehören zur jeweils beschriebenen Version. Wenn du Shopdateien ersetzt, beginne mit der Installationsanleitung.
 
 ## Anleitungen
 

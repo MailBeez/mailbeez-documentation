@@ -10,7 +10,7 @@ taxonomy:
     tag: [pro, "Newsletter-Anmeldung per API"]
 ---
 
-Die Anleitung [Newsletter-Anmeldeformular anbinden](/tutorials/erstellen-eines-newsletter-anmeldeformulars) enthält ein vollständiges Beispiel mit HTML und JavaScript. Für das fertige Formular folge [Anmeldeformular einbinden](/contacts/signup-confirmation#anmeldeformular).
+Unter [Newsletter-Anmeldeformular anbinden](/tutorials/erstellen-eines-newsletter-anmeldeformulars) findest du ein vollständiges Beispiel mit HTML und JavaScript, das du mit dieser API-Referenz vergleichen kannst. Für das fertige Formular folge [Anmeldeformular einbinden](/contacts/signup-confirmation#anmeldeformular).
 
 Nutze die öffentliche Newsletter-API, wenn dein eigenes Shopformular eine Anmeldung mit Bestätigung starten soll. Das Formular übermittelt E-Mail-Adresse und Einwilligung. [Newsletter](/mailbeez/newsletter) stellt den persönlichen Bestätigungslink bereit.
 

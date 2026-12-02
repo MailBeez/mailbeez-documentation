@@ -56,7 +56,9 @@ metadata:
 
 <span id="example-coffee-reorders"></span>
 
-Imagine you run an online coffee shop. A regular customer usually orders a bag of beans every two months. This time, three months go by. A short email asking “Running low on coffee?” gives them an easy way back to their favourite beans. If they order again, that’s the end of the reminder. If they don’t, you might send a second email two weeks later, perhaps with a coupon.
+Imagine you run an online coffee shop. A regular customer usually orders a bag of beans every two months. This time, three months go by. A short email asking “Running low on coffee?” gives them an easy way back to their favourite beans.
+
+A new order ends the reminders for that customer. If no order comes in, you might send a second email two weeks later, perhaps with a [coupon](/tutorials/creating-template-coupons#personalized-coupons).
 
 **Win back inactive customers** is a ready-made MailBeez Flow for this kind of gap between orders. You can send one, two or three emails, or keep in touch with a repeating reminder. You decide how long to wait between emails. Everyone who reaches a particular step receives the message you prepared for it.
 
@@ -96,11 +98,15 @@ To show different products in the same email, add **Live Content** in the editor
 
 <span id="check-the-first-run"></span>
 
-Before activation, [check the first run](/quickstart/step-3-set-forget#check-the-first-run) or [try Winback with two test orders](/tutorials-and-recipes/test-winback). If you also send cart reminders, **Check For Empty Customer Basket** lets you limit Winback to customers with an empty cart. If you accept guest orders, test the follow-up separately. It needs a matching customer account.
+Before activation, [check the first run](/quickstart/step-3-set-forget#check-the-first-run) or [try Winback with two test orders](/tutorials-and-recipes/test-winback).
+
+If you also send cart reminders, **Check For Empty Customer Basket** lets you limit Winback to customers with an empty cart. If you accept guest orders, test the follow-up separately. MailBeez needs a matching customer account to send that second email.
 
 ## When a Custom Flow fits better
 
-A customer who bought beans last week might still need a new water filter for a machine they bought six months ago. For that reminder, the date of the **machine purchase** matters. The [Custom Flows guide](/mailbeez/custom-flows) shows how to reach buyers of a particular product, with recipes for replacement parts, refills and emails that teach customers how to use their purchase.
+A customer who bought beans last week might still need a new water filter for a machine they bought six months ago.
+
+For that reminder, the date of the **machine purchase** matters. The [Custom Flows guide](/mailbeez/custom-flows) shows how to reach buyers of a particular product, with recipes for replacement parts, refills and emails that teach customers how to use their purchase.
 
 ## Coupon settings
 

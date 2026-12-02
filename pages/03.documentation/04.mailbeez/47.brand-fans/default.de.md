@@ -41,4 +41,4 @@ metadata:
 Für einen aktuellen Shop wählst du den Flow unter [Automatisierung](/mailbeez). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Brand Fans war als Modul für Käufer gedacht, die wiederholt Produkte derselben Marke bestellen. Sie sollten per E-Mail von neuen Produkten erfahren. Für die Auswahl sollte entweder die Zahl unterschiedlicher Produkte oder die gekaufte Stückzahl zählen. Zwischen den E-Mails sollte ein Mindestabstand liegen.
+Wer immer wieder dieselbe Marke kauft, möchte vielleicht erfahren, wenn neue Produkte dieser Marke eintreffen. Das war die Idee hinter Brand Fans. Die Käufer sollten die Neuigkeiten per E-Mail erhalten. Für die Auswahl sollte entweder die Zahl unterschiedlicher Produkte oder die gekaufte Stückzahl zählen. Zwischen den E-Mails sollte ein Mindestabstand liegen.

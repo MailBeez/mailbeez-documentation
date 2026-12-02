@@ -44,7 +44,7 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Café bestellt Filter zunächst als Gast und eröffnet später mit derselben E-Mail-Adresse ein Geschäftskonto. Die Einkäufe können dadurch auf mehrere Kundendatensätze verteilt sein. MailBeez findet Konten mit derselben Adresse und kann sie zusammenführen. Nutzen mehrere Personen das Postfach des Cafés, lohnt sich ein genauer Blick auf die vorgeschlagenen Treffer.
+MailBeez findet Gast- und Kundenkonten mit derselben E-Mail-Adresse und kann ihre Daten zusammenführen. Prüfe die Treffer vor dem Zusammenführen, besonders wenn mehrere Personen ein Postfach nutzen.
 
 ## Treffer vor der Zusammenführung prüfen
 
@@ -55,7 +55,7 @@ Ein Café bestellt Filter zunächst als Gast und eröffnet später mit derselben
 [doc-step]
 **Shoptabellen und einen Beispielfall prüfen**
 
-Wähle **Tabellen prüfen**, um zu sehen, welche Tabellen das Zusatzmodul kennt. Aktiviere **Zusammenführung simulieren**. Vergleiche einen vorgeschlagenen Treffer mit den Gastbestellungen und dem Kundenkonto des Cafés.
+Wähle **Tabellen prüfen**, um zu sehen, welche Tabellen das Zusatzmodul kennt. Aktiviere **Zusammenführung simulieren**. Vergleiche einen vorgeschlagenen Treffer mit den Gastbestellungen und dem Kundenkonto unter derselben Adresse.
 [/doc-step]
 
 [doc-step]

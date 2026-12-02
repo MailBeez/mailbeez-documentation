@@ -47,9 +47,9 @@ metadata:
 In V5 kannst du unter [Externe Dienste](/extensions/integrationen) eine Bewertungsintegration auswählen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Zeige Bewertungen aus der Integration [Bewertungen von Shopauskunft importieren](/configbeez/integrations/config_shopauskunft_integration) in E-Mails mit dem früheren Vorlagensystem. Prüfe zuerst, ob Bewertungen vorliegen. Installiere und aktiviere anschließend das Anzeigemodul.
+Du möchtest in der nächsten Willkommensmail zeigen, was ein Käufer bei Shopauskunft über deine Lieferung geschrieben hat. Zeige Bewertungen aus der Integration [Bewertungen von Shopauskunft importieren](/configbeez/integrations/config_shopauskunft_integration) in E-Mails mit dem früheren Vorlagensystem. Prüfe zuerst, ob Bewertungen vorliegen. Installiere und aktiviere anschließend das Anzeigemodul.
 
-Prüfe eine aktuelle Shopauskunft-Bewertung in der vorgesehenen E-Mail. Für Leser sollte erkennbar sein, dass sie den Shop betrifft und von welcher Plattform sie stammt.
+Prüfe eine aktuelle Shopauskunft-Bewertung in der vorgesehenen E-Mail. Können Leser erkennen, dass die Bewertung deinen Shop betrifft und von Shopauskunft stammt?
 
 ## Bewertung in die Vorlage einfügen
 

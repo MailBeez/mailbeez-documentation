@@ -42,7 +42,7 @@ metadata:
 #  last_modified: true
 ---
 
-Open **System → Configuration → Sending method** in a self-hosted shop. Choose **Shop** to use the shop’s existing mail function, **SMTP** to connect your own provider, or **MailBeez.Email** for delivery updates in MailBeez. For help choosing, [compare the three sending methods](/basics/email-delivery#compare-methods).
+Open **System → Configuration → Sending method** to choose the delivery route. Choose **Shop** to use the shop’s existing mail function, **SMTP** to connect your own provider, or **MailBeez.Email** for delivery updates in MailBeez. For help choosing, [compare the three sending methods](/basics/email-delivery#compare-methods).
 
 - **Gambio archive.** With **Shop**, Gambio saves each MailBeez email in its `emails` table.
   You can [bypass the archive](/basics/email-delivery#how-gambio-archives-email) with **SMTP** or **MailBeez.Email**.

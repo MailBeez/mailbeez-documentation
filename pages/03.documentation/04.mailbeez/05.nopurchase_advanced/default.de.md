@@ -53,9 +53,15 @@ metadata:
 #  last_modified: true
 ---
 
-Ein neuer Kunde registriert sich in deinem Weinshop, bestellt aber noch nichts. Ein paar Tage später kann eine kurze Vorstellung deiner Probierpakete bei der ersten Bestellung helfen. Bleibt der Kauf aus, kannst du in einer zweiten E-Mail einen Gutschein anbieten.
+Stelle dir vor, du betreibst einen Weinshop. Ein Kunde legt ein Konto an, bestellt aber erst einmal nichts. Vielleicht ist er sich bei der Auswahl unsicher. Mit **Erstkauf fördern** kannst du ihm ein paar Tage nach der Registrierung automatisch eine E-Mail schicken und deine Hilfe anbieten. Du könntest zum Beispiel fragen: „Suchst du einen Wein für einen bestimmten Anlass? Schreibe mir gern, dann empfehle ich dir etwas Passendes.“
 
-Für diesen Flow zählen das Datum der Registrierung und die Frage, ob der Kunde bereits bestellt hat. Wer schon ein Paket gekauft und danach länger nichts bestellt hat, passt zu [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced).
+Du entscheidest, ob es bei dieser Nachricht bleibt. Hat der Kunde weiterhin nichts bestellt, kannst du noch einmal nachfragen.
+
+Wenn du dem Kunden einen Rabatt auf den ersten Einkauf anbieten möchtest, kannst du in jeder dieser Nachrichten einen [persönlichen Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) mitschicken. Sobald der Kunde über sein Konto bestellt, bekommt er keine weiteren Einladungen aus dieser Serie.
+
+[doc-callout type="note" title="Einwilligung bei E-Mail-Werbung in Deutschland"]
+Wer ein Kundenkonto anlegt, willigt damit allein noch nicht in Werbe-E-Mails ein. Hast du die Adresse bei der Registrierung erhalten und hat der Kunde noch nichts gekauft, greift die Bestandskundenausnahme für diesen Fall nicht. Versende die Einladung nur mit vorheriger ausdrücklicher Einwilligung in solche E-Mails. Mehr dazu im [MailBeez-Leitfaden zur E-Mail-Werbung](https://www.mailbeez.de/uber/rechtssicher-email-werbung-ohne-ausdruckliche-einwilligung-senden) und in [§ 7 UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html).
+[/doc-callout]
 
 ## Flow einrichten
 
@@ -63,24 +69,26 @@ Für diesen Flow zählen das Datum der Registrierung und die Frage, ob der Kunde
 
 [doc-steps]
 [doc-step]
-**Den Zeitpunkt für die erste Einladung wählen**
+**Zeit für die erste Einladung lassen**
 
-Trage für die Vorstellung der Probierpakete unter **Erste E-Mail: Wartezeit** drei Tage ein. Mit **Höchstalter für den Einstieg** legst du fest, wie weit der erste Lauf bei den Registrierungen zurückblickt. Bei 14 Tagen kommen zum Beispiel auch Konten aus der Vorwoche infrage.
+Möchtest du dem Kunden drei Tage zum Stöbern lassen, trage unter **Erste E-Mail: Wartezeit** drei Tage ein. Über **Höchstalter für den Einstieg** entscheidest du, welche älteren Konten noch eine erste Einladung bekommen können. Wählst du 14 Tage, kommt ein Konto aus der Vorwoche infrage. Ein vor einem Monat eröffnetes Konto bleibt außen vor.
 [/doc-step]
 [doc-step]
-**Anzahl der E-Mails und Angebot festlegen**
+**Entscheiden, ob du noch einmal schreiben möchtest**
 
-Wähle unter **Anzahl der E-Mails** eine E-Mail für die Probierpakete oder zwei für die Kombination mit einem Gutschein. Setze **Wartezeit vor E-Mail 2** für die zweite E-Mail auf sieben Tage. Die Woche zählt ab dem Versand der ersten Nachricht. Für das Angebot wählst du **Gutschein Vorlage - Zweite Aktivierung**.
+Für eine einzelne Einladung wählst du unter **Anzahl der E-Mails** eine Nachricht. Möchtest du später noch einmal nachfragen, wähle beispielsweise zwei. Stellst du **Wartezeit vor E-Mail 2** auf sieben Tage, kann die zweite Einladung frühestens eine Woche nach dem Versand der ersten folgen.
 [/doc-step]
 [doc-step]
-**Den Warenkorb berücksichtigen**
+**Kunden mit gefülltem Warenkorb berücksichtigen**
 
-Nutzt du bereits [Warenkorberinnerungen](/mailbeez/abandoned_cart_advanced), aktiviere hier **Leeren Warenkorb voraussetzen**. Wer schon Wein im Warenkorb hat, kann dann eine Erinnerung zur eigenen Auswahl erhalten.
+Nutzt du bereits [Warenkorberinnerungen](/mailbeez/abandoned_cart_advanced), aktiviere **Leeren Warenkorb voraussetzen**. Liegen bereits Flaschen im Warenkorb, überspringt MailBeez die allgemeine Einladung. Deine Warenkorberinnerung kann dann auf genau diese Auswahl eingehen.
 [/doc-step]
 [/doc-steps]
 
-[Den ersten Lauf prüfen](/quickstart/step-3-set-forget#den-ersten-lauf-pruefen)
-
 ## Gutschein einrichten
 
-Prüfe die Vorschau für den Schritt, in dem du den Rabatt anbietest. Findet der Kunde den Code und sieht er, bis wann er gilt? Für eine Einladung ohne Rabatt lässt du die Gutscheinvorlage in diesem Schritt leer.
+Soll die zweite E-Mail einen Rabatt enthalten, lege eine Gutscheinvorlage an und wähle sie unter **Gutschein Vorlage - Zweite Aktivierung** aus. Für eine Einladung ohne Rabatt lässt du die Vorlage im betreffenden Schritt leer. Öffne die Vorschau der E-Mail mit dem Gutschein. Findet der Kunde den Code und das Ablaufdatum auf einen Blick?
+
+[Prüfe den ersten Lauf im Testshop](/quickstart/step-3-set-forget#den-ersten-lauf-pruefen) mit zwei passenden Testkonten im gewählten Zeitraum. Das Konto ohne Bestellung sollte in der Auswahl erscheinen. Das Konto mit einer Bestellung sollte fehlen.
+
+Möchtest du jemandem schreiben, der schon bei dir gekauft hat und lange nicht zurückgekommen ist? Dafür gibt es den Flow [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced).

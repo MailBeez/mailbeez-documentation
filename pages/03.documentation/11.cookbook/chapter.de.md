@@ -25,7 +25,7 @@ metadata:
     author: admin
 ---
 
-Hier findest du Beispiele aus dem früheren MailBeez-Kochbuch. Einige lassen sich in V5 direkt mit den heutigen Funktionen umsetzen, etwa ein Gutschein nach der Newsletter-Anmeldung. Bei einem älteren Shop kannst du in der jeweiligen Anleitung auch den damaligen Ablauf nachschlagen.
+Möchtest du nach der Newsletter-Anmeldung einen Gutschein verschicken, findest du hier das entsprechende Rezept aus dem früheren MailBeez-Kochbuch. Einige der Rezepte kannst du direkt mit den heutigen V5-Funktionen umsetzen. Bei einem älteren Shop kannst du in der jeweiligen Anleitung auch den damaligen Ablauf nachschlagen.
 
 <span id="anleitungen"></span>
 

@@ -10,7 +10,7 @@ taxonomy:
     tag: [pro]
 ---
 
-Your coffee shop has a page for its monthly newsletter. Visitors can sign up for new coffees and brewing tips without creating a shop account. Build the form into that page and let MailBeez send the confirmation email. If you prefer the built-in form, follow [Embed a signup form](/contacts/signup-confirmation#signup-form).
+You’ve set aside a page on your coffee shop’s website for people who want your monthly newsletter. Visitors can sign up for new coffees and brewing tips without creating a shop account. Build the form into that page and let MailBeez send the confirmation email. If you prefer the built-in form, follow [Embed a signup form](/contacts/signup-confirmation#signup-form).
 
 You’ll need Newsletter Advanced 3.72 or later with the public [Newsletter API](/configbeez/config_api/mb_newsletter_api), plus access to the HTML and JavaScript on the signup page.
 

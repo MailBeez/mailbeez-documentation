@@ -38,7 +38,7 @@ metadata:
 
 ## Choose a setting
 
-These settings apply to every supported shop system. In a hosted MailBeez account, ask [MailBeez Services](https://www.mailbeez.com/about/contact) to change a setting for your shop.
+Whether you’re setting a sender address or checking when email runs, these settings apply across the supported shop systems. In a hosted MailBeez account, ask [MailBeez Services](https://www.mailbeez.com/about/contact) to change a setting for your shop.
 
 If you run MailBeez on your own server, open **System → Configuration** before testing a campaign. Check the sender customers will see, the service that delivers the email, and the address that receives simulations. A change here can affect several campaigns.
 

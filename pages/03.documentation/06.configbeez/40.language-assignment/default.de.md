@@ -9,7 +9,7 @@ taxonomy:
     category: [docs]
 ---
 
-Erhalten Kunden E-Mails in einer unerwarteten Sprache, prüfe die Zuordnung anhand von Land oder Bestelltext. Öffne dafür, sofern verfügbar, **System → Konfiguration → Sprache & Zuordnung**.
+Wenn ein Kunde eine Einladung in der falschen Sprache erhält, prüfe, wie MailBeez Land oder Bestelltext einer Sprache zuordnet. Öffne dafür, sofern verfügbar, **System → Konfiguration → Sprache & Zuordnung**.
 
 Nimm als Beispiel eine Bestellung aus einem mehrsprachigen Land, bei der du die gewünschte Sprache kennst. So fällt es auf, wenn etwa ein französischsprachiger Kunde aus der Schweiz eine deutsche E-Mail bekommt.
 

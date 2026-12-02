@@ -12,7 +12,7 @@ taxonomy:
         - docs
 ---
 
-Look here when several older modules use the same feature, such as product lists, image generation or template selection. Identify the shared service before changing individual messages.
+If the same product list is missing from several older campaigns, check the service they share. This section also covers the shared image and template services. Identify the shared service before changing individual messages.
 
 ## Guides
 

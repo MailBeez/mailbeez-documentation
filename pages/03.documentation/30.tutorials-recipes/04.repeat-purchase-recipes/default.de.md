@@ -14,7 +14,9 @@ taxonomy:
 
 Wer deinen Hausespresso trinkt, verbraucht einen Kilobeutel vielleicht in einem Monat. Wähle für die Erinnerung Kunden mit Newsletter-Abo, deren **letzter Kauf dieses Beutels** 28 bis 35 Tage zurückliegt. Berücksichtige die Bestellstatus, die in deinem Shop für abgeschlossene Käufe stehen.
 
-Verlinke direkt zur gleichen Sorte und Packungsgröße. Prüfe die Auswahl mit zwei Stammkunden. Wer den Beutel zuletzt vor 30 Tagen gekauft hat, sollte in der Liste stehen. Hat jemand vor 30 Tagen und letzte Woche erneut bestellt, ist es für die Erinnerung noch zu früh. Möchtest du an eine längere Kaufpause im gesamten Shop erinnern, nutze [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced).
+Verlinke direkt zur gleichen Sorte und Packungsgröße. Prüfe die Auswahl mit zwei Stammkunden. Wer den Beutel zuletzt vor 30 Tagen gekauft hat, sollte in der Liste stehen.
+
+Hat jemand vor 30 Tagen und letzte Woche erneut bestellt, ist es für die Erinnerung noch zu früh. Möchtest du an eine längere Kaufpause im gesamten Shop erinnern, nutze [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced).
 
 ## Wasserfilter wechseln
 

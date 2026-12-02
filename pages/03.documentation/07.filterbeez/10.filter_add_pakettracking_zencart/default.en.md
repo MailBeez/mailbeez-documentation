@@ -33,7 +33,7 @@ metadata:
 For the filters you can configure in V5, open [Add-ons](/extensions/addons). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Include a parcel number and a working carrier link in an order email. The earlier filter reads the tracking fields from the [Zen Cart package tracking extension](https://www.zen-cart-pro.at/forum/vbdownloads.php?do=download&downloadid=181), so start with an order that already has a tracking number.
+A buyer wondering where their parcel is can often find the answer themselves if the link opens their shipment. Include a parcel number and a working carrier link in an order email. The earlier filter reads the tracking fields from the [Zen Cart package tracking extension](https://www.zen-cart-pro.at/forum/vbdownloads.php?do=download&downloadid=181), so start with an order that already has a tracking number.
 
 Choose a dispatched order with a real parcel number when testing. Open the carrier link and check that it points to that parcel and shows the shipment status.
 

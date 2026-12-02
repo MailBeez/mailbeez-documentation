@@ -37,10 +37,10 @@ metadata:
 ---
 
 [doc-callout type="note" title="Installation for earlier shop releases"]
-Check the version in your shop admin. For a different release, look under [Installation](/basics/installation) or in the [legacy reference](/legacy).
+<span id="requirements"></span>Use the installer for Holbi TrueLoaded. If your shop runs a different version, choose the matching [installation guide](/basics/installation). For older packages and modules, see the [legacy reference](/legacy).
 [/doc-callout]
 
-<span id="requirements"></span>Use the installer for Holbi TrueLoaded. The historical package specified PHP 5.3 or later.
+The historical package specified PHP 5.3 or later.
 
 This installation also requires access for the admin group. If the file is present but another administrator cannot open it, check that group’s permissions.
 

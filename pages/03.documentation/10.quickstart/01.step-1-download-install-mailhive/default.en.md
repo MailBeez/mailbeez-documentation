@@ -42,7 +42,9 @@ metadata:
 
 If MailBeez is already connected to your shop, go straight to step 3. Otherwise, find your platform under [Installation](/basics/installation).
 
-Hosted connections are planned for [Shopify](/basics/installation/shopify), [WooCommerce](/basics/installation/woocommerce), [JTL-Shop](/basics/installation/jtl-shop) and [Shopware](/basics/installation/shopware). Use your platform guide to request a consultation and quote. MailBeez Services confirms availability and supplies the connector once you accept the quote.
+Hosted connections are planned for [Shopify](/basics/installation/shopify), [WooCommerce](/basics/installation/woocommerce), [JTL-Shop](/basics/installation/jtl-shop) and [Shopware](/basics/installation/shopware).
+
+Use your platform guide to request a consultation and quote. MailBeez Services confirms availability and supplies the connector once you accept the quote.
 
 If MailBeez runs inside your shop, have the exact shop version ready and choose its installation guide.
 

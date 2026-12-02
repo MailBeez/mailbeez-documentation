@@ -13,7 +13,7 @@ taxonomy:
         - "Winback testen"
 ---
 
-Du möchtest Kunden deiner Rösterei anschreiben, wenn seit dem Versand ihrer letzten Bestellung mindestens 90 Tage vergangen sind. Teste den Flow **Inaktive Kunden zurückgewinnen** mit zwei Käufern im Testshop. Nur bei einem der beiden sollte die erste Erinnerung schon fällig sein.
+Mit einer Testbestellung kannst du prüfen, wann MailBeez einen früheren Käufer wieder anschreibt. Für diesen Test wartest du mindestens 90 Tage ab dem Versand seiner letzten Bestellung. Teste den Flow **Inaktive Kunden zurückgewinnen** mit zwei Käufern im Testshop. Nur bei einem der beiden sollte die erste Erinnerung schon fällig sein.
 
 [doc-steps]
 [doc-step]

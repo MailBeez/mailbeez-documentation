@@ -13,7 +13,9 @@ A customer orders beans every month. Six months after buying an espresso machine
 
 ## Choose the audience
 
-Start in [Contacts → Lists and Segments](/contacts/lists-segments). Choose **New List** and build an audience of subscribed customers that you can use for an automation. For the filter reminder, select the machine as the purchased product and exclude buyers of its matching filter. Include the current order statuses that count as a purchase in your shop. Set the age of the last matching machine purchase to around six months.
+Start in [Contacts → Lists and Segments](/contacts/lists-segments). Choose **New List** and build an audience of subscribed customers that you can use for an automation.
+
+For the filter reminder, select the machine as the purchased product and exclude buyers of its matching filter. Include the current order statuses that count as a purchase in your shop. Set the age of the last matching machine purchase to around six months.
 
 Before you write the email, check two customers. A machine owner who recently ordered beans should still appear. Another who already bought the filter in a qualifying order should drop out.
 

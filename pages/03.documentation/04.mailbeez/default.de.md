@@ -38,12 +38,12 @@ metadata:
 
 ## Anleitungen
 
-Unter **Kampagnen → Automatisierung** findest du fertige Flows und kannst eigene anlegen. Welche Variante passt, hängt davon ab, warum du deinen Kunden schreiben möchtest.
+MailBeez verschickt automatisch E-Mails, wenn Kunden zum Beispiel ein Konto eröffnen, einen Warenkorb zurücklassen oder länger nichts bestellen. Unter **Kampagnen → Automatisierung** findest du dafür fertige MailBeez Flows und kannst eigene Flows anlegen.
 
-- Mit [MailBeez Flows](#mailbeez-flows) kannst du zum Beispiel Kunden anschreiben, die länger nichts bestellt haben. Im fertigen Flow **Inaktive Kunden zurückgewinnen** legst du die Wartezeit fest und schreibst den Text.
-- Unter [Eigene Flows](/mailbeez/eigene-flows) wählst du die Käufer einer bestimmten Kaffeemaschine als Zielgruppe. So kannst du sie nach sechs Monaten an den nächsten Wasserfilter erinnern.
+- [**MailBeez Flows**](#mailbeez-flows) bringen die Versandregeln für häufige Aufgaben schon mit. Wähle zum Beispiel **Inaktive Kunden zurückgewinnen** und passe Wartezeit und E-Mail an deinen Shop an.
+- Mit [**Eigenen Flows**](/mailbeez/eigene-flows) legst du Zielgruppe, Auslöser und Ablauf selbst fest. So kannst du etwa Käufer eines bestimmten Kaffeemaschinenmodells sechs Monate nach dem Kauf an einen passenden Ersatzfilter erinnern.
 
-Möchtest du eine neue Röstung an einem festen Termin ankündigen, nutze einen [Newsletter](/mailbeez/newsletter).
+Für eine Ankündigung an einem festen Termin kannst du einen [Newsletter](/mailbeez/newsletter) planen.
 
 ## Eigene Flows
 

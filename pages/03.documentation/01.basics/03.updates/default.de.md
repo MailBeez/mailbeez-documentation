@@ -39,7 +39,7 @@ metadata:
 [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Seit MailBeez 3.0 kann das Updatewerkzeug die Core-Dateien eines älteren Shops ersetzen. Notiere vor dem Update die installierte Version und sichere eigene Änderungen separat. So kannst du sie mit den neu installierten Dateien vergleichen.
+Das ab Version 3.0 verfügbare Updatewerkzeug kann die Dateien des Grundsystems ersetzen. Notiere vor dem Update die installierte Version und sichere eigene Änderungen separat. So kannst du sie mit den neu installierten Dateien vergleichen.
 
 ## Update über eine Benachrichtigung starten
 

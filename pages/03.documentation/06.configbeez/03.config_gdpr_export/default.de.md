@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-Kläre vor dem Datenexport, wer die Auskunft anfragt und welche E-Mail-Adresse die Person in diesem Shop verwendet hat. Hat sie unter mehreren Adressen bestellt, stimme vor der Weitergabe der Datei ab, auf welche Adresse sich die Anfrage bezieht.
+Bittet dich jemand um Auskunft über seine Daten, kläre vor dem Export, wer die Anfrage stellt und unter welcher E-Mail-Adresse die Person in deinem Shop geführt wird. Hat die Person unter mehreren Adressen bestellt, kläre vor der Weitergabe der Datei, auf welche Adresse sich die Anfrage bezieht.
 
 Öffne **System → Konfiguration** und wähle **DSGVO-Datenexport**.
 

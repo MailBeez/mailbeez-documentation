@@ -38,7 +38,7 @@ metadata:
 #  last_modified: true
 ---
 
-<span id="what-are-responsive-email"></span><span id="did-you-know"></span>Test a campaign email with a long product name, an image and a link customers will use. A narrow screen shows whether someone can read the message and follow the link without scrolling sideways.
+<span id="what-are-responsive-email"></span><span id="did-you-know"></span>Pick an email a customer would actually receive. A long product name, an image and a link back to the product make a better phone test than a nearly empty template. A narrow screen shows whether someone can read the message and follow the link without scrolling sideways.
 
 Try the same message with images turned off. A buyer should still be able to tell what the offer is and which link takes them back to the shop.
 

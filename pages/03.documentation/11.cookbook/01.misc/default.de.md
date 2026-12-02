@@ -24,7 +24,9 @@ Möchtest du nur deine Großhändler anschreiben, wähle ihre Kundengruppe aus. 
 
 ## Mitglieder einer Kundengruppe anschreiben
 
-Angenommen, dein Shop hat mehrere Händler in die Großhandelsgruppe aufgenommen. Öffne in der früheren Listenverwaltung eine Liste von Kunden mit Newsletter-Abo und wähle **Segmentierung bearbeiten**. Wähle unter **Kunden-Gruppen** die Großhandelsgruppe. Speichere die Auswahl und prüfe mit **Segmentierung testen** ein Händlerkonto und ein Privatkundenkonto.
+Angenommen, dein Shop hat mehrere Händler in die Großhandelsgruppe aufgenommen. Öffne in der früheren Listenverwaltung eine Liste von Kunden mit Newsletter-Abo und wähle **Segmentierung bearbeiten**.
+
+Wähle unter **Kunden-Gruppen** die Großhandelsgruppe. Speichere die Auswahl und prüfe mit **Segmentierung testen** ein Händlerkonto und ein Privatkundenkonto.
 
 Auch Händler, die schon lange zur Gruppe gehören, können in der Auswahl stehen. Soll die Nachricht nur an gerade umgestufte Händler gehen, gleiche die Liste vorher mit den im Shop geänderten Konten ab. Der Gruppenfilter allein kennt das Datum des Wechsels nicht.
 

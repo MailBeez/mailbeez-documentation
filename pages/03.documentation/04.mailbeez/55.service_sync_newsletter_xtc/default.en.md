@@ -41,7 +41,9 @@ metadata:
 To review the newsletter confirmation flow in V5, open [Signup Confirmation](/contacts/signup-confirmation). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-<span id="why"></span>Use this reference when maintaining an older modified-shop or Gambio installation that moved newsletter subscriptions to `newsletter_recipients`. The shop could still have a `customers.customers_newsletter` field even after it stopped updating that field.
+<span id="why"></span>A signup from your older storefront is missing from the list. Trace one address to see where the transfer stopped.
+
+Use this reference when maintaining an older modified-shop or Gambio installation that moved newsletter subscriptions to `newsletter_recipients`. The shop could still have a `customers.customers_newsletter` field even after it stopped updating that field.
 
 A customer account and an entry in the newsletter recipient table can describe the same person. Compare both records for a test address before interpreting a mismatch.
 
@@ -50,4 +52,6 @@ A customer account and an entry in the newsletter recipient table can describe t
 > [!WARNING]
 > <span id="what-data-can-be-lost"></span>Before running the service, check that `newsletter_recipients` contains all current subscribers. A customer with no matching entry gets a subscription status of `0`. A deleted entry alone cannot tell you whether the person unsubscribed or was never subscribed.
 
-The legacy MailBeez subscription check read the customer field. Newsletter Advanced could also read the recipient table for prospect lists. The synchronization service copies the current status from the recipient table into each customer record. Check a known subscriber and an unsubscribed account before using the synchronized field to select an audience.
+The legacy MailBeez subscription check read the customer field. Newsletter Advanced could also read the recipient table for prospect lists. The synchronization service copies the current status from the recipient table into each customer record.
+
+Check a known subscriber and an unsubscribed account before using the synchronized field to select an audience.

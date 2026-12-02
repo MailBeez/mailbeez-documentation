@@ -35,9 +35,9 @@ metadata:
 ---
 
 [doc-callout type="note" title="Installation für frühere Shopversionen"]
-Vergleiche die Version in deiner Shopverwaltung mit der hier genannten. Weicht sie ab, suche dein Installationspaket unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
+<span id="modul-aktivieren"></span>Bei Gambio GX 3.x ist MailBeez bereits enthalten. Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-<span id="modul-aktivieren"></span>Bei Gambio GX 3.x ist MailBeez bereits enthalten. Öffne in der Shopverwaltung **Module → Modul-Center** und aktiviere **MailBeez**.
+Öffne in der Shopverwaltung **Module → Modul-Center** und aktiviere **MailBeez**.
 
 [plugin:content-inject](/content_blocks/run_installer)

@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Find the campaign by the name in your older shop administration. Check the edition before using its instructions, especially when moving from a simple module to an advanced sequence.
+With the older shop admin open, look below for the campaign name as it appears in that shop. Check the edition before using its instructions, especially when moving from a simple module to an advanced sequence.
 
 ## Guides
 

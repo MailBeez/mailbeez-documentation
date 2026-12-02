@@ -16,7 +16,7 @@ taxonomy:
         - "check email delivery"
 ---
 
-To trace a missing email, start with the address and the day the customer expected it. For a review invitation, use the address on the order. Open **System → Sending & status → Email delivery → Sends**, select that period and search by recipient. You can also search by module or send ID.
+“Did my email go out?” Ask which address the customer used and when they expected the message. Those two details will help you find the right send record. For a review invitation, use the address on the order. Open **System → Sending & status → Email delivery → Sends**, select that period and search by recipient. You can also search by module or send ID.
 
 - **You find a send**<br>
   Open **Send details**. Under **Updates**, read the latest event from the delivery service. Under **Bounces**, look for a rejection and its reason, if supplied. If you see only a send time, you can tell the customer when MailBeez sent the invitation. Delivery is still unknown.

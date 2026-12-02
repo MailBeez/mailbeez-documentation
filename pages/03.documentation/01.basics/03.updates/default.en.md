@@ -40,7 +40,7 @@ metadata:
 [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-The update tool introduced in MailBeez 3.0 replaces the Core files in an older shop. Before starting, record the installed version and save a separate copy of any local changes. You can then compare them with the updated files.
+The updater introduced in version 3.0 can replace locally modified Core files. Before starting, record the installed version and save a separate copy of any local changes. You can then compare them with the updated files.
 
 ## Update from a notification
 

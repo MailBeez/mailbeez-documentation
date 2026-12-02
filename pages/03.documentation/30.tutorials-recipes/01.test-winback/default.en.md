@@ -13,7 +13,7 @@ taxonomy:
         - "test winback"
 ---
 
-A coffee shop wants to remind customers about a refill 90 days after their last order shipped. Before turning on the flow, use a test shop with **Win back inactive customers** installed. A useful test has two buyers. Only one should receive the first reminder.
+Use a test order to check when a past buyer becomes eligible for a win-back email. For this test, choose a wait of at least 90 days from dispatch of their last order. Before turning on the flow, use a test shop with **Win back inactive customers** installed. A useful test has two buyers. Only one should receive the first reminder.
 
 [doc-steps]
 [doc-step]

@@ -46,7 +46,7 @@ metadata:
 #  last_modified: true
 ---
 
-Bewertet ein Kunde deinen Shop bei idealo, erhältst du die Bewertung per E-Mail. MailBeez liest solche Benachrichtigungen aus einem IMAP-Postfach und verschiebt verarbeitete Nachrichten in den vorgesehenen Ordner.
+MailBeez importiert idealo-Bewertungen aus den Benachrichtigungen in deinem IMAP-Postfach. Verarbeitete Nachrichten verschiebt MailBeez in den dafür vorgesehenen Ordner.
 
 ## Eine Bewertungsnachricht aus dem Postfach einlesen
 
@@ -63,7 +63,7 @@ Trage **IMAP-Server**, **IMAP-Benutzername** und **IMAP-Passwort** für das Post
 [doc-step]
 **Die Verarbeitung festlegen**
 
-Wähle einen beschreibbaren **Ordner für verarbeitete Nachrichten** und lege **Nachrichten pro Importlauf** fest. Lass **Bei normaler MailBeez-Verarbeitung ausführen** aktiv, sofern kein eigener Cronjob den Import übernimmt. Mit **Import starten** liest du die Nachrichten sofort ein. Vergleiche das Datum einer bekannten Bewertung mit der Benachrichtigung im Zielordner.
+Wähle einen beschreibbaren **Ordner für verarbeitete Nachrichten** und lege **Nachrichten pro Importlauf** fest. Lasse **Bei normaler MailBeez-Verarbeitung ausführen** aktiv, sofern kein eigener Cronjob den Import übernimmt. Mit **Import starten** liest du die Nachrichten sofort ein. Vergleiche das Datum einer bekannten Bewertung mit der Benachrichtigung im Zielordner.
 [/doc-step]
 
 [/doc-steps]

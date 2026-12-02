@@ -54,4 +54,6 @@ Für Testbestellungen nutzt dein Team E-Mail-Adressen unter derselben Testdomain
 
 Trage unter **Gesperrte E-Mail-Adressbestandteile** pro Zeile eine feste Zeichenfolge ein. Groß- und Kleinschreibung zählen. Die Folge kann an jeder Stelle der Adresse vorkommen. Ein Sternchen gilt als gewöhnliches Zeichen.
 
-So trifft `@test.example` auf `alex@test.example` und auch auf `alex@test.example.org` zu. `alex@shop.example` bleibt unberührt. Vergleiche vor dem Aktivieren gewünschte Treffer mit einer ähnlichen Adresse, die weiter E-Mails erhalten soll. Für die Sperre eines einzelnen Kunden helfen dir die [E-Mail-Sperren](/filterbeez/filter_check_block_all).
+So trifft `@test.example` auf `alex@test.example` und auch auf `alex@test.example.org` zu. `alex@shop.example` bleibt unberührt.
+
+Vergleiche vor dem Aktivieren gewünschte Treffer mit einer ähnlichen Adresse, die weiter E-Mails erhalten soll. Für die Sperre eines einzelnen Kunden helfen dir die [E-Mail-Sperren](/filterbeez/filter_check_block_all).

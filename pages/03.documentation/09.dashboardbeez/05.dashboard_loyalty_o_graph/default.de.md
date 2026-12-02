@@ -41,6 +41,6 @@ metadata:
 In V5 kannst du unter [Kunden](/shop/customers) Wiederkäufe im gesamten Shop prüfen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Wähle zuerst den Zeitraum. Vergleiche dann, wie viele Bestellungen in dieser Zeit von Bestandskunden kamen und wie viele insgesamt eingingen.
+Wie viele der Novemberbestellungen kamen von Kunden, die schon einmal bei dir gekauft hatten? Wähle zuerst den Zeitraum. Vergleiche dann, wie viele Bestellungen in dieser Zeit von Bestandskunden kamen und wie viele insgesamt eingingen.
 
 In einer starken Woche können sowohl Folge- als auch Erstbestellungen zunehmen. Vergleiche deshalb neben den absoluten Zahlen auch den Anteil der Wiederkäufe.

@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Suche die Kampagne unter dem Namen aus deiner früheren Shopverwaltung. Achte auch auf die installierte Ausgabe. Für das einfache Modul kann eine andere Anleitung gelten als für die mehrstufige Kampagne.
+Hast du die frühere Shopverwaltung geöffnet, suche hier nach dem Kampagnennamen, den du dort siehst. Achte auch auf die installierte Ausgabe. Für das einfache Modul kann eine andere Anleitung gelten als für die mehrstufige Kampagne.
 
 ## Anleitungen
 

@@ -31,6 +31,6 @@ metadata:
 To build an audience for a mailing in V5, open [Lists and Segments](/contacts/lists-segments). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-The earlier profile filter used tags from [Profiling Engine](/configbeez/common_services/config_profiling_engine) to determine whether a module could run for a customer or order. For example, a rule could exclude orders tagged for a particular product from a reminder. Check which development version is installed before depending on it.
+To limit an older module to particular customers or orders, this filter checked the tags assigned by [Profiling Engine](/configbeez/common_services/config_profiling_engine). For example, a rule could exclude orders tagged for a particular product from a reminder. Check which development version is installed before depending on it.
 
 Write out the audience in ordinary words before interpreting a tag rule, for example customers who bought one range of products but have never bought another.

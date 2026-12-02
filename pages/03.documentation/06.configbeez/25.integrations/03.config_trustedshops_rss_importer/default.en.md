@@ -45,7 +45,7 @@ metadata:
     author: admin
 ---
 
-You sell cast-iron pans in a retail shop and kitchen equipment through a trade storefront. Both collect Trusted Shops reviews. To show consumers the reviews for the retail shop, start with its Trusted Shops ID and a comment you can recognize from that profile.
+The Trusted Shops ID selects the profile that supplies reviews for your shop. Use a recent review from that profile to check the connection.
 
 ## Connect the matching Trusted Shops profile
 
@@ -56,7 +56,7 @@ Open **System → Extensions → External services** and select **Import reviews
 [doc-step]
 **Select the storefront**
 
-Enter its identifier under **Trusted Shops ID**. Save and choose **Test feed**. Compare the returned shop and a recent review with the retail profile before using the reviews in emails.
+Enter your shop’s identifier under **Trusted Shops ID**. Save and choose **Test feed**. Compare the returned shop and a recent review with your Trusted Shops profile before using the reviews in emails.
 [/doc-step]
 
 [doc-step]

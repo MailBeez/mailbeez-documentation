@@ -11,10 +11,10 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Installation für frühere Shopversionen"]
-Vergleiche die Version in deiner Shopverwaltung mit der hier genannten. Weicht sie ab, suche dein Installationspaket unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
+Verwende für Zen Cart 1.5.x das Integrationspaket v4.xx. Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Verwende für Zen Cart 1.5.x das Integrationspaket v4.xx. Es legt eigene MailBeez-Tabellen an. Für das damalige Paket dieser Shopversion war PHP 5.3+ angegeben.
+Das Paket legt eigene MailBeez-Tabellen an. Für das damalige Paket dieser Shopversion war PHP 5.3+ angegeben.
 
 [plugin:content-inject](/content_blocks/download_installer)
 
@@ -31,6 +31,8 @@ Füge in der `.htaccess` des Shops diese Bedingung unmittelbar vor der Regel ein
 RewriteCond %{REQUEST_URI} !^/mailhive [NC]
 ```
 
-Erscheint die Nachricht in einer zusätzlichen Zen-Cart-Vorlage, sah diese Installation zwei Wege vor. Richte SMTP im MailBeez-E-Mail-System ein, um die Zen-Cart-Mailfunktion zu umgehen. Möchtest du diese weiterverwenden, suche in `includes/functions/functions_email.php` die Zeile `$email_html = zen_build_html_email_from_template($module, $block);` und prüfe die versionsspezifische Anpassung. [Anpassung für diese Version](http://www.zen-cart.com/showthread.php?158085-Mailbeez-After-Sales-Modules&p=1170912#post1170912) · [Zen-Cart-FAQ](/antworten-auf-haeufig-gestellte-fragen#zen-cart).
+Erscheint die Nachricht in einer zusätzlichen Zen-Cart-Vorlage, sah diese Installation zwei Wege vor. Richte SMTP im MailBeez-E-Mail-System ein, um die Zen-Cart-Mailfunktion zu umgehen.
+
+Möchtest du diese weiterverwenden, suche in `includes/functions/functions_email.php` die Zeile `$email_html = zen_build_html_email_from_template($module, $block);` und prüfe die versionsspezifische Anpassung. [Anpassung für diese Version](http://www.zen-cart.com/showthread.php?158085-Mailbeez-After-Sales-Modules&p=1170912#post1170912) · [Zen-Cart-FAQ](/antworten-auf-haeufig-gestellte-fragen#zen-cart).
 
 [plugin:content-inject](/content_blocks/run_installer)

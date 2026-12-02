@@ -54,6 +54,6 @@ metadata:
 Choose a flow for a current shop under [Automations](/mailbeez). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-If an older shop generates a monthly usage-statistics email, look for the MailBeez feedback module. Open its configuration to identify the scheduled message.
+Found a recurring message from your shop and wondering what generated it? If an older shop generates a monthly usage-statistics email, look for the MailBeez feedback module. Open its configuration to identify the scheduled message.
 
 Start with the module’s own settings if the message is unexpected. Its monthly usage report serves a different purpose from an individual campaign’s delivery report.

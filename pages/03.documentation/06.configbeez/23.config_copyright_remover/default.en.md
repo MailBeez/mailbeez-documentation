@@ -49,6 +49,6 @@ author:
 For settings in the current app, start with [System](/app-system). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-If a Community email includes MailBeez attribution in the footer, check its edition before looking for a certificate. The historical certificate removed attribution from eligible Community messages. Pro templates already omitted it.
+Wondering why a Community email has a MailBeez credit in the footer? Check which edition produced the message before looking for a certificate. The historical certificate removed attribution from eligible Community messages. Pro templates already omitted it.
 
 Compare a delivered email with the template used for that module. That helps you identify the attribution in question before checking the certificate for this shop.

@@ -43,12 +43,14 @@ metadata:
 #  last_modified: true
 ---
 
-A customer asks why their reorder reminder never came. Their last order qualifies, but they previously used the link to stop all MailBeez emails. A global block can account for several missing campaigns at once.
+A block can exclude an address from several campaigns even when the contact qualifies for a flow. Look up the address to check which modules the block covers.
 
 ## Find the scope of a block
 
 Open **System → Extensions → Add-ons → Consent and blocking** and select **Block emails to individual customers**.
 
-Look up the email address used on the order under [Reports → MailBeez → Contacts](/mailbeez-results/contacts) in **Opt-outs & blocks**. Check whether the entry applies to all modules or names a particular campaign. A module explicitly excluded from global blocking can still send. A block on review invitations alone would leave the reorder reminder to investigate separately.
+Look up the email address used on the order under [Reports → MailBeez → Contacts](/mailbeez-results/contacts) in **Opt-outs & blocks**.
+
+Check whether the entry applies to all modules or names a particular campaign. A module explicitly excluded from global blocking can still send. A block on review invitations alone would leave the reorder reminder to investigate separately.
 
 If you find no applicable block, check the flow’s order status and delay, then look up the address under [Sending & status](/sending-status). A gap in the sending history on its own cannot tell you whether the customer opted out.

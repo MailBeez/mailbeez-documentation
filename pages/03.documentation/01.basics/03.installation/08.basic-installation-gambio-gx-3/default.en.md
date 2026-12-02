@@ -11,9 +11,9 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Installation for earlier shop releases"]
-Check the version in your shop admin. For a different release, look under [Installation](/basics/installation) or in the [legacy reference](/legacy).
+Gambio GX 3.x includes the MailBeez integration. If your shop runs a different version, choose the matching [installation guide](/basics/installation). For older packages and modules, see the [legacy reference](/legacy).
 [/doc-callout]
 
-Gambio GX 3.x includes the MailBeez integration. Open **Module → Modul-Center** in the shop administration and activate **MailBeez**.
+Open **Module → Modul-Center** in the shop administration and activate **MailBeez**.
 
 [plugin:content-inject](/content_blocks/run_installer)

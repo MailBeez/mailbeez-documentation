@@ -27,7 +27,7 @@ module:
 
 ---
 
-A café asks which invoice your payment reminder refers to. Its bookkeeper searches by the number on the invoice. Your order number can be quite different. If the shop’s invoice-number module is enabled, MailBeez can include the existing invoice number and date in an order email.
+If your shop’s invoice number module is active, you can include the invoice number and date in order emails. Customers can then match the message to their invoice.
 
 ## Match the email to the issued invoice
 

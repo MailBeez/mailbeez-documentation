@@ -30,4 +30,4 @@ metadata:
 Einstellungen in der aktuellen App findest du unter [System](/app-system). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Aktiviere in einer älteren Installation mit interaktiven Anleitungen den Tab **Tour**, wenn du die Rundgänge in der Verwaltung anbieten möchtest. Der Zähler zeigt an, wie viele neue Touren verfügbar sind.
+Hilfst du jemandem beim Einstieg in eine ältere Shopverwaltung, kannst du die Bedienung direkt am Bildschirm erklären lassen. Aktiviere in einer älteren Installation mit interaktiven Anleitungen den Tab **Tour**, wenn du die Rundgänge in der Verwaltung anbieten möchtest. Der Zähler zeigt an, wie viele neue Touren verfügbar sind.

@@ -21,7 +21,7 @@ taxonomy:
 In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen E-Mail-Rahmen ändern. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Für den Inhalt einer einzelnen Kampagne folge der Anleitung [Anpassung der Modul-Vorlagen](/tutorials/anpassung-der-modul-vorlagen).
+Eine Bewertungseinladung soll anders klingen, aber der gemeinsame Kopfbereich passt noch. Bearbeite dafür nur den Inhalt dieser Kampagne. Die Schritte findest du unter [Anpassung der Modul-Vorlagen](/tutorials/anpassung-der-modul-vorlagen).
 
 > [!TIP]
 > [content-inject path="/content_blocks/pro_template_manager" /]

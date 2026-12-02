@@ -9,10 +9,10 @@ module:
     category: [mailbeez]
 ---
 
-Choose the order statuses that indicate a delay. Set the wait before the first notice and the interval for subsequent reminders.
+An order is taking longer than promised. You can let the buyer know before they have to chase it up. Choose the order statuses MailBeez should recognise as a delay, then decide when the first update should go out and how often the buyer should hear from you after that.
 
 ## Add a goodwill coupon
 
-The first notice sends without a coupon by default. To include one, select a coupon template and its validity in days. Preview the first notice and check that it displays the code. If you use a saved design, add `[[$coupon_code|escape]]` inside `[[if !empty($coupon_code)]]…[[/if]]`.
+To offer a discount while the customer waits, choose a coupon template for the first notice and set its validity in days. Open that notice in the email editor. If the coupon is missing, add a coupon block and check the code in the preview.
 
-MailBeez reserves one code per delayed order. A retry uses the same reservation. Periodic reminders continue while the order qualifies and do not issue another coupon.
+MailBeez issues one coupon per delayed order. Later reminders don’t issue another code.

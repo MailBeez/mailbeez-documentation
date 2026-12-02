@@ -21,7 +21,7 @@ taxonomy:
 ---
 
 [doc-callout type="note" title="Frühere MailBeez-Versionen"]
-[Zur Referenz für ältere Versionen](/legacy).
+Die [Platzhalterübersicht](/content/template-fields) zeigt dir, wie du Datumsfelder und Gutscheincodes einfügst. Unten findest du Beispiele für ältere Vorlagen. [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 <span id="datums-formatierung"></span><span id="problem"></span>Formatiere das Ablaufdatum in der früheren Smarty-Vorlage dort, wo der Gutschein erscheint. Ein Datum ohne ausgeschriebenen Monatsnamen kannst du unabhängig von der Spracheinstellung des Servers ausgeben.

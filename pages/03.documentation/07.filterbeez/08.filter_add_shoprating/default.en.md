@@ -44,7 +44,9 @@ metadata:
 To choose a review integration in V5, open [External services](/extensions/integrations). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Display store reviews in emails that use the earlier template system. Check that reviews from [Collect reviews in your store](/configbeez/config_shopvoting) are available first, then install and activate the display module.
+A buyer praised the way you replaced a damaged item. That review could be helpful to someone buying from you for the first time. Display store reviews in emails that use the earlier template system.
+
+Check that reviews from [Collect reviews in your store](/configbeez/config_shopvoting) are available first, then install and activate the display module.
 
 A short customer comment about shipping or support can reassure someone considering another order. Keep the store review recognizable as feedback about the shopping experience.
 

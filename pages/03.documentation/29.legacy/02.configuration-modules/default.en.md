@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Match the installed extension by its name and purpose. For example, an importer brings reviews into the shop, while a display filter puts those reviews in an email template.
+If you remember the extension’s name, you can look it up directly. Otherwise, start with the job it did in your shop. For example, an importer brings reviews into the shop, while a display filter puts those reviews in an email template.
 
 ## Guides
 

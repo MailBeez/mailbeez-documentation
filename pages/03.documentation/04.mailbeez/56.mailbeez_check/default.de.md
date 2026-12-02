@@ -42,9 +42,9 @@ metadata:
 ---
 
 [doc-callout type="note" title="Früheres Kampagnenmodul"]
-Für einen aktuellen Shop wählst du den Flow unter [Automatisierung](/mailbeez). [Zur Referenz für ältere Versionen](/legacy).
+Die Änderungen jeder Version findest du im [Änderungsprotokoll](/changelog). Das frühere Modul auf dieser Seite verschickte Hinweise per E-Mail. [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Lass dich vom früheren Updatedienst über neue Module oder Versionen informieren. Bleibt eine erwartete Meldung aus, prüfe die regelmäßige Verarbeitung und das Postfach für Benachrichtigungen.
+Du betreust einen älteren Shop und möchtest erfahren, wann sich ein Update lohnt. Lasse dich vom früheren Updatedienst über neue Module oder Versionen informieren. Bleibt eine erwartete Meldung aus, prüfe die regelmäßige Verarbeitung und das Postfach für Benachrichtigungen.
 
 Notiere beim Lesen des Updatehinweises die installierte Version. Mit dieser Angabe findest du in den Versionshinweisen die Änderungen, die deinen Shop betreffen.

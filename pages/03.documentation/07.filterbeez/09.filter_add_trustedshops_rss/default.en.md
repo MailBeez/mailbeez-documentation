@@ -47,7 +47,9 @@ metadata:
 To choose a review integration in V5, open [External services](/extensions/integrations). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Display Trusted Shops reviews in emails that use the earlier template system. Check that reviews from [Import reviews from Trusted Shops](/configbeez/integrations/config_trustedshops_rss_importer) are available first, then install and activate the display module.
+The order confirmation tells a buyer what they ordered. In a later email you’d also like to show feedback from Trusted Shops. Display Trusted Shops reviews in emails that use the earlier template system.
+
+Check that reviews from [Import reviews from Trusted Shops](/configbeez/integrations/config_trustedshops_rss_importer) are available first, then install and activate the display module.
 
 Compare one displayed review with the Trusted Shops profile connected to this installation. That separates a feed or shop assignment issue from a template display issue.
 

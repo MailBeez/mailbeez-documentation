@@ -30,7 +30,7 @@ metadata:
 To change the shared email layout in V5, open [Main Templates](/content/main-templates). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Limit the image browser to the folder your email editors actually use. This can shorten the wait when a shop contains many images.
+Does the image browser take a long time to show the photos you need for a newsletter? Limit the image browser to the folder your email editors actually use. This can shorten the wait when a shop contains many images.
 
 - **Root for image browser**<br>
   Enter a directory relative to the shop root. Open the browser afterwards and check that the intended images are available.

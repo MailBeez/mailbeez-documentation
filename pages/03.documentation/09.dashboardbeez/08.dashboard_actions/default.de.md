@@ -41,4 +41,4 @@ metadata:
 Die aktuelle Ansicht findest du in der [V5-Anleitung zum Dashboard](/dashboard). [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Über die Verknüpfungen des früheren Dashboards öffnest du Module, Berichte, Filter oder Einstellungen. In V5 findest du Kampagnen unter [Automatisierung](/mailbeez) und Filter unter [Zusatzmodule](/extensions/zusatzmodule).
+Suchst du aus dem früheren Dashboard heraus ein Modul oder seinen Bericht? Die Verknüpfungen bringen dich direkt dorthin, ebenso zu Filtern und Einstellungen. In V5 findest du Kampagnen unter [Automatisierung](/mailbeez) und Filter unter [Zusatzmodule](/extensions/zusatzmodule).

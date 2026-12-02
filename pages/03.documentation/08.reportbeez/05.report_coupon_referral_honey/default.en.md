@@ -45,6 +45,6 @@ metadata:
 To compare results across campaigns in V5, open [Flows & newsletters](/mailbeez-results/flows-newsletters). [Browse the legacy reference](/legacy).
 [/doc-callout]
 
-Follow a referral from the invitation to the friend’s order and the buyer’s reward. If an expected order is missing, compare its status with the qualifying status set in [Coupon Referral Honey](/mailbeez/coupon_referral_honey).
+A buyer recommended your shop and their friend placed an order. Now the buyer is asking about a missing reward. Follow a referral from the invitation to the friend’s order and the buyer’s reward. If an expected order is missing, compare its status with the qualifying status set in [Coupon Referral Honey](/mailbeez/coupon_referral_honey).
 
 A shared invitation, a referred order and an earned reward are separate points in the programme. Find the last recorded point before investigating what happened next.

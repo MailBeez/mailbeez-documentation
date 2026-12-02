@@ -46,7 +46,7 @@ metadata:
 #  last_modified: true
 ---
 
-A cookware shop asks some buyers to review its service on Google and others on AUSGEZEICHNET.org. If both invitation flows qualify for the same order, the customer could hear from you twice. Routing rules let the two flows share those orders in proportions you choose.
+Routing rules divide eligible orders between review providers. You can set the share for each service when an order qualifies for more than one invitation.
 
 ## Decide what gets the same destination
 

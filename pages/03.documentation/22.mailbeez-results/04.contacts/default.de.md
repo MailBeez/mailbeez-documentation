@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Ist die Empfängerliste für deinen nächsten Newsletter kleiner als erwartet? Öffne **Auswertung → MailBeez → Kontakte**. Gab es weniger neue Anmeldungen oder mehr Abmeldungen? Vergleiche die Zahlen für dieselben Tage und prüfe anschließend die Zielgruppe der Aussendung.
+Der Kontaktbericht zeigt, wie sich dein Bestand an Kunden und Interessenten entwickelt. Über die Anmeldungen, Abmeldungen und Sperren kannst du Veränderungen im gewählten Zeitraum nachvollziehen.
 
 - **Kunden**<br>
   Hier findest du die Zahlen zu Kundenkonten. Am Datum bei **Bestand** erkennst du, wann dieser Stand ermittelt wurde.

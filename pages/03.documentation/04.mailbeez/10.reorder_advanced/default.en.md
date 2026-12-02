@@ -50,7 +50,9 @@ metadata:
     author: admin
 ---
 
-Imagine you sell dog food. Customers who buy a four-kilo bag often need another in about a month. An email 25 days after dispatch gives them time to order before the bag is empty. You can include a coupon and reserve it for customers who have already ordered from you several times.
+If you sell dog food, you probably have a feel for how long a bag lasts. Say customers usually order a four-kilo bag once a month. MailBeez can remind them 25 days after dispatch, while there’s still time for the next bag to arrive.
+
+You can include a [coupon](/tutorials/creating-template-coupons#personalized-coupons) and decide whether the reminder should also go to first-time buyers.
 
 This ready-made flow checks the customer’s latest order and its status. To remind only buyers of one particular bag size, use a [product-based Custom Flow](/tutorials-and-recipes/repeat-purchase-recipes#coffee-refills).
 
@@ -70,7 +72,9 @@ Choose your shipped status under **Order Status Trigger** and enter 25 in **Wait
 [doc-step]
 **Choose who gets the offer**
 
-Use **Order Status to Count** to specify which orders count towards **Number of Orders Before Sending a Reorder Coupon**. For example, choose completed orders and set the minimum to two if the coupon is a thank-you for repeat buyers. The **Reorder reminder limit per customer** counts every tracked reminder, including reminders without a coupon.
+Use **Order Status to Count** to specify which orders count towards **Number of Orders Before Sending a Reorder Coupon**.
+
+For example, choose completed orders and set the minimum to two if the coupon is a thank-you for repeat buyers. The **Reorder reminder limit per customer** counts every tracked reminder, including reminders without a coupon.
 [/doc-step]
 [doc-step]
 **Check the message against an order**

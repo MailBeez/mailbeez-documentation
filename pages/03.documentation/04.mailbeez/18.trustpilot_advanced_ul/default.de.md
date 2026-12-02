@@ -51,7 +51,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Früheres Kampagnenmodul"]
-Für einen aktuellen Shop wählst du den Flow unter [Automatisierung](/mailbeez). [Zur Referenz für ältere Versionen](/legacy).
+Wenn Trustpilot die Einladung für dich verschickt, brauchst du die [Anleitung für den automatischen Einladungsservice](/mailbeez/trustpilot_advanced). Diese Seite behandelt die frühere Ausgabe für Unique Links. [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 <span id="warum-trustpilot-unique-l"></span>Diese frühere Ausgabe setzt ein Trustpilot-Konto mit Freigabe für Unique Links voraus. Für Einladungen über den Automatischen Feedback-Service siehe [Um Bewertungen auf Trustpilot bitten](/mailbeez/trustpilot_advanced).

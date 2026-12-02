@@ -33,7 +33,7 @@ metadata:
 #  last_modified: true
 ---
 
-Which editor does your shop use? The Community Edition and the older Pro editor have different controls. Choose the main template to change a shared header or footer, or the module template to change one campaign.
+Before choosing a template tutorial, check which editor your shop uses. The Community Edition and the older Pro editor have different controls. Choose the main template to change a shared header or footer, or the module template to change one campaign.
 
 For a task in the current app, choose a [V5 tutorial or recipe](/tutorials-and-recipes).
 

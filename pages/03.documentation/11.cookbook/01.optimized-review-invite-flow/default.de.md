@@ -21,7 +21,7 @@ taxonomy:
 
 ---
 
-Was möchtest du nach der Lieferung wissen? Für eine Shopbewertung kannst du zum Beispiel fragen „Ist dein Paket pünktlich angekommen?“ Geht es darum, wie zufrieden der Käufer mit dem Artikel ist, bitte ihn um eine Produktbewertung.
+Für eine Shopbewertung kannst du zum Beispiel fragen „Ist dein Paket pünktlich angekommen?“ Geht es darum, wie zufrieden der Käufer mit dem Artikel ist, bitte ihn um eine Produktbewertung.
 
 Wähle die Wartezeit passend zur Frage. Die Lieferung kann der Käufer beim Auspacken beurteilen. Um ein neues Produkt auszuprobieren, braucht er ein paar Tage.
 
@@ -32,7 +32,9 @@ Wähle die Wartezeit passend zur Frage. Die Lieferung kann der Käufer beim Ausp
 
 ## Eine Testbestellung verfolgen
 
-Erreicht die Bestellung am Montag den Versandstatus, fällt das Ende der fünftägigen Wartezeit auf Samstag. Prüfe, welcher [Versandlauf](/configbeez/automatische-verarbeitung) die dann fälligen Bestellungen erfasst. Öffne die Testmail auf dem Handy. Führt der Bewertungslink zum richtigen Produkt oder Shop? Wenn du zusätzlich einen Kontakt zum Kundenservice anbietest, gib ihm einen eigenen, verständlichen Link.
+Erreicht die Bestellung am Montag den Versandstatus, fällt das Ende der fünftägigen Wartezeit auf Samstag. Prüfe, welcher [Versandlauf](/configbeez/automatische-verarbeitung) die dann fälligen Bestellungen erfasst.
+
+Öffne die Testmail auf dem Handy. Führt der Bewertungslink zum richtigen Produkt oder Shop? Wenn du zusätzlich einen Kontakt zum Kundenservice anbietest, gib ihm einen eigenen, verständlichen Link.
 
 Fehlt eine von MailBeez verschickte Einladung, suche unter [Versand & Status](/sending-status) nach der E-Mail-Adresse aus der Bestellung. Versendet ein Bewertungsdienst die E-Mail selbst, prüfe die Einladung dort.
 
@@ -60,6 +62,8 @@ order_id|mod:3|1,2|googlereviews_advanced
 [doc-step]
 **Zwei Bestellungen vor dem Versand prüfen**
 
-Gib unter **Kunden-/Bestell-ID ausprobieren** beide Nummern nacheinander ein. Die Vorschau berechnet das Ziel, ohne eine Bestellung abzurufen oder eine E-Mail zu versenden. Mit diesen Regeln geht Bestellung `1000` an AUSGEZEICHNET.org und Bestellung `1001` an Google. Die Gruppe wird aus der Bestellnummer berechnet. Aufeinanderfolgende Bestellungen können also auch beim selben Dienst landen. Prüfe im [Simulationsmodus](/configbeez/config_simulation), ob jede geeignete Testbestellung nur die ihr zugeordnete Einladung erhält.
+Gib unter **Kunden-/Bestell-ID ausprobieren** beide Nummern nacheinander ein. Die Vorschau berechnet das Ziel, ohne eine Bestellung abzurufen oder eine E-Mail zu versenden. Mit diesen Regeln geht Bestellung `1000` an AUSGEZEICHNET.org und Bestellung `1001` an Google. Die Gruppe wird aus der Bestellnummer berechnet. Aufeinanderfolgende Bestellungen können also auch beim selben Dienst landen.
+
+Prüfe im [Simulationsmodus](/configbeez/config_simulation), ob jede geeignete Testbestellung nur die ihr zugeordnete Einladung erhält.
 [/doc-step]
 [/doc-steps]

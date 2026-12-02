@@ -8,7 +8,7 @@ taxonomy:
     
 ---
 
-For complete HTML and JavaScript examples, see [Connect a newsletter signup form](/tutorials/newsletter-signup-form). For the built-in form, see [Embed a signup form](/contacts/signup-confirmation#signup-form).
+If you’re building the form as well as connecting it, [Connect a newsletter signup form](/tutorials/newsletter-signup-form) has a working HTML and JavaScript example to read alongside this reference. For the built-in form, see [Embed a signup form](/contacts/signup-confirmation#signup-form).
 
 Use the public newsletter API when your own shop form should start a confirmed signup. The form submits the email address and consent. [Newsletter](/mailbeez/newsletter) supplies the confirmation link for that subscriber.
 
@@ -23,8 +23,8 @@ Use an address you can access for the first submission. This lets you distinguis
 | Response | What to show |
 | --- | --- |
 | `{"error":false}` | Ask the subscriber to open their email and follow the confirmation link. |
-| `invalid_email` | Ask them to check their email address. |
-| `consent` | Explain that signing up requires their consent. |
+| `invalid_email` | Ask the subscriber to check the email address they entered. |
+| `consent` | Explain that the subscriber needs to give consent to sign up. |
 | `duplicate` | The address already has a confirmed subscription. |
 
 The installed module includes example signup forms in `mailhive/mailbeez/mb_newsletter/includes/templates`.

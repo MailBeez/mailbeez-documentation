@@ -13,7 +13,7 @@ taxonomy:
         - docs
 ---
 
-Suche hier, wenn mehrere frühere Module dieselbe Funktion verwenden, etwa Produktlisten, Bildgenerierung oder Vorlagenauswahl. Ermittle zuerst den gemeinsamen Dienst, bevor du einzelne Nachrichten änderst.
+Fehlt dieselbe Produktliste in mehreren älteren Kampagnen, lohnt sich ein Blick auf den gemeinsamen Dienst. Hier findest du auch die Dienste für Bilder und Vorlagenauswahl.
 
 ## Anleitungen
 

@@ -6,7 +6,7 @@ taxonomy:
     category: docs
 ---
 
-MailBeez Services can confirm which connector is planned for your Shopware version. The connector links your storefront to MailBeez.io, where you run your campaigns.
+A connector links your Shopware storefront to MailBeez.io, where you set up campaigns. Check with MailBeez Services which connection is planned for your shop version.
 
 ## Request a connection
 

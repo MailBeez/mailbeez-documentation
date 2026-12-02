@@ -10,7 +10,7 @@ taxonomy:
 
 ## Eine Person finden oder eine Zielgruppe zusammenstellen
 
-Fragt jemand nach einer Bestellung, suche unter **Kontakte** das Kundenkonto. Hat die Person den Newsletter ohne Kundenkonto abonniert, suche bei den Interessenten nach der Adresse aus dem Anmeldeformular. Die Empfänger für eine Aussendung wählst du über Listen und Segmente aus.
+Unter **Kontakte** findest du Kunden mit Shopkonto und Interessenten, deren E-Mail-Adresse du bereits kennst. Über Listen und Segmente legst du fest, welche Kontakte eine Aussendung erhalten sollen.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/contacts/customers" title="Kunden" description="Suche nach einer Person mit Shopkonto." new-tab="false" /]

@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Your spring collection opens on Friday. You want to invite newsletter subscribers who have no shop account yet. Have the collection URL, access to the Newsletter module and a test inbox ready.
+Your spring collection goes live on Friday. You’d like to introduce it to people who subscribed to your newsletter but haven’t opened a shop account yet. Have the collection URL and a test inbox ready, along with access to the Newsletter module, so you can try the invitation before Friday.
 
 [doc-steps]
 [doc-step]

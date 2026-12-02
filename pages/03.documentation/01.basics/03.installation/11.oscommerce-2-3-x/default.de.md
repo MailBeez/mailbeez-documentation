@@ -37,10 +37,10 @@ metadata:
 ---
 
 [doc-callout type="note" title="Installation für frühere Shopversionen"]
-Vergleiche die Version in deiner Shopverwaltung mit der hier genannten. Weicht sie ab, suche dein Installationspaket unter [Installation](/grundlagen/installation) oder in der [Referenz für ältere Versionen](/legacy).
+Verwende das Installationspaket für osCommerce 2.3.x (ursprüngliche Anleitung für 2.3.1). Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Verwende das Installationspaket für osCommerce 2.3.x (ursprüngliche Anleitung für 2.3.1). Für dieses frühere Paket war PHP ab 5.3 angegeben.
+Für dieses frühere Paket war PHP ab 5.3 angegeben.
 
 Vergleiche das Beispiel vor der Änderung mit den installierten 2.3.x-Dateien. Ein angepasstes Adminmenü kann zusätzliche Einträge enthalten, die du beibehalten möchtest.
 

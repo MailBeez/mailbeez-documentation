@@ -25,7 +25,7 @@ toc:
 ---
 
 [doc-callout type="note" title="Frühere MailBeez-Versionen"]
-[Zur Referenz für ältere Versionen](/legacy).
+Wenn in V5 eine einzelne E-Mail ausbleibt, beginne mit der Suche unter [Versand & Status](/sending-status). Die Fragen unten betreffen ältere Installationen. [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 Notiere, was passiert ist, in welchem Modul der Fehler auftrat und zu welcher Uhrzeit. Halte auch den Versandmodus und den genauen Wortlaut der Fehlermeldung fest. Wähle dann den passenden Abschnitt für deine Shopversion.

@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Diese Anleitung gilt für ältere, selbst gehostete Shops mit MailBeez Auto-run oder MailBeez Auto-run Advanced. Eine Bewertungseinladung kann morgens um 8 Uhr fällig sein. Wann sie versendet wird, hängt auch davon ab, wann die Verarbeitung startet.
+Betreibst du einen älteren Shop selbst, kannst du hier nachsehen, wie MailBeez Auto-run und MailBeez Auto-run Advanced den Versand anstoßen. Eine Bewertungseinladung kann morgens um 8 Uhr fällig sein. Wann sie versendet wird, hängt auch davon ab, wann die Verarbeitung startet.
 
 ## Was startet einen Lauf?
 

@@ -9,9 +9,9 @@ taxonomy:
     category: [docs]
 ---
 
-Adjust the workspace for the screen you use to manage the shop. Open **System → Configuration → Appearance**.
+On a laptop you might want to see more customer rows at once. On a larger screen, more space between them might make a list easier to read. Open **System → Configuration → Appearance** to try the settings on the screen you normally use.
 
-Use a screen you work with every day to choose the density. A long customer list makes spacing differences easier to judge than a nearly empty page.
+Try the spacing on a long customer list so you can see how many rows fit comfortably.
 
 1. Choose **System** to follow your device, **Light** for a light background or **Dark** for a dark background. The color choice applies in this browser.
 2. Under **Interface density**, choose how much space you want between items. Use **Compact** when you want to see more rows at once.

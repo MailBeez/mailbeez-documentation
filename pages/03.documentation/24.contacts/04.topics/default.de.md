@@ -8,8 +8,14 @@ taxonomy:
     category: [docs]
 ---
 
-Möchtest du beim Anmelden fragen, wer sich für neue Wanderausrüstung interessiert? Lege „Neue Wanderausrüstung“ als öffentliches Thema an. Dann können Besucher es im Anmeldeformular auswählen. Eine Einteilung, die nur dein Team braucht, gehört in ein internes Segment.
+Themen funktionieren wie Tags. Du kannst Kunden und Interessenten ein Thema zuordnen und später eine Zielgruppe nach diesem Thema filtern.
 
-1. Öffne **Kontakte → Themen**. Unter **Themen** verwaltest du Interessen, die Abonnenten auswählen können. Unter **Interne Segmente** verwaltest du interne Gruppen.
-2. Wähle für ein öffentliches Interesse **Neues Thema**. Gib ihm einen verständlichen Namen und prüfe die Darstellung im Anmeldeformular.
-3. Die Empfänger für eine Aussendung wählst du unter [Listen und Segmente](/contacts/lists-segments) aus.
+## Ein Newsletter für deine Messekontakte
+
+An deinem Stand auf der Fahrradmesse möchten einige Besucher nach der Messe die vorgestellten Modelle per E-Mail erhalten. Mit einem eigenen Thema kannst du genau diese Kontakte wiederfinden.
+
+1. Öffne **Kontakte → Themen**, wähle **Neues Thema** und gib dem Thema den Namen „Fahrradmesse“.
+2. Erfasse am Stand die E-Mail-Adressen der Besucher, die den Newsletter zur Messe erhalten möchten. Ordne diesen Kontakten das Thema „Fahrradmesse“ zu.
+3. Erstelle unter [Listen und Segmente](/contacts/lists-segments) eine Zielgruppe. Wähle die passende Kontaktquelle und filtere nach dem Thema „Fahrradmesse“. Wenn du diese Zielgruppe für den Newsletter auswählst, erreichst du nur die Messekontakte aus dieser Quelle.
+
+Öffentliche Themen können Besucher im Anmeldeformular selbst auswählen. Für eine Kennzeichnung, die nur dein Team sehen soll, verwende **Interne Segmente**.

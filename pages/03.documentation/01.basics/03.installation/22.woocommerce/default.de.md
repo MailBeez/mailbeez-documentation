@@ -6,7 +6,7 @@ taxonomy:
     category: docs
 ---
 
-Für deinen WooCommerce-Shop ist eine Anbindung an MailBeez.io geplant. MailBeez Services klärt mit dir, wann du deinen Shop anbinden kannst.
+Wenn du Kunden nach einer WooCommerce-Bestellung um eine Bewertung bitten möchtest, muss die Bestellung in MailBeez.io ankommen. Dafür ist ein Connector vorgesehen. MailBeez Services klärt mit dir, ob er für deine WordPress- und WooCommerce-Version verfügbar ist.
 
 ## Anbindung anfragen
 

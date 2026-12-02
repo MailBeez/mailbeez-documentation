@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-Suche den Filter danach aus, an welcher Stelle er in der früheren Installation wirkte. Einige wählten Empfänger aus, andere ergänzten Daten in der Vorlage. Die in V5 installierten Zusatzmodule findest du unter [Zusatzmodule](/extensions/zusatzmodule).
+Im älteren Shop steuern Filter, wer eine E-Mail erhält und welche Inhalte darin erscheinen. Die in V5 installierten Zusatzmodule findest du unter [Zusatzmodule](/extensions/zusatzmodule).
 
 Beginne mit dem sichtbaren Problem im alten Shop. Fehlt ein Empfänger, prüfe Auswahl und Sperren. Fehlen Angaben in einer zugestellten E-Mail, prüfe Inhalt und Vorlagenverarbeitung.
 

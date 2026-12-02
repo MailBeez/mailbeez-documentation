@@ -6,7 +6,7 @@ taxonomy:
     category: docs
 ---
 
-Für Shopify ist eine Anbindung an MailBeez.io geplant. Bei MailBeez Services erfährst du, wann du deinen Shop anbinden kannst.
+Für Shopify ist eine Anbindung an MailBeez.io geplant. MailBeez Services klärt mit dir, wann der Connector für deinen Shop verfügbar ist.
 
 ## Anbindung anfragen
 

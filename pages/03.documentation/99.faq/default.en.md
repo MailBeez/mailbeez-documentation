@@ -28,7 +28,7 @@ toc:
 ---
 
 [doc-callout type="note" title="Earlier MailBeez versions"]
-[Browse the legacy reference](/legacy).
+If one email is missing in V5, start by looking it up under [Sending & status](/sending-status). The questions below cover older installations. [Legacy reference](/legacy).
 [/doc-callout]
 
 Before changing an older installation, record the exact symptom, module, time, sending mode and error message. Use the corresponding section below to narrow the cause.

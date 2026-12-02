@@ -38,7 +38,7 @@ metadata:
 ---
 
 [doc-callout type="note" title="Früheres Dashboard-Widget"]
-Die aktuelle Ansicht findest du in der [V5-Anleitung zum Dashboard](/dashboard). [Zur Referenz für ältere Versionen](/legacy).
+Öffnest du MailBeez heute zum ersten Mal, begleitet dich der [Schnelleinstieg](/quickstart) bis zum ersten Testversand. Dieses Widget war der Einstieg für frühere Versionen. [Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
 Das Einführungswidget verwies auf Anleitungen für das frühere Dashboard. Richtest du einen V5-Shop ein, führt dich [Schnelleinstieg](/schnelleinstieg) von der Installation bis zum ersten protokollierten Versand.

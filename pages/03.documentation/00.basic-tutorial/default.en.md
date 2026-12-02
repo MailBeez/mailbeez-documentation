@@ -28,7 +28,7 @@ metadata:
     author: admin
 ---
 
-Start with one flow and a test address you can open. A welcome email works well if your shop has that flow. You can register the test account yourself and look for its first message. The three guides take you from installation to the send record.
+To see what a new customer receives, try the welcome flow with an inbox you can open. If your shop uses that flow, register an account with your test address. These three guides take you from installing MailBeez to finding that first message in the send history.
 
 [doc-grid columns="1"]
 [doc-link-card href="/quickstart/step-1-download-install-mailhive" title="1. Install MailBeez" description="Choose the guide for your shop version, then install or activate MailBeez." icon="heroicons/outline/arrow-down-tray.svg" new-tab="false" /]

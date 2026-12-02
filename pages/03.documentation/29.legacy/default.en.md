@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Look up the exact shop release and module edition before changing an older installation. The paths and menu names in these guides belong to those releases. Start with the installer if you are replacing shop files.
+Before changing files or settings in an older shop, note its exact release and which edition of the MailBeez module is installed. The paths and menu names in these guides belong to those releases. Start with the installer if you are replacing shop files.
 
 ## Guides
 

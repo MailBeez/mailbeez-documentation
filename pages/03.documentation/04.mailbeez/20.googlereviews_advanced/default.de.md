@@ -52,7 +52,7 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Floristin liefert am Freitag einen Strauß aus. Am Montag kann die Kundin beurteilen, ob die Blumen pünktlich und frisch angekommen sind. Eine kurze Einladung verlinkt zur Google-Bewertungsseite des Geschäfts. Bei mehreren Filialen lohnt sich ein Blick darauf, welches Unternehmensprofil der Link öffnet.
+Du lieferst am Freitag einen Blumenstrauß aus. Wenn du am Montag fragst „Sind die Blumen frisch und pünktlich angekommen?“, kann deine Kundin aus eigener Erfahrung antworten. MailBeez kann ihr dafür eine Einladung mit dem Link zu deinem Google-Unternehmensprofil schicken. Hast du mehrere Filialen, prüfe, ob der Link zum Profil der richtigen Filiale führt.
 
 ## Flow einrichten
 

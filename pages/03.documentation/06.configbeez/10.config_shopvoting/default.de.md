@@ -38,7 +38,7 @@ metadata:
 #  last_modified: true
 ---
 
-„Alles kam heil an, und die fehlende Grußkarte wurde sofort nachgeschickt.“ So beschreibt eine Kundin den Einkauf in deinem Shop. Dafür gibt es die Shopbewertung. Möchte sie beschreiben, wie gut die Gläser in der Hand liegen, gehört das in eine [Produktbewertung](/mailbeez/review_advanced).
+Mit einer Shopbewertung geben Kunden Rückmeldung zum Einkauf und zum Service. Für Erfahrungen mit einem einzelnen Artikel kannst du eine [Produktbewertung](/mailbeez/review_advanced) einholen.
 
 ## Rückmeldungen zum Einkauf sammeln
 

@@ -37,6 +37,6 @@ metadata:
 #  last_modified: true
 ---
 
-Öffne **System → Konfiguration → Anti-Spam & Einwilligung**. Hier legst du fest, ob Kunden ein Newsletter-Abo brauchen und welche E-Mails sie über den Abmeldelink abbestellen. Melde eine Testadresse von einem einzelnen Modul ab. Prüfe anschließend, welche anderen Module noch an diese Adresse senden dürfen.
+Ein Kunde möchte keine Bewertungsanfragen mehr bekommen, seinen Newsletter aber behalten. Was passiert, wenn der Kunde in einer Bewertungseinladung auf „Abmelden“ klickt? Unter **System → Konfiguration → Anti-Spam & Einwilligung** entscheidest du, welche Nachrichten eine Abmeldung betrifft und wann ein Newsletter-Abo für den Versand erforderlich ist. Melde eine Testadresse von einem einzelnen Modul ab und prüfe, welche anderen Nachrichten sie noch erhalten kann.
 
 Teste mit der tatsächlichen Einladungsnachricht. Am Text neben dem Abmeldelink erkennt der Empfänger, ob er eine Art von Nachricht oder alle E-Mails abbestellt.

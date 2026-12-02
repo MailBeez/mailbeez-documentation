@@ -39,6 +39,8 @@ metadata:
 In V5 kannst du unter [Flows & Newsletter](/mailbeez-results/flows-newsletters) Ergebnisse verschiedener Kampagnen vergleichen. [Zur Referenz für ältere Versionen](/legacy).
 [/doc-callout]
 
-Lege einen Zielwert für den Anteil der angeschriebenen Käufer fest, die anschließend ein Produkt bewerten. Vergleiche den angezeigten Anteil mit diesem Ziel. Den Zeitpunkt der Anfrage änderst du im Bewertungsmodul.
+Aus 50 Einladungen sind fünf Produktbewertungen geworden. Damit hat jeder zehnte angeschriebene Käufer eine Bewertung hinterlassen. Lege einen Zielwert für den Anteil der angeschriebenen Käufer fest, die anschließend ein Produkt bewerten.
+
+Vergleiche den angezeigten Anteil mit diesem Ziel. Den Zeitpunkt der Anfrage änderst du im Bewertungsmodul.
 
 Prüfe vor der Einordnung, wie viele Käufer eingeladen wurden. Bei wenigen Empfängern kann schon eine einzelne Bewertung die Anzeige deutlich verändern.

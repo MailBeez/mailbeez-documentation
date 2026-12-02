@@ -9,7 +9,7 @@ taxonomy:
     category: [docs]
 ---
 
-Open **System → Configuration → Preview & Test Data** to choose the customer or order used in an email preview. To test a product list, use an order with two different items. You’ll spot a missing or repeated product more easily.
+An order with several items lets you check which products appear in a review invitation. Under **System → Configuration → Preview & Test Data**, choose an order with two different products. That makes it easy to spot an email that lists the first item twice. You can also choose a customer there to check the greeting.
 
 1. Set **Sample first name** and **Sample last name** to check a greeting or subject line.
 2. For content that depends on a shop record, check **Preview customer ID** and **Preview order ID**. Use a suitable test record with the details you need, such as an order with several products.

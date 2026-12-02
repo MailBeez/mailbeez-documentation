@@ -26,7 +26,7 @@ metadata:
     author: admin
 ---
 
-To see how people interact with campaign emails, decide which opens and clicks MailBeez should record. A report can only show events collected while the corresponding tracking was enabled.
+After your next newsletter goes out, will you want to know whether anyone clicked the offer? Decide before sending whether MailBeez should record clicks. You can choose separately whether to record opens. The report can show only events collected while the relevant tracking was enabled.
 
 An open or a click is a recorded interaction with a message. To investigate visits on the shop website after a click, check the campaign parameters used by your analytics service.
 

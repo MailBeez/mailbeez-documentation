@@ -47,9 +47,9 @@ metadata:
     author: admin
 ---
 
-A customer signs in to your coffee shop, adds espresso beans and a water filter to the cart, then leaves before checkout. Two days later, your reminder says “You still have items in your cart.” Below the message, the shopper sees the beans, the filter and a link back to your shop. Someone who left a grinder sees the same wording with the grinder in their email.
+A shopper signs in, picks out espresso beans and a water filter, then leaves your shop before checkout. To help the shopper pick up where they left off, you can have MailBeez send a reminder a couple of days later. “Would you like another look at your selection?” Below that question the shopper will see the beans, the filter and a link back to the shop. Someone who left a grinder sees the same message with their grinder instead.
 
-Each reminder step has one template for all eligible customers. You choose the wording, delay and optional coupon for that step. MailBeez fills in the products from each customer’s saved cart. The flow needs a customer account with a saved cart and an email address.
+Each reminder step has one template for all eligible customers. You choose the wording, delay and [optional coupon](/tutorials/creating-template-coupons#personalized-coupons) for that step. MailBeez fills in the products from each customer’s saved cart. The flow needs a customer account with a saved cart and an email address.
 
 ## Set up the flow
 
@@ -64,7 +64,9 @@ Set **First email: waiting period** to two days, for example. That delay applies
 [doc-step]
 **Space the messages**
 
-Choose one email under **Number of emails**, or add a follow-up. For example, set **Wait before email 2** to three days. The first email can simply remind the customer what they left behind. If you want to offer a discount in the second, choose **Coupon Template - Second Abandoned Cart Email** there. With a repeating sequence you can set the wait before the repeating step and the interval between repeats separately.
+Choose one email under **Number of emails**, or add a follow-up. For example, set **Wait before email 2** to three days. The first email can simply remind the customer what they left behind.
+
+If you want to offer a discount in the second, choose **Coupon Template - Second Abandoned Cart Email** there. With a repeating sequence you can set the wait before the repeating step and the interval between repeats separately.
 [/doc-step]
 [doc-step]
 **Try the route back to the shop**
