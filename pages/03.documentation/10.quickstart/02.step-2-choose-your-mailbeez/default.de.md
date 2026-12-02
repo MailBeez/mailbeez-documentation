@@ -36,9 +36,13 @@ metadata:
 #  last_modified: true
 ---
 
-Beginne mit einem fertigen MailBeez Flow. Mit [Neue Kunden begrüßen](/mailbeez/create_account) stellst du deinen Shop nach der Registrierung persönlich vor. Mit [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced) lädst du frühere Käufer nach einer längeren Bestellpause wieder in deinen Shop ein.
+Mit dem fertigen Flow [Neue Kunden begrüßen](/mailbeez/create_account) kannst du jedem neuen Kunden deinen Shop vorstellen. Im nächsten Schritt probierst du die Begrüßung mit einem Testkonto aus.
 
-1. **Flow auswählen.** Öffne **Kampagnen → Automatisierung → MailBeez Flows** und wähle einen der beiden Flows. Unter **Automation hinzufügen** findest du weitere für deinen Shop verfügbare Flows.
-2. **Zeitpunkt festlegen.** Öffne **Optionen → Konfigurieren**. Für die Willkommensmail kannst du die **Wartezeit nach der Registrierung** auf 0 setzen. Dann kann MailBeez die Begrüßung beim nächsten geplanten Lauf verschicken. Für die Rückgewinnung wählst du einen Abstand, der zum Kaufverhalten deiner Kunden passt, zum Beispiel 90 Tage nach dem Versand der letzten Bestellung.
-3. **E-Mail-Vorlage anpassen.** Öffne die Nachricht im E-Mail-Editor. Passe Betreff und Text an deinen Shop an. Stelle in der Willkommensmail dein Team vor und zeige neuen Kunden, wie sie dich bei Fragen erreichen. Für die Rückgewinnung kannst du auf Produkte verlinken, die Kunden regelmäßig nachbestellen.
-4. **Nachricht prüfen.** Schicke dir eine Testmail. Lies die Nachricht in deinem Postfach und öffne den Link. Prüfe anschließend im [Simulationsmodus](/configbeez/config_simulation) das Simulationspostfach und kontrolliere im nächsten Schritt den [automatischen Versandlauf](/quickstart/step-3-set-forget).
+1. Öffne **Kampagnen → Automatisierung → MailBeez Flows** und wähle **Neue Kunden begrüßen**. Unter **Automation hinzufügen** findest du die für deinen Shop verfügbaren Flows.
+2. Öffne **Optionen → Konfigurieren**. Stelle die **Wartezeit nach der Registrierung** für diesen Test auf 0 Tage. So kann MailBeez dein neues Konto beim nächsten geplanten Lauf im Versandfenster auswählen.
+3. Öffne die Willkommensmail im E-Mail-Editor. Schreibe einen Betreff, an dem Kunden deinen Shop erkennen. Stelle dein Team kurz vor und zeige, wie Kunden euch erreichen können.
+4. Schicke dir eine Testmail. Erkennst du beim Lesen, von wem die Begrüßung kommt und wie du eine Frage stellen kannst? Probiere den Kontaktlink aus, falls du einen eingefügt hast.
+
+Deine Begrüßung ist bereit für den [Test im Simulationsmodus](/quickstart/step-3-set-forget).
+
+Für einen späteren Versuch eignet sich auch [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced). Dort richtet sich der Zeitpunkt danach, wie lange die letzte Bestellung zurückliegt.

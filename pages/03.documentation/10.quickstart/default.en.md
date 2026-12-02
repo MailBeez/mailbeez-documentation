@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-Use a shop where you can try the steps and an email address whose inbox you can open yourself. Pick an event you can trigger there, such as registering an account. After setup, you’ll look for that address in the send record to see what happened to the first email.
+In this quick start, you’ll write a personal welcome email and try it with a new shop account. By the end, you’ll be able to find your test account in the simulation results and see that MailBeez selected it for the greeting. You’ll need a shop where you can test and an email address you control that has no account in that shop yet.
 
 1. [Install MailBeez](/quickstart/step-1-download-install-mailhive)
 2. [Choose an automation](/quickstart/step-2-choose-your-mailbeez)

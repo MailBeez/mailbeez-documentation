@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-Nimm für den ersten Durchgang einen Shop, in dem du testen kannst, und eine Adresse, deren Postfach du selbst öffnen kannst. Wähle einen Anlass, den du selbst auslösen kannst, etwa die Registrierung eines Kundenkontos. Am Ende siehst du im Versandprotokoll nach, ob MailBeez die erste E-Mail verschickt hat.
+Im Schnelleinstieg gestaltest du eine persönliche Willkommensmail und probierst sie mit einem neuen Kundenkonto aus. Am Ende siehst du im Simulationsergebnis, ob MailBeez dein Testkonto für die Begrüßung ausgewählt hat. Du brauchst einen Shop zum Testen und eine eigene E-Mail-Adresse, mit der du dort noch kein Konto eröffnet hast.
 
 1. [MailBeez installieren](/quickstart/step-1-download-install-mailhive)
 2. [Automatisierung auswählen](/quickstart/step-2-choose-your-mailbeez)

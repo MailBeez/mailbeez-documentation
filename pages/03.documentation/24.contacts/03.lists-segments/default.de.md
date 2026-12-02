@@ -10,10 +10,6 @@ taxonomy:
 
 Eine Liste legt fest, welche Kontakte du mit einem Newsletter oder einer Automatisierung erreichst. Die Quelle bestimmt die Ausgangsgruppe. Mit Filtern grenzt du sie weiter ein.
 
-[doc-example]
-Du möchtest Käufern ein passendes Zubehör vorstellen. Wähle Kunden mit Newsletter-Abo als Quelle und filtere nach dem gekauften Produkt.
-[/doc-example]
-
 ## Die passende Quelle wählen
 
 Welche Quellen zur Auswahl stehen, hängt von deinem Shop und der geplanten Aussendung ab.
@@ -28,6 +24,40 @@ Welche Quellen zur Auswahl stehen, hängt von deinem Shop und der geplanten Auss
 | Interessenten-Liste xtcommerce | Wenn dein Shop Newsletter-Anmeldungen in der eigenen xtcommerce-Liste verwaltet und du diese Adressen verwenden möchtest. |
 
 Eröffnet ein [Interessent](/contacts/prospects) mit derselben E-Mail-Adresse ein Kundenkonto, erkennt MailBeez den Kontakt als Kunden. Ob der Kunde einen Newsletter abonniert hat, ist eine eigene Angabe.
+
+In Deutschland kannst du Bestandskunden unter bestimmten Voraussetzungen auch ohne Newsletter-Abo per E-Mail auf eigene ähnliche Angebote hinweisen. Dafür musst du die Adresse beim Verkauf erhalten haben. Der Kunde darf der Werbung nicht widersprochen haben. Schon bei der Erhebung und in jeder Werbe-E-Mail musst du deutlich auf das jederzeitige Widerspruchsrecht hinweisen. Für den Widerspruch dürfen höchstens die üblichen Übermittlungskosten entstehen. [§ 7 Abs. 3 UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html)
+
+## Zielgruppen mit Filtern eingrenzen
+
+[doc-example]
+**Nach einem Kauf**
+
+Du verkaufst Kaffee und hast eine neue Espressoröstung im Sortiment. Wähle **Alle Kunden im Shop** als Quelle und filtere nach Käufern deiner bisherigen Espressoröstung. Prüfe vor dem Versand, welche dieser Käufer du für das Angebot anschreiben darfst.
+[/doc-example]
+
+[doc-example]
+**Vor dem Geburtstag**
+
+Dein Partyshop möchte Kunden Zeit für die Planung ihrer Feier geben. Wähle **Kunden mit Newsletter-Abo** und trage im Geburtstagsfilter als Minimum und Maximum jeweils **30 Tage** ein. So wählst du beim Versand genau die Kunden aus, deren Geburtstag in 30 Tagen ist.
+[/doc-example]
+
+[doc-example]
+**Nach Alter**
+
+Für einen Workshop für Erwachsene wählst du unter deinen Newsletter-Abonnenten Kunden ab 18 Jahren aus. Der Altersfilter verwendet das im Shop hinterlegte Geburtsdatum.
+[/doc-example]
+
+[doc-example]
+**Nach Warenkorbinhalt**
+
+Wähle **Verlassene Warenkörbe** und filtere nach der Kamera, für die du eine Kaufberatung anbietest. So kannst du in der Erinnerung genau die Fragen zu diesem Modell aufgreifen.
+[/doc-example]
+
+[doc-example]
+**Nach Bestellstatus**
+
+Du möchtest eine Pflegeanleitung für Wanderschuhe schicken. Filtere nach dem gekauften Modell und wähle den Bestellstatus, den dein Shop für versendete Bestellungen verwendet. So berücksichtigt die Auswahl nur passende Bestellungen mit diesem Status.
+[/doc-example]
 
 ## Eine Liste verwenden
 

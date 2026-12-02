@@ -10,10 +10,6 @@ taxonomy:
 
 A list defines the audience for a newsletter or automation. The source sets the starting group. Filters narrow it down.
 
-[doc-example]
-You want to introduce an accessory to customers who bought the matching product. Start with customers who subscribe to your newsletter and filter by the product they purchased.
-[/doc-example]
-
 ## Choose a list source
 
 The sources available depend on your shop and the type of mailing.
@@ -28,6 +24,40 @@ The sources available depend on your shop and the type of mailing.
 | Prospect-List xtcommerce | Use the addresses collected in your shop’s own xtcommerce newsletter list. |
 
 When a [prospect](/contacts/prospects) opens a shop account with the same email address, MailBeez recognises the contact as a customer. Newsletter subscription status is recorded separately.
+
+In Germany, an existing customer may qualify for marketing emails about your own similar goods or services without a newsletter subscription. You must have collected the address in connection with the sale, and the customer must not have objected. When collecting the address and in every marketing email, clearly explain that the customer can object at any time for no more than standard transmission costs. [Section 7(3) of the German UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html)
+
+## Narrow an audience with filters
+
+[doc-example]
+**After a purchase**
+
+Your coffee shop has a new espresso roast. Start with **All Customers** and filter for buyers of your previous espresso roast. Before sending, check which buyers you may email about this offer.
+[/doc-example]
+
+[doc-example]
+**Before a birthday**
+
+Your party shop wants to give customers time to plan their celebration. Start with **Customers with Optin** and set both ends of the birthday range to **30 days**. On the day you send, the audience includes subscribers whose birthday is exactly 30 days away.
+[/doc-example]
+
+[doc-example]
+**By age**
+
+For an adults-only workshop, select newsletter subscribers aged 18 or over. The age filter uses the date of birth recorded in the shop.
+[/doc-example]
+
+[doc-example]
+**By cart contents**
+
+Choose **Abandoned Carts** and filter for a camera you offer buying advice on. Your reminder can then answer questions about that particular model.
+[/doc-example]
+
+[doc-example]
+**By order status**
+
+To send care instructions for hiking boots, filter by the model purchased and select the order status your shop uses for dispatched orders. Only matching orders with that status count towards the selection.
+[/doc-example]
 
 ## Use a list
 
