@@ -38,9 +38,15 @@ metadata:
 #  last_modified: true
 ---
 
-<span id="what-are-responsive-email"></span><span id="did-you-know"></span>Pick an email a customer would actually receive. A long product name, an image and a link back to the product make a better phone test than a nearly empty template. A narrow screen shows whether someone can read the message and follow the link without scrolling sideways.
+<span id="what-are-responsive-email"></span><span id="did-you-know"></span>A responsive email adjusts its layout to the space available in the reader’s email app. Your customers can read the same message on a computer or a phone. On a phone, the text stays readable without zooming or scrolling sideways, and the link to your shop is easy to tap.
 
-Try the same message with images turned off. A buyer should still be able to tell what the offer is and which link takes them back to the shop.
+[doc-example]
+Your newsletter introduces a new coffee grinder. On a computer, the product photo sits beside the description. On a phone, the description moves below the photo, keeping the price and the “View grinder” button together.
+[/doc-example]
+
+## Check the layout
+
+Test a finished email with a product image, text and a link. Turn images off once and check that readers can still tell what you’re offering and where the link leads.
 
 1. <span id="you-can-make-your-mailbee"></span>Preview the email at desktop and mobile widths. Check where columns stack, whether the image scales and whether the main link is easy to tap.
 2. <span id="devices-supporting-respon"></span>Send yourself a test email and open it in a mail program your customers use. Some programs display the desktop layout on a phone.

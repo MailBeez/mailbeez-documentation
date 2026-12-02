@@ -1,8 +1,8 @@
 ---
 # http://learn.getgrav.org/content/headers
-title: Responsive Emails mit MailBeez
+title: Responsive E-Mails mit MailBeez
 slug: responsive-emails
-menu: Responsive Emails
+menu: Responsive E-Mails
 date: 25-10-2013
 published: true
 publish_date: 25-10-2013
@@ -38,9 +38,15 @@ metadata:
 #  last_modified: true
 ---
 
-<span id="was-sind-responsive-email"></span><span id="wussten-sie"></span>Nimm für den Test eine E-Mail, wie sie ein Kunde wirklich bekommt. Ein langer Produktname, ein Bild und der Link zur Produktseite zeigen dir schnell, wo das Layout auf dem Handy eng wird. Auf einem schmalen Bildschirm siehst du, ob sich die Nachricht ohne seitliches Scrollen lesen und bedienen lässt.
+<span id="was-sind-responsive-email"></span><span id="wussten-sie"></span>Eine responsive E-Mail passt ihr Layout an den Platz an, den das E-Mail-Programm zum Lesen bietet. Deine Kunden können dieselbe Nachricht am Computer und auf dem Handy lesen. Auf dem Handy bleibt der Text gut lesbar, ohne dass sie zoomen oder seitlich scrollen müssen. Auch der Link zum Shop lässt sich mit dem Finger antippen.
 
-Öffne dieselbe Nachricht auch mit abgeschalteten Bildern. Erkennst du dann noch das Angebot und den Link, der zurück in den Shop führt?
+[doc-example]
+Dein Newsletter stellt eine neue Kaffeemühle vor. Am Computer steht das Produktfoto neben der Beschreibung. Auf dem Handy rückt die Beschreibung unter das Foto. Preis und Schaltfläche „Mühle ansehen“ bleiben beim Lesen direkt beieinander.
+[/doc-example]
+
+## Die Darstellung prüfen
+
+Verwende für den Test eine fertige E-Mail mit Produktbild, Text und Link. Blende die Bilder einmal aus und prüfe, ob das Angebot und das Ziel des Links verständlich bleiben.
 
 1. <span id="mailbeez-kann-responsive-"></span>Prüfe die Vorschau in Desktop- und Mobilbreite. Achte darauf, wie Spalten umbrechen, ob das Bild mitskaliert und ob sich der wichtigste Link gut antippen lässt.
 2. <span id="mobile-endgeraete-welche-"></span>Schicke dir eine Test-E-Mail und öffne sie in einem E-Mail-Programm deiner Kunden. Manche Programme zeigen auch auf dem Smartphone das Desktop-Layout.

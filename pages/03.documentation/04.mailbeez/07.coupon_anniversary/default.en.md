@@ -75,6 +75,16 @@ Use an account whose registration anniversary falls inside your sending window. 
 [/doc-step]
 [/doc-steps]
 
+## Predict the anniversary greeting
+
+[doc-example]
+Lea opened her shop account on 12 June last year. Sam opens an account on 12 June this year, before the afternoon run. Both can receive email. The flow runs daily, with the early and late allowances both set to 0. Neither has received an anniversary greeting this year. Whose address should appear on 12 June? When is the other customer’s first anniversary?
+[/doc-example]
+
+Lea has completed a year and qualifies on 12 June. Sam’s first anniversary falls on 12 June **next year**. To check the rule today, use two test accounts with today’s month and day of registration, one from last year and one from this year. Run the flow in [simulation mode](/configbeez/config_simulation) and compare the selected address with the registration dates. Only the account from last year should appear.
+
+[Compare two customer accounts in the Academy](https://academy.mailbeez.com/en/courses/celebrate-customer-anniversaries/compare-accounts).
+
 If you allow a late greeting, “Thank you for a year with us” works even when the sending day falls just after the anniversary.
 
 ## Coupon settings

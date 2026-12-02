@@ -86,6 +86,14 @@ Open a product link in a test invitation and check the item and review form. **O
 [/doc-step]
 [/doc-steps]
 
+## Predict the first invitation
+
+[doc-example]
+Lea and Sam each bought a hand grinder. You marked Lea’s order **Shipped** on 1 June and Sam’s on 4 June. The flow waits 10 days, looks back 30 days and runs every afternoon. Both orders changed status in the morning. Neither buyer has reviewed the grinder or received an invitation, and both meet the other sending conditions. Whose address do you expect on 11 June? On which day does the other invitation become due?
+[/doc-example]
+
+Count from the status change. Lea’s invitation is due on 11 June. Sam’s is due on 14 June. To check this in your test shop today, use one order marked shipped 10 days ago and another marked shipped 7 days ago. Run the flow in [simulation mode](/configbeez/config_simulation) after the first order’s wait has elapsed. Look for the first buyer’s address in the selected recipients. The second buyer has three days to go.
+
 To follow the invitation from a shipped order to its review form, use [Schedule a review invitation](/cookbook/optimized-review-invite-flow). If a buyer is waiting for an email, [check the scheduled run](/quickstart/step-3-set-forget) and [look up the send](/sending-status).
 
 Try the [review timing exercise in MailBeez Academy](https://academy.mailbeez.com/en/courses/ask-for-product-reviews/trace-invitation). Choose a shop and work out when its buyers have had enough time to use the product.

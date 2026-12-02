@@ -78,6 +78,16 @@ Nutze ein Konto, dessen Jahrestag im Versandzeitraum liegt. Vergleiche den Gruß
 [/doc-step]
 [/doc-steps]
 
+## Den Jubiläumsgruß vorhersagen
+
+[doc-example]
+Lea hat ihr Shopkonto am 12. Juni letzten Jahres eröffnet. Sam registriert sich am 12. Juni dieses Jahres vor dem Nachmittagslauf. Beide dürfen E-Mails erhalten. Der Flow läuft täglich. Für den Versand vor und nach dem Jahrestag sind jeweils 0 Tage eingestellt. Beide haben dieses Jahr noch keinen Jubiläumsgruß bekommen. Welche Adresse erwartest du am 12. Juni? Wann ist das erste Jubiläum des anderen Kontos?
+[/doc-example]
+
+Leas Konto besteht am 12. Juni seit einem Jahr. Sam hat das erste Jubiläum am 12. Juni **nächsten Jahres**. Für den Test benötigst du ein Konto, das heute vor einem Jahr eröffnet wurde, und eines von heute. Starte den Flow im [Simulationsmodus](/configbeez/config_simulation) und vergleiche die ausgewählte Adresse mit den Registrierungsdaten. Nur das Konto aus dem Vorjahr sollte erscheinen.
+
+[Zwei Kundenkonten in der Academy vergleichen](https://academy.mailbeez.com/de/courses/celebrate-customer-anniversaries/compare-accounts).
+
 Lässt du nachträgliche Grüße zu, passt „Danke für ein Jahr mit uns“ auch dann, wenn die E-Mail ein paar Tage später eintrifft.
 
 ## Gutschein einrichten
