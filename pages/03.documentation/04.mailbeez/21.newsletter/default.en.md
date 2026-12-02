@@ -53,7 +53,11 @@ metadata:
 #  last_modified: true
 ---
 
+A newsletter reaches subscribers on a date you choose. You need the Newsletter module and permission to email the recipients. Send a test email before scheduling.
+
+[doc-example]
 Your spring collection launches on Friday. You can write the invitation today and have MailBeez send it when the collection opens. You’ll need the Newsletter module and subscribers you have permission to email. Before scheduling, send yourself a test and follow the collection link from your inbox.
+[/doc-example]
 
 ## Prepare a newsletter
 

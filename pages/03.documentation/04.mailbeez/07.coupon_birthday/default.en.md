@@ -47,9 +47,11 @@ metadata:
     author: admin
 ---
 
-You run a chocolate shop and would like to wish your customers a happy birthday. MailBeez can send the greeting automatically. If you’d like to offer a discount on truffles, include a [personal coupon](/tutorials/creating-template-coupons#personalized-coupons). Send the greeting a few days early if you want customers to have time to order for their celebration.
+MailBeez sends birthday greetings using the date of birth in the customer profile. Choose the birthday itself or send the greeting a few days early, with an optional discount. Order frequency does not affect eligibility. MailBeez checks who has already received a greeting that year.
 
-MailBeez uses the date of birth in the customer profile to select recipients. How often someone has ordered doesn’t affect that selection. MailBeez keeps track of who has already received a greeting that year.
+[doc-example]
+You run a chocolate shop and would like to wish your customers a happy birthday. MailBeez can send the greeting automatically. If you’d like to offer a discount on truffles, include a [personal coupon](/tutorials/creating-template-coupons#personalized-coupons). Send the greeting a few days early if you want customers to have time to order for their celebration.
+[/doc-example]
 
 ## Set up the flow
 

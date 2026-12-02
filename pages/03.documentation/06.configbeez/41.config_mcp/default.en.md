@@ -10,12 +10,11 @@ taxonomy:
     category: [docs]
 ---
 
-Your roastery is adding a decaf espresso. Which customers might appreciate hearing about it? You’d like to tell customers who used
-to buy from you and haven’t ordered in a while. With **AI Access (MCP)**,
-you’ll be able to prepare that email in a connected assistant such as
-ChatGPT or Claude. The Model Context Protocol (MCP) lets the assistant
-look up information in your shop and save a draft in MailBeez with the
-permissions you grant it.
+Planned AI access through the Model Context Protocol (MCP) will let a connected assistant such as ChatGPT or Claude work with the MailBeez data you share. With the appropriate permissions, the assistant can check an audience and prepare a newsletter draft.
+
+[doc-example]
+Your roastery is introducing a decaf espresso. You want to tell subscribers whose last order was at least 60 days ago.
+[/doc-example]
 
 ## Prepare a newsletter for past buyers
 

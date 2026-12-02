@@ -47,11 +47,13 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Kundin legt Espressobohnen und einen Wasserfilter in den Warenkorb deines Kaffeeshops. Sie ist angemeldet, verlässt den Shop aber vor dem Kauf.
-
-Möchtest du der Kundin die Rückkehr zum Warenkorb erleichtern, kann MailBeez zum Beispiel zwei Tage später eine Erinnerung schicken. „Möchtest du deine Auswahl noch einmal ansehen?“ Darunter findet die Kundin ihre Bohnen, den Filter und den Link zurück zum Shop.
+MailBeez erinnert Kunden an Artikel in ihrem gespeicherten Warenkorb. Dafür braucht der Flow ein Kundenkonto mit E-Mail-Adresse. Du bestimmst den Zeitpunkt und den Text jeder Erinnerung.
 
 Für jede Erinnerungsstufe gibt es eine gemeinsame Vorlage. Du legst Text und Wartezeit fest und kannst einen [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) ergänzen. MailBeez fügt die Produkte aus dem jeweiligen Warenkorb ein. Dafür braucht der Flow ein Kundenkonto mit E-Mail-Adresse und gespeichertem Warenkorb.
+
+[doc-example]
+Eine Kundin legt Espressobohnen und einen Wasserfilter in den Warenkorb deines Kaffeeshops. Sie ist angemeldet, verlässt den Shop aber vor dem Kauf. Möchtest du der Kundin die Rückkehr zum Warenkorb erleichtern, kann MailBeez zum Beispiel zwei Tage später eine Erinnerung schicken. „Möchtest du deine Auswahl noch einmal ansehen?“ Darunter findet die Kundin ihre Bohnen, den Filter und den Link zurück zum Shop.
+[/doc-example]
 
 ## Flow einrichten
 

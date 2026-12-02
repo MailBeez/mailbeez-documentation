@@ -50,9 +50,13 @@ metadata:
     author: admin
 ---
 
-Imagine you run a wine shop. Someone opens an account but leaves without placing an order. They might still be choosing a bottle. You can have MailBeez send them a short email a few days later offering a hand. You could ask, “Are you looking for a wine for a particular occasion? Tell me what you have in mind and I’ll suggest a bottle.”
+Use this flow to offer help to customers who have registered and have yet to place their first order. Invitations stop once the customer orders through their account.
 
 One invitation may be enough. If the customer still hasn’t ordered, you can follow up. You can also include a [personal coupon](/tutorials/creating-template-coupons#personalized-coupons) in whichever email suits the offer. Once the customer places an order through their account, MailBeez stops sending them invitations from this series.
+
+[doc-example]
+Imagine you run a wine shop. Someone opens an account but leaves without placing an order. They might still be choosing a bottle. You can have MailBeez send them a short email a few days later offering a hand. You could ask, “Are you looking for a wine for a particular occasion? Tell me what you have in mind and I’ll suggest a bottle.”
+[/doc-example]
 
 [doc-callout type="note" title="Consent for marketing email in Germany"]
 Opening a shop account does not in itself give you permission to send marketing emails. If you collected the address at registration and the customer has never bought anything, the existing-customer exception does not apply to this situation. Send the invitation only with the recipient’s prior express consent to these emails. See [section 7 of the German UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html) and the [MailBeez guide to email advertising in Germany](https://www.mailbeez.de/uber/rechtssicher-email-werbung-ohne-ausdruckliche-einwilligung-senden).

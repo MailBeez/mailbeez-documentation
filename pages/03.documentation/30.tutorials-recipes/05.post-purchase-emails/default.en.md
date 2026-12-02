@@ -8,7 +8,11 @@ taxonomy:
     category: [docs]
 ---
 
-Someone unpacking a pour-over brewer might ask, “How much coffee should I use for my first cup?” A week later, that same person might ask, “Why does my coffee taste bitter?” Two short emails let them try the first lesson before you send the second. For a single task, such as cleaning a grinder, one email can be enough.
+After a purchase, an email can help customers get started with their new product. When a skill takes practice, space the instructions across several messages.
+
+[doc-example]
+Someone unpacking a pour-over brewer first needs to know how much coffee to use. A week later, a tip about grind size can help if the coffee tastes bitter.
+[/doc-example]
 
 ## First-brew course
 

@@ -47,9 +47,11 @@ metadata:
     author: admin
 ---
 
-On 12 June it’ll be a year since a customer opened an account at your tea shop. MailBeez can mark the occasion with a message from you, even if it’s been months since their last order. A few words of thanks might be all you want to send. You could also offer a discount on their next tin of tea.
+MailBeez marks the anniversary of a customer’s shop registration. It uses the signup date and checks whether the greeting has already been sent for that year.
 
-MailBeez uses the date the customer registered and checks whether a greeting has already gone out for that year. If the customer opened the account this June, the first anniversary falls in June next year.
+[doc-example]
+On 12 June it’ll be a year since a customer opened an account at your tea shop. MailBeez can mark the occasion with a message from you, even if it’s been months since their last order. A few words of thanks might be all you want to send. You could also offer a discount on their next tin of tea.
+[/doc-example]
 
 ## Set up the flow
 

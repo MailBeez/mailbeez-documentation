@@ -50,9 +50,11 @@ metadata:
 #  last_modified: true
 ---
 
-Du betreibst eine Confiserie und möchtest deinen Kunden zum Geburtstag gratulieren. MailBeez kann den Gruß automatisch verschicken. Wenn du dazu einen Rabatt auf Pralinen anbieten möchtest, schicke einen [persönlichen Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) mit. Sollen die Kunden ihre Pralinen schon für die Feier bestellen können, verschicke den Gruß ein paar Tage vorher.
+MailBeez verschickt Geburtstagsgrüße anhand des Geburtsdatums im Kundenprofil. Du kannst den Gruß am Geburtstag oder einige Tage vorher verschicken und auf Wunsch einen Rabatt anbieten. Die Bestellhäufigkeit spielt dabei keine Rolle. MailBeez prüft, wer in diesem Jahr bereits einen Gruß erhalten hat.
 
-Für den Geburtstagsgruß zählt das Geburtsdatum im Kundenprofil. Wie oft jemand bei dir bestellt hat, spielt dabei keine Rolle. MailBeez merkt sich für jedes Jahr, wer den Gruß schon erhalten hat.
+[doc-example]
+Du betreibst eine Confiserie und möchtest deinen Kunden zum Geburtstag gratulieren. MailBeez kann den Gruß automatisch verschicken. Wenn du dazu einen Rabatt auf Pralinen anbieten möchtest, schicke einen [persönlichen Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) mit. Sollen die Kunden ihre Pralinen schon für die Feier bestellen können, verschicke den Gruß ein paar Tage vorher.
+[/doc-example]
 
 ## Flow einrichten
 

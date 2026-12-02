@@ -49,9 +49,11 @@ metadata:
     author: admin
 ---
 
-A buyer orders six wine glasses from you. The glasses arrive intact, and your team answers a delivery question the same afternoon. If you’d like to hear how the purchase went from the buyer’s side, MailBeez can email an invitation linking to the store review form on your website.
+MailBeez invites buyers to review their shopping experience. Set up [store reviews](/configbeez/config_shopvoting) first. For feedback on individual items, use [Ask for product reviews](/mailbeez/review_advanced).
 
-Set up [store reviews](/configbeez/config_shopvoting) first so there is a form to receive the feedback. For comments on the glasses themselves, use [Ask for product reviews](/mailbeez/review_advanced).
+[doc-example]
+A buyer orders six wine glasses from you. The glasses arrive intact, and your team answers a delivery question the same afternoon. If you’d like to hear how the purchase went from the buyer’s side, MailBeez can email an invitation linking to the store review form on your website.
+[/doc-example]
 
 ## Set up the flow
 

@@ -9,7 +9,11 @@ taxonomy:
     category: [docs]
 ---
 
+With a Custom Flow, you choose the audience, trigger and sequence. Filters let you select buyers of a particular product and exclude those who already bought the matching accessory.
+
+[doc-example]
 A customer orders beans every month. Six months after buying an espresso machine, they may also need a water filter. A general winback reminder would miss this regular customer. With a Custom Flow you can look for people who bought that machine and still need the filter. Someone who bought beans yesterday can qualify.
+[/doc-example]
 
 ## Choose the audience
 

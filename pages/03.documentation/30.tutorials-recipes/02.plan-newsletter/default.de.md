@@ -8,7 +8,11 @@ taxonomy:
     category: [docs]
 ---
 
-Am Freitag erscheint deine Frühjahrskollektion. Du möchtest die Neuheiten den Menschen zeigen, die deinen Newsletter abonniert, aber noch kein Shopkonto haben. Damit am Freitag alles bereitsteht, brauchst du Zugriff auf das Newsletter-Modul, die Adresse der Kollektionsseite und ein Postfach, in dem du die Einladung selbst öffnen kannst.
+Plane den Newsletter für einen festen Termin. Du brauchst das Newsletter-Modul, die Zieladresse für den Link und ein eigenes Testpostfach.
+
+[doc-example]
+Am Freitag erscheint deine Frühjahrskollektion. Du möchtest bestätigten Abonnenten ohne Shopkonto die neuen Produkte vorstellen, sobald die Kollektion online ist.
+[/doc-example]
 
 [doc-steps]
 [doc-step]

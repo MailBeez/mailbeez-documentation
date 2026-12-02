@@ -50,9 +50,11 @@ metadata:
 #  last_modified: true
 ---
 
-„Kann ich meine Espressomaschine schon abholen?“ Ist die Reparatur fertig, kann die Werkstatt dem Kunden diese Nachfrage ersparen. Sobald dein Team den Bestellstatus auf „Abholbereit“ setzt, kann MailBeez dem Kunden schreiben, wann er vorbeikommen kann und ob er seinen Abholschein mitbringen soll.
+MailBeez kann Kunden per E-Mail informieren, wenn eine Bestellung einen ausgewählten Status erreicht. Verwende einen Status, dessen Bedeutung für dein Team eindeutig ist.
 
-Wähle einen Status, den alle im Shop gleich verwenden. Setzt dein Team „Abholbereit“ schon während der Reparatur, könnte die E-Mail zu früh beim Kunden ankommen.
+[doc-example]
+„Kann ich meine Espressomaschine schon abholen?“ Ist die Reparatur fertig, kann die Werkstatt dem Kunden diese Nachfrage ersparen. Sobald dein Team den Bestellstatus auf „Abholbereit“ setzt, kann MailBeez dem Kunden schreiben, wann er vorbeikommen kann und ob er seinen Abholschein mitbringen soll.
+[/doc-example]
 
 ## Flow einrichten
 

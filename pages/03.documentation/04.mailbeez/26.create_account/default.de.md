@@ -53,16 +53,19 @@ metadata:
 
 Mit MailBeez kannst du jeden neuen Kunden nach der Registrierung persönlich in deinem Shop begrüßen. Stelle deinen Shop und dein Team kurz vor und zeige, an wen sich der Kunde mit einer Frage wenden kann. Falls dein Shopsystem eine automatische Kontobestätigung verschickt, erhält der Kunde die Willkommensmail zusätzlich. Den Zeitpunkt für deinen Gruß legst du in MailBeez fest.
 
-So könnte die Begrüßung aus einem Fahrradladen klingen:
-
-> Hallo Lea,
->
-> schön, dass du zu uns gefunden hast! Ich bin Anna. Bei uns im Laden stehen mein Team und ich jeden Tag in der Fahrradwerkstatt. Suchst du ein Ersatzteil und bist dir unsicher, ob es an dein Rad passt? Antworte einfach auf diese E-Mail. Ein Foto vom alten Teil hilft uns oft schon weiter.
->
-> Viele Grüße aus der Werkstatt<br>
-> Anna
-
 Die Registrierung löst den Flow aus. Auch wer direkt danach bestellt, kann den Gruß bekommen. Möchtest du gezielt Kunden vor ihrer ersten Bestellung anschreiben, nutze [Erstkauf fördern](/mailbeez/nopurchase_advanced).
+
+[doc-example]
+
+Hallo Lea,
+
+schön, dass du zu uns gefunden hast! Ich bin Anna. Bei uns im Laden stehen mein Team und ich jeden Tag in der Fahrradwerkstatt. Suchst du ein Ersatzteil und bist dir unsicher, ob es an dein Rad passt? Antworte einfach auf diese E-Mail. Ein Foto vom alten Teil hilft uns oft schon weiter.
+
+Viele Grüße aus der Werkstatt
+
+Anna
+
+[/doc-example]
 
 ## Flow einrichten
 

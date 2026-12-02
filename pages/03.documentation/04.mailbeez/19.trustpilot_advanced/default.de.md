@@ -51,7 +51,11 @@ metadata:
 #  last_modified: true
 ---
 
-Du möchtest die Abonnenten deines Kaffeeshops nach der ersten Lieferung um eine Bewertung bitten. Mit dem automatischen Einladungsservice schickt MailBeez zunächst eine Nachricht an Trustpilot. Die eigentliche Einladung an den Käufer verschickt anschließend Trustpilot.
+MailBeez stößt die Bewertungseinladung beim automatischen Einladungsservice von Trustpilot an. Die E-Mail an den Käufer verschickt Trustpilot.
+
+[doc-example]
+Ein Kaffeeabo beginnt mit der ersten Lieferung. Plane die Meldung an Trustpilot so, dass der Kunde das Paket bei der Einladung schon erhalten hat.
+[/doc-example]
 
 ## Flow einrichten
 

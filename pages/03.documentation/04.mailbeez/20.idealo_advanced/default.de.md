@@ -52,7 +52,7 @@ metadata:
 #  last_modified: true
 ---
 
-Jemand findet deinen Shop über idealo und bestellt einen Ersatzfilter für seinen Staubsauger. Nach der Lieferung möchtest du wissen, wie der Einkauf gelaufen ist. MailBeez kann dem Käufer den Link zum idealo-Bewertungsformular deines Shops schicken. Deine Händler-ID sorgt dafür, dass der Link zum Bewertungsformular deines Shops führt. Welche Bestelldaten im Link stehen, entscheidest du.
+MailBeez kann Käufern einen Link zu deinem Bewertungsformular bei idealo schicken. Die Händler-ID bestimmt den Shop. Du wählst, welche Bestelldaten übergeben werden.
 
 ## Flow einrichten
 

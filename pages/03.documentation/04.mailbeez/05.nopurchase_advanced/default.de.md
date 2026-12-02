@@ -53,11 +53,15 @@ metadata:
 #  last_modified: true
 ---
 
-Stelle dir vor, du betreibst einen Weinshop. Ein Kunde legt ein Konto an, bestellt aber erst einmal nichts. Vielleicht ist er sich bei der Auswahl unsicher. Mit **Erstkauf fördern** kannst du ihm ein paar Tage nach der Registrierung automatisch eine E-Mail schicken und deine Hilfe anbieten. Du könntest zum Beispiel fragen: „Suchst du einen Wein für einen bestimmten Anlass? Schreibe mir gern, dann empfehle ich dir etwas Passendes.“
+Mit diesem Flow kannst du Kunden nach der Registrierung Hilfe bei der ersten Bestellung anbieten. Sobald ein Kunde über sein Konto bestellt, enden die Einladungen.
 
 Du entscheidest, ob es bei dieser Nachricht bleibt. Hat der Kunde weiterhin nichts bestellt, kannst du noch einmal nachfragen.
 
 Wenn du dem Kunden einen Rabatt auf den ersten Einkauf anbieten möchtest, kannst du in jeder dieser Nachrichten einen [persönlichen Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) mitschicken. Sobald der Kunde über sein Konto bestellt, bekommt er keine weiteren Einladungen aus dieser Serie.
+
+[doc-example]
+Stelle dir vor, du betreibst einen Weinshop. Ein Kunde legt ein Konto an, bestellt aber erst einmal nichts. Vielleicht ist er sich bei der Auswahl unsicher. Mit **Erstkauf fördern** kannst du ihm ein paar Tage nach der Registrierung automatisch eine E-Mail schicken und deine Hilfe anbieten. Du könntest zum Beispiel fragen: „Suchst du einen Wein für einen bestimmten Anlass? Schreibe mir gern, dann empfehle ich dir etwas Passendes.“
+[/doc-example]
 
 [doc-callout type="note" title="Einwilligung bei E-Mail-Werbung in Deutschland"]
 Wer ein Kundenkonto anlegt, willigt damit allein noch nicht in Werbe-E-Mails ein. Hast du die Adresse bei der Registrierung erhalten und hat der Kunde noch nichts gekauft, greift die Bestandskundenausnahme für diesen Fall nicht. Versende die Einladung nur mit vorheriger ausdrücklicher Einwilligung in solche E-Mails. Mehr dazu im [MailBeez-Leitfaden zur E-Mail-Werbung](https://www.mailbeez.de/uber/rechtssicher-email-werbung-ohne-ausdruckliche-einwilligung-senden) und in [§ 7 UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html).

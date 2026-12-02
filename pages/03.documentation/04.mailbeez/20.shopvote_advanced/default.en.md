@@ -47,7 +47,11 @@ metadata:
     author: admin
 ---
 
+MailBeez invites buyers to review your shop on SHOPVOTE after delivery. You can set an interval before inviting the same buyer again.
+
+[doc-example]
 Some customers order often enough to qualify for a review invitation every month. Think of a regular who keeps coming back for the same bag of cat food. You’d like a SHOPVOTE review about delivery and service, but asking after every bag would soon wear out the invitation. This flow lets you wait for delivery and leave a gap before asking the same buyer again.
+[/doc-example]
 
 ## Set up the flow
 

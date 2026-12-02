@@ -49,9 +49,11 @@ metadata:
     author: admin
 ---
 
-“Didn’t I have a coupon for those beans?” If the code expires next week, MailBeez can save your customer a search through their inbox. Send a reminder with the original code, the expiry date and a link to the beans.
+MailBeez can remind customers before an issued coupon expires. It checks the remaining validity and permitted uses. The original discount and expiry date still apply.
 
-MailBeez looks for issued coupons with time left to redeem them. It checks the permitted uses for the code and recipient. Sending a reminder leaves the original discount and expiry in place.
+[doc-example]
+“Didn’t I have a coupon for those beans?” If the code expires next week, MailBeez can save your customer a search through their inbox. Send a reminder with the original code, the expiry date and a link to the beans.
+[/doc-example]
 
 ## Set up the flow
 

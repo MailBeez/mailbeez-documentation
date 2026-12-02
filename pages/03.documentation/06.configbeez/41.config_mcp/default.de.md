@@ -10,13 +10,11 @@ taxonomy:
     category: [docs]
 ---
 
-Deine Rösterei nimmt einen entkoffeinierten Espresso ins Sortiment. Für welchen Teil deiner Kundschaft wäre das eine interessante Nachricht? Du möchtest den neuen Espresso
-Kunden vorstellen, die schon länger nicht bestellt haben. Mit **KI-Zugriff
-(MCP)** kannst du das künftig mit einem verbundenen Assistenten wie
-ChatGPT oder Claude vorbereiten. Das Model Context Protocol (MCP)
-verbindet den Assistenten mit deinem Shop.
-So kann der Assistent auf freigegebene Daten in MailBeez zugreifen und dort einen
-Newsletter-Entwurf anlegen.
+Mit dem geplanten KI-Zugriff über das Model Context Protocol (MCP) kann ein verbundener Assistent wie ChatGPT oder Claude mit den von dir freigegebenen MailBeez-Daten arbeiten. Mit den passenden Berechtigungen lassen sich eine Zielgruppe prüfen und ein Newsletter-Entwurf vorbereiten.
+
+[doc-example]
+Deine Rösterei nimmt einen entkoffeinierten Espresso ins Sortiment. Du möchtest ihn Abonnenten vorstellen, deren letzte Bestellung mindestens 60 Tage zurückliegt.
+[/doc-example]
 
 ## Einen Newsletter für frühere Käufer vorbereiten
 

@@ -13,7 +13,11 @@ taxonomy:
         - "test winback"
 ---
 
-Use a test order to check when a past buyer becomes eligible for a win-back email. For this test, choose a wait of at least 90 days from dispatch of their last order. Before turning on the flow, use a test shop with **Win back inactive customers** installed. A useful test has two buyers. Only one should receive the first reminder.
+In a test shop with **Win back inactive customers** installed, check which buyers qualify for the first reminder. Use two accounts that differ only in when their latest order shipped.
+
+[doc-example]
+You choose a 90-day delay. One order shipped 95 days ago and the other 80 days ago. Only the first buyer should appear in the simulation results.
+[/doc-example]
 
 [doc-steps]
 [doc-step]

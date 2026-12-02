@@ -8,7 +8,11 @@ taxonomy:
     category: [docs]
 ---
 
-60 Klicks beim vorletzten Newsletter, nur 30 beim letzten. War das Angebot diesmal weniger interessant? Schaue zuerst nach, wie viele Nachrichten du verschickt hast und wie viele Öffnungen MailBeez für beide Ausgaben erfasst hat. So findest du heraus, an welcher Stelle sich die Zahlen verändert haben, bevor du den nächsten Newsletter umschreibst.
+Vergleiche bei zwei Newslettern zuerst Versandmenge, erfasste Öffnungen und Klicks. So erkennst du, an welcher Stelle sich die Zahlen verändert haben.
+
+[doc-example]
+Dein letzter Newsletter hatte 60 Klicks, der aktuelle 30. Wenn auch nur halb so viele E-Mails geöffnet wurden, kann der Anteil der Klicks an den Öffnungen gleich geblieben sein.
+[/doc-example]
 
 [doc-steps]
 [doc-step]

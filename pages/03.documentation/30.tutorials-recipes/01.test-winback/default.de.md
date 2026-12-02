@@ -13,7 +13,11 @@ taxonomy:
         - "Winback testen"
 ---
 
-Mit einer Testbestellung kannst du prüfen, wann MailBeez einen früheren Käufer wieder anschreibt. Für diesen Test wartest du mindestens 90 Tage ab dem Versand seiner letzten Bestellung. Teste den Flow **Inaktive Kunden zurückgewinnen** mit zwei Käufern im Testshop. Nur bei einem der beiden sollte die erste Erinnerung schon fällig sein.
+Prüfe in einem Testshop mit **Inaktive Kunden zurückgewinnen**, welche früheren Käufer für die erste Erinnerung infrage kommen. Verwende zwei Konten, die sich nur beim Zeitpunkt der letzten versendeten Bestellung unterscheiden.
+
+[doc-example]
+Du wählst 90 Tage Wartezeit. Eine Bestellung wurde vor 95 Tagen verschickt, die andere vor 80. Nur der erste Käufer soll im Simulationsergebnis erscheinen.
+[/doc-example]
 
 [doc-steps]
 [doc-step]

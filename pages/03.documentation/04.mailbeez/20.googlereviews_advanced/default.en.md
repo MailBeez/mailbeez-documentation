@@ -47,7 +47,11 @@ metadata:
     author: admin
 ---
 
-You deliver a bouquet on Friday. By Monday, “Did your flowers arrive fresh and on time?” is a question the customer can answer from experience. MailBeez can send a short invitation with a link to your Google business profile. If you have several branches, open the link yourself to check which one the customer will review.
+MailBeez can invite buyers to review your Google business profile. If you have several locations, check which profile your link opens.
+
+[doc-example]
+You deliver a bouquet on Friday. On Monday you can invite the customer to review whether the flowers arrived fresh and on time.
+[/doc-example]
 
 ## Set up the flow
 

@@ -46,9 +46,11 @@ metadata:
     author: admin
 ---
 
-You’re sending a flat-packed oak table by freight. On dispatch day the buyer has little to say about the delivery. If transit usually takes a week, you might have MailBeez send the Shopauskunft invitation ten days after dispatch. That also gives the buyer time to open the boxes.
+MailBeez invites buyers to review your shop on Shopauskunft. The link for the configured shop ID includes the order number, customer number and order email. Use a test customer to check the destination.
 
-MailBeez builds the link for your Shopauskunft account. With a configured shop ID, it includes the order number, customer number and order email in the link. Use a test customer when checking the destination.
+[doc-example]
+You’re sending a flat-packed oak table by freight. On dispatch day the buyer has little to say about the delivery. If transit usually takes a week, you might have MailBeez send the Shopauskunft invitation ten days after dispatch. That also gives the buyer time to open the boxes.
+[/doc-example]
 
 ## Set up the flow
 

@@ -8,9 +8,13 @@ taxonomy:
     category: [docs]
 ---
 
-Wer einen Wasserfilter im Warenkorb liegen lässt, fragt sich vielleicht, ob der Filter in die eigene Espressomaschine passt. Bei einem Beutel Bohnen interessiert eher der Röstgrad. Mit zwei eigenen Flows kannst du für jede dieser Zielgruppen eine passende Erinnerung schreiben.
+Mit eigenen Flows kannst du den Text einer Warenkorberinnerung auf die ausgewählten Artikel abstimmen.
 
 Das Rezept setzt einen selbst gehosteten Shop voraus, in dem die Zielgruppenquelle **Verlassene Warenkörbe** und die Produktregeln für den Warenkorb verfügbar sind. In der gehosteten Version ist diese Quelle derzeit ausgeblendet.
+
+[doc-example]
+Bei einem Wasserfilter hilft ein Hinweis auf die passenden Maschinenmodelle. Bei Kaffeebohnen ist der Röstgrad interessanter. Für diese beiden Warenkörbe bereitest du unterschiedliche E-Mails vor.
+[/doc-example]
 
 Für einen gemeinsamen Erinnerungstext mit den Artikeln aus dem jeweiligen Warenkorb gibt es die [Warenkorberinnerung](/mailbeez/abandoned_cart_advanced).
 

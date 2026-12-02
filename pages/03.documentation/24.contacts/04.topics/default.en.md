@@ -10,9 +10,11 @@ taxonomy:
 
 Topics work like tags. You can assign a topic to customers and prospects, then use it to filter an audience for a mailing.
 
-## Email the people you met at a trade fair
-
+[doc-example]
 At a cycling show, several visitors ask you to email them the bikes you’re exhibiting. A topic lets you find those visitors again when you’re ready to send the newsletter.
+[/doc-example]
+
+## Email the people you met at a trade fair
 
 1. Open **Contacts → Topics**, select **New Topic** and name it “Cycling Show”.
 2. At your stand, collect email addresses from visitors who want the show newsletter. Assign the “Cycling Show” topic to those contacts.

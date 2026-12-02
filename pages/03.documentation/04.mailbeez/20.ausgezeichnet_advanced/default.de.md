@@ -41,7 +41,11 @@ metadata:
 
 ---
 
+MailBeez lädt Käufer ein, deinen Shop auf AUSGEZEICHNET.org zu bewerten. Plane die Wartezeit ab Versand passend zur Lieferdauer.
+
+[doc-example]
 Wenn du Keramikschüsseln verschickst, macht es für den Zeitpunkt deiner Bewertungsanfrage einen Unterschied, ob das Paket im Land bleibt oder über die Grenze geht. Eine Woche nach Versand sind die Schüsseln beim ersten Käufer vielleicht schon ausgepackt, während das Auslandspaket noch unterwegs ist. Stimme die Einladung zur Shopbewertung auf AUSGEZEICHNET.org auf die jeweilige Lieferzeit ab.
+[/doc-example]
 
 ## Flow einrichten
 

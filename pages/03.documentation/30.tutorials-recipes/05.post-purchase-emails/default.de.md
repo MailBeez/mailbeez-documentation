@@ -8,7 +8,11 @@ taxonomy:
     category: [docs]
 ---
 
-Wer gerade einen Handfilter ausgepackt hat, fragt sich vielleicht: „Wie viel Kaffee nehme ich für die erste Tasse?“ Eine Woche später hat derselbe Käufer eine andere Frage: „Warum schmeckt mein Kaffee bitter?“ In zwei kurzen E-Mails kannst du beide Fragen dann beantworten, wenn sie beim Brühen auftauchen. Für eine einzelne Aufgabe wie das Reinigen der Mühle reicht oft eine E-Mail.
+Nach dem Kauf kannst du Kunden mit einer kurzen E-Mail bei der ersten Nutzung ihres Produkts helfen. Braucht ein Thema etwas Übung, verteile die Anleitung auf mehrere Nachrichten.
+
+[doc-example]
+Wer einen Handfilter auspackt, braucht zuerst die Kaffeemenge für die erste Tasse. Eine Woche später kann ein Tipp zum Mahlgrad helfen, wenn der Kaffee bitter schmeckt.
+[/doc-example]
 
 ## Die erste Tasse
 

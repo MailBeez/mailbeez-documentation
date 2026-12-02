@@ -47,9 +47,11 @@ metadata:
     author: admin
 ---
 
-“Is my espresso machine ready to collect?” When the repair is finished, your workshop can save the customer a call. As soon as your team marks the order ready for collection, MailBeez can email the customer the pickup details, including whether to bring the collection slip.
+MailBeez can email customers when an order reaches a selected status. Choose a status that everyone on your team uses consistently.
 
-Use a status that has a clear meaning in your shop. A message promising collection today only works if the machine is actually on the pickup shelf.
+[doc-example]
+“Is my espresso machine ready to collect?” When the repair is finished, your workshop can save the customer a call. As soon as your team marks the order ready for collection, MailBeez can email the customer the pickup details, including whether to bring the collection slip.
+[/doc-example]
 
 ## Set up the flow
 

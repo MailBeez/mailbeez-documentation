@@ -50,9 +50,11 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Kunde wartet auf ein Ersatzventil für seine Kaffeemaschine. Dein Lieferant erwartet das Teil erst in zwei Wochen. Bevor der Kunde nachfragen muss, kann MailBeez ihm schreiben, welches Teil fehlt und wann du damit rechnest. Gib dem Kunden die Möglichkeit zu antworten, falls zwei Wochen zu lang sind.
+MailBeez informiert Kunden, wenn ein Artikel ihrer Bestellung im Rückstand ist. Du kannst einen erwarteten Liefertermin, Änderungen an diesem Termin und regelmäßige Zwischenmeldungen verschicken. Pflege dafür das Verfügbarkeitsdatum am Artikel.
 
-Der Flow kann den Rückstand melden, über einen geänderten Verfügbarkeitstermin informieren und regelmäßig schreiben, solange die Bestellung im Rückstand ist. Für den Termin in der E-Mail zählt das beim Artikel hinterlegte Datum.
+[doc-example]
+Ein Kunde wartet auf ein Ersatzventil für seine Kaffeemaschine. Dein Lieferant erwartet das Teil erst in zwei Wochen. Bevor der Kunde nachfragen muss, kann MailBeez ihm schreiben, welches Teil fehlt und wann du damit rechnest. Gib dem Kunden die Möglichkeit zu antworten, falls zwei Wochen zu lang sind.
+[/doc-example]
 
 ## Flow einrichten
 

@@ -8,9 +8,13 @@ taxonomy:
     category: [docs]
 ---
 
-Die Frühjahrskollektion ist für Freitag angekündigt. Deine Einladung soll bestätigte Newsletter-Abonnenten erreichen, die noch kein Shopkonto haben. In diesem Lernpfad stellst du die Zielgruppe zusammen, prüfst die Ausgabe und vergleichst später ihre Klicks mit denen einer früheren Aussendung.
+Dieser Lernpfad führt dich von der Auswahl der Abonnenten über den Versand bis zur Auswertung der Klicks.
 
 Du brauchst Zugriff auf das Newsletter-Modul, zwei bekannte Kontakte zum Prüfen der Auswahl, den Link zur Kollektion und ein Testpostfach. Für die Auswertung kannst du auch mit den Zahlen aus dem Beispiel arbeiten.
+
+[doc-example]
+Deine Frühjahrskollektion erscheint am Freitag. Die Einladung soll bestätigte Abonnenten erreichen, die noch kein Shopkonto haben.
+[/doc-example]
 
 ## 1. Wer soll die Einladung bekommen?
 

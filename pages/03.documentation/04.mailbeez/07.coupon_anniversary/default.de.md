@@ -50,9 +50,11 @@ metadata:
 #  last_modified: true
 ---
 
-Am 12. Juni ist es ein Jahr her, dass eine Kundin in deinem Teeshop ein Konto eröffnet hat. MailBeez kann der Kundin zum Jahrestag automatisch einen Gruß schicken. Ein paar persönliche Worte des Dankes können genügen. Wenn du möchtest, kannst du auch einen Rabatt auf die nächste Dose Tee anbieten.
+MailBeez gratuliert Kunden zum Jahrestag der Registrierung im Shop. Das Registrierungsdatum bestimmt den Jahrestag. MailBeez prüft, ob der Gruß für das jeweilige Jahr bereits verschickt wurde.
 
-Für das Jubiläum zählt die Registrierung im Shop. MailBeez prüft für jedes Jahr, ob der Gruß schon verschickt wurde. Hat die Kundin ihr Konto erst diesen Juni eröffnet, feiert sie ihren ersten Jahrestag im Juni nächsten Jahres.
+[doc-example]
+Am 12. Juni ist es ein Jahr her, dass eine Kundin in deinem Teeshop ein Konto eröffnet hat. MailBeez kann der Kundin zum Jahrestag automatisch einen Gruß schicken. Ein paar persönliche Worte des Dankes können genügen. Wenn du möchtest, kannst du auch einen Rabatt auf die nächste Dose Tee anbieten.
+[/doc-example]
 
 ## Flow einrichten
 

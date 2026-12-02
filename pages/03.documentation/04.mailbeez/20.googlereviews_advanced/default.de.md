@@ -52,7 +52,11 @@ metadata:
 #  last_modified: true
 ---
 
-Du lieferst am Freitag einen Blumenstrauß aus. Wenn du am Montag fragst „Sind die Blumen frisch und pünktlich angekommen?“, kann deine Kundin aus eigener Erfahrung antworten. MailBeez kann ihr dafür eine Einladung mit dem Link zu deinem Google-Unternehmensprofil schicken. Hast du mehrere Filialen, prüfe, ob der Link zum Profil der richtigen Filiale führt.
+MailBeez kann Käufern einen Link zur Bewertung deines Google-Unternehmensprofils schicken. Prüfe bei mehreren Standorten, zu welchem Profil der Link führt.
+
+[doc-example]
+Du lieferst am Freitag einen Blumenstrauß aus. Am Montag kannst du die Kundin bitten, auf Google zu bewerten, ob die Blumen frisch und pünktlich angekommen sind.
+[/doc-example]
 
 ## Flow einrichten
 

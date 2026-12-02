@@ -51,9 +51,11 @@ metadata:
 #  last_modified: true
 ---
 
-Ein Café hat bei dir zwei Kartons Kaffeefilter auf Rechnung bestellt. Die Filter sind angekommen, im Shop steht die Rechnung noch als offen. MailBeez kann dem Café eine freundliche Erinnerung mit Rechnungsnummer, Betrag und Zahlungsdaten schicken. Lasse in der Nachricht Raum für eine Antwort. Vielleicht hat die Buchhaltung die Überweisung schon veranlasst.
+MailBeez erinnert Kunden an offene Rechnungen. Der Bestellstatus im Shop bestimmt, welche Rechnungen als unbezahlt gelten. Buche eingegangene Zahlungen vor dem nächsten Lauf.
 
-MailBeez erkennt offene Rechnungen am Bestellstatus. Buche eingegangene Zahlungen vor dem nächsten Lauf im Shop. Sonst erhält das Café womöglich eine Erinnerung, obwohl es schon bezahlt hat.
+[doc-example]
+Ein Café hat bei dir zwei Kartons Kaffeefilter auf Rechnung bestellt. Die Filter sind angekommen, im Shop steht die Rechnung noch als offen. MailBeez kann dem Café eine freundliche Erinnerung mit Rechnungsnummer, Betrag und Zahlungsdaten schicken. Lasse in der Nachricht Raum für eine Antwort. Vielleicht hat die Buchhaltung die Überweisung schon veranlasst.
+[/doc-example]
 
 ## Flow einrichten
 

@@ -47,9 +47,13 @@ metadata:
     author: admin
 ---
 
-A shopper signs in, picks out espresso beans and a water filter, then leaves your shop before checkout. To help the shopper pick up where they left off, you can have MailBeez send a reminder a couple of days later. “Would you like another look at your selection?” Below that question the shopper will see the beans, the filter and a link back to the shop. Someone who left a grinder sees the same message with their grinder instead.
+MailBeez reminds customers about items in their saved carts. The flow needs a customer account with an email address. You choose the timing and wording of each reminder.
 
 Each reminder step has one template for all eligible customers. You choose the wording, delay and [optional coupon](/tutorials/creating-template-coupons#personalized-coupons) for that step. MailBeez fills in the products from each customer’s saved cart. The flow needs a customer account with a saved cart and an email address.
+
+[doc-example]
+A shopper signs in, picks out espresso beans and a water filter, then leaves your shop before checkout. To help the shopper pick up where they left off, you can have MailBeez send a reminder a couple of days later. “Would you like another look at your selection?” Below that question the shopper will see the beans, the filter and a link back to the shop. Someone who left a grinder sees the same message with their grinder instead.
+[/doc-example]
 
 ## Set up the flow
 

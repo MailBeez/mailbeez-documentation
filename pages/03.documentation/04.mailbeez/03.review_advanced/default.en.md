@@ -51,9 +51,13 @@ metadata:
     author: admin
 ---
 
-Give buyers time to try their purchase before inviting them to review it. Take someone who’s just ordered a hand grinder from your coffee shop. The buyer can tell you on delivery day whether the box arrived safely. After a week of making espresso, the buyer can also tell other shoppers how easy it is to adjust the grind. That’s a good time to send an invitation to review the grinder on its product page.
+MailBeez invites buyers to review the products they ordered. Allow enough time after delivery for buyers to try them.
 
 Each email step uses the same wording for every product. MailBeez adds review links for eligible items from the buyer’s order. If someone ordered a grinder and beans and has already reviewed the beans, their invitation lists just the grinder.
+
+[doc-example]
+After a week of brewing espresso, someone who bought a hand grinder can describe how easily they could adjust the grind.
+[/doc-example]
 
 ## Set up the flow
 

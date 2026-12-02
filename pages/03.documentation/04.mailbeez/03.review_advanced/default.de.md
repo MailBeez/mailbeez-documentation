@@ -55,9 +55,13 @@ metadata:
 #  last_modified: true
 ---
 
-Plane die Bewertungseinladung so, dass der Käufer das Produkt schon ausprobieren konnte. Nehmen wir einen Kunden, der gerade eine Handmühle bei dir bestellt hat. Ob das Paket heil angekommen ist, sieht der Kunde beim Auspacken. Wie gut sich der Mahlgrad für Espresso einstellen lässt, weiß er erst nach ein paar Tagen. Warte so lange, bevor du um eine Bewertung auf der Produktseite bittest.
+MailBeez lädt Käufer ein, bestellte Artikel auf der Produktseite zu bewerten. Wähle die Wartezeit so, dass die Käufer ihre Artikel ausprobieren können.
 
 Pro E-Mail-Stufe gilt derselbe Text für alle Produkte. MailBeez ergänzt die Bewertungslinks zu den Artikeln aus der jeweiligen Bestellung. Hat der Kunde eine Mühle und Kaffeebohnen bestellt und die Bohnen schon bewertet, erscheint nur die Mühle in seiner Einladung.
+
+[doc-example]
+Eine Handmühle lässt sich erst nach ein paar Tassen Espresso beurteilen. Eine Woche nach der Lieferung kann der Käufer beschreiben, wie gut sich der Mahlgrad einstellen lässt.
+[/doc-example]
 
 ## Flow einrichten
 

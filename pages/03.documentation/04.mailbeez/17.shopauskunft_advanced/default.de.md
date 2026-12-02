@@ -44,9 +44,11 @@ metadata:
 
 ---
 
-Du verschickst einen zerlegten Eichentisch per Spedition. Am Versandtag kann der Käufer noch kaum sagen, wie die Lieferung gelaufen ist. Braucht die Spedition etwa eine Woche, könntest du MailBeez die Einladung zu Shopauskunft zum Beispiel nach zehn Tagen schicken lassen. Dann hatte der Käufer auch Zeit, die Kartons zu öffnen.
+MailBeez lädt Käufer zu einer Bewertung bei Shopauskunft ein. Der Link für die konfigurierte Shop-ID enthält Bestellnummer, Kundennummer und E-Mail-Adresse der Bestellung. Prüfe das Ziel mit einem Testkunden.
 
-MailBeez erstellt den Link für deinen Shopauskunft-Zugang. Bei hinterlegter Shop-ID enthält er Bestellnummer, Kundennummer und E-Mail-Adresse aus der Bestellung. Verwende zum Prüfen einen Testkunden.
+[doc-example]
+Du verschickst einen zerlegten Eichentisch per Spedition. Am Versandtag kann der Käufer noch kaum sagen, wie die Lieferung gelaufen ist. Braucht die Spedition etwa eine Woche, könntest du MailBeez die Einladung zu Shopauskunft zum Beispiel nach zehn Tagen schicken lassen. Dann hatte der Käufer auch Zeit, die Kartons zu öffnen.
+[/doc-example]
 
 ## Flow einrichten
 

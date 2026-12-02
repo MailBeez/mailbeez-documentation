@@ -49,16 +49,19 @@ metadata:
 
 Send each new customer a personal welcome when they register with your shop. Introduce the people behind the store and let the customer know who to ask for help. If your shop sends an automatic account confirmation, the customer receives your welcome email as a separate message. You choose when MailBeez sends it.
 
-Here’s how a bike shop might welcome a new customer:
-
-> Hi Lea,
->
-> I’m Anna. Welcome to our bike shop! My team and I spend most of the day in the workshop. If you’re looking at a spare part and wondering whether it’ll fit your bike, just reply to this email. A photo of the old part is often all we need to point you in the right direction.
->
-> Happy riding,<br>
-> Anna
-
 Registration triggers the flow, so a customer who orders straight away can still receive your welcome. To reach customers who have yet to place an order, use [Encourage a first order](/mailbeez/nopurchase_advanced).
+
+[doc-example]
+
+Hi Lea,
+
+I’m Anna. Welcome to our bike shop! My team and I spend most of the day in the workshop. If you’re looking at a spare part and wondering whether it’ll fit your bike, just reply to this email. A photo of the old part is often all we need to point you in the right direction.
+
+Happy riding,
+
+Anna
+
+[/doc-example]
 
 ## Set up the flow
 

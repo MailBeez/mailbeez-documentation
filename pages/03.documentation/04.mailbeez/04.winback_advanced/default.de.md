@@ -59,9 +59,11 @@ metadata:
 
 <span id="beispiel-kaffee-nachbeste"></span>
 
-Eine Stammkundin bestellt sonst alle zwei Monate Espressobohnen bei dir. Diesmal sind drei Monate vergangen. Du schreibst ihr „Brauchst du wieder Kaffee?“ und verlinkst ihre Lieblingsbohnen. Bleibt die Bestellung aus, kannst du zwei Wochen später noch einmal schreiben und ihr zum Beispiel einen [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) anbieten.
+MailBeez schreibt Kunden nach einer Bestellpause. Du bestimmst, wie lange die letzte Bestellung zurückliegen muss und ob weitere Erinnerungen folgen. Eine neue Bestellung beendet die Erinnerungen für diesen Kunden. Du kannst eine bis drei E-Mails einrichten und danach regelmäßig erinnern.
 
-Für solche Kaufpausen gibt es den fertigen MailBeez Flow **Inaktive Kunden zurückgewinnen**. Du kannst eine, zwei oder drei E-Mails verschicken oder danach regelmäßig erinnern. Wie viel Zeit zwischen den E-Mails vergeht, legst du selbst fest. Wer denselben Schritt erreicht, bekommt die dafür vorbereitete Nachricht.
+[doc-example]
+Eine Stammkundin bestellt sonst alle zwei Monate Espressobohnen bei dir. Diesmal sind drei Monate vergangen. Du schreibst ihr „Brauchst du wieder Kaffee?“ und verlinkst ihre Lieblingsbohnen. Bleibt die Bestellung aus, kannst du zwei Wochen später noch einmal schreiben und ihr zum Beispiel einen [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) anbieten.
+[/doc-example]
 
 <span id="wer-kommt-fuer-die-erste-"></span>
 

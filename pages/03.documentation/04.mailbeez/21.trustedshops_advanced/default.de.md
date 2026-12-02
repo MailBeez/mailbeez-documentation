@@ -51,7 +51,11 @@ metadata:
 #  last_modified: true
 ---
 
+Mit diesem Flow lädst du Käufer ein, ihren Einkauf bei Trusted Shops zu bewerten. Die hinterlegte Händler-ID bestimmt, welches Shopprofil sich über den Link öffnet.
+
+[doc-example]
 Betreibst du einen Kochgeschirrshop für Privatkunden und einen zweiten für den Fachhandel, sollen die Bewertungen beim jeweiligen Shop landen. Bestellt jemand eine Pfanne für zu Hause, soll sich der Bewertungslink für den Privatkundenshop öffnen. Welches Profil die Einladung öffnet, legst du mit der Trusted-Shops-ID fest.
+[/doc-example]
 
 ## Flow einrichten
 

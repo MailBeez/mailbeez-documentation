@@ -9,7 +9,11 @@ taxonomy:
     category: [docs]
 ---
 
+Mit einem eigenen Flow legst du Zielgruppe, Auslöser und Ablauf selbst fest. Über Filter kannst du etwa Käufer eines bestimmten Produkts auswählen und Kunden ausschließen, die ein passendes Zubehör bereits bestellt haben.
+
+[doc-example]
 Eine Kundin bestellt jeden Monat Kaffeebohnen. Ein halbes Jahr nach dem Kauf ihrer Espressomaschine braucht sie vielleicht einen neuen Wasserfilter. Solange die Kundin regelmäßig Bohnen kauft, gibt es kaum eine Kaufpause, die eine Rückgewinnung auslösen würde. Mit einem eigenen Flow kannst du gezielt Käufer dieser Maschine anschreiben, denen der passende Filter noch fehlt. Auch wer gestern Bohnen bestellt hat, kommt dafür infrage.
+[/doc-example]
 
 ## Zielgruppe auswählen
 

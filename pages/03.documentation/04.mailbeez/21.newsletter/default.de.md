@@ -53,7 +53,11 @@ metadata:
 #  last_modified: true
 ---
 
+Mit einem Newsletter erreichst du deine Abonnenten zu einem geplanten Termin. Dafür brauchst du das Newsletter-Modul und die Einwilligung der Empfänger. Prüfe die Nachricht vor der Planung mit einer Testmail.
+
+[doc-example]
 Deine Frühjahrskollektion erscheint am Freitag. Du kannst die Einladung schon heute schreiben und einstellen, wann MailBeez sie verschicken soll. Dafür brauchst du das Newsletter-Modul und eine Zielgruppe, der du diesen Newsletter schicken darfst. Öffne den Link zur Kollektion vor dem Planen einmal aus deiner eigenen Testmail.
+[/doc-example]
 
 ## Newsletter vorbereiten
 

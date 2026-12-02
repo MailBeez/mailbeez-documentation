@@ -8,9 +8,13 @@ taxonomy:
     category: [docs]
 ---
 
-Your spring collection launches on Friday. You want to email confirmed subscribers who do not yet have a shop account. Follow this path to choose the audience, check the mailing and compare its clicks with an earlier edition.
+Follow this learning path to choose your audience, schedule a newsletter and review the clicks it receives.
 
 You’ll need access to the Newsletter module, two known contacts to check your audience, the collection link and a test inbox. You can use the worked figures for the final step.
+
+[doc-example]
+Your spring collection launches on Friday. The invitation should reach confirmed subscribers who have yet to open a shop account.
+[/doc-example]
 
 ## 1. Who should get the invitation?
 

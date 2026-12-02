@@ -51,9 +51,11 @@ metadata:
 #  last_modified: true
 ---
 
-Dein Ersatzteilshop hat eine Pumpe für einen Kunden reserviert, der per Vorkasse zahlen möchte. Nach drei Tagen ist im Shop noch kein Zahlungseingang vermerkt. Jetzt kann MailBeez dem Kunden die Bankverbindung, den Betrag und den Verwendungszweck noch einmal schicken. So hat er alles für die Überweisung zur Hand.
+MailBeez erinnert Kunden an offene Vorkassezahlungen. Du legst fest, welcher Bestellstatus für eine offene Zahlung steht und wie lange MailBeez wartet. Sobald eine Bestellung keinen der gewählten Erinnerungsstatus mehr hat, entfallen weitere Erinnerungen.
 
-MailBeez orientiert sich am Status der offenen Vorkassebestellung. Plane Zeit für die Zuordnung der Zahlungseingänge ein. Sobald die Bestellung keinen der Erinnerungsstatus mehr hat, sollte der Kunde dazu keine Zahlungsaufforderung mehr erhalten.
+[doc-example]
+Ein Kunde bestellt in deinem Ersatzteilshop eine Pumpe per Vorkasse. Du hast drei Tage Wartezeit eingestellt. Steht die Bestellung danach noch auf „Zahlung offen“, kann MailBeez dem Kunden Bankverbindung, Betrag und Verwendungszweck noch einmal schicken.
+[/doc-example]
 
 ## Flow einrichten
 
@@ -68,7 +70,7 @@ Wähle unter **Bestellstatus von offenen Vorkasse Bestellungen** den Status, der
 [doc-step]
 **Erste Erinnerung und Folge-E-Mail planen**
 
-Trage für die Pumpe unter **Erste Erinnerung: Wartezeit** drei Tage ab dem Statuswechsel ein. Verschickst du eine weitere Erinnerung, zählt **Wartezeit vor E-Mail 2** ab der ersten E-Mail. Vergleiche Betrag, Verwendungszweck und Bankverbindung mit einer Testbestellung.
+Plane Zeit für die Zuordnung eingegangener Zahlungen ein. Lege unter **Erste Erinnerung: Wartezeit** fest, wie viele Tage nach dem Statuswechsel vergehen sollen. Verschickst du eine weitere Erinnerung, zählt **Wartezeit vor E-Mail 2** ab der ersten E-Mail. Vergleiche Betrag, Verwendungszweck und Bankverbindung mit einer Testbestellung.
 [/doc-step]
 [doc-step]
 **Die Stornierung prüfen**

@@ -8,7 +8,11 @@ taxonomy:
     category: [docs]
 ---
 
-Your previous newsletter recorded 60 clicks. This one has 30. Was the offer less appealing this time? Start by comparing how many messages you sent and how many opens MailBeez recorded for each edition. That helps you locate the change before rewriting the next newsletter.
+Compare send volume, recorded opens and clicks for the two newsletters. This shows where the numbers changed.
+
+[doc-example]
+Your previous newsletter recorded 60 clicks and this one recorded 30. If recorded opens also fell by half, clicks as a share of opens could be unchanged.
+[/doc-example]
 
 [doc-steps]
 [doc-step]

@@ -8,9 +8,13 @@ taxonomy:
     category: [docs]
 ---
 
-“Will this filter fit my espresso machine?” That might be the question holding back a shopper who left a water filter in their cart. A shopper choosing beans might want to know how dark the roast is. With two Custom Flows, you can write a different reminder for each audience.
+Custom Flows let you tailor cart reminders to the products a shopper selected.
 
 Use this recipe in a self-hosted shop with the **Abandoned Carts** audience source and cart product rules available. The hosted version currently hides this source. For one reminder that shows each shopper their saved items, see [Cart reminder](/mailbeez/abandoned_cart_advanced).
+
+[doc-example]
+Someone choosing a water filter may need to know which machines it fits. Someone choosing beans may want to know the roast level. Prepare a different email for each cart.
+[/doc-example]
 
 ## Build the two audiences
 

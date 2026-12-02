@@ -56,11 +56,11 @@ metadata:
 
 <span id="example-coffee-reorders"></span>
 
-Imagine you run an online coffee shop. A regular customer usually orders a bag of beans every two months. This time, three months go by. A short email asking “Running low on coffee?” gives them an easy way back to their favourite beans.
+MailBeez can email customers after a gap between orders. You choose how long to wait and whether to follow up. A new order ends the reminders for that customer. You can set up one to three emails and follow them with a recurring reminder.
 
-A new order ends the reminders for that customer. If no order comes in, you might send a second email two weeks later, perhaps with a [coupon](/tutorials/creating-template-coupons#personalized-coupons).
-
-**Win back inactive customers** is a ready-made MailBeez Flow for this kind of gap between orders. You can send one, two or three emails, or keep in touch with a repeating reminder. You decide how long to wait between emails. Everyone who reaches a particular step receives the message you prepared for it.
+[doc-example]
+Imagine you run an online coffee shop. A regular customer usually orders a bag of beans every two months. This time, three months go by. A short email asking “Running low on coffee?” gives them an easy way back to their favourite beans. You might send a second email two weeks later, perhaps with a [coupon](/tutorials/creating-template-coupons#personalized-coupons).
+[/doc-example]
 
 <span id="who-qualifies-for-the-fir"></span>
 

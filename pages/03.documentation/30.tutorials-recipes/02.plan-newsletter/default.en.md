@@ -8,7 +8,11 @@ taxonomy:
     category: [docs]
 ---
 
-Your spring collection goes live on Friday. You’d like to introduce it to people who subscribed to your newsletter but haven’t opened a shop account yet. Have the collection URL and a test inbox ready, along with access to the Newsletter module, so you can try the invitation before Friday.
+Schedule the newsletter for a specific date. Have the Newsletter module, the destination URL and a test inbox ready.
+
+[doc-example]
+Your spring collection launches on Friday. You want confirmed subscribers who have yet to open a shop account to see the products as soon as the collection goes live.
+[/doc-example]
 
 [doc-steps]
 [doc-step]

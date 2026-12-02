@@ -46,7 +46,11 @@ metadata:
     author: admin
 ---
 
+This flow invites buyers to review their purchase on Trusted Shops. The configured merchant ID determines which store profile the link opens.
+
+[doc-example]
 If you sell cookware through a retail shop and a separate trade storefront, you’ll want each buyer’s review to reach the shop they actually used. A buyer orders a cast-iron pan from the cookware shop. When they open your Trusted Shops invitation, they should recognise the same store name they saw at checkout. The configured Trusted Shops ID determines which store they review.
+[/doc-example]
 
 ## Set up the flow
 

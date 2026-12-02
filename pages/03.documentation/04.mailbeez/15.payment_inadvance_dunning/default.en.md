@@ -46,9 +46,11 @@ metadata:
     author: admin
 ---
 
-You’ve set aside a replacement pump for a customer who chose to pay by bank transfer. Three days later, the shop is still waiting for payment. MailBeez can send the amount, bank details and payment reference again, so the customer can make the transfer without digging out their order confirmation.
+MailBeez reminds customers about outstanding advance payments. You choose which order statuses qualify and how long to wait. Reminders stop once the order leaves those statuses.
 
-MailBeez relies on the outstanding payment status in the shop. Allow enough time to reconcile bank receipts. Once the order leaves the reminder statuses, the customer should no longer receive payment requests for it.
+[doc-example]
+A customer orders a replacement pump and chooses to pay by bank transfer. You set a three-day delay. If the order still shows “Awaiting payment” after three days, MailBeez can send the bank details, amount and payment reference again.
+[/doc-example]
 
 ## Set up the flow
 
@@ -63,7 +65,7 @@ Choose the status that specifically means advance payment is outstanding under *
 [doc-step]
 **Time the first request and any follow-up**
 
-For the pump, set **First reminder: waiting period** to three days from the order reaching that status. If you send another request, **Wait before email 2** counts from the first email. Check the amount, payment reference and bank details against a test order.
+Allow time to reconcile payments. Set **First reminder: waiting period** to the number of days to wait after the status change. If you send another request, **Wait before email 2** counts from the first email. Check the amount, payment reference and bank details against a test order.
 [/doc-step]
 [doc-step]
 **Review the cancellation stage**

@@ -46,9 +46,11 @@ metadata:
     author: admin
 ---
 
-A customer is waiting for a replacement valve for their coffee machine. Your supplier now expects it in two weeks. MailBeez can let the buyer know which part is holding up the order and when you expect it. Give the customer a way to reply if two weeks is too long to wait.
+MailBeez can notify customers when an item is on backorder, when the expected availability date changes and while the order is still waiting. Keep the product’s availability date up to date.
 
-This flow can send a first backorder notice, report a change in the expected availability date and send periodic updates while the order remains on backorder. The date in the message is only as reliable as the availability date on the product.
+[doc-example]
+A customer is waiting for a replacement valve for their coffee machine. Your supplier now expects it in two weeks. MailBeez can let the buyer know which part is holding up the order and when you expect it. Give the customer a way to reply if two weeks is too long to wait.
+[/doc-example]
 
 ## Set up the flow
 

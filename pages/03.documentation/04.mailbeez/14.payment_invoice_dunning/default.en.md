@@ -46,9 +46,11 @@ metadata:
     author: admin
 ---
 
-A café ordered two cases of filters on account. The filters have arrived, but your shop still shows an open invoice. MailBeez can send a reminder with the invoice reference, amount and payment details. Give the café a way to reply in case their bookkeeper has already made the transfer.
+MailBeez reminds customers about outstanding invoices. The order status in your shop determines which invoices qualify. Record incoming payments before the next run.
 
-MailBeez follows the order statuses your team uses for unpaid invoices. Record incoming payments in the shop before the next run. A bank transfer that has arrived but hasn’t been recorded can leave an order eligible for a reminder.
+[doc-example]
+A café ordered two cases of filters on account. The filters have arrived, but your shop still shows an open invoice. MailBeez can send a reminder with the invoice reference, amount and payment details. Give the café a way to reply in case their bookkeeper has already made the transfer.
+[/doc-example]
 
 ## Set up the flow
 
