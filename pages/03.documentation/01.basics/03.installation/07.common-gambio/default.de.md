@@ -9,7 +9,6 @@ publish_date: 08-09-2010
 # unpublish_date: 08-09-2010
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -23,18 +22,7 @@ author:
     name: admin
 metadata:
     author: admin
-
+visible: false
+routable: false
+redirect: "/grundlagen/installation"
 ---
-
-[doc-callout type="note" title="Installation für frühere Shopversionen"]
-Prüfe zuerst die GX-Version in der Shopverwaltung. Die Übersicht [Installation](/grundlagen/installation) führt dich zu den unterstützten Shops. Vorhandene ältere Installationen sind in der [Referenz für ältere Versionen](/legacy) beschrieben.
-[/doc-callout]
-
-Die GX-Version bestimmt, ob du Dateien brauchst und über welches Menü du MailBeez öffnest. Weicht dein Menü von der Anleitung ab, prüfe die vollständige GX-Version.
-
-- <span id="gambio-ab-version-2-5"></span>**Ab GX 2.5**<br>
-  Aktiviere das mitgelieferte Modul wie unter [Gambio GX 2.5+](/grundlagen/installation/basic-installation-gambio-gx-25) beschrieben.
-- <span id="version-gambio-2-3-x-und-"></span>**Bei GX 2.3.x und 2.4.x**<br>
-  Nutze den Admin-Eintrag aus [Gambio GX 2.3+](/grundlagen/installation/basic-installation-gambio-gx-23).
-- <span id="vor-version-gambio-2-3"></span>**Bei älteren Versionen**<br>
-  Nutze die Integrationsdateien für [Gambio GX 1.x](/grundlagen/installation/basic-installation-gambio) oder [Gambio GX 2.x](/grundlagen/installation/basic-installation-gambio-gx-2).

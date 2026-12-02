@@ -2,44 +2,12 @@
 title: "Commerce:SEO 2.0"
 slug: basic-installation-commerceseo
 template: docs
-visible: true
 published: true
 taxonomy:
     migration_status: done
     category: [docs]
     tag: [ftp]
+visible: false
+routable: false
+redirect: "/grundlagen/installation"
 ---
-
-[doc-callout type="note" title="Installation für frühere Shopversionen"]
-Verwende das Installationspaket für Commerce:SEO 2.0.x CE. Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-MailBeez legt eigene Tabellen an.
-
-[plugin:content-inject](/content_blocks/download_installer)
-
-## Shopdateien übertragen
-
-<span id="schritt-1-die-neuen-datei"></span>Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
-
-## Eintrag im Adminmenü anlegen
-
-<span id="schritt-2-menue-eintrag-a"></span>Öffne `admin/includes/column_left.php` im Shopverzeichnis. Ein Shopupdate kann eine manuelle Menüänderung überschreiben.
-
-Suche in der Datei nach folgendem Ausschnitt.
-
-```text
-'" class="menuBoxContentLink">Newsletter';
-```
-
-Füge direkt darunter diesen Eintrag ein.
-
-```php
-if (($cs == '0') && ($aa['mailbeez'] == '1')) echo '<a href="' . xtc_href_link('mailbeez.php') . '">MailBeez</a>';
-```
-
-## Zugriff vergeben
-
-<span id="schritt-3-zugriffsrechte-"></span>Rufe auf der Shopdomain einmal `/mailhive.php` auf. Dadurch erhält der Hauptadministrator Zugriff. Weitere Berechtigungen vergibst du einzeln in der Shopverwaltung.
-
-[plugin:content-inject](/content_blocks/run_installer)

@@ -37,7 +37,7 @@ metadata:
 #  last_modified: true
 ---
 
-For Zen Cart 2.x, use the v4.xx integration package. It creates MailBeez’s own tables. The historical package for this shop release specified PHP 8+.
+Use the installation package for Zen Cart 2.x.
 
 [plugin:content-inject](/content_blocks/download_installer)
 
@@ -46,7 +46,7 @@ For Zen Cart 2.x, use the v4.xx integration package. It creates MailBeez’s own
 3. Merge the contents of `extra_files/extra_zencart/zencart_2.x/admin` into the shop’s admin directory.
 4. Sign in to the Zen Cart admin, open **Tools → MailBeez** and choose **Install**.
 
-## Rewrite rules and email layout
+## Rewrite rules
 
 In the shop’s `.htaccess`, add this condition immediately before the rule that sends all remaining requests to Zen Cart’s `index.php`.
 
@@ -54,10 +54,4 @@ In the shop’s `.htaccess`, add this condition immediately before the rule that
 RewriteCond %{REQUEST_URI} !^/mailhive [NC]
 ```
 
-If Zen Cart wraps the message in a second email template, the historical installation offered two options. Configure SMTP in the MailBeez email system to bypass the Zen Cart mail function, or keep that function and apply the version-specific layout adjustment.
-
-For the latter, locate `$email_html = zen_build_html_email_from_template($module, $block);` in `includes/functions/functions_email.php`. [Zen Cart adjustment for this release](http://www.zen-cart.com/showthread.php?158085-Mailbeez-After-Sales-Modules&p=1170912#post1170912) · [Zen Cart FAQ](/frequently-asked-questions#zen-cart).
-
-[plugin:content-inject](/content_blocks/run_installer)
-
-[Older versions](/legacy)
+Follow the steps in the installer. Once installation finishes, open MailBeez in your shop administration.

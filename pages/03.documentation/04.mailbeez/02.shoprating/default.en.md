@@ -7,7 +7,6 @@ publish_date: '13-05-2014 00:00'
 metadata:
     author: admin
 slug: shoprating
-visible: true
 template: docs
 taxonomy:
     tag:
@@ -29,14 +28,7 @@ summary:
     size: 128
 author:
     name: admin
+visible: false
+routable: false
+redirect: "/mailbeez/shoprating_advanced"
 ---
-
-[doc-callout type="note" title="Earlier MailBeez versions"]
-To set up a shop-review invitation in V5, open [Ask for reviews on your store](/mailbeez/shoprating_advanced). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-“Was your order packed well?” is something a buyer can answer as soon as the parcel arrives. Use the earlier simple module to ask about the shopping experience after an order. Set up the store’s review page and open it from a test invitation before enabling the module.
-
-Choose a question the buyer can answer about the whole order, such as how the parcel was packed. That helps you interpret feedback about the shop.
-
-Choose the order status that starts the invitation. Allow enough time for the buyer to receive the order before you ask about their experience.

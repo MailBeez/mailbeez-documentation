@@ -72,4 +72,4 @@ Wähle ein Privat- und ein Großhandelskonto mit ähnlichen Bestellungen. Von di
 
 [/doc-steps]
 
-Dein Shop muss Kundengruppen bereitstellen. Für die frühere Modulversion sind Zen Cart, CRE Loaded B2B, xt:Commerce, xtc-Modified und Gambio GX dokumentiert.
+Dein Shop muss Kundengruppen bereitstellen.

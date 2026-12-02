@@ -10,7 +10,6 @@ publish_date: 17-10-2012
 # unpublish_date: 17-10-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -35,12 +34,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez-results/email-performance"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [E-Mail-Performance](/mailbeez-results/email-performance) Versand, Öffnungen und Klicks vergleichen. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Wann sind die Klicks zurückgegangen? Suche im früheren Beez-O-Graph den betreffenden Tag und sieh dir auch die Versandmenge und die erfassten Öffnungen an. Ein Klick auf den Legendeneintrag öffnet [Auflistung Tracking Data](/reportbeez/report_track) mit dem passenden Filter.
-
-Vergleiche einen Anstieg der Klicks mit der Zahl der versendeten Nachrichten am selben Tag. Ein größerer Versand kann bei ähnlichem Empfängerverhalten mehr Klicks erzeugen.

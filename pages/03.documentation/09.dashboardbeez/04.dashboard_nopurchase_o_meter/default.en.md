@@ -10,7 +10,6 @@ publish_date: 25-10-2011
 # unpublish_date: 25-10-2011
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -34,12 +33,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez-results/flows-newsletters"
 ---
-
-[doc-callout type="note" title="Earlier MailBeez versions"]
-To compare results across campaigns in V5, open [Flows & newsletters](/mailbeez-results/flows-newsletters). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-Check what share of the shoppers contacted by the no-purchase campaign placed a first order afterwards. Set a target percentage for that campaign and compare it with the observed result. For the V5 flow, see [Encourage a first order](/mailbeez/nopurchase_advanced).
-
-Keep the number of contacted shoppers beside the percentage. Two first orders after ten invitations give you 20%. The same two orders after a thousand invitations give you 0.2%.

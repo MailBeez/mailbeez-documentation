@@ -10,7 +10,6 @@ publish_date: 08-04-2011
 # unpublish_date: 08-04-2011
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -48,12 +47,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/configbeez/config_spamcompliance_advanced"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-Wird in V5 eine Adresse wegen ihres Abostatus ausgeschlossen, prüfe die [Einstellungen für Anti-Spam und Einwilligung](/configbeez/config_spamcompliance_advanced). Der hier beschriebene Filter gehört zu früheren Installationen. [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Prüfe ab MailBeez 2.6 die Aboregeln des Grundsystems, wenn ein Empfänger ausgeschlossen wird. Frühere Installationen nutzten für die Prüfung einen eigenen Filter. In V5 findest du die Einstellungen unter [Anti-Spam & Einwilligung](/configbeez/config_spamcompliance_advanced).
-
-Verwende beim Versionsvergleich einen Empfänger mit bekanntem Abostatus. So lässt sich leichter feststellen, welche Aboprüfung die Adresse ausgeschlossen hat.

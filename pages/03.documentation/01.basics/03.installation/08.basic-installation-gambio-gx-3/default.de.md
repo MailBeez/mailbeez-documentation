@@ -7,7 +7,6 @@ date: 22-10-2016
 published: true
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -32,12 +31,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/grundlagen/installation"
 ---
-
-[doc-callout type="note" title="Installation für frühere Shopversionen"]
-<span id="modul-aktivieren"></span>Bei Gambio GX 3.x ist MailBeez bereits enthalten. Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Öffne in der Shopverwaltung **Module → Modul-Center** und aktiviere **MailBeez**.
-
-[plugin:content-inject](/content_blocks/run_installer)

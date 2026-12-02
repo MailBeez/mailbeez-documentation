@@ -67,33 +67,3 @@ Für die deutsche Übersicht lautet der Link zum Beispiel `https://guide.mailbee
 Öffnet dein Kunde den Link, merkt sich die Dokumentation den gültigen Code für diesen Browser-Tab und entfernt ihn aus der Adressleiste. Links zu weiteren Anleitungen und zu MailBeez-Downloads enthalten den Code auch nach einem Sprachwechsel. Kopiere zur Kontrolle einen Downloadlink aus der Anleitung und prüfe, ob seine Adresse `a=DEIN_CODE` enthält.
 
 [/doc-details]
-
-[doc-details title="Ältere Installationsanleitungen"]
-
-- [Commerce:SEO 2.0](/grundlagen/installation/basic-installation-commerceseo)
-- [Commerce:SEO 2.1](/grundlagen/installation/basic-installation-commerceseo-2-1)
-- [Commerce:SEO V2Next](/grundlagen/installation/basic-installation-commerceseo-v2next)
-- [CRE Loaded](/grundlagen/installation/basic-installation-cre-loaded)
-- [Digistore bis 4.0](/grundlagen/installation/digistore)
-- [Digistore 4.1](/grundlagen/installation/digistore-2)
-- [Gambio GX 1.x](/grundlagen/installation/basic-installation-gambio)
-- [Gambio](/grundlagen/installation/gemeinsam-gambio)
-- [Gambio GX 2.x](/grundlagen/installation/basic-installation-gambio-gx-2)
-- [Gambio GX 2.3+](/grundlagen/installation/basic-installation-gambio-gx-23)
-- [Gambio GX 2.5+](/grundlagen/installation/basic-installation-gambio-gx-25)
-- [Gambio GX 3.x](/grundlagen/installation/basic-installation-gambio-gx-3)
-- [Holbi Trueloaded](/grundlagen/installation/holbi-trueloaded)
-- [modified-shop 1.0x](/grundlagen/installation/basic-installation-modified-shop)
-- [osCommerce 2.2](/grundlagen/installation/basic-installation-oscommerce)
-- [osCommerce 2.3.x](/grundlagen/installation/oscommerce-2-3-x)
-- [osCommerce CE Phoenix](/grundlagen/installation/oscommerce-CE-Phoenix)
-- [osCMax 2.0](/grundlagen/installation/basic-installation-oscmax)
-- [osCMax 2.5](/grundlagen/installation/basic-installation-oscmax-2)
-- [Basic Installation ecombase](/grundlagen/installation/basic-installation-ecombase)
-- [WP Online Store](/grundlagen/installation/basic-installation-wp-online-store)
-- [Zen Cart 1.3.x](/grundlagen/installation/basic-installation-zen-cart-1-3-x)
-- [Zen Cart 1.5.x](/grundlagen/installation/basic-installation-zen-cart-1-5-x)
-- [Zen-Cart-pro.at](/grundlagen/installation/basic-installation-zen-cart-pro-at)
-- [xtCommerce 3.04](/grundlagen/installation/basic-installation-xtcommerce)
-
-[/doc-details]

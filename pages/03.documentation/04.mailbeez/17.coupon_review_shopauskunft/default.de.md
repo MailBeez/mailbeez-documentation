@@ -10,7 +10,6 @@ publish_date: 08-02-2012
 # unpublish_date: 08-02-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -48,22 +47,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/content/coupons"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Gutscheine](/content/coupons) einen erzeugten Gutscheincode nachschlagen. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Ein Käufer sieht seine Bewertung schon bei Shopauskunft und fragt, wann sein Gutschein kommt. MailBeez kann ihn erst ausstellen, wenn die Bewertung in deinem Shop angekommen ist. Prüfe deshalb zuerst den Import.
-
-1. Richte [Bewertungen von Shopauskunft importieren](/configbeez/integrations/config_shopauskunft_integration) ein, damit die Bewertung erfasst wird.
-2. Lege fest, nach wie vielen Bewertungen ein Kunde einen Gutschein erhalten soll. Wähle das Angebot und prüfe den Gutscheinwert.
-3. Prüfe in der Vorschau, ob Angebot und persönlicher Code gemeinsam in der E-Mail erscheinen.
-
-## Gutschein einrichten
-
-Wähle für die Prämie eine Gutscheinvorlage aus deinem Shop. Fehlt der Code im Entwurf, füge im E-Mail-Editor einen Gutscheinblock ein. Möchtest du dich ohne Rabatt bedanken, entferne den Gutscheinblock und alle Hinweise auf den Rabatt aus Betreff, Vorschautext und Nachricht.
-
-[plugin:content-inject](/content_blocks/pro_coupon)
-
-[plugin:content-inject](/content_blocks/pro_responsive_template)

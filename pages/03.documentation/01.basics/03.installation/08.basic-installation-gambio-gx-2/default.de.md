@@ -9,7 +9,6 @@ publish_date: 15-06-2011
 # unpublish_date: 15-06-2011
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -34,56 +33,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/grundlagen/installation"
 ---
-
-[doc-callout type="note" title="Installation für frühere Shopversionen"]
-Verwende das Installationspaket für Gambio GX 2.x vor 2.3. Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-MailBeez legt eigene Tabellen an. Nutze ab 2.3 die integrierte Anbindung wie beschrieben unter [Gambio](/grundlagen/installation/gemeinsam-gambio).
-
-[plugin:content-inject](/content_blocks/download_installer)
-
-## Shopdateien übertragen
-
-<span id="schritt-1-neue-dateien"></span><span id="mailbeez-installer"></span>Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
-
-<span id="integration"></span>Kopiere die Integrationsdateien aus `/extra files/extras_gambio2.x` in die entsprechenden Shopverzeichnisse.
-
-```text
-/system/conf/admin_menu/menu_mailbeez.xml
-/admin/includes/mailbeez/images/mailbeez_gambio_icon.png
-/system/overloads/AdminApplicationBottomExtenderComponent/BeezDesk.inc.php
-/system/overloads/AdminApplicationTopExtenderComponent/MailBeezAdminApplicationTopExtender.inc.php
-/system/overloads/ApplicationTopExtenderComponent/MailBeezAnalyticsClicktracker.inc.php
-/system/overloads/ApplicationTopExtenderComponent/MailBeezShopvotingDefault.inc
-/system/overloads/ApplicationBottomExtenderComponent/MailBeezExtender.inc.php
-```
-
-## Adminmenü prüfen
-
-<span id="schritt-2-menue-eintrag-a"></span><span id="gambio-gx2-fruehe-version"></span>Suche bei einer frühen GX-2-Version in `admin/includes/column_left.php` den Menüeintrag mit `BOX_CUSTOMERS_STATUS`. Füge in der nächsten Zeile den folgenden Eintrag ein. Er erscheint unter **Kunden**.
-
-```php
-if (($_SESSION['customers_status']['customers_status_id'] == '0') && ($admin_access['mailbeez'] == '1')) 
-    echo '<ul>
-            <li><a id="BOX_MAILBEEZ" href="' . xtc_href_link('mailbeez.php') . '"> MailBeez</a></li>
-          </ul>';
-```
-
-<span id="gambio-gx2-mit-service-pa"></span>Vergib bei Service Pack 1.1 zuerst die Zugriffsrechte. Fehlt der Eintrag weiterhin, füge in derselben Datei unmittelbar über `# SAMPLE ITEM:` den folgenden Code ein.
-
-```php
-if (($_SESSION['customers_status']['customers_status_id'] == '0') && ($admin_access['module_newsletter'] == '1')) 
-    echo '<ul>
-            <li><a id="BOX_MAILBEEZ" href="' . xtc_href_link('mailbeez.php') . '">MailBeez</a></li>
-          </ul>';
-```
-
-## Zugriff vergeben
-
-<span id="schritt-3-zugriffsrechte-"></span>Rufe auf der Shopdomain einmal `/mailhive.php` auf. Dadurch erhält der Hauptadministrator Zugriff. Weitere Berechtigungen vergibst du einzeln in der Shopverwaltung.
-
-Melde dich erneut an, leere den Seitencache und prüfe **Zusatzmodule**.
-
-[plugin:content-inject](/content_blocks/run_installer)

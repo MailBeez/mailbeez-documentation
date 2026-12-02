@@ -34,10 +34,3 @@ If you’re preparing a newsletter, the learning path takes you from choosing re
 [doc-link-card href="/cookbook/coupon-recipes" title="Signup and gift coupons" description="Test a signup offer or a purchased gift voucher." new-tab="false" /]
 [doc-link-card href="/cookbook/optimized-review-invite-flow" title="Review invitations" description="Choose when to ask and where the buyer can leave a review." new-tab="false" /]
 [/doc-grid]
-
-## Earlier versions
-
-[doc-grid columns="2"]
-[doc-link-card href="/tutorials" title="Legacy tutorials" description="Templates by edition, scheduled runs, list segmentation and integrations." new-tab="false" /]
-[doc-link-card href="/cookbook" title="Legacy recipes" description="All cookbook topics, including instructions for earlier shops." new-tab="false" /]
-[/doc-grid]

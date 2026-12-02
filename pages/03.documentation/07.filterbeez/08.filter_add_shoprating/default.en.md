@@ -7,7 +7,6 @@ slug: filter_add_shoprating
 published: true
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -38,27 +37,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/extensions/integrations"
 ---
-
-[doc-callout type="note" title="Earlier MailBeez versions"]
-To choose a review integration in V5, open [External services](/extensions/integrations). [Browse the legacy reference](/legacy).[/doc-callout]
-
-Display store reviews in emails that use the earlier template system.
-
-Check that reviews from [Collect reviews in your store](/configbeez/config_shopvoting) are available first, then install and activate the display module.
-
-A short customer comment about shipping or support can reassure someone considering another order. Keep the store review recognizable as feedback about the shopping experience.
-
-## Insert the review into a template
-
-<span id="usage"></span>For one campaign, edit its content template. For all emails with the same design, edit the main template. Put this placeholder in the HTML version.
-
-```smarty
-{$content.shoprating.html}
-```
-
-Use its text counterpart in the plain-text version.
-
-```smarty
-{$content.shoprating.txt}
-```

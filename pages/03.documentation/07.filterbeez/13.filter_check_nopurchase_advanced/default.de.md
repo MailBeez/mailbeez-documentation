@@ -10,7 +10,6 @@ publish_date: 16-10-2012
 # unpublish_date: 16-10-2012
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -39,14 +38,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez/nopurchase_advanced"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Zum ersten Kauf einladen](/mailbeez/nopurchase_advanced) Kontakte nach einer Registrierung ohne Kauf anschreiben. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Wer gestern schon eine Einladung zum ersten Kauf erhalten hat, soll durch den Modulwechsel heute keine zweite bekommen. Beim Umstieg auf die Profi-Ausgabe prüfte der Filter, wem das einfache Modul schon geschrieben hatte und wer sich abgemeldet hatte.
-
-Prüfe den Abgleich mit einem Konto, das schon vor dem Wechsel eine Einladung zum ersten Kauf erhalten hat.
-
-Bei einem Shop, der direkt mit der Profi-Ausgabe begann, gibt es keine Versandhistorie des einfachen Moduls zu prüfen.

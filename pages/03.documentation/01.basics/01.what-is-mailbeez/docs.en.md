@@ -21,4 +21,4 @@ Before adding a second message, consider what else that customer will receive th
 
 Use [MailBeez results](/mailbeez-results) to see sends, clicks and attributed orders. Use [Shop](/shop) when the question concerns the store as a whole, such as whether buyers are coming back or what they say in reviews.
 
-Follow [Getting started](/guide-to-getting-started) to prepare your first email. For an older installation, use the [Legacy reference](/legacy) for version-specific instructions.
+Follow [Getting started](/guide-to-getting-started) to prepare your first email.

@@ -10,7 +10,6 @@ publish_date: 17-10-2012
 # unpublish_date: 17-10-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -35,10 +34,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/dashboard"
 ---
-
-[doc-callout type="note" title="Earlier dashboard widget"]
-For the current workspace, open the [V5 dashboard guide](/dashboard). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-Looking for a module or its report from the older dashboard? Its shortcuts take you directly to modules, reports, filters and settings. In V5, find a campaign under [Automations](/mailbeez) and a filter under [Add-ons](/extensions/addons).

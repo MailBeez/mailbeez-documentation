@@ -10,7 +10,6 @@ publish_date: 16-10-2012
 # unpublish_date: 16-10-2012
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -40,14 +39,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez/review_advanced"
 ---
-
-[doc-callout type="note" title="Earlier MailBeez versions"]
-To configure product-review invitations in V5, open [Ask for product reviews](/mailbeez/review_advanced). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-<span id="don-t-duplicate-your-emai"></span>A buyer who has already received a product-review invitation shouldn’t get a duplicate for that order when you change editions. If you moved from the simple module to the advanced edition, use this historical filter to check the earlier sending history and opt-outs.
-
-Choose an order for which the simple module already requested a product review. Use its history to check the transition before enabling invitations for the newer edition.
-
-A shop that started with the advanced edition has no simple-module history to check.

@@ -10,7 +10,6 @@ publish_date: 22-05-2010
 # unpublish_date: 22-05-2010
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -48,12 +47,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez"
 ---
-
-[doc-callout type="note" title="Früheres Kampagnenmodul"]
-Für einen aktuellen Shop wählst du den Flow unter [Automatisierung](/mailbeez). [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Dein Shop verschickt einmal im Monat eine E-Mail mit Nutzungsstatistiken, und du möchtest wissen, woher sie kommt. Öffne die Konfiguration des MailBeez-Feedbackmoduls und vergleiche die Einstellungen mit der Nachricht.
-
-Im Versandprotokoll einer Kampagne kannst du einzelne E-Mails nachschlagen. Der Nutzungsbericht fasst die Aktivität eines Monats zusammen.

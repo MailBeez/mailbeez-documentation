@@ -7,7 +7,6 @@ publish_date: '09-09-2011 00:00'
 metadata:
     author: admin
 slug: config_copyright_remover
-visible: true
 template: docs
 taxonomy:
     category:
@@ -43,12 +42,7 @@ module:
     author: MailBeez.com
 author:
     name: admin
+visible: false
+routable: false
+redirect: "/app-system"
 ---
-
-[doc-callout type="note" title="Earlier module settings"]
-For settings in the current app, start with [System](/app-system). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-Wondering why a Community email has a MailBeez credit in the footer? Check which edition produced the message before looking for a certificate. The historical certificate removed attribution from eligible Community messages. Pro templates already omitted it.
-
-Compare a delivered email with the template used for that module. That helps you identify the attribution in question before checking the certificate for this shop.

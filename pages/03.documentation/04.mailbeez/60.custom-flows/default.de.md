@@ -29,6 +29,18 @@ Prüfe die Auswahl anhand von zwei Kunden. Wer die Maschine besitzt und kürzlic
 
 Prüfe vor der Aktivierung Empfänger, Text und Zeitpunkt. Erhalten dieselben Käufer schon eine E-Mail zur Pflege dieser Maschine? Dann kannst du den Filter dort verlinken. So bekommt der Kunde beide Informationen in einer Nachricht.
 
+## 30 Tage vor der Feier
+
+Mit dem Geburtstagsfilter kannst du eine E-Mail genau dann auslösen, wenn bis zum nächsten Geburtstag noch 30 Tage bleiben. Dafür braucht MailBeez das Geburtsdatum im Kundenprofil.
+
+[doc-example]
+Deine Confiserie fertigt Pralinen für Geburtstagsfeiern auf Bestellung. Einen Monat vor der Feier ist noch Zeit, die Sorten auszusuchen und die Menge mit dir abzustimmen. Verlinke in der E-Mail die Auswahl und nenne den letzten Bestelltermin.
+[/doc-example]
+
+1. Erstelle unter **Kontakte → Listen und Segmente** eine Zielgruppe mit der Quelle **Kunden mit Newsletter-Abo**. Trage beim Geburtstagsfilter für Minimum und Maximum jeweils **30 Tage** ein.
+2. Wähle diese Zielgruppe unter **Kampagnen → Automatisierung → Eigene Flows → Neue Automation**. Plane den ersten E-Mail-Schritt ohne zusätzliche Wartezeit und die Verarbeitung für jeden Tag.
+3. Prüfe die Auswahl mit zwei abonnierten Testkunden. Liegt ein Geburtstag in 30 Tagen und der andere in 31 Tagen, sollte heute nur der erste Testkunde in der Liste stehen.
+
 ## Beispiele zum Ausprobieren
 
 Für Nachbestellungen und Ersatzteile zählt, was jemand gekauft hat. Für eine Erinnerung an einen offenen Warenkorb wählst du **Verlassene Warenkörbe** als Quelle und legst fest, welcher Artikel noch im Warenkorb liegen soll.

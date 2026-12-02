@@ -10,7 +10,6 @@ publish_date: 05-12-2014
 # unpublish_date: 05-12-2014
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -48,20 +47,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez/trustpilot_advanced"
 ---
-
-[doc-callout type="note" title="Früheres Kampagnenmodul"]
-Wenn Trustpilot die Einladung für dich verschickt, brauchst du die [Anleitung für den automatischen Einladungsservice](/mailbeez/trustpilot_advanced). Diese Seite behandelt die frühere Ausgabe für Unique Links. [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-<span id="warum-trustpilot-unique-l"></span>Diese frühere Ausgabe setzt ein Trustpilot-Konto mit Freigabe für Unique Links voraus. Für Einladungen über den Automatischen Feedback-Service siehe [Um Bewertungen auf Trustpilot bitten](/mailbeez/trustpilot_advanced).
-
-Kläre bei einer älteren Vorlage, welche Anbindung ihre Links erzeugt. Auch beim Übertragen der Vorlage auf einen anderen Shop gelten die Kontovoraussetzungen dieser Edition.
-
-1. <span id="mehrere-bestell-status"></span><span id="beruecksichtigung-von-aus"></span>Wähle die Bestellstatus für den Start der Einladung und plane Zeit für die Lieferung ein. Für Sendungen außerhalb des im Shop hinterlegten Landes kannst du eine zusätzliche Wartezeit einstellen.
-2. <span id="stammkunden-erkennung"></span>Lege einen Mindestabstand zwischen Einladungen für denselben Käufer fest. Bei 120 Tagen erhält auch ein monatlicher Stammkunde frühestens nach rund vier Monaten die nächste Anfrage.
-3. <span id="individuelle-emails"></span><span id="mehrere-sprachen"></span>Bearbeite die Einladung in der MailBeez-Vorlage. Bei Verwendung von [Erweiterung für Mehrsprachigkeit](/configbeez/config_tmplmngr_lng) sollten Nachricht und verlinkte Trustpilot-Seite dieselbe Sprache haben. Prüfe den Link in einer Test-E-Mail.
-
-<span id="wollen-sie-ihre-wertvolle"></span>Um Bewertungen wieder in den Shop zu übernehmen, nutze [Bewertungen von Trustpilot importieren](/configbeez/integrations/config_trustpilot_rss_importer).
-
-[plugin:content-inject](/content_blocks/pro_responsive_template)

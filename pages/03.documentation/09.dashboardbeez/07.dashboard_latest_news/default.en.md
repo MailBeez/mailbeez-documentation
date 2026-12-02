@@ -10,7 +10,6 @@ publish_date: 17-10-2012
 # unpublish_date: 17-10-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -35,10 +34,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/changelog"
 ---
-
-[doc-callout type="note" title="Earlier dashboard widget"]
-To check what changed in an update, find your installed version in the [changelog](/changelog). This page describes the news widget on the older dashboard. [Legacy reference](/legacy).
-[/doc-callout]
-
-Read announcements from the MailBeez news feed on the older dashboard. If you need the changes for a particular version, choose its release year in [Changelog](/changelog).

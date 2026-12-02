@@ -10,7 +10,6 @@ date: 14-10-2011
 published: true
 publish_date: 14-10-2011
 template: docs
-visible: true
 summary:
     enabled: true
     format: short
@@ -41,18 +40,7 @@ author:
     name: admin
 metadata:
     author: admin
+visible: false
+routable: false
+redirect: "/mailbeez"
 ---
-
-[doc-callout type="note" title="Earlier campaign module"]
-Choose a flow for a current shop under [Automations](/mailbeez). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-Someone with credit left in their account may appreciate a reminder before they place their next order. The shop needs the [Numinix Store Credit & Reward Points add-on](https://www.numinix.com/plugins/zen-cart-plugins/taxes-order-totals/store-credit-and-reward-dollars).
-
-A reminder is useful when someone has earned credit and may have forgotten it. Show the balance clearly so the buyer can decide whether to use it on their next order.
-
-1. Set the minimum credit balance a customer needs to receive a reminder.
-2. Set the number of reminders per run and the interval between statements. If you use [Numinix Store Credit: Review Rewards](/mailbeez/numinix_sc_review_reward), the module also checks that notification when spacing out balance emails.
-3. Preview the balance with an eligible customer. The included [Numinix Store Credit: Display Balance](/filterbeez/filter_add_numinix_sc_balance) filter makes the current balance available in other templates.
-
-[plugin:content-inject](/content_blocks/pro_responsive_template)

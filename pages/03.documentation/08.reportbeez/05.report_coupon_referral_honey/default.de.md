@@ -10,7 +10,6 @@ publish_date: 16-10-2012
 # unpublish_date: 16-10-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -39,14 +38,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez-results/flows-newsletters"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Flows & Newsletter](/mailbeez-results/flows-newsletters) Ergebnisse verschiedener Kampagnen vergleichen. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Eine Käuferin hat deinen Shop weiterempfohlen. Ihr Freund hat bestellt, doch die erwartete Prämie fehlt. Verfolge eine Empfehlung von der Einladung über die Bestellung des Freundes bis zur Prämie.
-
-Fehlt eine erwartete Bestellung, vergleiche ihren Status mit den Bedingungen in [Neukunden-Gewinnungssystem "ReferralHoney"](/mailbeez/coupon_referral_honey).
-
-Ist die Einladung erfasst, aber die Prämie fehlt? Schaue nach, ob die Bestellung des Freundes schon den nötigen Status erreicht hat.

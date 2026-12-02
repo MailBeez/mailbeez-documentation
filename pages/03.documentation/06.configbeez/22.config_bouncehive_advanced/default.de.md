@@ -16,7 +16,6 @@ publish_date: 26-03-2012
 # unpublish_date: 26-03-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -54,29 +53,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/sending-status"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Versand & Status](/sending-status) eine einzelne Zustellung prüfen. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Ein Postfach ist voll, eine andere Adresse existiert nicht mehr. Beide E-Mails kommen zurück. Die Rückmeldung des Mailservers hilft dir, sie auseinanderzuhalten. Verschickt der Shop E-Mails per SMTP mit PHPMailer, kann BounceHive Rückläufer aus einem eigenen IMAP-Postfach lesen. Die Verarbeitung unterscheidet dauerhafte Ablehnungen und vorübergehende Verzögerungen. MailBeez.Email verarbeitet Zustellereignisse separat.
-
-Prüfe die Art des Fehlers, bevor du über eine Adresse entscheidest. Ein volles Postfach und eine dauerhaft unbekannte Adresse müssen unterschiedlich behandelt werden.
-
-## Rückläuferpostfach verbinden
-
-1. Nutze die MailBeez-Versandmethode **SMTP (PHPMailer)** und ein separates Postfach, das dein Shopserver per IMAP erreichen kann. Das historische Gmail-Beispiel verwendete IMAP über SSL mit `imap.gmail.com`, Port `993`. Prüfe die Zugangsvorgaben deines Anbieters.
-2. Setze den technischen Absender für den Versand auf das Rückläuferpostfach. Kundenantworten gehen weiterhin an die sichtbare Absender- oder Antwortadresse. BounceHive benötigt Zugriff auf den Posteingang und die konfigurierten Ordner für dauerhafte, vorübergehende und sonstige Rückmeldungen.
-3. Starte die Verarbeitung und prüfe, wohin die Nachrichten verschoben wurden. Ältere Rückläufer kannst du nachträglich in den Posteingang dieses Postfachs verschieben. Verursacht ein langsamer Mailserver Zeitüberschreitungen, nutze anstelle des regulären MailHive-Laufs die eigene Cronjob-URL des Moduls.
-
-## Was die Rückmeldung für den Versand bedeutet
-
-- **Hard Bounce**<br>
-  Eine unbekannte oder ungültige Adresse wird sofort gesperrt.
-- **Soft Bounce**<br>
-  Bei einem vorübergehenden Fehler, etwa einem vollen Postfach, wartet MailBeez die eingestellte Anzahl Tage bis zum nächsten Versuch. Wiederholte Soft Bounces können den eingestellten Schwellenwert für einen Hard Bounce erreichen.
-- **Transient Bounce**<br>
-  Der empfangende Server versucht die Zustellung weiterhin. BounceHive setzt für diese Nachricht keine Sperre.
-
-Für eine Sperre müssen Kundennummer und E-Mail-Adresse übereinstimmen. Ersetzt der Kunde die ungültige Adresse, gilt die Sperre der alten Adresse nicht für die neue.

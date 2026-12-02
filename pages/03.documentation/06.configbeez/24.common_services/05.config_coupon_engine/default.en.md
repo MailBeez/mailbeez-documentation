@@ -50,22 +50,3 @@ Each coupon generated from the template carries its description. See [Coupon exp
 Use a template such as `template_birthday` for the discount and restrictions. Set the validity for the campaign step, for example 14 days from sending. A simulation can create a real, redeemable code.
 
 Check its value and expiry with your test address. A shop with many existing codes may need a longer code length to avoid repeated attempts to generate a unique code.
-
-## Identify an older osCommerce coupon system
-
-Check the table constants defined by the installed add-on before selecting a coupon system.
-
-| Addon | Characteristic table constants |
-| --- | --- |
-| CCGV | `TABLE_COUPONS`, `TABLE_COUPON_REDEEM_TRACK` |
-| Discount Coupon Codes | `TABLE_DISCOUNT_COUPONS`, `TABLE_DISCOUNT_COUPONS_TO_ORDERS` |
-| Discount Codes | `TABLE_DISCOUNT_CODES`, `TABLE_CUSTOMERS_TO_DISCOUNT_CODES` |
-
-The historical **Discount Codes BS** fork omitted the constants. If your installation uses that fork and these definitions are missing, put the following in `/mailhive/common/local/dc.php`. Match the names to the actual tables in your shop.
-
-```php
-<?php
-define('TABLE_DISCOUNT_CODES', 'discount_codes');
-define('TABLE_CUSTOMERS_TO_DISCOUNT_CODES', 'customers_to_discount_codes');
-define('FILENAME_DISCOUNT_CODES', 'discount_codes.php');
-```

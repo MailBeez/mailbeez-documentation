@@ -10,7 +10,6 @@ publish_date: 23-08-2011
 # unpublish_date: 23-08-2011
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -35,10 +34,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez"
 ---
-
-[doc-callout type="note" title="Früheres Modulkonzept"]
-Für einen aktuellen Shop wählst du den Flow unter [Automatisierung](/mailbeez). [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Wer immer wieder dieselbe Marke kauft, möchte vielleicht erfahren, wenn neue Produkte dieser Marke eintreffen. Das war die Idee hinter Brand Fans. Die Käufer sollten die Neuigkeiten per E-Mail erhalten. Für die Auswahl sollte entweder die Zahl unterschiedlicher Produkte oder die gekaufte Stückzahl zählen. Zwischen den E-Mails sollte ein Mindestabstand liegen.

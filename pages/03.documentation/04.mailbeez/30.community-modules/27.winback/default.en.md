@@ -4,5 +4,5 @@ slug: winback
 published: true
 visible: false
 routable: false
-redirect: "/v4/mailbeez/community-modules/winback"
+redirect: "/mailbeez/winback_advanced"
 ---

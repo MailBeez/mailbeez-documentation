@@ -36,11 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-[doc-callout type="note" title="Earlier MailBeez versions"]
-[Browse the legacy reference](/legacy).
-[/doc-callout]
-
-The updater introduced in version 3.0 can replace locally modified Core files. Before starting, record the installed version and save a separate copy of any local changes. You can then compare them with the updated files.
+The updater can replace locally modified Core files. Before starting, record the installed version and save a separate copy of any local changes. You can then compare them with the updated files.
 
 ## Update from a notification
 
@@ -48,7 +44,6 @@ The updater introduced in version 3.0 can replace locally modified Core files. B
 2. The tool checks the server, downloads the package and checks that it can write every required file. Resolve any permission errors before continuing.
 3. Let it back up `/mailhive` and write the new files. Return to the administration and check the update notification.
 
-If the backup stalls on a release before 3.3.4, remove only files beginning with `appcache_` from `/mailhive/common/templates_c` and retry. From 3.3.4 the updater clears these cache files itself.
 
 ## Start the updater manually
 

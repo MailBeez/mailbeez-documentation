@@ -14,7 +14,6 @@ publish_date: 13-05-2014
 # unpublish_date: 13-05-2014
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -44,14 +43,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez/shoprating_advanced"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Um Bewertungen im eigenen Shop bitten](/mailbeez/shoprating_advanced) Einladungen zur Shopbewertung einrichten. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-„War deine Bestellung gut verpackt?“ ist eine Frage, die ein Käufer direkt nach der Lieferung beantworten kann. Mit dem früheren einfachen Modul fragst du nach der Erfahrung mit dem Einkauf. Richte die Shopbewertungsseite ein und öffne sie über eine Testeinladung, bevor du das Modul aktivierst.
-
-Frage nach etwas, das die gesamte Bestellung betrifft, etwa nach der Verpackung. So kannst du die Rückmeldung später dem Einkaufserlebnis zuordnen.
-
-Wähle den Bestellstatus, der die Einladung auslöst. Plane genügend Zeit für die Lieferung ein, damit Käufer den gesamten Einkauf bewerten können.

@@ -61,6 +61,4 @@ A revision number identifies a particular build within a release. Check it befor
 2. Merge the package into the matching shop directories. Check `products_reviews_write.php` for review autologin, `inc/csrf_token.inc.php` for CSRF handling and `inc/xtc_update_whos_online.inc.php` for the exclusion of MailBeez requests. Packages before 2.0.3.0 also change `admin/includes/column_left.php` for the menu entry.
 3. In **Administration → Partner Modules → MailBeez**, activate the integration and complete the MailBeez installation.
 
-[plugin:content-inject](/content_blocks/run_installer)
-
-[Earlier versions and shop modules](/legacy)
+Follow the steps in the installer. Once installation finishes, open MailBeez in your shop administration.

@@ -10,7 +10,6 @@ date: 31-08-2011
 published: true
 publish_date: 31-08-2011
 template: docs
-visible: true
 summary:
     enabled: true
     format: short
@@ -29,22 +28,7 @@ author:
     name: admin
 metadata:
     author: admin
+visible: false
+routable: false
+redirect: "/app-system"
 ---
-
-[doc-callout type="note" title="Earlier module settings"]
-For settings in the current app, start with [System](/app-system). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-<span id="social-sharing-links-in-e"></span>A shopper spots something in your email that they’d like to share with a friend. Add a sharing link to each product in an older email template. The module built links for the networks configured at the time, including Facebook, Twitter and Google+. Test the destination you still use.
-
-Open a sharing link for one recognizable product. The page or sharing dialog should identify that item so a recipient can tell what they are about to share.
-
-Responsive templates generally omitted the sharing block. To add the small version, place the placeholder inside the existing product loop. It needs the current product to build the link.
-
-```smarty
-{section name=product loop=$products max=$max_products}
-   {$products[product].social_tiny}
-{/section}
-```
-
-![Sharing links below a product](Screen_social_email.en.jpg?resize=582)

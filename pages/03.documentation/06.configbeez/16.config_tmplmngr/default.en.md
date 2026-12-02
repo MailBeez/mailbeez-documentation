@@ -7,7 +7,6 @@ publish_date: '30-06-2011 00:00'
 metadata:
     author: admin
 slug: config_tmplmngr
-visible: true
 template: docs
 taxonomy:
     category:
@@ -44,19 +43,7 @@ module:
     author: MailBeez.com
 author:
     name: admin
+visible: false
+routable: false
+redirect: "/content/main-templates"
 ---
-
-[doc-callout type="note" title="Earlier MailBeez versions"]
-To change the shared email layout in V5, open [Main Templates](/content/main-templates). [Browse the legacy reference](/legacy).[/doc-callout]
-
-The earlier visual editor lets you edit a layout shared by several campaigns. Save a named copy before editing so you can restore the original layout.
-
-[doc-example]
-Your birthday greeting and review invitation use the same layout. Replace the logo once, then preview both messages to see how it fits.
-[/doc-example]
-
-Preview two campaigns that use the same layout, ideally one with a short message and one with a long product name. A layout change must accommodate both.
-
-1. <span id="features"></span>Open the template and edit its blocks. The manager imports module `.tpl` files and stores the editable templates in the shop database. Use **Nerd-Mode** if you need to edit the source.
-2. Check the mobile previews, the HTML version and the plain-text version. MailBeez normally builds the text from the HTML. For custom module text, the main template also needs its own text version.
-3. Send a test email. If needed, restore your saved template or the supplied default. For language-specific copies, see [Multilanguage Extension with Template Manager](/configbeez/config_tmplmngr_lng).

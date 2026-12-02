@@ -5,7 +5,6 @@ module_subtitle: "Select which modules run using tags from Profiling Engine"
 slug: filterbeez_check_profile
 published: true
 template: docs
-visible: true
 summary:
     enabled: true
     format: short
@@ -25,12 +24,7 @@ author:
     name: admin
 metadata:
     author: admin
+visible: false
+routable: false
+redirect: "/contacts/lists-segments"
 ---
-
-[doc-callout type="note" title="Earlier MailBeez versions"]
-To build an audience for a mailing in V5, open [Lists and Segments](/contacts/lists-segments). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-To limit an older module to particular customers or orders, this filter checked the tags assigned by [Profiling Engine](/configbeez/common_services/config_profiling_engine). For example, a rule could exclude orders tagged for a particular product from a reminder. Check which development version is installed before depending on it.
-
-Write out the audience in ordinary words before interpreting a tag rule, for example customers who bought one range of products but have never bought another.

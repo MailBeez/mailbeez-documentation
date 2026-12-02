@@ -29,6 +29,18 @@ Open **Campaigns → Automations → Custom Flows → New Automation** and selec
 
 Review the audience, email and timing before activation. Check whether the same buyers already get a maintenance email about that filter. If they do, add the link to that email so one message covers both needs.
 
+## 30 days before a birthday
+
+A birthday filter lets a Custom Flow reach customers when their next birthday is exactly 30 days away. MailBeez needs a date of birth in the customer profile.
+
+[doc-example]
+Your chocolate shop makes pralines to order for birthday parties. A month ahead, customers still have time to choose flavours and agree on quantities with your team. Link to the selection and tell customers when to place their order.
+[/doc-example]
+
+1. In **Contacts → Lists and Segments**, create an audience with **Customers with Optin** as the source. Set both the minimum and maximum birthday range to **30 days**.
+2. Select this audience in **Campaigns → Automations → Custom Flows → New Automation**. Schedule the first email without an additional delay and set the flow to run every day.
+3. Check the audience with two subscribed test customers. If one birthday is 30 days away and the other is 31 days away, only the first customer should be on today’s list.
+
 ## Examples to try
 
 For a refill or a spare part, start with what the customer bought. For a reminder about an unfinished order, use **Abandoned Carts** and select the product still in the cart.

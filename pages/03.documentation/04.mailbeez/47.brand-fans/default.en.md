@@ -10,7 +10,6 @@ publish_date: 23-08-2011
 # unpublish_date: 23-08-2011
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -35,12 +34,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez"
 ---
-
-[doc-callout type="note" title="Earlier module proposal"]
-Choose a flow for a current shop under [Automations](/mailbeez). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-If someone keeps coming back for the same brand, they might like a note when it releases something new. That was the idea behind the Brand Fans proposal. It defined repeat buying by the number of different products or units purchased from that brand and proposed an interval between updates. The available material documents the design stage only.
-
-The proposal makes a distinction between buying a brand once and showing repeated interest in it. Keep that distinction in mind when interpreting the older design notes.

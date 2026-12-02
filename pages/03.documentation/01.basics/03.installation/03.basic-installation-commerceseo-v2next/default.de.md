@@ -9,7 +9,6 @@ publish_date: 23-01-2014
 # unpublish_date: 23-01-2014
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -34,42 +33,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/grundlagen/installation"
 ---
-
-[doc-callout type="note" title="Installation für frühere Shopversionen"]
-Verwende das Installationspaket für Commerce:SEO V2Next 2.4.x CE. Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-MailBeez legt eigene Tabellen an.
-
-Entscheide vor der Dateiänderung, wie du das Adminmenü ergänzen möchtest. Das Menü-Add-on ist hilfreich, wenn Shopupdates deine Anpassungen regelmäßig überschreiben.
-
-[plugin:content-inject](/content_blocks/download_installer)
-
-## Shopdateien übertragen
-
-<span id="schritt-1-die-neuen-datei"></span>Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
-
-## Eintrag im Adminmenü anlegen
-
-<span id="schritt-2-menue-eintrag-a"></span><span id="option-1-menue-eintrag-ha"></span><span id="option-2-admin-menue-eint"></span>Alternativ kannst du den Eintrag mit dem Admin-Menü-Addon von Commerce:SEO updatesicher anlegen.
-
-Öffne `admin/includes/column_top.php` im Shopverzeichnis. Ein Shopupdate kann eine manuelle Menüänderung überschreiben.
-
-Suche in der Datei nach folgendem Ausschnitt.
-
-```text
-<!-- Gutscheine -->
-```
-
-Füge unmittelbar vor dieser Zeile den folgenden Eintrag ein.
-
-```html
-<li><a href="mailbeez.php">MailBeez</a></li>
-```
-
-## Zugriff vergeben
-
-<span id="schritt-3-zugriffsrechte-"></span>Rufe auf der Shopdomain einmal `/mailhive.php` auf. Dadurch erhält der Hauptadministrator Zugriff. Weitere Berechtigungen vergibst du einzeln in der Shopverwaltung.
-
-[plugin:content-inject](/content_blocks/run_installer)

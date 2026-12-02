@@ -8,7 +8,6 @@ published: true
 publish_date: 15-12-2016
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -22,17 +21,8 @@ module:
     category: [filterbeez]
     compatiblity: [comp_zencart]
     pro: 'pro'
-    cert: 'true'      
-
-
+    cert: 'true'
+visible: false
+routable: false
+redirect: "/extensions/addons"
 ---
-
-[doc-callout type="note" title="Earlier filter"]
-For the filters you can configure in V5, open [Add-ons](/extensions/addons). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-<span id="ensure-non-approved-custo"></span>A new trade account in your Zen Cart shop is waiting for approval. Should campaign emails wait until the account is approved too? In the earlier Zen Cart integration, enable this filter when MailBeez messages should go only to customers whose authorization status is `approved`.
-
-Check a customer with that status and a second customer awaiting approval before enabling the campaign.
-
-Use an account whose authorization state you know. It gives you a reference for checking how the historical Zen Cart filter treats an otherwise eligible recipient.

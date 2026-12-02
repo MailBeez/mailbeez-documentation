@@ -13,7 +13,6 @@ publish_date: 18-10-2012
 # unpublish_date: 18-10-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -43,14 +42,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/content/template-fields"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-Hier stellst du die Darstellung einer Produktliste im früheren Vorlagensystem ein. Suchst du die verfügbaren Produktdaten für eine V5-E-Mail, öffne die [Platzhalterübersicht](/content/template-fields). [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-<span id="darstellung-von-produkten"></span>Lege im Listen-Dienst fest, wie viele Produktbilder und Spalten eine E-Mail zeigt. Dafür muss das Modul den Listen-Dienst nutzen und seine Produktlistenvorlage die Einstellungen unterstützen.
-
-Öffne die Vorschau für eine Bestellung mit mehreren Artikeln. Ist ein langer Produktname noch lesbar? Sieht die letzte Zeile auch dann gut aus, wenn sie nur ein Produkt enthält?
-
-Ändert sich die Spaltenzahl in der Vorschau nicht, prüfe, welche Produktlistenvorlage die Kampagne verwendet.

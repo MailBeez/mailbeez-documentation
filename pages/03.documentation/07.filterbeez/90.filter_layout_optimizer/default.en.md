@@ -14,7 +14,6 @@ publish_date: 14-02-2012
 # unpublish_date: 14-02-2012
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -39,10 +38,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/basics/responsive-emails"
 ---
-
-[doc-callout type="note" title="Earlier MailBeez versions"]
-To see how a message reads on a phone, follow the [responsive email guide](/basics/responsive-emails). This reference covers the older Layout Optimizer. [Legacy reference](/legacy).
-[/doc-callout]
-
-If an old installation lists the Layout Optimizer, check the framework version before reinstalling the filter. Its layout function moved into the framework. Use [Responsive Emails with MailBeez](/basics/responsive-emails) to test the resulting email.

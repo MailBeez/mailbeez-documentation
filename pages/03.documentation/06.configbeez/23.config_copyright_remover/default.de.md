@@ -14,7 +14,6 @@ publish_date: 09-09-2011
 # unpublish_date: 09-09-2011
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -52,12 +51,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/app-system"
 ---
-
-[doc-callout type="note" title="Frühere Moduleinstellungen"]
-Einstellungen in der aktuellen App findest du unter [System](/app-system). [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Möchtest du wissen, warum eine Community-E-Mail einen MailBeez-Hinweis in der Fußzeile trägt? Schaue zuerst nach, welche Ausgabe die Nachricht erzeugt hat. Das frühere Zertifikat entfernte den Hinweis bei den dafür vorgesehenen Community-Nachrichten. Profi-Vorlagen enthielten ihn bereits nicht.
-
-Öffne eine zugestellte E-Mail und vergleiche ihre Fußzeile mit der Vorlage desselben Moduls. Steht der Hinweis auch dort, prüfe das Zertifikat des Shops.

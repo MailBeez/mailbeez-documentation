@@ -42,12 +42,6 @@ metadata:
 
 Öffne dieselbe Nachricht auch mit abgeschalteten Bildern. Erkennst du dann noch das Angebot und den Link, der zurück in den Shop führt?
 
-{{ page.find('/images').media['responsive.png'].html }}
-
 1. <span id="mailbeez-kann-responsive-"></span>Prüfe die Vorschau in Desktop- und Mobilbreite. Achte darauf, wie Spalten umbrechen, ob das Bild mitskaliert und ob sich der wichtigste Link gut antippen lässt.
 2. <span id="mobile-endgeraete-welche-"></span>Schicke dir eine Test-E-Mail und öffne sie in einem E-Mail-Programm deiner Kunden. Manche Programme zeigen auch auf dem Smartphone das Desktop-Layout.
 3. Ragt ein Bild über den Rand hinaus, prüfe seine Breitenangabe in der Vorlage. Ersetze lange sichtbare URLs durch kurze, aussagekräftige Linktexte. Kontrolliere Vorschau und Test-E-Mail erneut.
-
-Die [Referenz für ältere Versionen](/legacy) beschreibt Unterschiede zwischen damaligen E-Mail-Programmen. Die frühere Vorlage passte sich etwa in der mitgelieferten E-Mail-App von Android 4.x an den Bildschirm an. Auf dem Galaxy S4 konnte die App dagegen das Desktop-Layout anzeigen.
-
-Testergebnisse zu älteren Vorlagen findest du unter [E-Mail-Designelemente](/grundlagen/email-design-elements). Den früheren Editor beschreibt [Responsive Template Manager](/configbeez/config_tmplmngr).

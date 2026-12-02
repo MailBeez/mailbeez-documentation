@@ -6,7 +6,6 @@ date: 28-06-2018
 published: true
 publish_date: 28-06-2018
 template: chapter
-visible: true
 summary:
     enabled: true
     format: short
@@ -31,8 +30,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/contacts/signup-confirmation"
 ---
-
-If an older storefront still has a SiteBeez signup widget, use this reference to identify what was embedded there. To add or test the current newsletter form, use [Embed a signup form](/contacts/signup-confirmation#signup-form).
-
-Find the page where the widget appears, such as the footer of a category page. That gives you a concrete place to check after changing its configuration.

@@ -10,7 +10,6 @@ publish_date: 09-06-2010
 # unpublish_date: 09-06-2010
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -48,12 +47,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/changelog"
 ---
-
-[doc-callout type="note" title="Earlier campaign module"]
-To find what changed in a particular release, open the [changelog](/changelog). The earlier module described here sent notices by email. [Legacy reference](/legacy).
-[/doc-callout]
-
-When you maintain an older shop, an update notice can save you a trip to the release list. The module emails you when the older update service identifies a new version or module. If no notice arrives, check that scheduled processing runs and that the configured notification address receives email.
-
-Record the installed version when reviewing an update notice. It gives you the starting point for finding relevant changes in the release notes.

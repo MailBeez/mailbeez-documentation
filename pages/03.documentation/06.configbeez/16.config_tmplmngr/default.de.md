@@ -13,7 +13,6 @@ publish_date: 30-06-2011
 # unpublish_date: 30-06-2011
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -51,19 +50,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/content/main-templates"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen E-Mail-Rahmen ändern. [Zur Referenz für ältere Versionen](/legacy).[/doc-callout]
-
-Mit dem früheren visuellen Editor bearbeitest du das gemeinsame Layout mehrerer Kampagnen. Speichere vor einer Änderung eine Kopie unter einem eigenen Namen, damit du das bisherige Layout wiederherstellen kannst.
-
-[doc-example]
-Du möchtest im Geburtstagsgruß und in der Bewertungseinladung dasselbe neue Logo zeigen. Beide verwenden das gleiche Layout. Du ersetzt das Logo einmal und prüfst das Ergebnis in beiden Nachrichten.
-[/doc-example]
-
-Prüfe zwei Kampagnen mit demselben Layout, am besten eine kurze Nachricht und eine mit langem Produktnamen. Die Layoutänderung sollte für beide funktionieren.
-
-1. <span id="funktionen"></span>Öffne die Vorlage und bearbeite ihre Elemente. Die Verwaltung importiert `.tpl`-Dateien der Module und speichert die bearbeitbaren Vorlagen in der Shopdatenbank. Im **Nerd-Mode** kannst du den Quelltext anpassen.
-2. Prüfe die mobile Vorschau sowie HTML- und Textfassung. MailBeez erzeugt den Text normalerweise aus dem HTML. Für einen eigenen Modultext braucht auch die Hauptvorlage eine eigene Textfassung.
-3. Sende eine Test-E-Mail. Bei Bedarf lade die gespeicherte Kopie oder die Standardvorlage. Für sprachabhängige Fassungen siehe [Erweiterung für Mehrsprachigkeit](/configbeez/config_tmplmngr_lng).

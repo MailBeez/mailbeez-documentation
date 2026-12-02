@@ -10,7 +10,6 @@ publish_date: 08-04-2011
 # unpublish_date: 08-04-2011
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -48,12 +47,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/configbeez/config_spamcompliance_advanced"
 ---
-
-[doc-callout type="note" title="Earlier MailBeez versions"]
-If a V5 campaign skips an address because of its subscription status, check the [anti-spam and consent settings](/configbeez/config_spamcompliance_advanced). The standalone filter below belongs to older installations. [Legacy reference](/legacy).
-[/doc-callout]
-
-For MailBeez 2.6 and later, check the framework’s subscription settings when investigating a recipient exclusion. Older installations used a separate filter for this check. In V5, see [Anti-Spam & Consent](/configbeez/config_spamcompliance_advanced).
-
-Use a recipient whose subscription status you know when comparing versions. That makes it easier to identify which subscription check excluded the address.

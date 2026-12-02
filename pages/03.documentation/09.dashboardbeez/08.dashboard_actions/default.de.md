@@ -10,7 +10,6 @@ publish_date: 17-10-2012
 # unpublish_date: 17-10-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -35,10 +34,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/dashboard"
 ---
-
-[doc-callout type="note" title="Früheres Dashboard-Widget"]
-Die aktuelle Ansicht findest du in der [V5-Anleitung zum Dashboard](/dashboard). [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Suchst du aus dem früheren Dashboard heraus ein Modul oder seinen Bericht? Die Verknüpfungen bringen dich direkt dorthin, ebenso zu Filtern und Einstellungen. In V5 findest du Kampagnen unter [Automatisierung](/mailbeez) und Filter unter [Zusatzmodule](/extensions/zusatzmodule).

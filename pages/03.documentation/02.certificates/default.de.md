@@ -2,7 +2,6 @@
 # http://learn.getgrav.org/content/headers
 title: Zertifikate
 slug: certificates
-visible: false
 # menu: Zertifikate
 date: 08-10-2011
 published: true
@@ -10,7 +9,6 @@ publish_date: 08-10-2011
 # unpublish_date: 08-10-2011
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -35,16 +33,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-[Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Ziehst du mit dem Shop auf eine andere Domain um, lohnt sich vorab ein Blick auf das Zertifikat. Ein Zertifikat für ein früheres Premium-Modul gilt für genau eine Domain. Verwende bei der Bestellung den Hostnamen, den MailBeez im betreffenden Shop anzeigt.
-
-1. Öffne in diesem Shop **MailBeez → Über MailBeez** und suche unten im rot umrandeten Feld **Domain for Certification:** den Hostnamen.
-2. Übernimm den Hostnamen einschließlich einer angezeigten Subdomain in die Bestellung.
-3. <span id="zertifikate-fuer-test-ser"></span>Nutzt du zusätzlich einen Testshop, lies dessen Domain dort auf dieselbe Weise ab und trage sie im Feld für den Testserver ein. Andernfalls bleibt das Feld leer.
-
-Beim damaligen Bestellverfahren war das Testzertifikat kostenlos. Es wurde manuell geprüft, üblicherweise innerhalb von 24 Stunden.

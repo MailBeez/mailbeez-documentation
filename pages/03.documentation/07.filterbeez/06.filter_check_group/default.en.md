@@ -66,4 +66,4 @@ Choose a retail and a wholesale account with otherwise similar orders. Only the 
 
 [/doc-steps]
 
-The shop must provide customer groups. Earlier versions list Zen Cart, CRE Loaded B2B, xt:Commerce, xtc-Modified and Gambio GX.
+The shop must provide customer groups.

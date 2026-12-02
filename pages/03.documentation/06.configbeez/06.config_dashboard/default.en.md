@@ -9,7 +9,6 @@ publish_date: 26-03-2012
 # unpublish_date: 26-03-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -24,12 +23,7 @@ author:
     name: admin
 metadata:
     author: admin
+visible: false
+routable: false
+redirect: "/dashboard"
 ---
-
-[doc-callout type="note" title="Earlier module settings"]
-To investigate a figure on today’s dashboard, use the [V5 dashboard guide](/dashboard) to find its report. These settings apply to the older widgets. [Legacy reference](/legacy).
-[/doc-callout]
-
-If a widget is missing from an older dashboard, open its dashboard configuration and check the selected widgets. Open the dashboard again to verify the selection. For the list of historical widgets, see [Earlier dashboard widgets](/dashboardbeez).
-
-Compare the widget list with the dashboard in the same installation. That helps distinguish a widget hidden by a setting from one the shop has never installed.

@@ -10,7 +10,6 @@ publish_date: 02-08-2011
 # unpublish_date: 02-08-2011
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -33,17 +32,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez-results/flows-newsletters"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Flows & Newsletter](/mailbeez-results/flows-newsletters) Ergebnisse verschiedener Kampagnen vergleichen. [Zur Referenz für ältere Versionen](/legacy).[/doc-callout]
-
-Das frühere Dashboard zeigt den Anteil der angeschriebenen Käufer, die anschließend eine Produktbewertung abgegeben haben. Für diesen Anteil kannst du einen Zielwert festlegen.
-
-[doc-example]
-Von 50 angeschriebenen Käufern haben fünf eine Bewertung abgegeben. Das entspricht einer Rücklaufquote von 10 %.
-[/doc-example]
-
-Vergleiche den angezeigten Anteil mit diesem Ziel. Den Zeitpunkt der Anfrage änderst du im Bewertungsmodul.
-
-Prüfe vor der Einordnung, wie viele Käufer eingeladen wurden. Bei wenigen Empfängern kann schon eine einzelne Bewertung die Anzeige deutlich verändern.

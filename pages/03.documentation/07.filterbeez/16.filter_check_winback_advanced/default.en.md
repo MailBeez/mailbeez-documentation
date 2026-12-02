@@ -10,7 +10,6 @@ publish_date: 16-10-2012
 # unpublish_date: 16-10-2012
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -39,14 +38,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez/winback_advanced"
 ---
-
-[doc-callout type="note" title="Earlier MailBeez versions"]
-To set up winback reminders in V5, open [Win back inactive customers](/mailbeez/winback_advanced). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-<span id="don-t-duplicate-your-emai"></span>Someone who recently received a winback email shouldn’t start the same sequence again just because you changed editions. If you moved from the simple module to the advanced edition, use this historical filter to check the earlier sending history and opt-outs.
-
-A customer may still be inactive after receiving an earlier winback email. Their past send record matters when deciding whether the newer module should contact them again.
-
-A shop that started with the advanced edition has no simple-module history to check.

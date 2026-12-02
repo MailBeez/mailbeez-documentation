@@ -27,24 +27,6 @@ Schreibe ans Formular, welche E-Mails du verschickst und wie oft. Für eine Rös
 3. Kopiere unter **Site Signup Integration** das JavaScript für deinen Shop. Füge es auf der Shopseite ein, auf der das Formular erscheinen soll.
 4. Melde dich mit einer Testadresse an und folge dem Bestätigungslink. Probiere das für Interessenten und für Kunden aus, wenn dein Shop beide Anmeldewege nutzt.
 
-### Ältere SiteBeez-Widgets
-
-Für einen direkten Link zum Formular hängst du diesen Pfad an die Basis-URL deines Shops an.
-
-[codesh lang="text" title="Formular-URL" wrap="true"]
-mailhive.php?m=mb_newsletter&ma=signup
-[/codesh]
-
-Um Newsletter-Themen vorzubelegen, hänge `&topics=3,9` an. Ersetze die Beispielwerte durch die IDs deiner Themen.
-
-Wenn dein Widget die Einstellung `custom_code` verwendet, öffnet diese HTML-Schaltfläche das Anmeldeformular.
-
-[codesh lang="html" title="Schaltfläche zur Anmeldung" wrap="true"]
-<button type="button"
-  data-sitebeez-trigger="custom_code">
-  Newsletter abonnieren
-</button>
-[/codesh]
 
 ## Anleitung
 

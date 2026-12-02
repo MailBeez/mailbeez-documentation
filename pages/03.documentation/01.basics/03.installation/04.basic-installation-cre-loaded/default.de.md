@@ -2,36 +2,12 @@
 title: "CRE Loaded"
 slug: basic-installation-cre-loaded
 template: docs
-visible: true
 published: true
 taxonomy:
     migration_status: done
     category: [docs]
     tag: [ftp]
+visible: false
+routable: false
+redirect: "/grundlagen/installation"
 ---
-
-[doc-callout type="note" title="Installation für frühere Shopversionen"]
-Verwende das Installationspaket für CRE Loaded PCI CE 6.4.1a. Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Für dieses frühere Paket war PHP ab 5.3 angegeben.
-
-[plugin:content-inject](/content_blocks/download_installer)
-
-## Shopdateien übertragen
-
-Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
-
-Übertrage die Integrationsdateien aus `extras_creloaded` an diese Stellen im Shop.
-
-```text
-admin/includes/runtime/applicationtop/MAILBEEZ_applicationtop_bottom.php  
-admin/includes/runtime/marketing/MAILBEE_marketing_boxesbottom.php  
-includes/runtime/applicationtop/MAILBEEZ_applicationtop_bottom.php
-```
-
-## Zugriff in CRE Loaded B2B vergeben
-
-Öffne **Administrator → Menu File Access → Marketing → Insert File**. Wähle `mailbeez.php` und speichere. Prüfe den Eintrag unter **Marketing → MailBeez**.
-
-[plugin:content-inject](/content_blocks/run_installer)

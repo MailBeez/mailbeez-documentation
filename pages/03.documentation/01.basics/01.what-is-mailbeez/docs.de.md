@@ -25,4 +25,4 @@ Schaue vor einer weiteren Aussendung, welche E-Mails derselbe Kunde in dieser Wo
 
 Unter [MailBeez-Ergebnisse](/mailbeez-results) findest du Versandzahlen, Klicks und zugeordnete Bestellungen. Unter [Shop](/shop) siehst du die Entwicklung des gesamten Shops, etwa ob Käufer wiederkommen oder welche Rückmeldungen sie geben.
 
-Der [Schnelleinstieg](/schnelleinstieg) führt dich zur ersten E-Mail. Für ältere Installationen findest du versionsspezifische Anleitungen in der [Referenz für ältere Versionen](/legacy).
+Der [Schnelleinstieg](/schnelleinstieg) führt dich zur ersten E-Mail.

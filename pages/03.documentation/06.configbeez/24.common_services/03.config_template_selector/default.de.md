@@ -13,7 +13,6 @@ publish_date: 18-10-2012
 # unpublish_date: 18-10-2012
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -43,12 +42,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/content/main-templates"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen E-Mail-Rahmen ändern. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Deine Geburtstagspost darf anders aussehen als eine Zahlungserinnerung. Wähle das E-Mail-Design für ein einzelnes älteres Modul. Zur Auswahl stehen die dort installierten Vorlagen. Prüfe vor dem Wechsel, welche Kampagne dieses Modul verwendet.
-
-Brauchen zwei Kampagnen unterschiedliche Gestaltung, prüfe zuerst die Vorlagenauswahl beider Module. Sonst änderst du womöglich ein Design, das beide verwenden.

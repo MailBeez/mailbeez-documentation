@@ -9,7 +9,6 @@ publish_date: 21-10-2019
 # unpublish_date: 26-01-2011
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -34,25 +33,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/grundlagen/installation"
 ---
-
-[doc-callout type="note" title="Installation für frühere Shopversionen"]
-Verwende das Installationspaket für osCommerce CE Phoenix. Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-[plugin:content-inject](/content_blocks/download_installer)
-
-## Shopdateien übertragen
-
-<span id="schritt-1-neue-dateien"></span>Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
-
-## Adminmenü und Hook anbinden
-
-<span id="schritt-2-integration-mit"></span>Kopiere jede Paketdatei an den Shop-Pfad in derselben Zeile.
-
-```text
-extra files/extras_osc_233x/admin/includes/boxes/customers_mailbeez.php → admin/includes/boxes/customers_mailbeez.php
-extra files/extras_osc_phoenix_V1/includes/hooks/admin/siteWide/beezdesk.php → includes/hooks/admin/siteWide/beezdesk.php
-```
-
-[plugin:content-inject](/content_blocks/run_installer)

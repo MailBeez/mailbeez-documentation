@@ -2,43 +2,12 @@
 title: "Digistore 4.1"
 slug: digistore-2
 template: docs
-visible: false
 published: true
 taxonomy:
     migration_status: done
     category: [docs]
     tag: [ftp]
+visible: false
+routable: false
+redirect: "/grundlagen/installation"
 ---
-
-[doc-callout type="note" title="Installation für frühere Shopversionen"]
-Verwende das Installationspaket für DigiStore 4.1. Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Für dieses frühere Paket war PHP ab 5.3 angegeben. Prüfe vor dem Kopieren, ob deine Version MailBeez bereits enthält.
-
-Gibt es in der Verwaltung bereits einen MailBeez-Eintrag, öffne ihn vor dem Kopieren. Dort erkennst du, wie weit die vorhandene Einrichtung fortgeschritten ist.
-
-[plugin:content-inject](/content_blocks/download_installer)
-
-## Shopdateien übertragen
-
-Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
-
-## MailBeez im E-Mail-Menü eintragen
-
-Öffne `admin/includes/boxes/email.php` im Shopverzeichnis.
-
-Suche in der Datei nach folgendem Ausschnitt.
-
-```text
-'<a href="' . tep_href_link(FILENAME_CONFIGURATION, 'gID=12', 'NONSSL') . '" class="menuBoxContentLink">' . BOX_CONFIGURATION_EMAIL_OPTIONS . '</a>');
-```
-
-Ersetze den gefundenen Eintrag durch den folgenden Code.
-
-```php
-'<a href="' . tep_href_link(FILENAME_CONFIGURATION, 'gID=12', 'NONSSL') . '" class="menuBoxContentLink">' . BOX_CONFIGURATION_EMAIL_OPTIONS . '</a>'.
- '<a href="' . tep_href_link('mailbeez.php', '', 'NONSSL') . '" class="menuBoxContentLink">Mail Beez</a>');
-```
-
-[plugin:content-inject](/content_blocks/run_installer)

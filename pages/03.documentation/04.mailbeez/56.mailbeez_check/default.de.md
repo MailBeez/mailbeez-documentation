@@ -10,7 +10,6 @@ publish_date: 09-06-2010
 # unpublish_date: 09-06-2010
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -38,13 +37,7 @@ author:
     name: admin
 metadata:
     author: admin
-
+visible: false
+routable: false
+redirect: "/changelog"
 ---
-
-[doc-callout type="note" title="Früheres Kampagnenmodul"]
-Die Änderungen jeder Version findest du im [Änderungsprotokoll](/changelog). Das frühere Modul auf dieser Seite verschickte Hinweise per E-Mail. [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Du betreust einen älteren Shop und möchtest erfahren, wann sich ein Update lohnt. Lasse dich vom früheren Updatedienst über neue Module oder Versionen informieren. Bleibt eine erwartete Meldung aus, prüfe die regelmäßige Verarbeitung und das Postfach für Benachrichtigungen.
-
-Notiere beim Lesen des Updatehinweises die installierte Version. Mit dieser Angabe findest du in den Versionshinweisen die Änderungen, die deinen Shop betreffen.

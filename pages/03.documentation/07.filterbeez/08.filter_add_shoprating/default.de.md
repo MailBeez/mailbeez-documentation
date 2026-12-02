@@ -7,7 +7,6 @@ menu: "Shopbewertungen in E-Mails"
 published: true
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -38,25 +37,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/extensions/integrationen"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Externe Dienste](/extensions/integrationen) eine Bewertungsintegration auswählen. [Zur Referenz für ältere Versionen](/legacy).[/doc-callout]
-
-Zeige Bewertungen aus der Integration [Shopbewertungen im eigenen Shop erfassen](/configbeez/config_shopvoting) in E-Mails mit dem früheren Vorlagensystem. Prüfe zuerst, ob Bewertungen vorliegen. Installiere und aktiviere anschließend das Anzeigemodul.
-
-Ein kurzer Kundenkommentar zu Versand oder Service kann vor einem weiteren Kauf helfen. Die Shopbewertung sollte als Rückmeldung zum Einkaufserlebnis erkennbar bleiben.
-
-## Bewertung in die Vorlage einfügen
-
-<span id="installation"></span>Soll die Bewertung nur in einer Kampagne erscheinen, öffne deren Inhaltsvorlage. Für alle E-Mails mit demselben Design öffnest du die gemeinsame Hauptvorlage. Füge den folgenden Platzhalter in die HTML-Fassung ein.
-
-```smarty
-{$content.shoprating.html}
-```
-
-Verwende in der Textfassung den entsprechenden Textplatzhalter.
-
-```smarty
-{$content.shoprating.txt}
-```

@@ -10,7 +10,6 @@ publish_date: 16-10-2012
 # unpublish_date: 16-10-2012
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -39,14 +38,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez/nopurchase_advanced"
 ---
-
-[doc-callout type="note" title="Earlier MailBeez versions"]
-To follow up after registration without a purchase in V5, open [Encourage a first order](/mailbeez/nopurchase_advanced). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-<span id="don-t-duplicate-your-emai"></span>Someone who received a first-order invitation yesterday shouldn’t get another today just because you switched modules. If you moved from the simple module to the advanced edition, use this historical filter to check the earlier sending history and opt-outs.
-
-Check an account that already received a first-purchase invitation before the switch. Its earlier contact history is the reason to use the cross-check during migration.
-
-A shop that started with the advanced edition has no simple-module history to check.

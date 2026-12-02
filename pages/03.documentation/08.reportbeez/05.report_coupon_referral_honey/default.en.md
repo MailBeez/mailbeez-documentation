@@ -10,7 +10,6 @@ publish_date: 16-10-2012
 # unpublish_date: 16-10-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -39,12 +38,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez-results/flows-newsletters"
 ---
-
-[doc-callout type="note" title="Earlier MailBeez versions"]
-To compare results across campaigns in V5, open [Flows & newsletters](/mailbeez-results/flows-newsletters). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-A buyer recommended your shop and their friend placed an order. Now the buyer is asking about a missing reward. Follow a referral from the invitation to the friend’s order and the buyer’s reward. If an expected order is missing, compare its status with the qualifying status set in [Coupon Referral Honey](/mailbeez/coupon_referral_honey).
-
-A shared invitation, a referred order and an earned reward are separate points in the programme. Find the last recorded point before investigating what happened next.

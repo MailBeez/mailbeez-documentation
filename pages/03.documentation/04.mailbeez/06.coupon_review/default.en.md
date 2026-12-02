@@ -9,7 +9,6 @@ date: 21-10-2011
 published: true
 publish_date: 21-10-2011
 template: docs
-visible: true
 summary:
     enabled: true
     format: short
@@ -44,22 +43,7 @@ author:
     name: admin
 metadata:
     author: admin
+visible: false
+routable: false
+redirect: "/content/coupons"
 ---
-
-[doc-callout type="note" title="Earlier MailBeez versions"]
-To look up a generated coupon code in V5, open [Coupons](/content/coupons). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-A buyer took the time to review their new coffee grinder. Once the review reaches your shop, you can thank them with a [personal coupon](/tutorials/creating-template-coupons#personalized-coupons).
-
-1. Set up [Ask for product reviews](/mailbeez/review_advanced) so the review can be recorded.
-2. Choose how many reviews a customer must submit to qualify. Select the coupon offer and check its value.
-3. Preview the reward email and check that the personal code appears with the offer.
-
-## Coupon settings
-
-Choose a coupon template for the reward. If the draft doesn’t show the code, add a coupon block in the email editor. For a simple thank-you, remove the block and any mention of the discount from the subject, preview text and message.
-
-[plugin:content-inject](/content_blocks/pro_coupon)
-
-[plugin:content-inject](/content_blocks/pro_responsive_template)

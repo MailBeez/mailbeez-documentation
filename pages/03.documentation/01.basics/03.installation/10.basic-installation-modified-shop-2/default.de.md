@@ -61,6 +61,4 @@ Vergleiche vor dem Zusammenführen deine Shopdateien mit denen im Paket. Achte b
 2. Führe die Paketdateien mit den entsprechenden Shopverzeichnissen zusammen. Prüfe `products_reviews_write.php` für den Auto-Login zur Produktbewertung, `inc/csrf_token.inc.php` für den CSRF-Schutz und `inc/xtc_update_whos_online.inc.php` für den Ausschluss von MailBeez-Aufrufen. Pakete vor 2.0.3.0 ändern für den Menüeintrag zusätzlich `admin/includes/column_left.php`.
 3. Aktiviere die Anbindung unter **Administration → Partner Module → MailBeez** und schließe die MailBeez-Installation ab.
 
-[plugin:content-inject](/content_blocks/run_installer)
-
-[Ältere Versionen und Shopmodule](/legacy)
+Folge den Schritten im Installationsprogramm. Öffne anschließend MailBeez in deiner Shopverwaltung.

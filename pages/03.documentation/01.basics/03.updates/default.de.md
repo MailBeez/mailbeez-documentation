@@ -35,11 +35,7 @@ metadata:
 #  last_modified: true
 ---
 
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-[Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Das ab Version 3.0 verfügbare Updatewerkzeug kann die Dateien des Grundsystems ersetzen. Notiere vor dem Update die installierte Version und sichere eigene Änderungen separat. So kannst du sie mit den neu installierten Dateien vergleichen.
+Das Updatewerkzeug kann die Dateien des Grundsystems ersetzen. Notiere vor dem Update die installierte Version und sichere eigene Änderungen separat. So kannst du sie mit den neu installierten Dateien vergleichen.
 
 ## Update über eine Benachrichtigung starten
 
@@ -47,7 +43,6 @@ Das ab Version 3.0 verfügbare Updatewerkzeug kann die Dateien des Grundsystems 
 2. Das Werkzeug prüft den Server, lädt das Paket herunter und prüft die Schreibrechte für alle benötigten Dateien. Behebe gemeldete Rechteprobleme, bevor du fortfährst.
 3. Warte, bis das Werkzeug `/mailhive` gesichert und die neuen Dateien geschrieben hat. Öffne die Administration wieder und prüfe den Updatehinweis.
 
-Hängt die Sicherung bei einer Version vor 3.3.4, entferne nur Dateien mit dem Präfix `appcache_` aus `/mailhive/common/templates_c` und starte das Update erneut. Ab 3.3.4 bereinigt das Werkzeug diese Cache-Dateien selbst.
 
 ## Updatewerkzeug direkt öffnen
 

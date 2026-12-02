@@ -9,7 +9,6 @@ publish_date: 26-01-2011
 # unpublish_date: 26-01-2011
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -34,53 +33,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/grundlagen/installation"
 ---
-
-[doc-callout type="note" title="Installation für frühere Shopversionen"]
-Verwende das Installationspaket für osCommerce 2.3.x (ursprüngliche Anleitung für 2.3.1). Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Für dieses frühere Paket war PHP ab 5.3 angegeben.
-
-Vergleiche das Beispiel vor der Änderung mit den installierten 2.3.x-Dateien. Ein angepasstes Adminmenü kann zusätzliche Einträge enthalten, die du beibehalten möchtest.
-
-[plugin:content-inject](/content_blocks/download_installer)
-
-## Shopdateien übertragen
-
-<span id="schritt-1-neue-dateien"></span>Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
-
-## Adminintegration wählen
-
-<span id="schritt-2-menue-eintrag-a"></span><span id="a-admin-plugin"></span>Kopiere ab 2.3.3 das Admin-Plugin aus dem Paket an die entsprechende Stelle im Shop.
-
-```text
-extra_files/extras_osc_233x/admin/includes/boxes/customers_mailbeez.php → admin/includes/boxes/customers_mailbeez.php
-```
-
-<span id="b-code-aenderung"></span>Für den manuellen Menüeintrag bei 2.3.x öffne `admin/includes/boxes/tools.php`.
-
-Suche in der Datei nach folgendem Ausschnitt.
-
-```text
-array(
-        'code' => FILENAME_WHOS_ONLINE,
-        'title' => BOX_TOOLS_WHOS_ONLINE,
-        'link' => tep_href_link(FILENAME_WHOS_ONLINE)
-    )
-```
-
-Füge direkt darunter diesen Eintrag ein.
-
-```php
-// mailbeez
-     ,
-     array(
-         'code' => 'mailbeez.php',
-         'title' => 'MailBeez',
-         'link' => tep_href_link('mailbeez.php')
-     )
-     // - mailbeez
-```
-
-[plugin:content-inject](/content_blocks/run_installer)

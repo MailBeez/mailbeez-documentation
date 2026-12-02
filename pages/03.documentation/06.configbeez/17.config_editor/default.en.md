@@ -8,7 +8,6 @@ routes:
         - /documentation/installation/config/config_editor
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -24,15 +23,7 @@ author:
     name: admin
 metadata:
     author: admin
+visible: false
+routable: false
+redirect: "/content/main-templates"
 ---
-
-[doc-callout type="note" title="Earlier MailBeez versions"]
-To change the shared email layout in V5, open [Main Templates](/content/main-templates). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-Does the image browser take a long time to show the photos you need for a newsletter? Limit the image browser to the folder your email editors actually use. This can shorten the wait when a shop contains many images.
-
-- **Root for image browser**<br>
-  Enter a directory relative to the shop root. Open the browser afterwards and check that the intended images are available.
-- **Mobile Editor View Width**<br>
-  Choose the width used for the editor’s preview. Change it only to a width supported by your template. A preview setting alone does not make a fixed-width design responsive.

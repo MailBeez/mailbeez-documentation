@@ -65,22 +65,3 @@ Jeder aus der Vorlage erzeugte Gutschein übernimmt die Beschreibung. Wie du die
 Nutze eine Vorlage wie `template_birthday` für Rabatt und Einschränkungen. Lege die Gültigkeit im Kampagnenschritt fest, zum Beispiel 14 Tage ab Versand. Bei einer Simulation kann ein echter, einlösbarer Gutscheincode entstehen.
 
 Prüfe mit deiner Testadresse den Wert und das Ablaufdatum. Sind bereits viele Codes vergeben, erleichtern längere Codes die Erzeugung eines eindeutigen Gutscheins.
-
-## Früheres osCommerce-Gutscheinsystem erkennen
-
-Prüfe vor der Auswahl eines Gutscheinsystems die Tabellenkonstanten der installierten Erweiterung.
-
-| Erweiterung | Typische Tabellenkonstanten |
-| --- | --- |
-| CCGV | `TABLE_COUPONS`, `TABLE_COUPON_REDEEM_TRACK` |
-| Discount Coupon Codes | `TABLE_DISCOUNT_COUPONS`, `TABLE_DISCOUNT_COUPONS_TO_ORDERS` |
-| Discount Codes | `TABLE_DISCOUNT_CODES`, `TABLE_CUSTOMERS_TO_DISCOUNT_CODES` |
-
-In der früheren Variante **Discount Codes BS** fehlten die Konstanten. Nutzt dein Shop diese Variante und fehlen die Definitionen, füge den folgenden Code in `/mailhive/common/local/dc.php` ein. Gleiche die Namen mit den tatsächlichen Tabellen deines Shops ab.
-
-```php
-<?php
-define('TABLE_DISCOUNT_CODES', 'discount_codes');
-define('TABLE_CUSTOMERS_TO_DISCOUNT_CODES', 'customers_to_discount_codes');
-define('FILENAME_DISCOUNT_CODES', 'discount_codes.php');
-```

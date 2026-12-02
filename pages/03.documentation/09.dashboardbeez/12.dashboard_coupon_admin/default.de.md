@@ -10,7 +10,6 @@ publish_date: 17-10-2012
 # unpublish_date: 17-10-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -33,14 +32,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/content/coupons"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Gutscheine](/content/coupons) einen erzeugten Gutscheincode nachschlagen. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Ein Käufer fragt, warum sein persönlicher Gutschein gestern nicht funktioniert hat. Bitte den Käufer um den Code aus seiner E-Mail. Gib den ausgegebenen Gutscheincode im früheren Gutschein-Widget ein und öffne den passenden Eintrag.
-
-In V5 findest du den ausgestellten Gutschein unter **Inhalte → Gutscheine → Generierte**. Den Unterschied zwischen Vorlagen und Serien erklärt [Gutscheine](/content/coupons).
-
-Frage nach dem Code, den der Kunde erhalten hat. Der Vorlagenname bezeichnet das Angebot, mit dem ausgestellten Code findest du den einzelnen Gutschein.

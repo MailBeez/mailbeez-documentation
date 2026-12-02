@@ -9,7 +9,6 @@ publish_date: 14-12-2011
 # unpublish_date: 14-12-2011
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -34,10 +33,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/basics/installation"
 ---
-
-[doc-callout type="note" title="Installation for earlier shop releases"]
-WP Online Store was discontinued. The [installation overview](/basics/installation) lists the supported shops. For an existing installation on an older platform, see the [legacy reference](/legacy).
-[/doc-callout]
-
-To identify an existing install, check the shop and package versions before following an archived procedure.

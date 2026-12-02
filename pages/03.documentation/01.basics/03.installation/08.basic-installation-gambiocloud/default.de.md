@@ -38,4 +38,4 @@ metadata:
 
 Öffne anschließend den neuen MailBeez-Menüeintrag. Er startet den Installer direkt in deiner Shopverwaltung.
 
-[plugin:content-inject](/content_blocks/run_installer)
+Folge den Schritten im Installationsprogramm. Öffne anschließend MailBeez in deiner Shopverwaltung.

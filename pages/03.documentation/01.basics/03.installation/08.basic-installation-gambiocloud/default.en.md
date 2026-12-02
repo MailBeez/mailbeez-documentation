@@ -38,4 +38,4 @@ metadata:
 
 After activation, open the new MailBeez menu entry to start the installer in your shop admin.
 
-[plugin:content-inject](/content_blocks/run_installer)
+Follow the steps in the installer. Once installation finishes, open MailBeez in your shop administration.

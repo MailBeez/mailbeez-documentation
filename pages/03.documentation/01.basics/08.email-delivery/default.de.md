@@ -24,7 +24,7 @@ Ein E-Mail-Versanddienst (Email Service Provider, kurz ESP) verschickt Nachricht
 
 Kommen deine Bestellbestätigungen zuverlässig an, kannst du mit **Shop** denselben Versandweg nutzen. Wähle **SMTP**, wenn sich MailBeez direkt mit deinem Versanddienst verbinden soll. Möchte dein Support eine Erinnerung direkt in MailBeez nachverfolgen, eignet sich **MailBeez.Email**.
 
-Im selbst betriebenen Shop richtest du die Verbindung unter [Versandmethode](/configbeez/config_email_engine) ein. Bei einem gehosteten MailBeez-Konto verwaltet MailBeez Services diese Einstellungen. **MailBeez.Email V4** ist eine ältere Anbindung. Für ESP-Meldungen direkt in MailBeez brauchst du die aktuelle Methode **MailBeez.Email**.
+Im selbst betriebenen Shop richtest du die Verbindung unter [Versandmethode](/configbeez/config_email_engine) ein. Bei einem gehosteten MailBeez-Konto verwaltet MailBeez Services diese Einstellungen.
 
 ### Wie Gambio E-Mails beim Versand über Shop archiviert
 

@@ -4,5 +4,5 @@ slug: trustedshops
 published: true
 visible: false
 routable: false
-redirect: "/v4/mailbeez/community-modules/trustedshops"
+redirect: "/mailbeez/trustedshops_advanced"
 ---

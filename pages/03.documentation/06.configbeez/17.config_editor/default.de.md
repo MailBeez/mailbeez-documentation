@@ -8,7 +8,6 @@ routes:
         - /dokumentation/installation/config/config_editor
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -24,15 +23,7 @@ author:
     name: admin
 metadata:
     author: admin
+visible: false
+routable: false
+redirect: "/content/main-templates"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Haupt-Vorlagen](/content/main-templates) den gemeinsamen E-Mail-Rahmen ändern. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Dauert es lange, bis du beim Bearbeiten eines Newsletters das richtige Bild findest? Begrenze die Bildauswahl auf den Ordner, den du für E-Mails nutzt. Bei vielen Shopbildern kann die Auswahl dadurch schneller laden.
-
-- **Ausgangsverzeichnis für Bilderverwaltung**<br>
-  Gib einen Pfad relativ zum Shopverzeichnis ein. Öffne anschließend die Bildverwaltung und prüfe, ob die gewünschten Bilder erreichbar sind.
-- **Mobil-Editor Breiten**<br>
-  Lege die Breiten für die Vorschau fest. Wähle Werte, die deine Vorlage unterstützt. Eine andere Vorschaubreite allein passt ein starres Layout nicht an.

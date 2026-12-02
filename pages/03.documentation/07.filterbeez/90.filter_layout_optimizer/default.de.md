@@ -13,7 +13,6 @@ publish_date: 14-02-2012
 # unpublish_date: 14-02-2012
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -38,10 +37,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/grundlagen/responsive-emails"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-Prüfst du heute die Lesbarkeit einer E-Mail auf dem Handy, folge der [Anleitung für responsive E-Mails](/grundlagen/responsive-emails). Hier geht es um den früheren Layout Optimizer. [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Ist der Layout Optimizer in einer alten Installation aufgeführt, prüfe vor einer Neuinstallation die Version des Grundsystems. Die Layoutfunktion ging in das Grundsystem über. Wie du das Layout einer Testmail prüfst, zeigt [Responsive Emails mit MailBeez](/grundlagen/responsive-emails).

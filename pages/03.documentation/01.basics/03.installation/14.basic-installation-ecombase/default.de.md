@@ -2,50 +2,12 @@
 title: "Basic Installation ecombase"
 slug: basic-installation-ecombase
 template: docs
-visible: false
 published: true
 taxonomy:
     migration_status: done
     category: [docs]
     tag: [ftp]
+visible: false
+routable: false
+redirect: "/grundlagen/installation"
 ---
-
-[doc-callout type="note" title="Installation für frühere Shopversionen"]
-Verwende das Installationspaket für ECB 1.08 (MailBeez 2.5). Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Für dieses frühere Paket war PHP ab 5.3 angegeben. MailBeez legt eigene Tabellen an.
-
-Bewahre die ursprüngliche Header-Datei dieses Shops auf. Im Vergleich mit dem Beispiel kannst du MailBeez ergänzen und die vorhandenen Adminlinks erhalten.
-
-[plugin:content-inject](/content_blocks/download_installer)
-
-## Shopdateien übertragen
-
-Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
-
-## Eintrag im Adminmenü anlegen
-
-Öffne `admin/includes/header.php` im Shopverzeichnis.
-
-Suche in der Datei nach folgendem Ausschnitt.
-
-```text
-BOX_RSS => array('acl' => true,
-                 'link' => array(FILENAME_CONFIGURATION, 'gID=27'),
-                 'icon' => 'icon_rss.png'),
-```
-
-Füge direkt darunter diesen Eintrag ein.
-
-```php
-'MailBeez' => array('acl' => true,
-                    'link' => 'mailbeez.php',
-                    'icon' => '../../../mailhive/common/images/minibeez.png'),
-```
-
-## Zugriff vergeben
-
-Rufe auf der Shopdomain einmal `/mailhive.php` auf. Dadurch erhält der Hauptadministrator Zugriff. Weitere Berechtigungen vergibst du einzeln in der Shopverwaltung.
-
-[plugin:content-inject](/content_blocks/run_installer)

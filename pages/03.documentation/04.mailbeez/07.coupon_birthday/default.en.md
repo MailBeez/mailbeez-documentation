@@ -53,6 +53,8 @@ MailBeez sends birthday greetings using the date of birth in the customer profil
 You run a chocolate shop and would like to wish your customers a happy birthday. MailBeez can send the greeting automatically. If you’d like to offer a discount on truffles, include a [personal coupon](/tutorials/creating-template-coupons#personalized-coupons). Send the greeting a few days early if you want customers to have time to order for their celebration.
 [/doc-example]
 
+To help customers plan a party, use a [Custom Flow to reach them 30 days before their birthday](/mailbeez/custom-flows#30-days-before-a-birthday).
+
 ## Set up the flow
 
 Open **Campaigns → Automations → MailBeez Flows → Send birthday wishes**, then choose **Options → Configure**.

@@ -9,7 +9,6 @@ publish_date: 26-03-2012
 # unpublish_date: 26-03-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -24,12 +23,7 @@ author:
     name: admin
 metadata:
     author: admin
+visible: false
+routable: false
+redirect: "/dashboard"
 ---
-
-[doc-callout type="note" title="Frühere Moduleinstellungen"]
-Die [V5-Anleitung zum Dashboard](/dashboard) zeigt dir den Weg zum passenden Bericht. Diese Einstellungen betreffen die früheren Widgets. [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Fehlt auf einem früheren Dashboard ein Widget, prüfe in der Dashboard-Konfiguration die Auswahl. Öffne anschließend das Dashboard erneut. Die damaligen Widgets findest du unter [Frühere Dashboard-Widgets](/dashboardbeez).
-
-Vergleiche die Widget-Liste mit dem Dashboard derselben Installation. So erkennst du, ob ein Widget ausgeblendet wurde oder im Shop gar nicht installiert ist.

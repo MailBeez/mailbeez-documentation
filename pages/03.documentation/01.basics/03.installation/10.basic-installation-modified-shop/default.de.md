@@ -9,7 +9,6 @@ publish_date: 12-09-2010
 # unpublish_date: 12-09-2010
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -34,56 +33,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/grundlagen/installation"
 ---
-
-[doc-callout type="note" title="Installation für frühere Shopversionen"]
-Verwende das Installationspaket für modified-shop 1.x. Läuft dein Shop auf einer anderen Version, wähle unter [Installation](/grundlagen/installation) die passende Anleitung. Frühere Pakete und Module findest du in der [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Für dieses frühere Paket war PHP ab 5.3 angegeben. MailBeez legt eigene Tabellen an.
-
-Diese Schritte beziehen sich auf die Dateistruktur der 1.x-Reihe. Für neuere modified-shop-Versionen findest du das Paket nach Version und Revision in der Installationsübersicht.
-
-[plugin:content-inject](/content_blocks/download_installer)
-
-## Shopdateien übertragen
-
-<span id="schritt-1-neue-dateien-ko"></span>Kopiere `catalog/admin/mailbeez.php` ins Adminverzeichnis. Lege `catalog/mailhive/` und `catalog/mailhive.php` im Shopverzeichnis neben `index.php` ab.
-
-## Menüeintrag für die passende Version setzen
-
-<span id="schritt-2-datei-anpassen"></span><span id="1-menue-eintrag-hinzufueg"></span>Öffne `admin/includes/column_left.php` im Shopverzeichnis.
-
-Verwende bis Version 1.05 die folgende Einfügestelle.
-
-Suche in der Datei nach folgendem Ausschnitt.
-
-```text
-' . BOX_IMPORT . '</a><br>';
-```
-
-Füge direkt darunter diesen Eintrag ein.
-
-```php
-if (($_SESSION['customers_status']['customers_status_id'] == '0') && ($admin_access['module_newsletter'] == '1')) echo '<li><a href="' . xtc_href_link('mailbeez.php') . '" class="menuBoxContentLink"> -MailBeez</a></li>';
-```
-
-Suche ab Version 1.06 in derselben Datei nach `//----HILFSPROGRAMME`. Verwende innerhalb dieses Abschnitts die folgende Einfügestelle.
-
-Suche in der Datei nach folgendem Ausschnitt.
-
-```text
-echo ('</ul>');
-```
-
-Füge unmittelbar vor dieser Zeile den folgenden Eintrag ein.
-
-```php
-if (($_SESSION['customers_status']['customers_status_id'] == '0') && ($admin_access['module_newsletter'] == '1')) echo '<li><a href="' . xtc_href_link('mailbeez.php') . '" class="menuBoxContentLink" > -MailBeez</a></li>';
-```
-
-## Zugriff vergeben
-
-<span id="schritt-3-zugriffsrechte-"></span>Rufe auf der Shopdomain einmal `/mailhive.php` auf. Dadurch erhält der Hauptadministrator Zugriff. Weitere Berechtigungen vergibst du einzeln in der Shopverwaltung.
-
-[plugin:content-inject](/content_blocks/run_installer)

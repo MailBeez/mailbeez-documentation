@@ -24,7 +24,7 @@ An email service provider (ESP) sends email on your behalf. SMTP is the protocol
 
 If your order confirmations already arrive reliably, **Shop** lets you use that same route. Choose **SMTP** to connect MailBeez directly to your mail provider. If your support team needs to trace a reminder without leaving MailBeez, choose **MailBeez.Email**.
 
-If you manage your own installation, open [Sending method](/configbeez/config_email_engine) to set up the connection. For a hosted MailBeez account, MailBeez Services manages these settings. **MailBeez.Email V4** is an older connection. The integrated ESP events require the current **MailBeez.Email** method.
+If you manage your own installation, open [Sending method](/configbeez/config_email_engine) to set up the connection. For a hosted MailBeez account, MailBeez Services manages these settings.
 
 ### How Gambio archives email sent through Shop
 

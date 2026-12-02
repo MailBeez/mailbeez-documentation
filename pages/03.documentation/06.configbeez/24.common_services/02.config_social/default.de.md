@@ -11,7 +11,6 @@ date: 31-08-2011
 published: true
 publish_date: 31-08-2011
 template: docs
-visible: true
 summary:
     enabled: true
     format: short
@@ -30,22 +29,7 @@ author:
     name: admin
 metadata:
     author: admin
+visible: false
+routable: false
+redirect: "/app-system"
 ---
-
-[doc-callout type="note" title="Frühere Moduleinstellungen"]
-Einstellungen in der aktuellen App findest du unter [System](/app-system). [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-<span id="social-sharing-in-emails"></span>Eine Kundin entdeckt in deiner E-Mail ein Produkt, das sie einer Freundin zeigen möchte. Ergänze bei jedem Produkt einer früheren E-Mail-Vorlage einen Link zum Teilen. Das Modul erzeugte Links für die damals eingerichteten Dienste, darunter Facebook, Twitter und Google+. Prüfe das heute noch verwendete Ziel.
-
-Öffne den Teilen-Link zu einem gut erkennbaren Produkt. Auf der Zielseite oder im Dialog sollte sichtbar sein, welchen Artikel der Empfänger gerade teilen möchte.
-
-In responsiven Vorlagen fehlte der Teilen-Baustein standardmäßig. Füge die kleine Variante in die vorhandene Produktschleife ein. Der Link braucht die Daten des jeweiligen Produkts.
-
-```smarty
-{section name=product loop=$products max=$max_products}
-   {$products[product].social_tiny}
-{/section}
-```
-
-![Links zum Teilen unter einem Produkt](Screen_social_email.de.jpg?resize=582)

@@ -14,7 +14,6 @@ publish_date: 14-10-2011
 # unpublish_date: 14-10-2011
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -50,12 +49,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez"
 ---
-
-[doc-callout type="note" title="Früheres Kampagnenmodul"]
-Für einen aktuellen Shop wählst du den Flow unter [Automatisierung](/mailbeez). [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Ein Kunde erwartet nach seiner Bewertung ein Guthaben auf seinem Konto. Entscheidend ist, ob der Shop die Bewertung bereits erfasst hat. Mit diesem Modul erhält ein Kunde in Zen Cart für eine passende Bewertung ein Guthaben für den nächsten Einkauf. Das frühere Modul benötigt Numinix Store Credit & Reward Points. Erinnerungen an ungenutztes Guthaben beschreibt [Numinix Store Credit – Guthabenerinnerung](/mailbeez/numinix_sc_balance_reminder).
-
-Prüfe bei einer Rückfrage das Guthaben des Kundenkontos. Dort steht der Wert, den der Kunde bei einem späteren Einkauf einsetzen kann.

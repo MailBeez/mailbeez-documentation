@@ -10,7 +10,6 @@ publish_date: 07-02-2013
 # unpublish_date: 07-02-2013
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -48,16 +47,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez"
 ---
-
-[doc-callout type="note" title="Früheres Kampagnenmodul"]
-Für einen aktuellen Shop wählst du den Flow unter [Automatisierung](/mailbeez). [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-<span id="problem"></span><span id="symptome"></span>Zeigt eine Bestellung in der Übersicht „Versendet“, beim Öffnen aber einen anderen Status? Oder findet ein Modul die Bestellung nach einer Änderung durch ein externes System nicht mehr? Für solche Fälle gab es diesen Reparaturdienst.
-
-Notiere vor der Reparatur beide Angaben zum Bestellstatus, damit du sie anschließend vergleichen kannst.
-
-1. <span id="loesung"></span>Starte den Dienst in der Simulation. Sie listet die betroffenen Bestellungen auf, ohne sie zu ändern. Vergleiche einen Treffer mit den Daten im Shop und in der Warenwirtschaft.
-2. Lege fest, ob reparierte Bestellungen ihren bisherigen Status behalten oder einen bestimmten neuen Status erhalten. Prüfe, welche Kampagnen auf diesen Status reagieren.
-3. Starte die Reparatur nach der Kontrolle der Auswahl. Der Dienst läuft vor den übrigen Modulen. Öffne anschließend eine betroffene Bestellung und vergleiche den Status in beiden Ansichten.

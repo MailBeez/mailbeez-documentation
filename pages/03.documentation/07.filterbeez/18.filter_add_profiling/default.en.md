@@ -9,7 +9,6 @@ publish_date: 11-08-2011
 # unpublish_date: 11-08-2011
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -40,20 +39,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/extensions/addons"
 ---
-
-[doc-callout type="note" title="Earlier filter"]
-For the filters you can configure in V5, open [Add-ons](/extensions/addons). [Browse the legacy reference](/legacy).
-[/doc-callout]
-
-If part of a Smarty template depends on an order or customer tag, the development version of [Profiling Engine](/configbeez/common_services/config_profiling_engine) lets the template read the tags assigned to that record. Read `$data.profiles.order.profiles` or `$data.profiles.customer.profiles` for the comma-separated IDs. Each matching ID also has an entry in its parent array.
-
-Look at one known order and its customer separately. A tag assigned to the order may explain that purchase without describing the customer’s other orders.
-
-For example, use the following inside the module template to show content for order tag `6`. Use `$data.profiles.customer.42` for customer tag `42`.
-
-```smarty
-{if is_array($data.profiles.order.6)}
-    See accessories for your order.
-{/if}
-```

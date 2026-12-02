@@ -10,7 +10,6 @@ publish_date: 17-10-2012
 # unpublish_date: 17-10-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -35,14 +34,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/filterbeez/filter_check_block_all"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-Meldet sich ein Kunde wegen einer globalen Sperre in V5, hilft dir die Anleitung zu den [E-Mail-Sperren](/filterbeez/filter_check_block_all). Diese Seite beschreibt das frühere Dashboard-Widget. [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Fragt ein Kunde nach einer ausgebliebenen E-Mail, hilft dir die Adresse, die er bei der Anmeldung verwendet hat. Suche im früheren Abmeldewidget nach der Adresse.
-
-Prüfe den Geltungsbereich der Sperre, bevor du sie auf Wunsch des Empfängers änderst. Die Übersicht beschreibt [Auflistung Opt-Out Abmeldungen](/reportbeez/report_block), die Verwaltung [Erweitertes Opt-out mit Admin](/configbeez/config_block_admin).
-
-Kläre bei einer gewünschten Wiederanmeldung Adresse und Nachrichtenart. Die gespeicherte Abmeldung kann mehr umfassen als die Kampagne, die der Empfänger genannt hat.

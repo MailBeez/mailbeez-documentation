@@ -36,10 +36,3 @@ Willst du vor dem Einschalten einer Rückgewinnung wissen, wer die Erinnerung be
 [doc-link-card href="/de/kochbuch/gutschein-rezepte" title="Willkommens- und Geschenkgutscheine" description="Prüfe den Anmelderabatt oder einen gekauften Geschenkgutschein." new-tab="false" /]
 [doc-link-card href="/de/kochbuch/optimierter-ablauf-bitte-um-bewertung" title="Bewertungseinladungen" description="Lege fest, wann und wo Käufer ihre Bewertung abgeben können." new-tab="false" /]
 [/doc-grid]
-
-## Frühere Versionen
-
-[doc-grid columns="2"]
-[doc-link-card href="/de/tutorials" title="Frühere Tutorials" description="Vorlagen nach Edition, Versandläufe, Zielgruppen und Integrationen." new-tab="false" /]
-[doc-link-card href="/de/kochbuch" title="Frühere Rezepte" description="Alle Kochbuchthemen mit Anleitungen für ältere Shops." new-tab="false" /]
-[/doc-grid]

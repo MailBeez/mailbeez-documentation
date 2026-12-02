@@ -8,7 +8,6 @@ published: true
 publish_date: 15-12-2016
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -22,15 +21,8 @@ module:
     category: [filterbeez]
     compatiblity: [comp_zencart]
     pro: 'pro'
-    cert: 'true'      
-
-
+    cert: 'true'
+visible: false
+routable: false
+redirect: "/extensions/zusatzmodule"
 ---
-
-[doc-callout type="note" title="Früheres Filtermodul"]
-Die Filter für deinen V5-Shop findest du unter [Zusatzmodule](/extensions/zusatzmodule). [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-<span id="stellt-sicher-dass-nur-au"></span>In deinem Zen-Cart-Shop wartet ein neues Geschäftskonto noch auf Freigabe. Soll es bis dahin auch von Kampagnen ausgenommen bleiben? Aktiviere diesen Filter in der früheren Zen-Cart-Integration, wenn nur freigegebene Kunden MailBeez-E-Mails erhalten sollen. Der erforderliche Autorisierungsstatus lautet `approved`. Prüfe vor dem Kampagnenstart ein freigegebenes und ein noch nicht freigegebenes Konto.
-
-Beide Konten sollten die übrigen Bedingungen der Kampagne erfüllen. Dann sollte im Test nur die Adresse des freigegebenen Kontos erscheinen.

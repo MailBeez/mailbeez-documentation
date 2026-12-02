@@ -10,7 +10,6 @@ publish_date: 17-10-2012
 # unpublish_date: 17-10-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -35,12 +34,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/shop/customers"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Kunden](/shop/customers) Wiederkäufe im gesamten Shop prüfen. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Wie viele der Novemberbestellungen kamen von Kunden, die schon einmal bei dir gekauft hatten? Wähle zuerst den Zeitraum. Vergleiche dann, wie viele Bestellungen in dieser Zeit von Bestandskunden kamen und wie viele insgesamt eingingen.
-
-In einer starken Woche können sowohl Folge- als auch Erstbestellungen zunehmen. Vergleiche deshalb neben den absoluten Zahlen auch den Anteil der Wiederkäufe.

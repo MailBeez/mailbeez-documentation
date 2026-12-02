@@ -10,7 +10,6 @@ publish_date: 18-12-2012
 # unpublish_date: 18-12-2012
 template: docs
 # theme: false
-visible: false
 summary:
     enabled: true
     format: short
@@ -40,14 +39,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez/shoprating_advanced"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Um Bewertungen im eigenen Shop bitten](/mailbeez/shoprating_advanced) Einladungen zur Shopbewertung einrichten. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Dein Shop wechselt zur Profi-Ausgabe. Für einen Kunden, der gerade um eine Shopbewertung gebeten wurde, bleibt es dieselbe Anfrage. Beim Umstieg auf die Profi-Ausgabe prüfte der Filter, wem das einfache Modul schon geschrieben hatte und wer sich abgemeldet hatte.
-
-Teste den Übergang mit einer früheren Einladung zur Shopbewertung. Eine Anfrage zur Produktbewertung beim selben Kunden gehört zu einem anderen Kampagnenverlauf.
-
-Bei einem Shop, der direkt mit der Profi-Ausgabe begann, gibt es keine Versandhistorie des einfachen Moduls zu prüfen.

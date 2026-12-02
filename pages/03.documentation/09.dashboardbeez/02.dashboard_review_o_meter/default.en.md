@@ -10,7 +10,6 @@ publish_date: 02-08-2011
 # unpublish_date: 02-08-2011
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -35,15 +34,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/mailbeez-results/flows-newsletters"
 ---
-
-[doc-callout type="note" title="Earlier MailBeez versions"]
-To compare results across campaigns in V5, open [Flows & newsletters](/mailbeez-results/flows-newsletters). [Browse the legacy reference](/legacy).[/doc-callout]
-
-The earlier dashboard shows the share of invited buyers who submitted a product review. You can set a target and compare it with the gauge. Change invitation timing in the review module.
-
-[doc-example]
-If five of 50 invited buyers submit a review, the response rate is 10%.
-[/doc-example]
-
-Check how many buyers received an invitation before interpreting a percentage change. With only a few recipients, a single review can noticeably move the gauge.

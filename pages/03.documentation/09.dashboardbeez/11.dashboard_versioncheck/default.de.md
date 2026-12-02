@@ -10,7 +10,6 @@ publish_date: 17-10-2012
 # unpublish_date: 17-10-2012
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -35,12 +34,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/changelog"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-In V5 kannst du unter [Änderungsprotokoll](/changelog) Versionshinweise nachschlagen. [Zur Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-Gilt die angezeigte Aktualisierung für das Grundsystem oder für ein Zusatzmodul? Vergleiche die Version im früheren Updatewidget mit der Version genau dieses Pakets in deinem Shop. Prüfe vor einem Update [Aktualisieren des MailBeez Grundsystems](/grundlagen/updates) für die betreffende Installation. Lizenz und Pakete findest du in V5 unter [CloudLoader & Lizenzen](/configbeez/config_cloudbeez).
-
-Notiere bei mehreren Erweiterungen die Komponente, die das Widget nennt. Framework und einzelnes Modul können unterschiedliche Versionsnummern haben.

@@ -10,7 +10,6 @@ publish_date: 18-10-2011
 # unpublish_date: 18-10-2011
 template: docs
 # theme: false
-visible: true
 summary:
     enabled: true
     format: short
@@ -48,40 +47,7 @@ metadata:
 #          image: http://ia.media-imdb.com/images/rock.jpg
 #  cache_enable: false
 #  last_modified: true
+visible: false
+routable: false
+redirect: "/filterbeez/filter_check_block_all"
 ---
-
-[doc-callout type="note" title="Frühere MailBeez-Versionen"]
-Suchst du die Sperre für eine einzelne Adresse in V5, öffne [Globale E-Mail-Sperren](/filterbeez/filter_check_block_all). Hier geht es um die frühere Verwaltung von Abmeldungen. [Referenz für ältere Versionen](/legacy).
-[/doc-callout]
-
-<span id="erweitertes-opt-out"></span>Ein Kunde möchte wieder Geburtstagsgrüße erhalten, aber weiterhin keine anderen Angebote bekommen. Eine Sperre in der früheren Abmeldeverwaltung kann ein einzelnes Modul oder alle MailBeez-E-Mails betreffen.
-
-Prüfe den Eintrag und kläre mit dem Empfänger, welche Nachrichten er wieder bekommen möchte, bevor du die Sperre aufhebst.
-
-Kläre zuerst, welche Nachricht der Empfänger abbestellen wollte. Wer keine Bewertungsanfragen mehr möchte, kann weiterhin an anderen abonnierten Nachrichten interessiert sein.
-
-## Links in eine Vorlage einfügen
-
-Prüfe zuerst, ob die responsive Hauptvorlage beide Links schon enthält. Der erste Platzhalter sperrt das aktuelle Modul, der zweite alle Module.
-
-```smarty
-<a href="{$block_url}">keine weiteren Emails dieser Art</a> | 
-<a href="{$block_all_url}">generell keine weiteren Emails</a>
-```
-
-Bei einem Modul ohne Abmeldeoption kann die Vorlage vor der Anzeige der Links `$noblock` prüfen.
-
-```smarty
-{if $noblock}
-   Sie können diese Benachrichtigung nicht abbestellen
-{else}
-    <a href="{$block_url}">keine weiteren Emails dieser Art</a> |
-    <a href="{$block_all_url}">generell keine weiteren Emails</a>
-{/if}
-```
-
-## Vorhandene Sperren verwalten
-
-<span id="opt-out-administration"></span><span id="import-von-black-listen"></span>Suche über Kundennummer, E-Mail-Adresse oder Namen. Wähle die Modulsperre oder die globale Sperre. Für einen Import fügst du eine Adresse pro Zeile ein und wählst die betroffenen Module. Gesperrt werden die passenden Kundenkonten.
-
-[doc-video url="https://www.youtube.com/watch?v=3yYfw8--94s" /]
