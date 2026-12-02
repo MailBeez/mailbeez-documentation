@@ -27,6 +27,12 @@ Eröffnet ein [Interessent](/contacts/prospects) mit derselben E-Mail-Adresse ei
 
 In Deutschland kannst du Bestandskunden unter bestimmten Voraussetzungen auch ohne Newsletter-Abo per E-Mail auf eigene ähnliche Angebote hinweisen. Dafür musst du die Adresse beim Verkauf erhalten haben. Der Kunde darf der Werbung nicht widersprochen haben. Schon bei der Erhebung und in jeder Werbe-E-Mail musst du deutlich auf das jederzeitige Widerspruchsrecht hinweisen. Für den Widerspruch dürfen höchstens die üblichen Übermittlungskosten entstehen. [§ 7 Abs. 3 UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html)
 
+## Eine Liste verwenden
+
+1. Öffne **Kontakte → Listen und Segmente → Neue Zielgruppe**. Gib der Liste einen Namen und wähle die Quelle. Die Quelle lässt sich nach dem Anlegen der Liste nicht mehr ändern.
+2. Lege die Filter fest. Prüfe die Empfängerzahl und einige der ausgewählten Kontakte.
+3. Wähle die Liste beim Erstellen des Newsletters als **Zielgruppe** aus. MailBeez aktualisiert die Auswahl vor dem Versand und berücksichtigt dabei auch neue Kontakte, Abmeldungen und Sperren.
+
 ## Zielgruppen mit Filtern eingrenzen
 
 [doc-example]
@@ -58,9 +64,3 @@ Wähle **Verlassene Warenkörbe** und filtere nach der Kamera, für die du eine 
 
 Du möchtest eine Pflegeanleitung für Wanderschuhe schicken. Filtere nach dem gekauften Modell und wähle den Bestellstatus, den dein Shop für versendete Bestellungen verwendet. So berücksichtigt die Auswahl nur passende Bestellungen mit diesem Status.
 [/doc-example]
-
-## Eine Liste verwenden
-
-1. Öffne **Kontakte → Listen und Segmente → Neue Zielgruppe**. Gib der Liste einen Namen und wähle die Quelle. Die Quelle lässt sich nach dem Anlegen der Liste nicht mehr ändern.
-2. Lege die Filter fest. Prüfe die Empfängerzahl und einige der ausgewählten Kontakte.
-3. Wähle die Liste beim Erstellen des Newsletters als **Zielgruppe** aus. MailBeez aktualisiert die Auswahl vor dem Versand und berücksichtigt dabei auch neue Kontakte, Abmeldungen und Sperren.

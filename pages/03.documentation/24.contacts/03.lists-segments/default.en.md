@@ -27,6 +27,12 @@ When a [prospect](/contacts/prospects) opens a shop account with the same email 
 
 In Germany, an existing customer may qualify for marketing emails about your own similar goods or services without a newsletter subscription. You must have collected the address in connection with the sale, and the customer must not have objected. When collecting the address and in every marketing email, clearly explain that the customer can object at any time for no more than standard transmission costs. [Section 7(3) of the German UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html)
 
+## Use a list
+
+1. Open **Contacts → Lists and Segments → New List**. Name the list and choose its source. The source is fixed once you create the list.
+2. Set the filters. Check the recipient count and a few of the matching contacts.
+3. Select the list as the **Audience** for your newsletter. MailBeez refreshes the selection before sending, taking new contacts, unsubscribes and blocked addresses into account.
+
 ## Narrow an audience with filters
 
 [doc-example]
@@ -58,9 +64,3 @@ Choose **Abandoned Carts** and filter for a camera you offer buying advice on. Y
 
 To send care instructions for hiking boots, filter by the model purchased and select the order status your shop uses for dispatched orders. Only matching orders with that status count towards the selection.
 [/doc-example]
-
-## Use a list
-
-1. Open **Contacts → Lists and Segments → New List**. Name the list and choose its source. The source is fixed once you create the list.
-2. Set the filters. Check the recipient count and a few of the matching contacts.
-3. Select the list as the **Audience** for your newsletter. MailBeez refreshes the selection before sending, taking new contacts, unsubscribes and blocked addresses into account.

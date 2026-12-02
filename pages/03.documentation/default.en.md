@@ -43,6 +43,10 @@ navigation:
 <span id="how-mailbeez-fits-into-yo"></span>
 <span id="prepare-your-first-mailin"></span>
 
+## Try your first flow
+
+With a new test account, you can [try a welcome email](/quickstart). If you already have orders, [test winback with two buyers](/tutorials-and-recipes/test-winback). The simulation shows which buyer would receive an invitation today.
+
 ## Common tasks
 
 [doc-grid columns="2"]

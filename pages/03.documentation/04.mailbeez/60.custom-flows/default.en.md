@@ -41,6 +41,26 @@ Your chocolate shop makes pralines to order for birthday parties. A month ahead,
 2. Select this audience in **Campaigns → Automations → Custom Flows → New Automation**. Schedule the first email without an additional delay and set the flow to run every day.
 3. Check the audience with two subscribed test customers. If one birthday is 30 days away and the other is 31 days away, only the first customer should be on today’s list.
 
+## Welcome by interest
+
+A newsletter topic lets you tailor the introduction to an interest the customer has already chosen.
+
+[doc-example]
+A nursery offers the topic “Balcony vegetables” at signup. A new customer who chose it gets a planting calendar and a way to ask the team about planting dates.
+[/doc-example]
+
+Create a list of subscribed customers. Filter by the chosen topic and limit account age to the first few days after registration. Use that list in a Custom Flow with one introductory email. Preview two equally new subscribed accounts with different topics. Only the one that chose balcony vegetables should qualify. If your welcome flow already greets everyone, use the calendar as a follow-up.
+
+## Care after dispatch
+
+Combine a purchased product with its order status to send instructions that apply to that item.
+
+[doc-example]
+Your shop sells cast-iron pans. The dispatch notification tells buyers their parcel is on its way. A separate email explains how to season the pan before cooking the first meal.
+[/doc-example]
+
+Select subscribed buyers, the pan model and the status your shop uses for dispatched orders. Allow time for delivery before sending the care instructions. Check the audience with a dispatched pan order, a pan order still awaiting dispatch and a dispatched order containing only a spatula. Only the first should qualify.
+
 ## Examples to try
 
 For a refill or a spare part, start with what the customer bought. For a reminder about an unfinished order, use **Abandoned Carts** and select the product still in the cart.

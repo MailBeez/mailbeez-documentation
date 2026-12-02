@@ -56,6 +56,8 @@ MailBeez kann Kunden per E-Mail informieren, wenn eine Bestellung einen ausgewä
 „Kann ich meine Espressomaschine schon abholen?“ Ist die Reparatur fertig, kann die Werkstatt dem Kunden diese Nachfrage ersparen. Sobald dein Team den Bestellstatus auf „Abholbereit“ setzt, kann MailBeez dem Kunden schreiben, wann er vorbeikommen kann und ob er seinen Abholschein mitbringen soll.
 [/doc-example]
 
+Für eine Anleitung zum gekauften Artikel eignet sich ein [eigener Flow mit Pflegetipps nach dem Versand](/mailbeez/eigene-flows#pflege-nach-dem-versand).
+
 ## Flow einrichten
 
 Öffne **Kampagnen → Automatisierung → MailBeez Flows → Über den Bestellstatus informieren** und wähle **Optionen → Konfigurieren**.

@@ -41,6 +41,26 @@ Deine Confiserie fertigt Pralinen für Geburtstagsfeiern auf Bestellung. Einen M
 2. Wähle diese Zielgruppe unter **Kampagnen → Automatisierung → Eigene Flows → Neue Automation**. Plane den ersten E-Mail-Schritt ohne zusätzliche Wartezeit und die Verarbeitung für jeden Tag.
 3. Prüfe die Auswahl mit zwei abonnierten Testkunden. Liegt ein Geburtstag in 30 Tagen und der andere in 31 Tagen, sollte heute nur der erste Testkunde in der Liste stehen.
 
+## Begrüßung nach Thema
+
+Über ein Newsletter-Thema kannst du die Begrüßung auf ein Interesse abstimmen, das der Kunde selbst angegeben hat.
+
+[doc-example]
+Eine Gärtnerei bietet bei der Anmeldung das Thema „Balkongemüse“ an. Neue Kunden, die es auswählen, erhalten einen Pflanzkalender und die E-Mail-Adresse des Teams für Fragen zur Aussaat.
+[/doc-example]
+
+Erstelle eine Liste von Kunden mit Newsletter-Abo. Filtere nach dem gewählten Thema und begrenze das Kontoalter auf die ersten Tage nach der Registrierung. Wähle die Liste für einen eigenen Flow mit einer E-Mail. Prüfe zwei gleich neue abonnierte Konten mit unterschiedlichen Themen. Nur das Konto mit dem Thema „Balkongemüse“ sollte erscheinen. Begrüßt dein Willkommens-Flow bereits alle neuen Kunden, verschicke den Pflanzkalender als Folgemail.
+
+## Pflege nach dem Versand
+
+Kombiniere das gekaufte Produkt mit dem Bestellstatus, wenn du eine Anleitung zu einem bestimmten Artikel verschicken möchtest.
+
+[doc-example]
+Dein Shop verkauft gusseiserne Pfannen. Die Versandbestätigung kündigt das Paket an. In einer eigenen E-Mail erklärst du, wie Käufer die Pfanne vor dem ersten Kochen einbrennen.
+[/doc-example]
+
+Wähle Kunden mit Newsletter-Abo, das Pfannenmodell und den Bestellstatus für versendete Ware. Plane vor dem Versand der Anleitung Zeit für die Lieferung ein. Prüfe die Zielgruppe mit drei Testbestellungen. Eine versendete Pfanne gehört dazu. Eine noch offene Pfannenbestellung und eine versendete Bestellung mit nur einem Pfannenwender sollten fehlen.
+
 ## Beispiele zum Ausprobieren
 
 Für Nachbestellungen und Ersatzteile zählt, was jemand gekauft hat. Für eine Erinnerung an einen offenen Warenkorb wählst du **Verlassene Warenkörbe** als Quelle und legst fest, welcher Artikel noch im Warenkorb liegen soll.

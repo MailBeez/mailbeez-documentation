@@ -63,6 +63,8 @@ Anna
 
 [/doc-example]
 
+For a more personal introduction, use a [Custom Flow to welcome subscribers by interest](/mailbeez/custom-flows#welcome-by-interest).
+
 ## Set up the flow
 
 Open **Campaigns → Automations → MailBeez Flows → Welcome new customers**, then choose **Options → Configure**.

@@ -16,7 +16,7 @@ taxonomy:
 In a test shop with **Win back inactive customers** installed, check which buyers qualify for the first reminder. Use two accounts that differ only in when their latest order shipped.
 
 [doc-example]
-You choose a 90-day delay. One order shipped 95 days ago and the other 80 days ago. Only the first buyer should appear in the simulation results.
+You choose a 90-day delay. One order shipped 95 days ago and the other 80 days ago. Both buyers meet the other conditions. Which address do you expect to see in today’s simulation?
 [/doc-example]
 
 [doc-steps]

@@ -16,7 +16,7 @@ taxonomy:
 Prüfe in einem Testshop mit **Inaktive Kunden zurückgewinnen**, welche früheren Käufer für die erste Erinnerung infrage kommen. Verwende zwei Konten, die sich nur beim Zeitpunkt der letzten versendeten Bestellung unterscheiden.
 
 [doc-example]
-Du wählst 90 Tage Wartezeit. Eine Bestellung wurde vor 95 Tagen verschickt, die andere vor 80. Nur der erste Käufer soll im Simulationsergebnis erscheinen.
+Du wählst 90 Tage Wartezeit. Eine Bestellung wurde vor 95 Tagen verschickt, die andere vor 80. Beide Käufer erfüllen die übrigen Bedingungen. Welche Adresse erwartest du heute im Simulationsergebnis?
 [/doc-example]
 
 [doc-steps]

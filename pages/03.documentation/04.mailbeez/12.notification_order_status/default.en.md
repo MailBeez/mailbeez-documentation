@@ -53,6 +53,8 @@ MailBeez can email customers when an order reaches a selected status. Choose a s
 “Is my espresso machine ready to collect?” When the repair is finished, your workshop can save the customer a call. As soon as your team marks the order ready for collection, MailBeez can email the customer the pickup details, including whether to bring the collection slip.
 [/doc-example]
 
+If the advice after dispatch depends on the item, see [a Custom Flow for product care](/mailbeez/custom-flows#care-after-dispatch).
+
 ## Set up the flow
 
 Open **Campaigns → Automations → MailBeez Flows → Send order status updates**, then choose **Options → Configure**.

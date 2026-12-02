@@ -67,6 +67,8 @@ Anna
 
 [/doc-example]
 
+Mit einem eigenen Flow kannst du [neue Abonnenten passend zu ihrem Interesse begrüßen](/mailbeez/eigene-flows#begruessung-nach-thema).
+
 ## Flow einrichten
 
 Öffne **Kampagnen → Automatisierung → MailBeez Flows → Neue Kunden begrüßen** und wähle **Optionen → Konfigurieren**.
