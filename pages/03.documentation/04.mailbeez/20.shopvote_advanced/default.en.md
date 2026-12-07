@@ -55,7 +55,7 @@ Some customers order often enough to qualify for a review invitation every month
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on SHOPVOTE**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on SHOPVOTE**, then choose [doc-options-icon /] **Options → Configure**.
 
 <span id="space-out-shopvote-invita"></span>
 <span id="settings-to-check"></span>

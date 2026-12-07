@@ -60,7 +60,7 @@ Für eine Anleitung zum gekauften Artikel eignet sich ein [eigener Flow mit Pfle
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Über den Bestellstatus informieren** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Über den Bestellstatus informieren** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 [doc-steps]
 [doc-step]

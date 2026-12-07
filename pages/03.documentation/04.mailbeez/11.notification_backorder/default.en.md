@@ -54,7 +54,7 @@ A customer is waiting for a replacement valve for their coffee machine. Your sup
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Keep buyers informed about backorders**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Keep buyers informed about backorders**, then choose [doc-options-icon /] **Options → Configure**.
 
 [doc-steps]
 [doc-step]

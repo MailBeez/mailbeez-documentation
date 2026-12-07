@@ -36,19 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-## Choose a setting
-
-Whether you’re setting a sender address or checking when email runs, these settings apply across the supported shop systems. In a hosted MailBeez account, ask [MailBeez Services](https://www.mailbeez.com/about/contact) to change a setting for your shop.
-
-If you run MailBeez on your own server, open **System → Configuration** before testing a campaign. Check the sender customers will see, the service that delivers the email, and the address that receives simulations. A change here can affect several campaigns.
-
-If a test email arrives in the wrong inbox, start with the sending mode. If it arrives with an unfamiliar sender name, check the sender address and profile instead.
-
-Also check that automatic processing is running. The settings you see depend on your permissions and installed modules. To connect an external service, open [Extensions](/extensions).
-
-## Guides
-
-### General
+## General
 
 [doc-grid columns="2"]
 [doc-link-card href="/configbeez/config_mcp" title="AI Access (MCP)" description="Coming soon" new-tab="false" /]
@@ -58,7 +46,7 @@ Also check that automatic processing is running. The settings you see depend on 
 [doc-link-card href="/configbeez/config_cloudbeez" title="CloudLoader & licenses" new-tab="false" /]
 [/doc-grid]
 
-### Email Delivery
+## Email Delivery
 
 [doc-grid columns="2"]
 [doc-link-card href="/configbeez/sender-addresses" title="Sender addresses" new-tab="false" /]
@@ -66,21 +54,21 @@ Also check that automatic processing is running. The settings you see depend on 
 [doc-link-card href="/configbeez/config_template_engine" title="Email Templates" new-tab="false" /]
 [/doc-grid]
 
-### Analytics & Tracking
+## Analytics & Tracking
 
 [doc-grid columns="2"]
 [doc-link-card href="/configbeez/config_analytics" title="Open & Click Tracking" new-tab="false" /]
 [doc-link-card href="/configbeez/tracking-codes" title="Tracking Codes" new-tab="false" /]
 [/doc-grid]
 
-### Compliance & Privacy
+## Compliance & Privacy
 
 [doc-grid columns="2"]
 [doc-link-card href="/configbeez/config_gdpr_export" title="GDPR Data Export" new-tab="false" /]
 [doc-link-card href="/configbeez/config_spamcompliance_advanced" title="Anti-Spam & Consent" new-tab="false" /]
 [/doc-grid]
 
-### System
+## System
 
 [doc-grid columns="2"]
 [doc-link-card href="/configbeez/config_process_control" title="Background Processing" new-tab="false" /]

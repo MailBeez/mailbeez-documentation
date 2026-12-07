@@ -55,7 +55,7 @@ On 12 June it’ll be a year since a customer opened an account at your tea shop
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Celebrate customer anniversaries**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Celebrate customer anniversaries**, then choose [doc-options-icon /] **Options → Configure**.
 
 [doc-steps]
 [doc-step]

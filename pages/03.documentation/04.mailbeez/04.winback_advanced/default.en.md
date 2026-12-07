@@ -72,7 +72,7 @@ From then on, the window moves forward with each run. As customers reach 90 days
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Win back inactive customers**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Win back inactive customers**, then choose [doc-options-icon /] **Options → Configure**.
 
 [doc-steps]
 [doc-step]

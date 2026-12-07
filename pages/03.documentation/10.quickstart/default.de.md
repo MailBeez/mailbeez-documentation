@@ -38,6 +38,14 @@ metadata:
 
 Im Schnelleinstieg gestaltest du eine persönliche Willkommensmail und probierst sie mit einem neuen Kundenkonto aus. Am Ende siehst du im Simulationsergebnis, ob MailBeez dein Testkonto für die Begrüßung ausgewählt hat. Du brauchst einen Shop zum Testen und eine eigene E-Mail-Adresse, mit der du dort noch kein Konto eröffnet hast.
 
-1. [MailBeez installieren](/quickstart/step-1-download-install-mailhive)
-2. [Automatisierung auswählen](/quickstart/step-2-choose-your-mailbeez)
-3. [Automatische Verarbeitung prüfen](/quickstart/step-3-set-forget)
+[doc-steps]
+[doc-step]
+[MailBeez installieren](/quickstart/step-1-download-install-mailhive)
+[/doc-step]
+[doc-step]
+[Automatisierung auswählen](/quickstart/step-2-choose-your-mailbeez)
+[/doc-step]
+[doc-step]
+[Automatische Verarbeitung](/quickstart/step-3-set-forget)
+[/doc-step]
+[/doc-steps]

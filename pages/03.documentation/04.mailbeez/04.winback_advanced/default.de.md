@@ -77,7 +77,7 @@ Danach wandert das Zeitfenster bei jedem Lauf mit. Weitere Kunden kommen für di
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Inaktive Kunden zurückgewinnen** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Inaktive Kunden zurückgewinnen** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 [doc-steps]
 [doc-step]

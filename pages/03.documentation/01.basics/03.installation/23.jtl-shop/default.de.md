@@ -6,7 +6,7 @@ taxonomy:
     category: docs
 ---
 
-Für JTL-Shop ist eine Anbindung an MailBeez.io geplant. MailBeez Services prüft mit dir, ob der Connector für deine Shopversion verfügbar ist.
+Ein Connector verbindet deinen JTL-Shop-Shop mit MailBeez.io. Für die Einrichtung kannst du bei MailBeez Services ein Angebot anfragen.
 
 ## Anbindung anfragen
 

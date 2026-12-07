@@ -6,7 +6,7 @@ taxonomy:
     category: docs
 ---
 
-A JTL-Shop connector for MailBeez.io is planned. MailBeez Services can check availability for your shop version.
+A connector links your JTL-Shop store to MailBeez.io. You can request a setup quote from MailBeez Services.
 
 ## Request a connection
 

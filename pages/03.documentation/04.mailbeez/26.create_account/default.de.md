@@ -1,6 +1,6 @@
 ---
 # http://learn.getgrav.org/content/headers
-title: "Willkommensmail"
+title: "Willkommensemail"
 module_subtitle: "Neue Kunden begrüßen"
 slug: create_account
 # menu: Willkommens Email
@@ -71,7 +71,7 @@ Mit einem eigenen Flow kannst du [neue Abonnenten passend zu ihrem Interesse beg
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Neue Kunden begrüßen** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Neue Kunden begrüßen** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 [doc-steps]
 [doc-step]

@@ -53,10 +53,10 @@ metadata:
 #  last_modified: true
 ---
 
-A newsletter reaches subscribers on a date you choose. You need the Newsletter module and permission to email the recipients. Send a test email before scheduling.
+A newsletter reaches your customers and subscribers on a date you choose. In the Newsletter module, select an audience you have permission to email. Send a test email before scheduling.
 
 [doc-example]
-Your spring collection launches on Friday. You can write the invitation today and have MailBeez send it when the collection opens. You’ll need the Newsletter module and subscribers you have permission to email. Before scheduling, send yourself a test and follow the collection link from your inbox.
+Your spring collection launches on Friday. You can write the invitation today and have MailBeez send it when the collection opens. You’ll need the Newsletter module and an audience you have permission to email. Before scheduling, send yourself a test and follow the collection link from your inbox.
 [/doc-example]
 
 ## Prepare a newsletter
@@ -70,8 +70,6 @@ For a scheduled newsletter, check the sending day in the [Calendar](/calendar). 
 
 For a mailing that starts with a prospect list, follow [Plan a newsletter for Friday](/tutorials-and-recipes/plan-a-newsletter).
 
-For the whole sequence, follow [Plan a newsletter and understand its results](/tutorials-and-recipes/newsletter-learning-path).
-
 ## Coupon settings
 
-A newsletter item inherits the coupon from its collection. Select a different template on the item to change the offer. Preview the item to see its code and validity. Ordinary opt-in confirmations have no coupon. The opt-in reward emails use their own coupon settings.
+Select a coupon template to have MailBeez automatically generate a personalized coupon for each recipient.

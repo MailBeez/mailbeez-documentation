@@ -38,6 +38,14 @@ metadata:
 
 In this quick start, you’ll write a personal welcome email and try it with a new shop account. By the end, you’ll be able to find your test account in the simulation results and see that MailBeez selected it for the greeting. You’ll need a shop where you can test and an email address you control that has no account in that shop yet.
 
-1. [Install MailBeez](/quickstart/step-1-download-install-mailhive)
-2. [Choose an automation](/quickstart/step-2-choose-your-mailbeez)
-3. [Check automatic processing](/quickstart/step-3-set-forget)
+[doc-steps]
+[doc-step]
+[Install MailBeez](/quickstart/step-1-download-install-mailhive)
+[/doc-step]
+[doc-step]
+[Choose an automation](/quickstart/step-2-choose-your-mailbeez)
+[/doc-step]
+[doc-step]
+[Check automatic processing](/quickstart/step-3-set-forget)
+[/doc-step]
+[/doc-steps]

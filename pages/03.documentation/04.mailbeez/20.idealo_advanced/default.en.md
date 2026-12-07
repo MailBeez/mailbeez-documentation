@@ -50,7 +50,7 @@ MailBeez can send buyers a link to your idealo review form. The dealer ID identi
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on idealo**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on idealo**, then choose [doc-options-icon /] **Options → Configure**.
 
 <span id="choose-the-order-and-wait"></span>
 <span id="settings-to-check"></span>

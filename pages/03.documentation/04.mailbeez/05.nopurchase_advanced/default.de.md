@@ -59,8 +59,10 @@ Du entscheidest, ob es bei dieser Nachricht bleibt. Hat der Kunde weiterhin nich
 
 Wenn du dem Kunden einen Rabatt auf den ersten Einkauf anbieten möchtest, kannst du in jeder dieser Nachrichten einen [persönlichen Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) mitschicken. Sobald der Kunde über sein Konto bestellt, bekommt er keine weiteren Einladungen aus dieser Serie.
 
+Für diesen Test aktivierst du im Flow **Zum ersten Kauf einladen** die Option **Leeren Warenkorb voraussetzen**. Im Flow **An offene Warenkörbe erinnern** lässt du **Auf vorherige Bestellungen prüfen?** ausgeschaltet, damit Kunden ohne frühere Bestellung infrage kommen.
+
 [doc-example]
-Stelle dir vor, du betreibst einen Weinshop. Ein Kunde legt ein Konto an, bestellt aber erst einmal nichts. Vielleicht ist er sich bei der Auswahl unsicher. Mit **Erstkauf fördern** kannst du ihm ein paar Tage nach der Registrierung automatisch eine E-Mail schicken und deine Hilfe anbieten. Du könntest zum Beispiel fragen: „Suchst du einen Wein für einen bestimmten Anlass? Schreibe mir gern, dann empfehle ich dir etwas Passendes.“
+Lea und Sam haben sich am selben Tag in deinem Kaffeeshop registriert. Beide haben noch nie bestellt und dem Erhalt dieser E-Mails zugestimmt. Leas Warenkorb ist leer. Sam hat sich angemeldet, eine Handmühle in den Warenkorb gelegt und den Shop verlassen. Die Konten und Sams gespeicherter Warenkorb liegen im passenden Zeitfenster für die erste E-Mail. Beide Kunden warten noch auf ihre erste Nachricht. Welche Adresse erwartest du bei der ersten Einladung, welche bei der Warenkorberinnerung?
 [/doc-example]
 
 [doc-callout type="note" title="Einwilligung bei E-Mail-Werbung in Deutschland"]
@@ -69,7 +71,7 @@ Wer ein Kundenkonto anlegt, willigt damit allein noch nicht in Werbe-E-Mails ein
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Zum ersten Kauf einladen** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Zum ersten Kauf einladen** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 [doc-steps]
 [doc-step]
@@ -85,14 +87,16 @@ Für eine einzelne Einladung wählst du unter **Anzahl der E-Mails** eine Nachri
 [doc-step]
 **Kunden mit gefülltem Warenkorb berücksichtigen**
 
-Nutzt du bereits [Warenkorberinnerungen](/mailbeez/abandoned_cart_advanced), aktiviere **Leeren Warenkorb voraussetzen**. Liegen bereits Flaschen im Warenkorb, überspringt MailBeez die allgemeine Einladung. Deine Warenkorberinnerung kann dann auf genau diese Auswahl eingehen.
+Nutzt du bereits [Warenkorberinnerungen](/mailbeez/abandoned_cart_advanced), aktiviere **Leeren Warenkorb voraussetzen**. Liegen bereits Artikel im Warenkorb, überspringt MailBeez die allgemeine Einladung. Deine Warenkorberinnerung kann dann auf genau diese Auswahl eingehen.
 [/doc-step]
 [/doc-steps]
+
+## Die Auswahl prüfen
+
+Starte im Testshop beide Flows im [Simulationsmodus](/configbeez/config_simulation). Vergleiche die Empfänger der jeweils ersten E-Mail mit deiner Vorhersage. Bei **Zum ersten Kauf einladen** sollte nur Leas Adresse stehen. Bei **An offene Warenkörbe erinnern** sollte nur Sams Adresse stehen. Lies Leas simulierte Einladung aus Kundensicht. Ein Satz wie „Wie bereitest du deinen Kaffee zu? Wir helfen dir gerne bei der Auswahl“ passt auch ohne Produktauswahl. Prüfe anschließend, ob Sams Erinnerung die Handmühle zeigt.
 
 ## Gutschein einrichten
 
 Soll die zweite E-Mail einen Rabatt enthalten, lege eine Gutscheinvorlage an und wähle sie unter **Gutschein Vorlage - Zweite Aktivierung** aus. Für eine Einladung ohne Rabatt lässt du die Vorlage im betreffenden Schritt leer. Öffne die Vorschau der E-Mail mit dem Gutschein. Findet der Kunde den Code und das Ablaufdatum auf einen Blick?
-
-[Prüfe den ersten Lauf im Testshop](/quickstart/step-3-set-forget#den-ersten-lauf-pruefen) mit zwei passenden Testkonten im gewählten Zeitraum. Das Konto ohne Bestellung sollte in der Auswahl erscheinen. Das Konto mit einer Bestellung sollte fehlen.
 
 Möchtest du jemandem schreiben, der schon bei dir gekauft hat und lange nicht zurückgekommen ist? Dafür gibt es den Flow [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced).

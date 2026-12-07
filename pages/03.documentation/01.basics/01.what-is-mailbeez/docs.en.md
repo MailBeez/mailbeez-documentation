@@ -4,7 +4,7 @@ taxonomy:
     category: docs
 ---
 
-MailBeez connects your shop with your email campaigns. A flow can welcome a customer after signup, ask for a product review after a purchase or send a reorder reminder later. The trigger and delay determine when the message is due.
+MailBeez uses the data your store already collects to run email marketing campaigns. Order history lets you choose a newsletter audience, such as customers who bought a particular product. You can also use a flow to follow up with those customers automatically, for example when it’s time to reorder. You choose when the reminder goes out.
 
 ## Choose how a message starts
 
@@ -14,8 +14,6 @@ MailBeez connects your shop with your email campaigns. A flow can welcome a cust
   A machine owner may still need a replacement filter even if they ordered beans yesterday. Select the model they bought and exclude buyers who already have the filter. You can also teach a new owner in a short series or suggest a compatible accessory. The [Custom Flows guide](/mailbeez/custom-flows) includes examples for purchases and abandoned carts.
 - **Use a newsletter for a date you choose**<br>
   Announce a seasonal espresso roast on Friday to subscribers interested in espresso. For a product update or an issue affecting one model, choose the relevant buyers. [Plan a newsletter](/tutorials-and-recipes/plan-a-newsletter) shows how to check the audience and schedule.
-
-Before adding a second message, consider what else that customer will receive that week. If the brewing course already explains when to change the filter, one link there may do more for the buyer than another email.
 
 ## Know where to look afterwards
 

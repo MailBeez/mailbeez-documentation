@@ -51,13 +51,15 @@ MailBeez reminds customers about items in their saved carts. The flow needs a cu
 
 Each reminder step has one template for all eligible customers. You choose the wording, delay and [optional coupon](/tutorials/creating-template-coupons#personalized-coupons) for that step. MailBeez fills in the products from each customer’s saved cart. The flow needs a customer account with a saved cart and an email address.
 
+For this test, enable **Require an empty cart** in **Encourage a first order**. In **Remind shoppers about their cart**, leave **Check for previous Orders** off so customers can qualify before their first purchase.
+
 [doc-example]
-A shopper signs in, picks out espresso beans and a water filter, then leaves your shop before checkout. To help the shopper pick up where they left off, you can have MailBeez send a reminder a couple of days later. “Would you like another look at your selection?” Below that question the shopper will see the beans, the filter and a link back to the shop. Someone who left a grinder sees the same message with their grinder instead.
+Lea and Sam opened accounts in your coffee shop on the same day. Neither has ordered, and both have agreed to receive these emails. Lea’s cart is empty. Sam added a hand grinder while signed in, then left the shop. Both accounts and Sam’s saved cart are old enough for the first email and still within the entry windows. Neither customer has received either message. Which address do you expect on the first-order invitation, and which on the cart reminder?
 [/doc-example]
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Remind shoppers about their cart**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Remind shoppers about their cart**, then choose [doc-options-icon /] **Options → Configure**.
 
 [doc-steps]
 [doc-step]
@@ -78,6 +80,10 @@ If you want to offer a discount in the second, choose **Coupon Template - Second
 Use a signed-in test account with a saved cart old enough to qualify. Compare the products in the email with the saved cart, then follow the link back to the shop. If you also run [Encourage a first order](/mailbeez/nopurchase_advanced), you can reserve that flow for accounts with an empty cart.
 [/doc-step]
 [/doc-steps]
+
+## Check your prediction
+
+Run both flows in [simulation mode](/configbeez/config_simulation) in your test shop. Compare the recipients of each flow’s first email with your prediction. Only Lea should appear under **Encourage a first order**. Only Sam should appear under **Remind shoppers about their cart**. Open Sam’s simulated reminder and check that it shows the hand grinder.
 
 Want the wording to depend on the product? See [Write different reminders for different cart contents](/tutorials-and-recipes/cart-reminders-by-product) for a Custom Flow example.
 

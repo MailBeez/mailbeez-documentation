@@ -1,5 +1,5 @@
 ---
-title: "Teach customers after a purchase"
+title: "Post-purchase emails"
 slug: post-purchase-emails
 template: docs
 visible: true
@@ -8,34 +8,40 @@ taxonomy:
     category: [docs]
 ---
 
-After a purchase, an email can help customers get started with their new product. When a skill takes practice, space the instructions across several messages.
-
-[doc-example]
-Someone unpacking a pour-over brewer first needs to know how much coffee to use. A week later, a tip about grind size can help if the coffee tastes bitter.
-[/doc-example]
+A Custom Flow can help buyers get started with a product or remind them when it’s time to reorder. Use the product and purchase date to decide who receives the email and when. The examples use subscribed buyers and the order statuses your shop uses for completed purchases.
 
 ## First-brew course
 
+[doc-example]
+After their pour-over brewer arrives, the buyer gets a recipe for a first cup. A week later, a second email offers a tip on grind size.
+[/doc-example]
+
 [doc-steps]
 [doc-step]
-**Start with buyers of the brewer**
-
-In [Contacts → Lists and Segments](/contacts/lists-segments), select subscribed buyers of the pour-over brewer. Use the product and current order statuses that identify a completed purchase. Choose a purchase-age window that allows time for delivery. Check one brewer buyer and one customer who bought only beans.
+In [Contacts → Lists and Segments](/contacts/lists-segments), select subscribed buyers of that brewer model. Allow time for delivery.
 [/doc-step]
 [doc-step]
-**Write the first lesson**
-
-Create a [Custom Flow](/mailbeez/custom-flows) for the saved audience. Open with the question on the buyer’s mind. Give the dose and water quantity from your brewer’s recipe, then link to the full instructions. Send yourself a test and follow the link on your phone.
+Create a [Custom Flow](/mailbeez/custom-flows) for this audience. In the first email, give the coffee and water quantities and link to the recipe. Check the link in a test email.
 [/doc-step]
 [doc-step]
-**Give the buyer time to try it**
-
-From the first email, open the follow-up options. Choose **Next email**, set **Days** to 7 and select **Create draft**. This delay starts when the first email is sent to that person. Write the second lesson around one adjustment, such as changing the grind for a bitter cup. Review both drafts and their activation settings before starting the course.
+For the follow-up, choose **Next email**, set **Days** to 7 and select **Create draft**. The week starts when the first email is sent. Check both drafts and their activation settings.
 [/doc-step]
 [/doc-steps]
 
 ## Grinder care
 
-For a cleaning reminder, create a separate audience of subscribed buyers of the grinder model you cover. Use the care interval in its manual to choose when owners should first hear from you. If the first cleaning is due after about a month, check one buyer from a month ago and another from yesterday. Only the first should qualify.
+For a care reminder, select buyers of the grinder model covered by the instructions. If the first cleaning is due after one month, a buyer from a month ago should qualify. Someone who bought the grinder yesterday should be absent. Link to the manual for that model.
 
-Write one email that names the model and links to its cleaning instructions. Check that the link opens the correct manual. If these buyers already get a lesson on cleaning this grinder, put the instructions in that lesson.
+## Coffee refills
+
+Select buyers whose most recent purchase of the one-kilo bag was 28 to 35 days ago. Link to the same beans and bag size. A buyer who last ordered the bag 30 days ago should qualify. Someone who reordered it last week should be too early.
+
+## Replacement filters
+
+If the manufacturer recommends the first filter change after six months, select buyers who purchased the matching machine model 175 to 185 days ago. Exclude anyone who has bought the replacement filter. A more recent purchase of coffee beans has no bearing on this reminder.
+
+## Compatible accessories
+
+Select customers who bought the pour-over brewer two to three weeks ago and recommend a compatible scale. Check an order that included both items. Once you exclude buyers of the scale, that address should be absent.
+
+Try the [Academy refill exercise](https://academy.mailbeez.com/en/courses/automate-after-a-purchase/shop-practice) to check which buyers qualify using their purchase histories.

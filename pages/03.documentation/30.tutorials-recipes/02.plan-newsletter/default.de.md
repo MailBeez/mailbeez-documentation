@@ -11,16 +11,19 @@ taxonomy:
 Plane den Newsletter für einen festen Termin. Du brauchst das Newsletter-Modul, die Zieladresse für den Link und ein eigenes Testpostfach.
 
 [doc-example]
-Am Freitag erscheint deine Frühjahrskollektion. Du möchtest bestätigten Abonnenten ohne Shopkonto die neuen Produkte vorstellen, sobald die Kollektion online ist.
+Am Freitag erscheint deine Frühjahrskollektion. Du möchtest sie entweder Kunden vorstellen, die schon ähnliche Artikel bei dir gekauft haben, oder Interessenten, die deinen Newsletter abonniert und ihre Anmeldung bestätigt haben.
 [/doc-example]
 
 [doc-steps]
 [doc-step]
-**Die Zielgruppe eingrenzen**
+**Die Zielgruppe auswählen**
 
-Öffne [Kontakte → Listen und Segmente](/contacts/lists-segments), wähle **Neue Zielgruppe** und lege eine Liste für Interessenten an. Grenze die Auswahl auf bestätigte Abonnenten ein und gib der Liste einen eindeutigen Namen.
+Öffne [Kontakte → Listen und Segmente](/contacts/lists-segments), wähle **Neue Zielgruppe** und lege eine Liste für diese Ausgabe an.
 
-Prüfe zwei bekannte Adressen. Ein bestätigter Abonnent ohne Shopkonto sollte in der Liste stehen. Ein Abonnent mit Shopkonto sollte fehlen.
+- **Bisherige Käufer:** Wähle **Alle Kunden im Shop** und grenze die Liste auf Kunden mit mindestens einem Kauf ein. Für Werbung ohne Einwilligung gilt in Deutschland die Bestandskundenausnahme nur unter bestimmten Voraussetzungen: Du hast die Adresse beim Verkauf erhalten, bewirbst eigene ähnliche Produkte und der Kunde hat nicht widersprochen. Weise bei der Erhebung und in jeder Werbemail klar darauf hin, dass ein Widerspruch jederzeit zum Basistarif möglich ist. [§ 7 Abs. 3 UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html)
+- **Interessenten mit Newsletter-Abo:** Wähle **Interessenten** und beschränke die Liste auf bestätigte Anmeldungen.
+
+Prüfe die Liste vor dem Versand. In die Käuferliste gehört kein Konto ohne Kauf. In die Interessentenliste gehört keine Adresse, deren Bestätigung noch aussteht.
 [/doc-step]
 [doc-step]
 **Die Freitagsausgabe anlegen**
@@ -39,4 +42,4 @@ Schicke dir eine Testmail. Öffne sie auf dem Handy und tippe auf den Link zur F
 [/doc-step]
 [/doc-steps]
 
-Nach dem Versand kannst du [die Klicks zweier Ausgaben vergleichen](/tutorials-und-rezepte/newsletter-klicks-untersuchen). Alle Schritte von der Empfängerauswahl bis zur Auswertung findest du im [Newsletter-Lernpfad](/tutorials-und-rezepte/newsletter-lernpfad).
+Nach dem Versand kannst du [die Klicks zweier Ausgaben vergleichen](/tutorials-und-rezepte/newsletter-klicks-untersuchen).

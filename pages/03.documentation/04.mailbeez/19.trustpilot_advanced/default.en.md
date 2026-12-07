@@ -54,7 +54,7 @@ A coffee subscription starts with the first delivery. Time the request to Trustp
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on Trustpilot**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on Trustpilot**, then choose [doc-options-icon /] **Options → Configure**.
 
 <span id="choose-when-mailbeez-noti"></span>
 <span id="settings-to-check"></span>

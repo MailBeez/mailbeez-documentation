@@ -57,7 +57,7 @@ If the advice after dispatch depends on the item, see [a Custom Flow for product
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Send order status updates**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Send order status updates**, then choose [doc-options-icon /] **Options → Configure**.
 
 [doc-steps]
 [doc-step]

@@ -6,7 +6,7 @@ taxonomy:
     category: docs
 ---
 
-To invite a WooCommerce buyer to review their order, MailBeez.io needs the order details from your store. A connector is planned for that purpose. MailBeez Services can confirm availability for your versions of WordPress and WooCommerce.
+A connector links your WooCommerce store to MailBeez.io. You can request a setup quote from MailBeez Services.
 
 ## Request a connection
 

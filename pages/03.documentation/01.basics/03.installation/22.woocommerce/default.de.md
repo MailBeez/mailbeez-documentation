@@ -6,7 +6,7 @@ taxonomy:
     category: docs
 ---
 
-Wenn du Kunden nach einer WooCommerce-Bestellung um eine Bewertung bitten möchtest, muss die Bestellung in MailBeez.io ankommen. Dafür ist ein Connector vorgesehen. MailBeez Services klärt mit dir, ob er für deine WordPress- und WooCommerce-Version verfügbar ist.
+Ein Connector verbindet deinen WooCommerce-Shop mit MailBeez.io. Für die Einrichtung kannst du bei MailBeez Services ein Angebot anfragen.
 
 ## Anbindung anfragen
 

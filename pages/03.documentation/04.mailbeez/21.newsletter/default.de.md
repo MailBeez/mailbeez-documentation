@@ -53,7 +53,7 @@ metadata:
 #  last_modified: true
 ---
 
-Mit einem Newsletter erreichst du deine Abonnenten zu einem geplanten Termin. Dafür brauchst du das Newsletter-Modul und die Einwilligung der Empfänger. Prüfe die Nachricht vor der Planung mit einer Testmail.
+Mit einem Newsletter erreichst du deine Kunden und Abonnenten zu einem geplanten Termin. Wähle im Newsletter-Modul eine Zielgruppe, der du diesen Newsletter schicken darfst. Prüfe die Nachricht vor der Planung mit einer Testmail.
 
 [doc-example]
 Deine Frühjahrskollektion erscheint am Freitag. Du kannst die Einladung schon heute schreiben und einstellen, wann MailBeez sie verschicken soll. Dafür brauchst du das Newsletter-Modul und eine Zielgruppe, der du diesen Newsletter schicken darfst. Öffne den Link zur Kollektion vor dem Planen einmal aus deiner eigenen Testmail.
@@ -70,10 +70,6 @@ Deine Frühjahrskollektion erscheint am Freitag. Du kannst die Einladung schon h
 
 Wie du die Empfänger auswählst und den Termin im Kalender prüfst, zeigt das Tutorial [Einen Newsletter für Freitag planen](/tutorials-und-rezepte/newsletter-planen).
 
-Der Lernpfad [Einen Newsletter planen und auswerten](/tutorials-und-rezepte/newsletter-lernpfad) führt dich von der ersten Empfängerauswahl bis zum Vergleich zweier Ausgaben.
-
 ## Gutschein einrichten
 
-Eine Newsletter-Ausgabe übernimmt die Gutscheinvorlage ihrer Sammlung. Wähle in der Ausgabe eine andere Vorlage, wenn du ein anderes Angebot machen möchtest.
-
-Prüfe Code und Gültigkeit in der Vorschau der Ausgabe. Reguläre Anmeldebestätigungen enthalten keinen Gutschein. Für die Gutschein-E-Mail nach der Anmeldung gilt deren eigene Einstellung.
+Wähle die gewünschte Gutscheinvorlage, damit MailBeez für jeden Empfänger automatisch einen persönlichen Gutschein erstellt.

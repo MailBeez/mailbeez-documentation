@@ -62,7 +62,7 @@ Eine Kundin hat bei dir sechs Weingläser bestellt. Die Gläser sind heil angeko
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Bewertungen im eigenen Shop bitten** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Bewertungen im eigenen Shop bitten** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 [doc-steps]
 [doc-step]

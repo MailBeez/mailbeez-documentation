@@ -30,7 +30,7 @@ Suche zwei Kunden, deren letzte Bestellung noch den Versandstatus hat. Bei einem
 
 Öffne unter **Kampagnen → Automatisierung → MailBeez Flows** den Flow [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced). Wähle unter **Bestell-Status** deinen Versandstatus. Setze **Alter der letzten Bestellung (Status)** auf 90 und **Höchst-Alter der Bestellung** auf 120 Tage. Für den Test genügt eine E-Mail ohne Gutschein.
 
-Wähle für den Lauf den [Simulationsmodus](/configbeez/config_simulation). Möchtest du eine Kopie im Postfach prüfen, aktiviere den Versand von Simulationskopien und kontrolliere die Zieladresse.
+Wähle oben rechts **Simulation**. Für eine Kopie der Einladung in deinem Postfach prüfe die [Simulationsadresse und den Versand von Kopien](/configbeez/config_simulation).
 [/doc-step]
 [doc-step]
 **Empfängerauswahl prüfen**

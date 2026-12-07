@@ -1,5 +1,5 @@
 ---
-title: "Kunden nach dem Kauf begleiten"
+title: "E-Mails nach dem Kauf"
 slug: e-mails-nach-dem-kauf
 template: docs
 visible: true
@@ -8,34 +8,40 @@ taxonomy:
     category: [docs]
 ---
 
-Nach dem Kauf kannst du Kunden mit einer kurzen E-Mail bei der ersten Nutzung ihres Produkts helfen. Braucht ein Thema etwas Übung, verteile die Anleitung auf mehrere Nachrichten.
-
-[doc-example]
-Wer einen Handfilter auspackt, braucht zuerst die Kaffeemenge für die erste Tasse. Eine Woche später kann ein Tipp zum Mahlgrad helfen, wenn der Kaffee bitter schmeckt.
-[/doc-example]
+Mit einem eigenen Flow kannst du Käufern den Einstieg in ein Produkt erleichtern oder sie an eine Nachbestellung erinnern. Den Zeitpunkt bestimmst du anhand des gekauften Produkts und des Kaufdatums. Die Beispiele verwenden Kunden mit Newsletter-Abo und die Bestellstatus für abgeschlossene Käufe in deinem Shop.
 
 ## Die erste Tasse
 
+[doc-example]
+Nach der Lieferung eines Handfilters bekommt der Käufer eine Anleitung für die erste Tasse. Eine Woche später folgt ein Tipp zum Mahlgrad.
+[/doc-example]
+
 [doc-steps]
 [doc-step]
-**Mit den Käufern des Handfilters beginnen**
-
-Wähle unter [Kontakte → Listen und Segmente](/contacts/lists-segments) Kunden mit Newsletter-Abo aus, die diesen Handfilter gekauft haben. Berücksichtige das richtige Modell und die aktuellen Bestellstatus für abgeschlossene Käufe. Plane den Zeitraum seit dem Kauf so, dass der Filter schon angekommen sein dürfte. Prüfe einen Käufer des Handfilters und einen Kunden, der nur Bohnen bestellt hat.
+Wähle unter [Kontakte → Listen und Segmente](/contacts/lists-segments) Kunden mit Newsletter-Abo aus, die das Handfiltermodell gekauft haben. Plane Zeit für die Lieferung ein.
 [/doc-step]
 [doc-step]
-**Die erste Anleitung schreiben**
-
-Lege unter [Eigene Flows](/mailbeez/eigene-flows) einen Flow für die gespeicherte Zielgruppe an. Steige mit der Frage nach der Menge ein. Nenne die Kaffee- und Wassermenge aus dem Rezept für deinen Handfilter und verlinke zur vollständigen Anleitung. Schicke dir eine Testmail und öffne den Link auf deinem Smartphone.
+Erstelle unter [Eigene Flows](/mailbeez/eigene-flows) einen Flow für diese Zielgruppe. Nenne in der ersten E-Mail die Kaffee- und Wassermenge und verlinke die Anleitung. Prüfe den Link in einer Testmail.
 [/doc-step]
 [doc-step]
-**Zeit zum Ausprobieren lassen**
-
-Öffne bei der ersten E-Mail die Optionen für eine Folge-E-Mail. Wähle **Nächste E-Mail**, trage unter **Tage** die Zahl 7 ein und wähle **Entwurf erstellen**. Die Wartezeit beginnt für jeden Empfänger mit dem Versand der ersten E-Mail. Zeige in der zweiten, wie sich ein bitterer Kaffee durch einen anderen Mahlgrad verbessern lässt. Prüfe vor dem Start beide Entwürfe und ihre Einstellungen zur Aktivierung.
+Wähle für die Folge-E-Mail **Nächste E-Mail**, trage unter **Tage** eine 7 ein und wähle **Entwurf erstellen**. Die Woche beginnt mit dem Versand der ersten E-Mail. Prüfe beide Entwürfe und ihre Aktivierungseinstellungen.
 [/doc-step]
 [/doc-steps]
 
 ## Mühle pflegen
 
-Lege für den Pflegehinweis eine eigene Zielgruppe aus Käufern mit Newsletter-Abo an, die genau dieses Mühlenmodell bestellt haben. Orientiere dich beim Zeitpunkt am Pflegeintervall in der Anleitung. Ist die erste Reinigung nach etwa einem Monat fällig, vergleiche zwei Bestellungen. Ein Kunde hat seine Mühle vor einem Monat gekauft, der andere erst gestern. Nur der erste sollte in der Auswahl stehen.
+Für eine Pflegeanleitung wählst du Käufer des jeweiligen Mühlenmodells. Ist die erste Reinigung nach einem Monat fällig, sollte ein Käufer von vor einem Monat in der Auswahl stehen, ein Käufer von gestern noch nicht. Verlinke die Anleitung für genau dieses Modell.
 
-Nenne in der E-Mail das Modell und verlinke direkt zu seiner Reinigungsanleitung. Öffne den Link und kontrolliere, ob er zum richtigen Handbuch führt. Bekommen dieselben Käufer schon eine E-Mail zur Reinigung der Mühle, ergänze die Anleitung dort.
+## Bohnen nachbestellen
+
+Wähle für die Erinnerung Käufer, deren letzter Kauf des Kilobeutels 28 bis 35 Tage zurückliegt. Verlinke dieselbe Sorte und Packungsgröße. Wer zuletzt vor 30 Tagen bestellt hat, sollte die Erinnerung erhalten. Wer letzte Woche denselben Beutel nachbestellt hat, ist noch nicht an der Reihe.
+
+## Wasserfilter wechseln
+
+Empfiehlt der Hersteller den ersten Filterwechsel nach sechs Monaten, wähle Käufer des passenden Maschinenmodells, deren Kauf 175 bis 185 Tage zurückliegt. Schließe Käufer des Ersatzfilters aus. Ein späterer Bohnenkauf spielt für diese Auswahl keine Rolle.
+
+## Passendes Zubehör
+
+Wähle Käufer, die den Handfilter vor zwei bis drei Wochen bestellt haben, und empfehle eine passende Waage. Prüfe eine Bestellung, die beides enthält. Wenn du Käufer der Waage ausgeschlossen hast, sollte diese Adresse fehlen.
+
+In der [Academy-Übung zu Nachbestellungen](https://academy.mailbeez.com/de/courses/automate-after-a-purchase/shop-practice) kannst du die Auswahl anhand von Kaufhistorien ausprobieren.

@@ -56,7 +56,7 @@ MailBeez kann Käufern einen Link zu deinem Bewertungsformular bei idealo schick
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Bewertungen auf idealo bitten** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Bewertungen auf idealo bitten** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 <span id="bestellstatus-und-warteze"></span>
 <span id="diese-einstellungen-sind-"></span>

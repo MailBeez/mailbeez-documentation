@@ -54,7 +54,7 @@ If you ship ceramic mixing bowls, the right time to ask for a review depends par
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on AUSGEZEICHNET.org**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on AUSGEZEICHNET.org**, then choose [doc-options-icon /] **Options → Configure**.
 
 <span id="allow-time-for-delivery"></span>
 <span id="settings-to-check"></span>

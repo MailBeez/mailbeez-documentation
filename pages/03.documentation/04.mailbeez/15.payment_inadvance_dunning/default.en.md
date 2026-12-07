@@ -54,7 +54,7 @@ A customer orders a replacement pump and chooses to pay by bank transfer. You se
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Remind buyers to pay in advance**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Remind buyers to pay in advance**, then choose [doc-options-icon /] **Options → Configure**.
 
 [doc-steps]
 [doc-step]

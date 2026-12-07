@@ -59,7 +59,7 @@ Ein Kaffeeabo beginnt mit der ersten Lieferung. Plane die Meldung an Trustpilot 
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Bewertungen auf Trustpilot bitten** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Bewertungen auf Trustpilot bitten** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 <span id="zeitpunkt-fuer-die-meldun"></span>
 <span id="diese-einstellungen-sind-"></span>

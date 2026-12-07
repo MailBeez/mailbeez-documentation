@@ -30,7 +30,7 @@ Find two customers whose latest order is still in your shipped status. One reach
 
 Under **Campaigns → Automations → MailBeez Flows**, open [Win back inactive customers](/mailbeez/winback_advanced). Select your shipped status in **Target Order Status**. Set **Target Days Since Last Purchase** to 90 and **Target Days to Look Back** to 120. For this test, use a single email without a coupon.
 
-Open [Simulation Mode](/configbeez/config_simulation). Select simulation for the run. If you want a copy in your inbox, enable simulation copies and check the destination address.
+Choose **Simulation** in the upper right. To receive the invitation in your test inbox, check the [simulation address and copy setting](/configbeez/config_simulation).
 [/doc-step]
 [doc-step]
 **Compare the run with your prediction**

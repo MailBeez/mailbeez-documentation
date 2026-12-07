@@ -16,15 +16,15 @@ taxonomy:
         - "check email delivery"
 ---
 
-“Did my email go out?” Ask which address the customer used and when they expected the message. Those two details will help you find the right send record. For a review invitation, use the address on the order. Open **System → Sending & status → Email delivery → Sends**, select that period and search by recipient. You can also search by module or send ID.
+**Sending & status** shows when MailBeez sent an email and what the delivery service reported. A send time alone does not confirm delivery.
 
-- **You find a send**<br>
-  Open **Send details**. Under **Updates**, read the latest event from the delivery service. Under **Bounces**, look for a rejection and its reason, if supplied. If you see only a send time, you can tell the customer when MailBeez sent the invitation. Delivery is still unknown.
-- **You find no send**<br>
-  Check when the email was due. For a review invitation, look up the [order status that starts the wait](/mailbeez/review_advanced) and the first [scheduled run](/quickstart/step-3-set-forget) after the wait ended. If the email was due, check who qualifies for the campaign. You can look up a blocked address under [**Reports → MailBeez → Contacts**](/mailbeez-results/contacts) → **Opt-outs & blocks**.
-- **You’re tracing a test**<br>
-  Check which sending mode the run used. If it ran in [Simulation Mode](/configbeez/config_simulation), look in the configured simulation inbox.
+[doc-example]
+A customer is waiting for a review invitation. Search for the email address on the order. If there is no entry, check when the order reached the [status that starts the waiting period](/mailbeez/review_advanced). The invitation is first eligible for the [scheduled run](/quickstart/step-3-set-forget) after that period ends.
+[/doc-example]
 
-For the difference between **Accepted**, **Hard bounce** and **No response**, and where to look with each sending method, see [Read delivery events](/basics/email-delivery#delivery-events).
+## Look up an email
 
-For a drop in activity across many recipients, use [Email performance](/mailbeez-results/email-performance).
+1. Open **System → Sending & status → Email delivery → Sends**. Choose a date range and search by recipient address, module or send ID.
+2. Open **Send details**. **Updates** shows the latest event from the delivery service. **Bounces** shows the reason for a rejection when the service provides one. For help interpreting a status, see [Read delivery events](/basics/email-delivery#delivery-events).
+
+If an expected entry is missing, check the campaign’s recipient criteria and any [opt-outs or blocks](/mailbeez-results/contacts). For runs in [Simulation](/configbeez/config_simulation), copies go to the simulation address when enabled.

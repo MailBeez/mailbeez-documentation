@@ -66,9 +66,9 @@ Wähle Kunden mit Newsletter-Abo, das Pfannenmodell und den Bestellstatus für v
 Für Nachbestellungen und Ersatzteile zählt, was jemand gekauft hat. Für eine Erinnerung an einen offenen Warenkorb wählst du **Verlassene Warenkörbe** als Quelle und legst fest, welcher Artikel noch im Warenkorb liegen soll.
 
 [doc-grid columns="2"]
-[doc-link-card href="/de/tutorials-und-rezepte/wiederkaeufe#bohnen-nachbestellen" title="Bohnen nachbestellen" description="Erinnere Käufer, wenn ihre Lieblingsbohnen zur Neige gehen." new-tab="false" /]
-[doc-link-card href="/de/tutorials-und-rezepte/wiederkaeufe#wasserfilter-wechseln" title="Wasserfilter wechseln" description="Erreiche Käufer eines bestimmten Modells, wenn der Filterwechsel ansteht." new-tab="false" /]
-[doc-link-card href="/de/tutorials-und-rezepte/wiederkaeufe#passendes-zubehoer" title="Passendes Zubehör" description="Empfiehl eine Waage, wenn sie zum Handfilter passt und noch fehlt." new-tab="false" /]
+[doc-link-card href="/de/tutorials-und-rezepte/e-mails-nach-dem-kauf#bohnen-nachbestellen" title="Bohnen nachbestellen" description="Erinnere Käufer, wenn ihre Lieblingsbohnen zur Neige gehen." new-tab="false" /]
+[doc-link-card href="/de/tutorials-und-rezepte/e-mails-nach-dem-kauf#wasserfilter-wechseln" title="Wasserfilter wechseln" description="Erreiche Käufer eines bestimmten Modells, wenn der Filterwechsel ansteht." new-tab="false" /]
+[doc-link-card href="/de/tutorials-und-rezepte/e-mails-nach-dem-kauf#passendes-zubehoer" title="Passendes Zubehör" description="Empfiehl eine Waage, wenn sie zum Handfilter passt und noch fehlt." new-tab="false" /]
 [doc-link-card href="/de/tutorials-und-rezepte/e-mails-nach-dem-kauf#die-erste-tasse" title="Ein Kaffeekurs per E-Mail" description="Begleite Käufer von der ersten Tasse bis zum passenden Mahlgrad." new-tab="false" /]
 [doc-link-card href="/de/tutorials-und-rezepte/e-mails-nach-dem-kauf#muehle-pflegen" title="Mühle pflegen" description="Schicke die Reinigungsanleitung, wenn sie im Alltag gebraucht wird." new-tab="false" /]
 [doc-link-card href="/de/tutorials-und-rezepte/warenkorberinnerungen-nach-produkt" title="Warenkorberinnerungen nach Produkt" description="Sende je nach Warenkorbinhalt eine Übersicht passender Maschinen oder das Geschmacksprofil der Bohnen." new-tab="false" /]

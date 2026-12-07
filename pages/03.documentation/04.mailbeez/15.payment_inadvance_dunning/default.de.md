@@ -59,7 +59,7 @@ Ein Kunde bestellt in deinem Ersatzteilshop eine Pumpe per Vorkasse. Du hast dre
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → An offene Vorkassezahlungen erinnern** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → An offene Vorkassezahlungen erinnern** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 [doc-steps]
 [doc-step]

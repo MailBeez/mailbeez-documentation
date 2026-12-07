@@ -36,4 +36,4 @@ Hatten dagegen beide Ausgaben jeweils 600 erfasste Öffnungen, ergeben 30 Klicks
 [/doc-step]
 [/doc-steps]
 
-Du möchtest die nächste Ausgabe vorbereiten? Der [Newsletter-Lernpfad](/tutorials-und-rezepte/newsletter-lernpfad) führt dich von der Zielgruppe bis zur Auswertung.
+Deine nächste Ausgabe kannst du mit dem Tutorial [Newsletter planen](/tutorials-und-rezepte/newsletter-planen) vorbereiten.

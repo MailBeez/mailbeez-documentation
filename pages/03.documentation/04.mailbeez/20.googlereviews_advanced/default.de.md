@@ -60,7 +60,7 @@ Du lieferst am Freitag einen Blumenstrauß aus. Am Montag kannst du die Kundin b
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Google-Bewertungen bitten** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Google-Bewertungen bitten** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 <span id="zeitpunkt-fuer-die-google"></span>
 <span id="diese-einstellungen-sind-"></span>

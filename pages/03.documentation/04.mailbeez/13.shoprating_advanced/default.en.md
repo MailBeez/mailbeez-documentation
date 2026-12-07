@@ -57,7 +57,7 @@ A buyer orders six wine glasses from you. The glasses arrive intact, and your te
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on your store**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on your store**, then choose [doc-options-icon /] **Options → Configure**.
 
 [doc-steps]
 [doc-step]

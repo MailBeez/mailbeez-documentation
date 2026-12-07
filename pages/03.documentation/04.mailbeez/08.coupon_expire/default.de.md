@@ -51,7 +51,7 @@ MailBeez erinnert Kunden an einen ausgestellten Gutschein, bevor er abläuft. De
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → An auslaufende Gutscheine erinnern** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → An auslaufende Gutscheine erinnern** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 [doc-steps]
 [doc-step]

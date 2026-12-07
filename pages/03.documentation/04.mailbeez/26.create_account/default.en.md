@@ -67,7 +67,7 @@ For a more personal introduction, use a [Custom Flow to welcome subscribers by i
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Welcome new customers**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Welcome new customers**, then choose [doc-options-icon /] **Options → Configure**.
 
 [doc-steps]
 [doc-step]

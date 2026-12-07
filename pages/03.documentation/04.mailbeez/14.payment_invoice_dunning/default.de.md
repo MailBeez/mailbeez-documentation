@@ -59,7 +59,7 @@ Ein Café hat bei dir zwei Kartons Kaffeefilter auf Rechnung bestellt. Die Filte
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → An offene Rechnungen erinnern** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → An offene Rechnungen erinnern** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 [doc-steps]
 [doc-step]

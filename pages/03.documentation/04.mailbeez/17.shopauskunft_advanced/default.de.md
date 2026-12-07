@@ -52,7 +52,7 @@ Du verschickst einen zerlegten Eichentisch per Spedition. Am Versandtag kann der
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Bewertungen auf Shopauskunft bitten** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Bewertungen auf Shopauskunft bitten** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 [doc-steps]
 [doc-step]

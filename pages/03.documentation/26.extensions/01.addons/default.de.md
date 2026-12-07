@@ -8,14 +8,6 @@ taxonomy:
     category: [docs]
 ---
 
-Öffne **System → Erweiterungen → Zusatzmodule**. Unter **Alle** siehst du, welche Zusatzmodule in deinem Shop installiert sind.
-
-Möchtest du einen Gutschein nur an Endkunden schicken, öffne **Filter**. Soll die E-Mail eine Rechnungsnummer enthalten, findest du das passende Modul unter **Kundendaten und Inhalte**. Welche Kategorien du siehst, hängt von den installierten Modulen ab.
-
-Im gehosteten Konto kannst du [Versandzeiten](/configbeez/config_cron_advanced), [E-Mail-Sperren](/filterbeez/filter_check_block_all) und [Kundengruppen](/filterbeez/filter_check_group) selbst verwalten. Die Einstellungen der übrigen Zusatzmodule sind dort ausgeblendet.
-
-Hast du Zugriff auf den Modulkatalog, wähle **Zusatzmodul hinzufügen**. Dort siehst du, was für deinen Shop verfügbar ist.
-
 ## Feedback und Auswertung
 
 Sammle Bewertungen in deinem Shop oder frage direkt in der E-Mail, wie sie beim Empfänger ankam.

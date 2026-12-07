@@ -55,7 +55,7 @@ metadata:
 
 MailBeez erinnert Kunden an eine Nachbestellung. Der Flow richtet sich nach der letzten Bestellung und ihrem Status. Lege die Wartezeit passend zum üblichen Verbrauch fest.
 
-Der fertige Flow prüft die letzte Bestellung des Kunden und ihren Status. Möchtest du gezielt an eine bestimmte Packungsgröße erinnern, nutze einen [eigenen Flow auf Basis des Produktkaufs](/tutorials-und-rezepte/wiederkaeufe#bohnen-nachbestellen).
+Der fertige Flow prüft die letzte Bestellung des Kunden und ihren Status. Möchtest du gezielt an eine bestimmte Packungsgröße erinnern, nutze einen [eigenen Flow auf Basis des Produktkaufs](/tutorials-und-rezepte/e-mails-nach-dem-kauf#bohnen-nachbestellen).
 
 [doc-example]
 Verkaufst du Hundefutter, hast du vielleicht schon ein Gefühl dafür, wie lange ein Sack reicht. Bestellen deine Kunden einen Vier-Kilo-Sack ungefähr einmal im Monat, kannst du sie zum Beispiel 25 Tage nach dem Versand automatisch ans Nachbestellen erinnern. So bleibt noch Zeit für die Lieferung. Du kannst einen [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) beilegen und selbst entscheiden, ob auch Erstkäufer die Erinnerung bekommen sollen.
@@ -63,7 +63,7 @@ Verkaufst du Hundefutter, hast du vielleicht schon ein Gefühl dafür, wie lange
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Zur Nachbestellung einladen** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Zur Nachbestellung einladen** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 <span id="passende-bestellungen-fue"></span>
 <span id="diese-einstellungen-sind-"></span>

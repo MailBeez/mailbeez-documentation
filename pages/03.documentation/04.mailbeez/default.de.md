@@ -92,7 +92,7 @@ Halte Käufer über ihre Bestellung auf dem Laufenden oder erinnere sie an eine 
 Begrüße neue Kunden nach der Registrierung.
 
 [doc-grid columns="2"]
-[doc-link-card href="/de/mailbeez/create_account" title="Willkommensmail" new-tab="false" /]
+[doc-link-card href="/de/mailbeez/create_account" title="Willkommensemail" new-tab="false" /]
 [/doc-grid]
 
 ### Kundenbindung

@@ -65,7 +65,7 @@ Eine Handmühle lässt sich erst nach ein paar Tassen Espresso beurteilen. Eine 
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Produktbewertungen bitten** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Produktbewertungen bitten** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 <span id="zeitpunkt-fuer-einladung-"></span>
 <span id="diese-einstellungen-sind-"></span>

@@ -61,7 +61,7 @@ After a week of brewing espresso, someone who bought a hand grinder can describe
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Ask for product reviews**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Ask for product reviews**, then choose [doc-options-icon /] **Options → Configure**.
 
 <span id="time-the-invitation-and-r"></span>
 <span id="settings-to-check"></span>

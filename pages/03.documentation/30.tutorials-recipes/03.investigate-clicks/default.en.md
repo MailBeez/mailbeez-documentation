@@ -36,4 +36,4 @@ If both editions instead had 600 recorded opens, 30 clicks would be 5%. Open the
 [/doc-step]
 [/doc-steps]
 
-Planning your next edition? Follow the [newsletter learning path](/tutorials-and-recipes/newsletter-learning-path) from audience selection to reporting.
+To prepare your next edition, follow [Plan a newsletter](/tutorials-and-recipes/plan-a-newsletter).

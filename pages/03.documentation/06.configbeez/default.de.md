@@ -36,19 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-## Die passende Einstellung finden
-
-Ob du Absenderadressen einrichtest oder den Versandzeitpunkt prüfen möchtest: Die hier beschriebenen Einstellungen gelten für alle unterstützten Shopsysteme. Nutzt du ein gehostetes MailBeez-Konto, wende dich für Änderungen an [MailBeez Services](https://www.mailbeez.de/uber/kontakt).
-
-Betreibst du MailBeez auf deinem eigenen Server, öffne vor dem ersten Kampagnentest **System → Konfiguration**. Prüfe den Absender, den Versanddienst und die Adresse für Simulationen. Eine Änderung hier kann mehrere Kampagnen betreffen.
-
-Landet eine Testnachricht im falschen Postfach, prüfe den Versandmodus. Kommt sie mit einem ungewohnten Absendernamen an, sieh dir die Absenderadresse und das zugehörige Profil an.
-
-Prüfe auch, ob die automatische Verarbeitung läuft. Welche Einstellungen du siehst, hängt von deinen Rechten und den installierten Modulen ab. Einen externen Dienst bindest du unter [Erweiterungen](/extensions) an.
-
-## Anleitungen
-
-### Allgemein
+## Allgemein
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/configbeez/config_queen" title="Grundeinstellungen" new-tab="false" /]
@@ -58,7 +46,7 @@ Prüfe auch, ob die automatische Verarbeitung läuft. Welche Einstellungen du si
 [doc-link-card href="/de/configbeez/config_mcp" title="KI-Zugriff (MCP)" description="Demnächst verfügbar" new-tab="false" /]
 [/doc-grid]
 
-### E-Mail-Versand
+## E-Mail-Versand
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/configbeez/absenderadressen" title="Absenderadressen" new-tab="false" /]
@@ -66,21 +54,21 @@ Prüfe auch, ob die automatische Verarbeitung läuft. Welche Einstellungen du si
 [doc-link-card href="/de/configbeez/config_template_engine" title="E-Mail-Vorlagen" new-tab="false" /]
 [/doc-grid]
 
-### Auswertung & Tracking
+## Auswertung & Tracking
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/configbeez/tracking-codes" title="Tracking-Codes" new-tab="false" /]
 [doc-link-card href="/de/configbeez/config_analytics" title="Öffnungs- & Klick-Tracking" new-tab="false" /]
 [/doc-grid]
 
-### Datenschutz & Compliance
+## Datenschutz & Compliance
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/configbeez/config_gdpr_export" title="DSGVO-Datenexport" new-tab="false" /]
 [doc-link-card href="/de/configbeez/config_spamcompliance_advanced" title="Anti-Spam & Einwilligung" new-tab="false" /]
 [/doc-grid]
 
-### System
+## System
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/configbeez/config_process_control" title="Prozesskonfiguration" new-tab="false" /]

@@ -13,4 +13,4 @@ An order with several items lets you check which products appear in a review inv
 
 1. Set **Sample first name** and **Sample last name** to check a greeting or subject line.
 2. For content that depends on a shop record, check **Preview customer ID** and **Preview order ID**. Use a suitable test record with the details you need, such as an order with several products.
-3. Reopen the email preview and check the greeting, order details and links. To control where test mail is delivered, open [Simulation Mode](/configbeez/config_simulation).
+3. Reopen the email preview and check the greeting, order details and links. To choose the inbox for emails from a simulated run, open the [simulation settings](/configbeez/config_simulation).

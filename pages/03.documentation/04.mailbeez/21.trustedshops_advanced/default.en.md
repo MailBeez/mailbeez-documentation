@@ -54,7 +54,7 @@ If you sell cookware through a retail shop and a separate trade storefront, you�
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on Trusted Shops**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on Trusted Shops**, then choose [doc-options-icon /] **Options → Configure**.
 
 <span id="schedule-trusted-shops-in"></span>
 <span id="settings-to-check"></span>

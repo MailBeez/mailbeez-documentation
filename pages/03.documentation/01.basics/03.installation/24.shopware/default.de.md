@@ -6,7 +6,7 @@ taxonomy:
     category: docs
 ---
 
-Über einen Connector kannst du deine Shopware-Storefront mit MailBeez.io verbinden und dort Kampagnen einrichten. Kläre mit MailBeez Services, welche Anbindung für deine Shopversion vorgesehen ist.
+Ein Connector verbindet deinen Shopware-Shop mit MailBeez.io. Für die Einrichtung kannst du bei MailBeez Services ein Angebot anfragen.
 
 ## Anbindung anfragen
 

@@ -59,7 +59,7 @@ Betreibst du einen Kochgeschirrshop für Privatkunden und einen zweiten für den
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Bewertungen auf Trusted Shops bitten** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Bewertungen auf Trusted Shops bitten** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 <span id="zeitpunkt-fuer-trusted-sh"></span>
 <span id="diese-einstellungen-sind-"></span>

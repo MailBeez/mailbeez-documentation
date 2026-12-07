@@ -49,7 +49,7 @@ Wenn du Keramikschüsseln verschickst, macht es für den Zeitpunkt deiner Bewert
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Bewertungen auf AUSGEZEICHNET.org bitten** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Bewertungen auf AUSGEZEICHNET.org bitten** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 <span id="lieferzeit-bei-der-einlad"></span>
 <span id="diese-einstellungen-sind-"></span>

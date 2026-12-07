@@ -8,6 +8,8 @@ published: true
 publish_date: 27-05-2010
 # unpublish_date: 27-05-2010
 template: docs
+platform_card_badges:
+    "platforms/gambio.svg": "Bereits integriert"
 # theme: false
 visible: true
 summary:
@@ -40,11 +42,7 @@ metadata:
 [doc-step]
 **Installationsanleitung auswählen**
 
-Wenn sich MailBeez in deinem Shop bereits öffnen lässt, kannst du direkt beim Dashboard in Schritt 3 einsteigen. Andernfalls wähle unter [Installation](/grundlagen/installation) dein Shopsystem.
-
-Für [Shopify](/grundlagen/installation/shopify), [WooCommerce](/grundlagen/installation/woocommerce), [JTL-Shop](/grundlagen/installation/jtl-shop) und [Shopware](/grundlagen/installation/shopware) ist eine gehostete Anbindung geplant. Über die jeweilige Anleitung kannst du Beratung und ein Angebot anfragen. MailBeez Services bestätigt die Verfügbarkeit und liefert nach der Beauftragung den Connector.
-
-Läuft MailBeez direkt in deinem Shop, halte die genaue Shopversion bereit und öffne die passende Anleitung.
+Wenn du MailBeez in deinem Shop bereits öffnen kannst, gehe direkt zu Schritt 3. Wähle sonst die Anleitung für dein Shopsystem.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/grundlagen/installation/basic-installation-gambio-gx-4" title="Gambio auf eigenem Server" icon="platforms/gambio.svg" new-tab="false" /]
@@ -52,15 +50,22 @@ Läuft MailBeez direkt in deinem Shop, halte die genaue Shopversion bereit und �
 [doc-link-card href="/de/grundlagen/installation/basic-installation-zen-cart-2-x" title="Zen Cart 2.x" icon="platforms/zen-cart.svg" new-tab="false" /]
 [doc-link-card href="/de/grundlagen/installation/basic-installation-modified-shop-2" title="Modified Shop" icon="platforms/modified-shop.svg" new-tab="false" /]
 [/doc-grid]
+
+Wähle dein Shopsystem, um bei MailBeez Services ein Angebot für die Anbindung an MailBeez.io anzufragen.
+
+[doc-grid columns="2"]
+[doc-link-card href="/de/grundlagen/installation/shopify" title="Shopify" icon="platforms/shopify.svg" new-tab="false" /]
+[doc-link-card href="/de/grundlagen/installation/woocommerce" title="WooCommerce" icon="platforms/woocommerce.svg" new-tab="false" /]
+[doc-link-card href="/de/grundlagen/installation/jtl-shop" title="JTL-Shop" icon="platforms/jtl-shop.svg" new-tab="false" /]
+[doc-link-card href="/de/grundlagen/installation/shopware" title="Shopware" icon="platforms/shopware.svg" new-tab="false" /]
+[/doc-grid]
 [/doc-step]
 [doc-step]
 **MailBeez installieren oder aktivieren**
 
-Bei einer gehosteten Anbindung folgst du den Einrichtungshinweisen von MailBeez Services.
+**Gambio und GambioCloud:** Öffne in der Shopverwaltung **Module → Modul-Center** und aktiviere **MailBeez**.
 
-Bei [GambioCloud](/grundlagen/installation/basic-installation-gambiocloud) ist MailBeez bereits enthalten. Aktiviere **MailBeez** unter **Module → Modul-Center** und folge dem Installationsassistenten.
-
-Bei [Zen Cart 2.x](/grundlagen/installation/basic-installation-zen-cart-2-x) kopierst du zuerst die Dateien in den Shop und startest dann den Installer in der Shopverwaltung.
+**Modified Shop und Zen Cart:** Installiere den MailBeez Core Installer nach der Anleitung für dein Shopsystem. Starte den Installer anschließend in der Shopverwaltung.
 [/doc-step]
 [doc-step]
 **Dashboard öffnen**

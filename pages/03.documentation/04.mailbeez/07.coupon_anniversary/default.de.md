@@ -58,7 +58,7 @@ Am 12. Juni ist es ein Jahr her, dass eine Kundin in deinem Teeshop ein Konto er
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Zum Kundenjubiläum gratulieren** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Zum Kundenjubiläum gratulieren** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 [doc-steps]
 [doc-step]

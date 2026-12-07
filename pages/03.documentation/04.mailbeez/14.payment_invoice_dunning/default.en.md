@@ -54,7 +54,7 @@ A café ordered two cases of filters on account. The filters have arrived, but y
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Follow up on unpaid invoices**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Follow up on unpaid invoices**, then choose [doc-options-icon /] **Options → Configure**.
 
 [doc-steps]
 [doc-step]

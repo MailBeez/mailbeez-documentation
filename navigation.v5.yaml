@@ -45,7 +45,6 @@ groups:
       - page: 30.tutorials-recipes
         icon: heroicons/outline/academic-cap.svg
         items:
-          - page: 30.tutorials-recipes/06.newsletter-learning-path
           - page: 30.tutorials-recipes/01.test-winback
             title: { en: "Test a winback flow", de: "Rückgewinnung testen" }
           - page: 30.tutorials-recipes/05.post-purchase-emails
@@ -54,8 +53,6 @@ groups:
             title: { en: "Plan a newsletter", de: "Newsletter planen" }
           - page: 30.tutorials-recipes/03.investigate-clicks
             title: { en: "Investigate clicks", de: "Klicks untersuchen" }
-          - page: 30.tutorials-recipes/04.repeat-purchase-recipes
-            title: { en: "Repeat purchases", de: "Wiederkäufe" }
           - page: 30.tutorials-recipes/07.cart-reminders-by-product
             title: { en: "Cart product reminders", de: "Warenkorb nach Produkt" }
           - page: 11.cookbook/01.optimized-review-invite-flow

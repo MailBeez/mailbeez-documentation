@@ -60,7 +60,7 @@ Manche Kunden bestellen Nachschub so regelmäßig, dass du sie jeden Monat um ei
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Bewertungen auf SHOPVOTE bitten** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Um Bewertungen auf SHOPVOTE bitten** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 <span id="abstand-zwischen-shopvote"></span>
 <span id="diese-einstellungen-sind-"></span>

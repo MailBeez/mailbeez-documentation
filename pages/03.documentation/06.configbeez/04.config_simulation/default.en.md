@@ -20,17 +20,17 @@ metadata:
     author: admin
 ---
 
-Simulation mode shows which contacts a flow selects. Enable simulation copies to read the prepared email in your own test inbox.
+The sending mode is always visible in the upper-right corner of MailBeez. Open the menu there to switch between **Simulation** and **Production** at any time.
 
-[doc-example]
-For a birthday greeting, use a test profile with a birthday inside the sending window. The copy shows the greeting and, if configured, the personal coupon.
-[/doc-example]
+- **Simulation:** MailBeez selects eligible customers and builds each email with real data from your shop. With simulation copies enabled, the finished emails go to your configured simulation address. Customers receive no email.
+- **Production:** MailBeez sends the emails to the selected customers. Check the mode in the upper right before starting a run.
 
-Open **System → Configuration → Simulation Mode**.
+**Emergency stop:** Switch to **Simulation** to stop further MailBeez emails from going to customers. Emails already handed to the delivery service cannot be recalled this way. Switch back to **Production** when customer sending should resume.
 
-1. Check the mode for the run you’re about to test. Scheduled runs use their own configured mode.
-2. To receive a copy, enable **Send copies during simulation** and check **Simulation recipient**. With copies off, an empty inbox is expected. Inspect the selected recipients in the simulation results.
-3. If you receive a copy, check the greeting, links and coupon against the test profile. Simulation emails and coupons carry a simulation marker. A simulated coupon can still be redeemable in the shop.
-4. Finish inspecting the results before restarting the simulation. Restarting clears its recorded data.
+## Check and repeat a run
 
-For a complete check using known orders, follow [Test a winback flow](/tutorials-and-recipes/test-winback).
+1. Open **System → Configuration → Simulation Mode**. Enter your test inbox under **Simulation recipient** and enable **Send copies during simulation**. To test an automatic run, allow scheduled simulations as well.
+2. Start the run in **Simulation**. Open the finished email in your test inbox and check the greeting, products and links. If it contains a coupon, the code may be redeemable in your shop.
+3. MailBeez records simulated sends when simulation logging is enabled. To test the same case again, choose **Reset Simulation** beside the mode switch in the upper right. Restarting clears the previous simulation results, so MailBeez can evaluate the recipients again on the next run.
+
+Try it with [two orders in the winback flow](/tutorials-and-recipes/test-winback).

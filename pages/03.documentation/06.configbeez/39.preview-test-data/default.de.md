@@ -13,4 +13,4 @@ Mit einer Bestellung aus mehreren Artikeln kannst du prüfen, welche Produkte di
 
 1. Lege **Beispiel-Vorname** und **Beispiel-Nachname** fest, um Anrede oder Betreff zu prüfen.
 2. Benötigt die Vorlage echte Shopdaten, prüfe **Kunden-ID für die Vorschau** und **Bestell-ID für die Vorschau**. Wähle einen geeigneten Testdatensatz, etwa eine Bestellung mit mehreren Artikeln.
-3. Öffne die E-Mail-Vorschau erneut und prüfe Anrede, Bestelldaten und Links. Die Zieladresse für Testsendungen legst du im [Simulationsmodus](/configbeez/config_simulation) fest.
+3. Öffne die E-Mail-Vorschau erneut und prüfe Anrede, Bestelldaten und Links. Für E-Mails aus einem simulierten Lauf legst du die Adresse in den [Simulationseinstellungen](/configbeez/config_simulation) fest.

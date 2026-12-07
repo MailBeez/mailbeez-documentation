@@ -37,4 +37,4 @@ To see what a new customer receives, try the welcome flow with an inbox you can 
 [/doc-grid]
 
 > [!NOTE]
-> Before a live run, check the simulation address and sending mode in [Simulation Mode](/configbeez/config_simulation).
+> Choose **Simulation** in the upper right to test. **Production** sends to the selected customers. [Set the simulation address](/configbeez/config_simulation).

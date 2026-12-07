@@ -47,9 +47,9 @@ Wähle zuerst dein Shopsystem. Bei GambioCloud aktivierst du die mitgelieferte A
 [doc-link-card href="/de/grundlagen/installation/basic-installation-modified-shop-2" title="ModifiedShop" description="Wähle das Integrationspaket für deine Shopversion." icon="platforms/modified-shop.svg" new-tab="false" /]
 [/doc-grid]
 
-## Geplante SaaS-Anbindungen
+## Gehostete Anbindungen
 
-Für diese Shopsysteme ist eine Anbindung an MailBeez.io geplant. Frage bei MailBeez Services nach, ob die Anbindung für deinen Shop verfügbar ist. Du erhältst eine Beratung und ein Angebot. Nach der Beauftragung bekommst du den passenden Connector.
+Wähle dein Shopsystem, um bei MailBeez Services ein Angebot für die Anbindung an MailBeez.io anzufragen.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/grundlagen/installation/shopify" title="Shopify" icon="platforms/shopify.svg" new-tab="false" /]

@@ -57,7 +57,7 @@ To help customers plan a party, use a [Custom Flow to reach them 30 days before 
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Send birthday wishes**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Send birthday wishes**, then choose [doc-options-icon /] **Options → Configure**.
 
 [doc-steps]
 [doc-step]

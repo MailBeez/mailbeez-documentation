@@ -57,7 +57,7 @@ MailBeez can remind customers before an issued coupon expires. It checks the rem
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Remind shoppers to use their coupon**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Remind shoppers to use their coupon**, then choose [doc-options-icon /] **Options → Configure**.
 
 [doc-steps]
 [doc-step]

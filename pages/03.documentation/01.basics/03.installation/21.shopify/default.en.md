@@ -6,7 +6,7 @@ taxonomy:
     category: docs
 ---
 
-A Shopify connector for MailBeez.io is planned. MailBeez Services can confirm when it will be available for your shop.
+A connector links your Shopify store to MailBeez.io. You can request a setup quote from MailBeez Services.
 
 ## Request a connection
 

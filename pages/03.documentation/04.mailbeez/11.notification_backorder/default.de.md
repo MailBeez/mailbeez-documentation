@@ -58,7 +58,7 @@ Ein Kunde wartet auf ein Ersatzventil für seine Kaffeemaschine. Dein Lieferant 
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → Bei Lieferrückstand informieren** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → Bei Lieferrückstand informieren** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 [doc-steps]
 [doc-step]

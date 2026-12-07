@@ -54,7 +54,7 @@ You’re sending a flat-packed oak table by freight. On dispatch day the buyer h
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on Shopauskunft**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on Shopauskunft**, then choose [doc-options-icon /] **Options → Configure**.
 
 [doc-steps]
 [doc-step]

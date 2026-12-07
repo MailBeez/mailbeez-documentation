@@ -49,9 +49,9 @@ Find your shop platform below, then check whether your release includes MailBeez
 [doc-link-card href="/basics/installation/basic-installation-modified-shop-2" title="ModifiedShop" description="Choose the integration package for your store version." icon="platforms/modified-shop.svg" new-tab="false" /]
 [/doc-grid]
 
-## Planned hosted connections
+## Hosted connections
 
-These platforms connect to MailBeez.io, the hosted version of MailBeez. Start by requesting a quote and consultation. MailBeez Services confirms availability and supplies the connector for your store once you accept the quote.
+Choose your platform to request a quote from MailBeez Services for a hosted connection to MailBeez.io.
 
 [doc-grid columns="2"]
 [doc-link-card href="/basics/installation/shopify" title="Shopify" icon="platforms/shopify.svg" new-tab="false" /]

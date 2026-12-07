@@ -55,7 +55,7 @@ You deliver a bouquet on Friday. On Monday you can invite the customer to review
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Ask for Google reviews**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Ask for Google reviews**, then choose [doc-options-icon /] **Options → Configure**.
 
 <span id="schedule-the-google-revie"></span>
 <span id="settings-to-check"></span>

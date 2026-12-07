@@ -54,7 +54,7 @@ MailBeez sends reorder reminders based on the customer’s latest order and its 
 
 You can include a [coupon](/tutorials/creating-template-coupons#personalized-coupons) and decide whether the reminder should also go to first-time buyers.
 
-This ready-made flow checks the customer’s latest order and its status. To remind only buyers of one particular bag size, use a [product-based Custom Flow](/tutorials-and-recipes/repeat-purchase-recipes#coffee-refills).
+This ready-made flow checks the customer’s latest order and its status. To remind only buyers of one particular bag size, use a [product-based Custom Flow](/tutorials-and-recipes/post-purchase-emails#coffee-refills).
 
 [doc-example]
 If you sell dog food, you probably have a feel for how long a bag lasts. Say customers usually order a four-kilo bag once a month. MailBeez can remind them 25 days after dispatch, while there’s still time for the next bag to arrive.
@@ -62,7 +62,7 @@ If you sell dog food, you probably have a feel for how long a bag lasts. Say cus
 
 ## Set up the flow
 
-Open **Campaigns → Automations → MailBeez Flows → Remind customers to reorder**, then choose **Options → Configure**.
+Open **Campaigns → Automations → MailBeez Flows → Remind customers to reorder**, then choose [doc-options-icon /] **Options → Configure**.
 
 <span id="choose-when-an-order-qual"></span>
 <span id="settings-to-check"></span>

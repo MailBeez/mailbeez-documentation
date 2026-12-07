@@ -10,7 +10,11 @@ taxonomy:
 
 ## Was dir die Shopberichte zeigen
 
-Die Shopberichte zeigen dir, wie sich das Kaufverhalten deiner Kunden entwickelt. Du siehst zum Beispiel, ob mehr Kunden als im Vormonat für eine weitere Bestellung zurückkehren. An den Produktbewertungen erkennst du, wie sich die Sternebewertungen im Laufe der Zeit verändern und welche Stärken oder Probleme Käufer immer wieder erwähnen.
+MailBeez wertet die Kundenkonten und Bestellungen in deinem Shop aus. So siehst du, wie viele Kunden im gewählten Zeitraum eingekauft haben und wie viele davon für einen weiteren Kauf zurückgekehrt sind. Im Bewertungsbericht kannst du nachlesen, was Käufer über ihre Produkte schreiben.
+
+[doc-example]
+Eine Kundin bestellt im Mai zum ersten Mal und im Juni noch zweimal. Für Juni zählt MailBeez die Kundin einmal als Wiederkäuferin. So kannst du von Monat zu Monat vergleichen, wie viele Kunden wiederkommen, auch wenn einzelne Kunden öfter bestellen.
+[/doc-example]
 
 ## Den passenden Bericht wählen
 

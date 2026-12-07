@@ -51,13 +51,15 @@ MailBeez erinnert Kunden an Artikel in ihrem gespeicherten Warenkorb. Dafür bra
 
 Für jede Erinnerungsstufe gibt es eine gemeinsame Vorlage. Du legst Text und Wartezeit fest und kannst einen [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) ergänzen. MailBeez fügt die Produkte aus dem jeweiligen Warenkorb ein. Dafür braucht der Flow ein Kundenkonto mit E-Mail-Adresse und gespeichertem Warenkorb.
 
+Für diesen Test aktivierst du im Flow **Zum ersten Kauf einladen** die Option **Leeren Warenkorb voraussetzen**. Im Flow **An offene Warenkörbe erinnern** lässt du **Auf vorherige Bestellungen prüfen?** ausgeschaltet, damit Kunden ohne frühere Bestellung infrage kommen.
+
 [doc-example]
-Eine Kundin legt Espressobohnen und einen Wasserfilter in den Warenkorb deines Kaffeeshops. Sie ist angemeldet, verlässt den Shop aber vor dem Kauf. Möchtest du der Kundin die Rückkehr zum Warenkorb erleichtern, kann MailBeez zum Beispiel zwei Tage später eine Erinnerung schicken. „Möchtest du deine Auswahl noch einmal ansehen?“ Darunter findet die Kundin ihre Bohnen, den Filter und den Link zurück zum Shop.
+Lea und Sam haben sich am selben Tag in deinem Kaffeeshop registriert. Beide haben noch nie bestellt und dem Erhalt dieser E-Mails zugestimmt. Leas Warenkorb ist leer. Sam hat sich angemeldet, eine Handmühle in den Warenkorb gelegt und den Shop verlassen. Die Konten und Sams gespeicherter Warenkorb liegen im passenden Zeitfenster für die erste E-Mail. Beide Kunden warten noch auf ihre erste Nachricht. Welche Adresse erwartest du bei der ersten Einladung, welche bei der Warenkorberinnerung?
 [/doc-example]
 
 ## Flow einrichten
 
-Öffne **Kampagnen → Automatisierung → MailBeez Flows → An offene Warenkörbe erinnern** und wähle **Optionen → Konfigurieren**.
+Öffne **Kampagnen → Automatisierung → MailBeez Flows → An offene Warenkörbe erinnern** und wähle [doc-options-icon /] **Optionen → Konfigurieren**.
 
 [doc-steps]
 [doc-step]
@@ -78,6 +80,10 @@ Möchtest du erst in der zweiten einen Rabatt anbieten, wähle dort **Gutschein 
 Nutze ein angemeldetes Testkonto mit einem ausreichend alten Warenkorb. Vergleiche die Produkte in der Testmail mit dem gespeicherten Warenkorb und folge dann dem Link zurück in den Shop. Nutzt du auch [Zum ersten Kauf einladen](/mailbeez/nopurchase_advanced), kannst du diesen zweiten Flow auf Konten mit leerem Warenkorb beschränken.
 [/doc-step]
 [/doc-steps]
+
+## Die Auswahl prüfen
+
+Starte im Testshop beide Flows im [Simulationsmodus](/configbeez/config_simulation). Vergleiche die Empfänger der jeweils ersten E-Mail mit deiner Vorhersage. Bei **Zum ersten Kauf einladen** sollte nur Leas Adresse stehen. Bei **An offene Warenkörbe erinnern** sollte nur Sams Adresse stehen. Öffne Sams simulierte Erinnerung und prüfe, ob sie die Handmühle zeigt.
 
 Soll der Text zum Produkt passen? Im Rezept [Warenkorberinnerungen nach Produkt gestalten](/tutorials-und-rezepte/warenkorberinnerungen-nach-produkt) siehst du, wie das mit eigenen Flows gelingt.
 
