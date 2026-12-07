@@ -95,11 +95,11 @@ Halte Käufer über ihre Bestellung auf dem Laufenden oder erinnere sie an eine 
 
 ### Kundenbindung
 
-Verkaufst du Verbrauchsartikel, kannst du ans Nachbestellen erinnern, solange noch Zeit für die nächste Lieferung ist. Mit der Rückgewinnung sprichst du frühere Käufer an, die schon länger nichts bei dir bestellt haben.
+Kurz nach dem Kauf ist dein Shop den Kunden noch gut in Erinnerung. Das ist ein guter Zeitpunkt, sie zu einem weiteren Einkauf einzuladen. Mit der Rückgewinnung sprichst du Kunden nach einer längeren Bestellpause an.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/mailbeez/winback_advanced" title="Kunden zurückgewinnen" description="Lade Kunden per E-Mail wieder in deinen Shop ein, wenn ihre letzte Bestellung länger zurückliegt." new-tab="false" /]
-[doc-link-card href="/de/mailbeez/reorder_advanced" title="Nachbestellung" description="Erinnere Käufer ans Nachbestellen, wenn ihr Vorrat üblicherweise zur Neige geht." new-tab="false" /]
+[doc-link-card href="/de/mailbeez/reorder_advanced" title="Nachbestellung" description="Lade Kunden kurz nach dem Kauf per E-Mail zu einer weiteren Bestellung ein, auf Wunsch mit einem persönlichen Gutschein." new-tab="false" /]
 [/doc-grid]
 
 ### Bewertungen & Feedback
