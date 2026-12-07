@@ -53,10 +53,16 @@ metadata:
 #  last_modified: true
 ---
 
-Mit einem Newsletter erreichst du deine Kunden und Abonnenten zu einem geplanten Termin. Wähle im Newsletter-Modul eine Zielgruppe, der du diesen Newsletter schicken darfst. Prüfe die Nachricht vor der Planung mit einer Testmail.
+Für jeden Newsletter legst du fest, wer ihn bekommt und wann MailBeez ihn verschickt. MailBeez führt Kunden und Interessenten in getrennten Empfängerlisten. So kannst du jeder Gruppe ein anderes Angebot schicken.
+
+## Kunden und Interessenten gezielt anschreiben
+
+Als **Kunden** führt MailBeez alle Kontakte mit einem Kundenkonto in deinem Shop, auch wenn sie noch nichts bestellt haben. **Interessenten** sind Kontakte, deren E-Mail-Adresse du kennst und die noch kein Kundenkonto haben. Dazu gehören zum Beispiel Besucher, die beim Stöbern deinen Newsletter abonnieren.
+
+Unter [Kontakte → Listen und Segmente](/contacts/lists-segments) kannst du die passende Empfängerliste anlegen. Für Kunden mit aktivem Newsletter-Abo wählst du die Quelle **Kunden mit Newsletter-Abo**. Möchtest du Interessenten anschreiben, wählst du **Interessenten** und grenzt die Liste auf bestätigte Newsletter-Anmeldungen ein.
 
 [doc-example]
-Deine Frühjahrskollektion erscheint am Freitag. Du kannst die Einladung schon heute schreiben und einstellen, wann MailBeez sie verschicken soll. Öffne den Link aus deiner Testmail und prüfe, ob er direkt zur Frühjahrskollektion führt.
+Am Freitag erscheint deine Frühjahrskollektion. Interessenten schickst du einen Willkommensgutschein für ihre erste Bestellung. Deinen Kunden mit Newsletter-Abo zeigst du in einer eigenen Ausgabe, welche beliebten Modelle es jetzt in neuen Farben gibt.
 [/doc-example]
 
 ## Newsletter vorbereiten
@@ -64,7 +70,7 @@ Deine Frühjahrskollektion erscheint am Freitag. Du kannst die Einladung schon h
 1. Öffne **Kampagnen → Newsletter → Neuer Newsletter**.
 2. Wähle unter **Zielgruppe** die Empfänger und unter **Vorlage** das Ausgangslayout. Hast du mit einer Zielgruppe oder Vorlage begonnen, kann der Assistent den entsprechenden Schritt überspringen.
 3. Prüfe unter **Details** den Versandzeitpunkt und gegebenenfalls den Gutschein. Über **Weiterarbeiten** gelangst du zur Bearbeitung der E-Mail.
-4. Prüfe Absender, Betreff, Links und Inhalt. Kontrolliere Empfänger und Zeitplan, bevor du die Aussendung aktivierst.
+4. Schicke dir eine Testmail und prüfe Absender, Betreff, Links und Inhalt. Kontrolliere Empfängerliste und Versandtermin, bevor du die Aussendung aktivierst.
 
 Öffne bei einem geplanten Newsletter den [Kalender](/calendar) und prüfe den Versandtag. Nach dem Versand findest du die Zahlen zur Aussendung unter [Auswertung → MailBeez → Flows & Newsletter](/mailbeez-results/flows-newsletters).
 
