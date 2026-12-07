@@ -59,10 +59,14 @@ Für jeden Newsletter legst du fest, wer ihn bekommt und wann MailBeez ihn versc
 
 Als **Kunden** führt MailBeez alle Kontakte mit einem Kundenkonto in deinem Shop, auch wenn sie noch nichts bestellt haben. **Interessenten** sind Kontakte, deren E-Mail-Adresse du kennst und die noch kein Kundenkonto haben. Dazu gehören zum Beispiel Besucher, die beim Stöbern deinen Newsletter abonnieren.
 
-Unter [Kontakte → Listen und Segmente](/contacts/lists-segments) kannst du die passende Empfängerliste anlegen. Für Kunden mit aktivem Newsletter-Abo wählst du die Quelle **Kunden mit Newsletter-Abo**. Möchtest du Interessenten anschreiben, wählst du **Interessenten** und grenzt die Liste auf bestätigte Newsletter-Anmeldungen ein.
+Für einen Newsletter an bisherige Käufer wählst du unter [Kontakte → Listen und Segmente](/contacts/lists-segments) die Quelle **Alle Kunden im Shop**. Grenze die Liste auf Kunden mit mindestens einem Kauf ein und wähle für die Aussendung diejenigen aus, zu deren Einkauf dein Angebot passt.
+
+In Deutschland kannst du diese Kunden auch ohne Newsletter-Anmeldung per E-Mail auf eigene ähnliche Waren oder Dienstleistungen hinweisen. Dafür musst du ihre E-Mail-Adresse beim Verkauf erhalten haben. Schließe Kunden aus, die der Werbung widersprochen haben. Weise schon bei der Erhebung der Adresse und in jeder Werbe-E-Mail klar darauf hin, dass Kunden jederzeit widersprechen können und dafür höchstens die Übermittlungskosten nach dem Basistarif anfallen. [§ 7 Abs. 3 UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html)
+
+Für eine Ausgabe, die nur an Kunden mit aktivem Newsletter-Abo gehen soll, wählst du **Kunden mit Newsletter-Abo**. Für ein Willkommensangebot an Kontakte ohne Kundenkonto wählst du **Interessenten** und grenzt die Liste auf bestätigte Newsletter-Anmeldungen ein.
 
 [doc-example]
-Am Freitag erscheint deine Frühjahrskollektion. Interessenten schickst du einen Willkommensgutschein für ihre erste Bestellung. Deinen Kunden mit Newsletter-Abo zeigst du in einer eigenen Ausgabe, welche beliebten Modelle es jetzt in neuen Farben gibt.
+Am Freitag erscheint deine Frühjahrskollektion. Kunden, die bei dir eine Regenjacke gekauft haben, zeigst du die neuen Farben dieses Modells. Interessenten mit bestätigter Newsletter-Anmeldung schickst du in einer eigenen Ausgabe einen Willkommensgutschein für ihre erste Bestellung.
 [/doc-example]
 
 ## Newsletter vorbereiten
