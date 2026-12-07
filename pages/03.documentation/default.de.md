@@ -45,7 +45,7 @@ navigation:
 
 ## Erste Schritte im Shop
 
-Mit einem neuen Testkonto kannst du eine [Willkommensmail ausprobieren](/quickstart). Hast du schon Bestellungen, [teste die Rückgewinnung mit zwei Käufern](/tutorials-und-rezepte/rueckgewinnung-testen). Im Simulationsergebnis siehst du, wer heute eine Einladung erhalten würde.
+Mit einem neuen Testkonto kannst du eine [Willkommensmail ausprobieren](/quickstart). Gibt es in deinem Testshop bereits Bestellungen, [prüfe die Rückgewinnung mit zwei Testkunden](/tutorials-und-rezepte/rueckgewinnung-testen). Im Simulationsergebnis siehst du, wer heute eine Einladung erhalten würde.
 
 ## Häufige Aufgaben
 

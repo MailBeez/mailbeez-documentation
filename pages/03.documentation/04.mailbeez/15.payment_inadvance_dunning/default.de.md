@@ -51,7 +51,7 @@ metadata:
 #  last_modified: true
 ---
 
-MailBeez erinnert Kunden an offene Vorkassezahlungen. Du legst fest, welcher Bestellstatus für eine offene Zahlung steht und wie lange MailBeez wartet. Sobald eine Bestellung keinen der gewählten Erinnerungsstatus mehr hat, entfallen weitere Erinnerungen.
+Wartest du bei einer Vorkassebestellung noch auf die Überweisung, kann MailBeez dem Kunden eine Zahlungserinnerung schicken. Du wählst den Bestellstatus für offene Zahlungen und die Wartezeit bis zur ersten E-Mail. Sobald die Bestellung keinen der ausgewählten Status mehr hat, verschickt MailBeez keine weitere Erinnerung.
 
 [doc-example]
 Ein Kunde bestellt in deinem Ersatzteilshop eine Pumpe per Vorkasse. Du hast drei Tage Wartezeit eingestellt. Steht die Bestellung danach noch auf „Zahlung offen“, kann MailBeez dem Kunden Bankverbindung, Betrag und Verwendungszweck noch einmal schicken.

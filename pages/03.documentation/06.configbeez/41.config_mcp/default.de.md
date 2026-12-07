@@ -10,7 +10,7 @@ taxonomy:
     category: [docs]
 ---
 
-Mit dem geplanten KI-Zugriff über das Model Context Protocol (MCP) kann ein verbundener Assistent wie ChatGPT oder Claude mit den von dir freigegebenen MailBeez-Daten arbeiten. Mit den passenden Berechtigungen lassen sich eine Zielgruppe prüfen und ein Newsletter-Entwurf vorbereiten.
+Mit dem geplanten KI-Zugriff über das Model Context Protocol (MCP) kann ein verbundener Assistent wie ChatGPT oder Claude mit den von dir freigegebenen MailBeez-Daten arbeiten. Mit den passenden Berechtigungen kann der Assistent zum Beispiel prüfen, welche Kunden für einen Newsletter infrage kommen, und einen Entwurf für sie vorbereiten.
 
 [doc-example]
 Deine Rösterei nimmt einen entkoffeinierten Espresso ins Sortiment. Du möchtest ihn Abonnenten vorstellen, deren letzte Bestellung mindestens 60 Tage zurückliegt.

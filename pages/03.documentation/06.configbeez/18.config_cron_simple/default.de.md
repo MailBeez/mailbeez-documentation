@@ -50,7 +50,7 @@ metadata:
 #  last_modified: true
 ---
 
-Mit **Versand bei Besuch** startet ein Shopbesuch die Verarbeitung fälliger E-Mails, sobald der eingestellte Mindestabstand erreicht ist. Bleiben die Besuche aus, wartet der Versand bis zum nächsten Besuch.
+Mit **Versand bei Besuch** kann ein Besuch in deinem Shop den nächsten Versandlauf starten. Seit dem letzten Lauf muss mindestens die von dir eingestellte Zeit vergangen sein. Besucht niemand den Shop, bleiben fällige E-Mails bis zum nächsten Besuch liegen.
 
 ## Festlegen, wie lange ein Lauf warten darf
 

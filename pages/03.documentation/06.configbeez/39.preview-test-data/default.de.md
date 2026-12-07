@@ -9,7 +9,7 @@ taxonomy:
     category: [docs]
 ---
 
-Mit einer Bestellung aus mehreren Artikeln kannst du prüfen, welche Produkte die Bewertungseinladung zeigt. Wähle unter **System → Konfiguration → Vorschau- & Testdaten** eine Bestellung mit zwei unterschiedlichen Produkten aus. So fällt dir auch auf, wenn die E-Mail den ersten Artikel zweimal anzeigt. Für die Anrede kannst du dort einen passenden Testkunden auswählen.
+Unter **System → Konfiguration → Vorschau- & Testdaten** wählst du die Bestellung für die E-Mail-Vorschau. Nimm für eine Bewertungseinladung eine Bestellung mit zwei unterschiedlichen Artikeln. So fällt dir auch auf, wenn die E-Mail den ersten Artikel zweimal anzeigt. Für die Anrede kannst du dort einen passenden Testkunden auswählen.
 
 1. Lege **Beispiel-Vorname** und **Beispiel-Nachname** fest, um Anrede oder Betreff zu prüfen.
 2. Benötigt die Vorlage echte Shopdaten, prüfe **Kunden-ID für die Vorschau** und **Bestell-ID für die Vorschau**. Wähle einen geeigneten Testdatensatz, etwa eine Bestellung mit mehreren Artikeln.

@@ -16,7 +16,7 @@ Verwende das Installationspaket für Zen Cart 2.x.
 [plugin:content-inject](/content_blocks/download_installer)
 
 1. Kopiere `catalog/admin/mailbeez.php` aus dem Paket in das Adminverzeichnis deines Shops.
-2. Kopiere aus `catalog` den Ordner `mailhive` und die Datei `mailhive.php` ins Shop-Hauptverzeichnis neben die `index.php`.
+2. Kopiere den Ordner `mailhive` und die Datei `mailhive.php` aus `catalog` in das Hauptverzeichnis deines Shops. Dort liegt auch die Datei `index.php`.
 3. Übernimm den Inhalt von `extra_files/extra_zencart/zencart_2.x/admin` in das Adminverzeichnis.
 4. Melde dich in der Zen-Cart-Administration an. Öffne **Tools → MailBeez** und wähle **Install**.
 

@@ -10,7 +10,7 @@ taxonomy:
 
 ## Feedback und Auswertung
 
-Sammle Bewertungen in deinem Shop oder frage direkt in der E-Mail, wie sie beim Empfänger ankam.
+Frage Käufer nach ihren Erfahrungen mit deinem Shop. Möchtest du wissen, wie ihnen eine bestimmte E-Mail gefallen hat, füge dort einen Feedbacklink ein.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/configbeez/config_shopvoting" title="Shopbewertungen" new-tab="false" /]
@@ -35,8 +35,8 @@ Lege die Versandzeiten fest oder setze ein gemeinsames Tageslimit für die Flows
 [doc-link-card href="/de/configbeez/config_cron_advanced" title="Versandzeiten" new-tab="false" /]
 [doc-link-card href="/de/configbeez/config_cron_simple" title="Versand bei Besuch" new-tab="false" /]
 [doc-link-card href="/de/configbeez/config_email_archive" title="E-Mail-Archiv" new-tab="false" /]
-[doc-link-card href="/de/filterbeez/filter_do_limit" title="Tageslimit" new-tab="false" /]
-[doc-link-card href="/de/filterbeez/filter_do_throttling_simple" title="Sendetempo" new-tab="false" /]
+[doc-link-card href="/de/filterbeez/filter_do_limit" title="Tageslimit" description="Begrenze die Zahl der E-Mails, die alle Flows zusammen pro Tag verschicken dürfen." new-tab="false" /]
+[doc-link-card href="/de/filterbeez/filter_do_throttling_simple" title="Sendetempo" description="Lege fest, wie viele E-Mails ein einzelner Lauf pro Stunde verschicken soll." new-tab="false" /]
 [/doc-grid]
 
 ## Filter

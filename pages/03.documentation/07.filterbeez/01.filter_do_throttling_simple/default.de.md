@@ -45,7 +45,7 @@ metadata:
 #  last_modified: true
 ---
 
-Mit der Zielrate verteilst du den Versand eines Laufs über die Zeit. Wenn mehrere Läufe gleichzeitig senden, addieren sich ihre Versandraten.
+Du legst fest, wie viele E-Mails MailBeez innerhalb eines Versandlaufs pro Stunde verschicken soll. Die Einstellung gilt für jeden Lauf einzeln. Senden zwei Läufe gleichzeitig, addieren sich ihre Versandraten.
 
 [doc-example]
 Dein Versanddienst erlaubt 600 E-Mails pro Stunde. Bei einer Zielrate von 600 braucht ein einzelner Lauf für 300 Rückstandsmeldungen ungefähr eine halbe Stunde.
@@ -66,7 +66,7 @@ Trage unter **Angestrebte E-Mails pro Stunde** eine positive ganze Zahl ein. Bei
 [doc-step]
 **Eine passende Größe für den Lauf wählen**
 
-Mit **E-Mails pro Verarbeitungslauf** begrenzt du die Anzahl je Lauf. Bei niedrigerem Tempo oder mehr Nachrichten bleibt der Lauf länger offen. Für eine Obergrenze aller Flow-E-Mails eines Tages gibt es das [Tageslimit](/filterbeez/filter_do_limit).
+Mit **E-Mails pro Verarbeitungslauf** begrenzt du die Anzahl je Lauf. Je langsamer MailBeez sendet und je mehr E-Mails anstehen, desto länger dauert der Lauf. Für eine Obergrenze aller Flow-E-Mails eines Tages gibt es das [Tageslimit](/filterbeez/filter_do_limit).
 [/doc-step]
 
 [/doc-steps]

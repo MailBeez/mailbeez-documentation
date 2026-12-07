@@ -45,4 +45,4 @@ Prüfe das benötigte API-Modul und dessen Zugangsdaten. Bewahre private Zugangs
 - **Öffentliches Zeitfenster (Sekunden)**<br>
   Zeitraum, in dem Anfragen an öffentliche Endpunkte gezählt werden.
 - **IP-Adressen ohne Begrenzung**<br>
-  Kommagetrennte IP-Adressen, für die keine Anfragebegrenzung gilt.
+  Trage die IP-Adressen ein, für die das Anfragelimit entfallen soll. Trenne mehrere Adressen durch Kommas.

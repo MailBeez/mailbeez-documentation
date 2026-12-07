@@ -49,7 +49,7 @@ Deine Confiserie fertigt Pralinen für Geburtstagsfeiern auf Bestellung. Einen M
 Eine Gärtnerei bietet bei der Anmeldung das Thema „Balkongemüse“ an. Neue Kunden, die es auswählen, erhalten einen Pflanzkalender und die E-Mail-Adresse des Teams für Fragen zur Aussaat.
 [/doc-example]
 
-Erstelle eine Liste von Kunden mit Newsletter-Abo. Filtere nach dem gewählten Thema und begrenze das Kontoalter auf die ersten Tage nach der Registrierung. Wähle die Liste für einen eigenen Flow mit einer E-Mail. Prüfe zwei gleich neue abonnierte Konten mit unterschiedlichen Themen. Nur das Konto mit dem Thema „Balkongemüse“ sollte erscheinen. Begrüßt dein Willkommens-Flow bereits alle neuen Kunden, verschicke den Pflanzkalender als Folgemail.
+Erstelle eine Liste von Kunden mit Newsletter-Abo. Filtere nach dem gewählten Thema und begrenze das Kontoalter auf die ersten Tage nach der Registrierung. Wähle die Liste für einen eigenen Flow mit einer E-Mail. Prüfe die Auswahl mit zwei Kunden, die sich am selben Tag registriert und unterschiedliche Themen abonniert haben. Nur das Konto mit dem Thema „Balkongemüse“ sollte erscheinen. Begrüßt dein Willkommens-Flow bereits alle neuen Kunden, verschicke den Pflanzkalender als Folgemail.
 
 ## Pflege nach dem Versand
 
@@ -66,9 +66,9 @@ Wähle Kunden mit Newsletter-Abo, das Pfannenmodell und den Bestellstatus für v
 Für Nachbestellungen und Ersatzteile zählt, was jemand gekauft hat. Für eine Erinnerung an einen offenen Warenkorb wählst du **Verlassene Warenkörbe** als Quelle und legst fest, welcher Artikel noch im Warenkorb liegen soll.
 
 [doc-grid columns="2"]
-[doc-link-card href="/de/tutorials-und-rezepte/e-mails-nach-dem-kauf#bohnen-nachbestellen" title="Bohnen nachbestellen" description="Erinnere Käufer, wenn ihre Lieblingsbohnen zur Neige gehen." new-tab="false" /]
+[doc-link-card href="/de/tutorials-und-rezepte/e-mails-nach-dem-kauf#bohnen-nachbestellen" title="Bohnen nachbestellen" description="Lege fest, wie lange nach dem Bohnenkauf die Erinnerung verschickt wird." new-tab="false" /]
 [doc-link-card href="/de/tutorials-und-rezepte/e-mails-nach-dem-kauf#wasserfilter-wechseln" title="Wasserfilter wechseln" description="Erreiche Käufer eines bestimmten Modells, wenn der Filterwechsel ansteht." new-tab="false" /]
-[doc-link-card href="/de/tutorials-und-rezepte/e-mails-nach-dem-kauf#passendes-zubehoer" title="Passendes Zubehör" description="Empfiehl eine Waage, wenn sie zum Handfilter passt und noch fehlt." new-tab="false" /]
+[doc-link-card href="/de/tutorials-und-rezepte/e-mails-nach-dem-kauf#passendes-zubehoer" title="Passendes Zubehör" description="Empfiehl Käufern eines Handfilters eine passende Waage, wenn sie diese noch nicht bei dir bestellt haben." new-tab="false" /]
 [doc-link-card href="/de/tutorials-und-rezepte/e-mails-nach-dem-kauf#die-erste-tasse" title="Ein Kaffeekurs per E-Mail" description="Begleite Käufer von der ersten Tasse bis zum passenden Mahlgrad." new-tab="false" /]
 [doc-link-card href="/de/tutorials-und-rezepte/e-mails-nach-dem-kauf#muehle-pflegen" title="Mühle pflegen" description="Schicke die Reinigungsanleitung, wenn sie im Alltag gebraucht wird." new-tab="false" /]
 [doc-link-card href="/de/tutorials-und-rezepte/warenkorberinnerungen-nach-produkt" title="Warenkorberinnerungen nach Produkt" description="Sende je nach Warenkorbinhalt eine Übersicht passender Maschinen oder das Geschmacksprofil der Bohnen." new-tab="false" /]

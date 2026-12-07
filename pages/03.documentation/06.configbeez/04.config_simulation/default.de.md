@@ -31,6 +31,6 @@ Oben rechts in MailBeez siehst du den aktuellen Versandmodus. Öffne das Menü, 
 
 1. Öffne **System → Konfiguration → Simulationsmodus**. Trage unter **Empfänger für Simulationen** dein Testpostfach ein und aktiviere **Kopien bei Simulationen versenden**. Wenn du einen automatischen Lauf testen möchtest, erlaube auch geplante Simulationen.
 2. Starte den Lauf im Modus **Simulation**. Im Testpostfach kannst du die fertige E-Mail mit Anrede, Produkten und Links prüfen. Enthält sie einen Gutschein, kann der Code im Shop einlösbar sein.
-3. Wenn das Simulationsprotokoll aktiviert ist, zeichnet MailBeez die simulierten Sendungen auf. Möchtest du denselben Fall erneut testen, nutze die Schaltfläche **Simulation zurücksetzen** neben dem Modus oben rechts. Der Neustart löscht die bisherigen Simulationsergebnisse. Beim nächsten Lauf prüft MailBeez die Empfänger erneut.
+3. Wenn das Simulationsprotokoll aktiviert ist, zeichnet MailBeez die simulierten Sendungen auf. Möchtest du denselben Fall erneut testen, nutze die Schaltfläche **Simulation zurücksetzen** neben dem Modus oben rechts. Beim Zurücksetzen löscht MailBeez die bisherigen Simulationsergebnisse. Beim nächsten Lauf prüft MailBeez die Empfänger erneut.
 
 Probiere es mit [zwei Bestellungen im Rückgewinnungs-Flow](/tutorials-und-rezepte/rueckgewinnung-testen).

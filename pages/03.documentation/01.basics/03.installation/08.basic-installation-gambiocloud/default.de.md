@@ -36,6 +36,6 @@ metadata:
 
 <span id="modul-aktivieren"></span>Für GambioCloud brauchst du kein Installationspaket herunterzuladen. Die Anbindung ist in deinem Shop schon enthalten. Öffne in der Shopverwaltung **Module → Modul-Center** und aktiviere **MailBeez**.
 
-Öffne anschließend den neuen MailBeez-Menüeintrag. Er startet den Installer direkt in deiner Shopverwaltung.
+Öffne den neuen Menüeintrag **MailBeez**, um das Installationsprogramm zu starten.
 
-Folge den Schritten im Installationsprogramm. Öffne anschließend MailBeez in deiner Shopverwaltung.
+Schließe die Installation ab. Danach kannst du MailBeez über denselben Menüeintrag öffnen.

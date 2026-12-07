@@ -51,7 +51,7 @@ metadata:
 #  last_modified: true
 ---
 
-MailBeez erinnert Kunden an offene Rechnungen. Der Bestellstatus im Shop bestimmt, welche Rechnungen als unbezahlt gelten. Buche eingegangene Zahlungen vor dem nächsten Lauf.
+MailBeez kann Kunden per E-Mail an eine offene Rechnung erinnern. Ob eine Zahlung noch aussteht, erkennt MailBeez am Bestellstatus in deinem Shop. Buche eingegangene Zahlungen vor dem nächsten Lauf, damit bereits bezahlte Rechnungen keine Erinnerung auslösen.
 
 [doc-example]
 Ein Café hat bei dir zwei Kartons Kaffeefilter auf Rechnung bestellt. Die Filter sind angekommen, im Shop steht die Rechnung noch als offen. MailBeez kann dem Café eine freundliche Erinnerung mit Rechnungsnummer, Betrag und Zahlungsdaten schicken. Lasse in der Nachricht Raum für eine Antwort. Vielleicht hat die Buchhaltung die Überweisung schon veranlasst.

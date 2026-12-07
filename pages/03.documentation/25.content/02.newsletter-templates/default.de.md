@@ -11,7 +11,7 @@ taxonomy:
 Eine Newsletter-Vorlage liefert das Layout für deine Aussendung. Wähle eine Vorlage, die zu deinen Inhalten und zur Anzahl der Produkte passt.
 
 [doc-example]
-Für ein neues Produkt genügen oft ein großes Foto und ein Link zur Produktseite. Stellst du eine Kollektion vor, gibt ein Layout mit mehreren Artikeln deinen Lesern die Möglichkeit zum Vergleichen.
+Für ein neues Produkt genügen oft ein großes Foto und ein Link zur Produktseite. Stellst du eine Kollektion vor, wähle ein Layout, in dem deine Leser mehrere Artikel miteinander vergleichen können.
 [/doc-example]
 
 1. Öffne **Inhalte → Newsletter-Vorlagen → Galerie**. Grenze die Auswahl mit **Modern** oder **Responsive** ein.

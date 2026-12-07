@@ -69,7 +69,7 @@ Trage unter **Shopauskunft-Partnertoken** den Token von Shopauskunft ein. Trägs
 [doc-step]
 **Den nächsten Abruf prüfen**
 
-Lege die **Cache-Dauer für Bewertungen (Minuten)** fest und speichere. Ist die Zeit abgelaufen, lädt MailBeez den Feed bei der nächsten Anfrage neu. Wähle **Feed testen** und suche den Kommentar zum Druck. Stimmen Datum und Shop mit dem Original überein?
+Lege die **Cache-Dauer für Bewertungen (Minuten)** fest und speichere. Ist die Zeit abgelaufen, lädt MailBeez den Feed bei der nächsten Anfrage neu. Wähle **Feed testen** und suche eine Bewertung, die du aus deinem Shopauskunft-Profil kennst. Vergleiche Datum, Shopnamen und Kommentar mit dem Original.
 [/doc-step]
 
 [/doc-steps]

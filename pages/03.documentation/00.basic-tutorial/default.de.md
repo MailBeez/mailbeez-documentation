@@ -29,12 +29,12 @@ metadata:
     author: admin
 ---
 
-Mit einem Testkonto kannst du die Begrüßung im eigenen Postfach lesen. Wenn dein Shop den Willkommens-Flow nutzt, lege ein Kundenkonto mit deiner eigenen Testadresse an. Im Versandprotokoll kannst du anschließend nachsehen, wann MailBeez die Begrüßung verschickt hat. Die drei Anleitungen begleiten dich von der Installation bis zu diesem ersten Versand.
+Mit einem Testkonto kannst du ausprobieren, wie deine Begrüßung bei neuen Kunden ankommt. Richte dazu den Willkommens-Flow ein und registriere dich mit deiner Testadresse im Shop. Im Simulationsergebnis siehst du, ob MailBeez dein Konto ausgewählt hat. Lässt du dir eine Simulationskopie schicken, kannst du die Begrüßung auch im eigenen Postfach lesen.
 
 [doc-grid columns="1"]
 [doc-link-card href="/de/quickstart/step-1-download-install-mailhive" title="1. MailBeez installieren" description="Wähle die Anleitung für deine Shopversion und installiere oder aktiviere MailBeez." icon="heroicons/outline/arrow-down-tray.svg" new-tab="false" /]
-[doc-link-card href="/de/quickstart/step-2-choose-your-mailbeez" title="2. Automatisierung auswählen" description="Wähle einen Flow und prüfe eine Test-E-Mail." icon="heroicons/outline/bolt.svg" new-tab="false" /]
-[doc-link-card href="/de/quickstart/step-3-set-forget" title="3. Automatische Verarbeitung" description="Prüfe, wann die E-Mail fällig ist und ob der nächste Lauf sie verschickt hat." icon="heroicons/outline/clock.svg" new-tab="false" /]
+[doc-link-card href="/de/quickstart/step-2-choose-your-mailbeez" title="2. Automatisierung auswählen" description="Richte die Begrüßung für neue Kunden ein und lies die Test-E-Mail." icon="heroicons/outline/bolt.svg" new-tab="false" /]
+[doc-link-card href="/de/quickstart/step-3-set-forget" title="3. Automatische Verarbeitung" description="Prüfe im Simulationsergebnis, ob MailBeez dein neues Konto für die Begrüßung ausgewählt hat." icon="heroicons/outline/clock.svg" new-tab="false" /]
 [/doc-grid]
 
 > [!TIP]

@@ -42,7 +42,7 @@ metadata:
 [doc-step]
 **Installationsanleitung auswählen**
 
-Wenn du MailBeez in deinem Shop bereits öffnen kannst, gehe direkt zu Schritt 3. Wähle sonst die Anleitung für dein Shopsystem.
+Kannst du MailBeez in deinem Shop bereits öffnen, gehe in dieser Anleitung direkt zu „Dashboard öffnen“. Wähle sonst die Anleitung für dein Shopsystem.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/grundlagen/installation/basic-installation-gambio-gx-4" title="Gambio auf eigenem Server" icon="platforms/gambio.svg" new-tab="false" /]

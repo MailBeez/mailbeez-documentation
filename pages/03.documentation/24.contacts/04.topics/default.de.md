@@ -8,10 +8,10 @@ taxonomy:
     category: [docs]
 ---
 
-Themen funktionieren wie Tags. Du kannst Kunden und Interessenten ein Thema zuordnen und später eine Zielgruppe nach diesem Thema filtern.
+Mit Themen kannst du Kunden und Interessenten nach ihren Interessen gruppieren. Planst du später einen Newsletter, kannst du gezielt die Kontakte mit dem passenden Thema auswählen.
 
 [doc-example]
-An deinem Stand auf der Fahrradmesse möchten einige Besucher nach der Messe die vorgestellten Modelle per E-Mail erhalten. Mit einem eigenen Thema kannst du genau diese Kontakte wiederfinden.
+An deinem Stand auf der Fahrradmesse möchten einige Besucher mehr über die ausgestellten Fahrräder erfahren. Sie bitten dich, ihnen nach der Messe die Modellübersicht per E-Mail zu schicken. Mit einem eigenen Thema kannst du genau diese Kontakte wiederfinden.
 [/doc-example]
 
 ## Ein Newsletter für deine Messekontakte

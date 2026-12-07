@@ -50,7 +50,7 @@ Für eine Ankündigung an einem festen Termin kannst du einen [Newsletter](/mail
 Unter **Eigene Flows** kannst du auch den Inhalt einer Warenkorberinnerung auf bestimmte Artikel abstimmen. Das Tutorial [Warenkorberinnerungen nach Produkt gestalten](/tutorials-und-rezepte/warenkorberinnerungen-nach-produkt) zeigt dir, wie du die Zielgruppe auswählst.
 
 [doc-grid columns="2"]
-[doc-link-card href="/de/mailbeez/eigene-flows" title="Eigene Flows" new-tab="false" /]
+[doc-link-card href="/de/mailbeez/eigene-flows" title="Eigene Flows" description="Wähle selbst, welches Ereignis für welche Kunden eine E-Mail auslöst." new-tab="false" /]
 [/doc-grid]
 
 ## MailBeez Flows
@@ -62,9 +62,9 @@ Welche Flows du im Shop siehst, hängt von den installierten Modulen ab.
 Hilf Kunden bei der ersten Bestellung, erinnere an einen offenen Warenkorb oder an einen Gutschein, der bald abläuft.
 
 [doc-grid columns="2"]
-[doc-link-card href="/de/mailbeez/nopurchase_advanced" title="Erstkauf fördern" new-tab="false" /]
-[doc-link-card href="/de/mailbeez/abandoned_cart_advanced" title="Warenkorberinnerung" new-tab="false" /]
-[doc-link-card href="/de/mailbeez/coupon_expire" title="Gutschein läuft ab" new-tab="false" /]
+[doc-link-card href="/de/mailbeez/nopurchase_advanced" title="Erstkauf fördern" description="Biete registrierten Kunden Hilfe an, solange sie noch nichts bestellt haben." new-tab="false" /]
+[doc-link-card href="/de/mailbeez/abandoned_cart_advanced" title="Warenkorberinnerung" description="Zeige angemeldeten Kunden die Artikel, die sie im Warenkorb gelassen haben." new-tab="false" /]
+[doc-link-card href="/de/mailbeez/coupon_expire" title="Gutschein läuft ab" description="Erinnere Kunden an ihren noch einlösbaren Code, bevor er verfällt." new-tab="false" /]
 [/doc-grid]
 
 ### Kundenlebenszyklus
@@ -72,8 +72,8 @@ Hilf Kunden bei der ersten Bestellung, erinnere an einen offenen Warenkorb oder 
 Gratuliere zum Geburtstag oder zum Jahrestag der Registrierung in deinem Shop.
 
 [doc-grid columns="2"]
-[doc-link-card href="/de/mailbeez/coupon_birthday" title="Geburtstagsgruß" new-tab="false" /]
-[doc-link-card href="/de/mailbeez/coupon_anniversary" title="Kundenjubiläum" new-tab="false" /]
+[doc-link-card href="/de/mailbeez/coupon_birthday" title="Geburtstagsgruß" description="Gratuliere am Geburtstag oder schon einige Tage vorher." new-tab="false" /]
+[doc-link-card href="/de/mailbeez/coupon_anniversary" title="Kundenjubiläum" description="Bedanke dich zum Jahrestag der Anmeldung in deinem Shop." new-tab="false" /]
 [/doc-grid]
 
 ### Benachrichtigung
@@ -81,44 +81,41 @@ Gratuliere zum Geburtstag oder zum Jahrestag der Registrierung in deinem Shop.
 Halte Käufer über ihre Bestellung auf dem Laufenden oder erinnere sie an eine offene Zahlung.
 
 [doc-grid columns="2"]
-[doc-link-card href="/de/mailbeez/payment_inadvance_dunning" title="Vorkasse-Erinnerung" new-tab="false" /]
-[doc-link-card href="/de/mailbeez/notification_order_status" title="Bestellstatus" new-tab="false" /]
-[doc-link-card href="/de/mailbeez/notification_backorder" title="Lieferrückstand" new-tab="false" /]
-[doc-link-card href="/de/mailbeez/payment_invoice_dunning" title="Offene Rechnungen" new-tab="false" /]
+[doc-link-card href="/de/mailbeez/payment_inadvance_dunning" title="Vorkasse-Erinnerung" description="Schicke die Zahlungsdaten erneut, wenn die Überweisung noch aussteht." new-tab="false" /]
+[doc-link-card href="/de/mailbeez/notification_order_status" title="Bestellstatus" description="Gib Kunden Bescheid, sobald ihre Bestellung den gewählten Status erreicht und die Wartezeit abgelaufen ist." new-tab="false" /]
+[doc-link-card href="/de/mailbeez/notification_backorder" title="Lieferrückstand" description="Teile Käufern mit, wann ein fehlender Artikel voraussichtlich wieder verfügbar ist." new-tab="false" /]
+[doc-link-card href="/de/mailbeez/payment_invoice_dunning" title="Offene Rechnungen" description="Erinnere an eine Rechnung, die in deinem Shop noch als offen gekennzeichnet ist." new-tab="false" /]
 [/doc-grid]
 
 ### Einführung
 
-Begrüße neue Kunden nach der Registrierung.
-
 [doc-grid columns="2"]
-[doc-link-card href="/de/mailbeez/create_account" title="Willkommensemail" new-tab="false" /]
+[doc-link-card href="/de/mailbeez/create_account" title="Willkommensemail" description="Stelle neuen Kunden nach der Registrierung deinen Shop und dein Team vor." new-tab="false" /]
 [/doc-grid]
 
 ### Kundenbindung
 
-Erinnere an eine Nachbestellung oder lade Kunden nach einer längeren Kaufpause wieder ein.
+Verkaufst du Verbrauchsartikel, kannst du ans Nachbestellen erinnern, solange noch Zeit für die nächste Lieferung ist. Mit der Rückgewinnung sprichst du frühere Käufer an, die schon länger nichts bei dir bestellt haben.
 
 [doc-grid columns="2"]
-[doc-link-card href="/de/mailbeez/winback_advanced" title="Kunden zurückgewinnen" new-tab="false" /]
-[doc-link-card href="/de/mailbeez/reorder_advanced" title="Nachbestellung" new-tab="false" /]
+[doc-link-card href="/de/mailbeez/winback_advanced" title="Kunden zurückgewinnen" description="Lade Kunden per E-Mail wieder in deinen Shop ein, wenn ihre letzte Bestellung länger zurückliegt." new-tab="false" /]
+[doc-link-card href="/de/mailbeez/reorder_advanced" title="Nachbestellung" description="Erinnere Käufer ans Nachbestellen, wenn ihr Vorrat üblicherweise zur Neige geht." new-tab="false" /]
 [/doc-grid]
 
 ### Bewertungen & Feedback
 
-<span id="bewertungsdienste"></span>Bitte Käufer um eine Produkt- oder Shopbewertung.
-Shopbewertungen kannst du selbst sammeln oder über einen Bewertungsdienst einholen.
+<span id="bewertungsdienste"></span>Käufer können einzelne Artikel oder den Einkauf als Ganzes bewerten. Shopbewertungen kannst du auf deiner Website sammeln oder Käufer zu einem externen Bewertungsdienst einladen.
 
 [doc-grid columns="2"]
-[doc-link-card href="/de/mailbeez/review_advanced" title="Produktbewertungen" new-tab="false" /]
-[doc-link-card href="/de/mailbeez/shoprating_advanced" title="Shopbewertungen" new-tab="false" /]
+[doc-link-card href="/de/mailbeez/review_advanced" title="Produktbewertungen" description="Bitte Käufer um eine Bewertung der einzelnen Artikel aus ihrer Bestellung." new-tab="false" /]
+[doc-link-card href="/de/mailbeez/shoprating_advanced" title="Shopbewertungen" description="Sammle auf deiner Website Rückmeldungen zum Einkauf und zur Lieferung." new-tab="false" /]
 [doc-link-card href="/de/mailbeez/ausgezeichnet_advanced" title="AUSGEZEICHNET.org" new-tab="false" /]
 [doc-link-card href="/de/mailbeez/googlereviews_advanced" title="Google-Bewertungen" new-tab="false" /]
 [doc-link-card href="/de/mailbeez/idealo_advanced" title="idealo-Bewertungen" new-tab="false" /]
 [doc-link-card href="/de/mailbeez/shopauskunft_advanced" title="Shopauskunft" new-tab="false" /]
 [doc-link-card href="/de/mailbeez/shopvote_advanced" title="SHOPVOTE" new-tab="false" /]
 [doc-link-card href="/de/mailbeez/trustedshops_advanced" title="Trusted Shops" new-tab="false" /]
-[doc-link-card href="/de/mailbeez/trustpilot_advanced" title="Trustpilot" new-tab="false" /]
+[doc-link-card href="/de/mailbeez/trustpilot_advanced" title="Trustpilot" description="Melde Bestellungen an Trustpilot. Die Einladung an die Käufer verschickt Trustpilot." new-tab="false" /]
 [/doc-grid]
 
 <span id="automatisierungsmodule-installieren"></span>

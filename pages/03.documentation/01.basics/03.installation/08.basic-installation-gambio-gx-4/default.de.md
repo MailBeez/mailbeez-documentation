@@ -34,6 +34,6 @@ metadata:
 #  last_modified: true
 ---
 
-<span id="modul-aktivieren"></span>Betreibst du Gambio auf deinem eigenen Server, kannst du MailBeez direkt in der Shopverwaltung aktivieren. Die Anbindung ist schon enthalten. Öffne in der Shopverwaltung **Module → Modul-Center** und aktiviere **MailBeez**.
+<span id="modul-aktivieren"></span>Bei Gambio auf dem eigenen Server ist die MailBeez-Anbindung bereits enthalten. Öffne in der Shopverwaltung **Module → Modul-Center** und aktiviere **MailBeez**.
 
 Folge den Schritten im Installationsprogramm. Öffne anschließend MailBeez in deiner Shopverwaltung.

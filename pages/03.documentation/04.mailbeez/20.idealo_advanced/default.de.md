@@ -52,7 +52,7 @@ metadata:
 #  last_modified: true
 ---
 
-MailBeez kann Käufern einen Link zu deinem Bewertungsformular bei idealo schicken. Die Händler-ID bestimmt den Shop. Du wählst, welche Bestelldaten übergeben werden.
+MailBeez kann Käufern einen Link zu deinem Bewertungsformular bei idealo schicken. Über deine Händler-ID findet der Käufer den richtigen Shop. Du entscheidest, ob MailBeez die Bestellnummer und die E-Mail-Adresse schon im Link an idealo übergibt.
 
 ## Flow einrichten
 

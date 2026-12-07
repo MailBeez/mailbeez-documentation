@@ -11,7 +11,7 @@ taxonomy:
 Vergleiche bei zwei Newslettern zuerst Versandmenge, erfasste Öffnungen und Klicks. So erkennst du, an welcher Stelle sich die Zahlen verändert haben.
 
 [doc-example]
-Dein letzter Newsletter hatte 60 Klicks, der aktuelle 30. Wenn auch nur halb so viele E-Mails geöffnet wurden, kann der Anteil der Klicks an den Öffnungen gleich geblieben sein.
+Dein letzter Newsletter hatte 60 Klicks, der aktuelle 30. Hat MailBeez bei der neuen Ausgabe auch nur halb so viele Öffnungen erfasst, kann der Anteil der Klicks an den Öffnungen gleich geblieben sein.
 [/doc-example]
 
 [doc-steps]
@@ -27,7 +27,7 @@ Fehlt eine Ausgabe in der kurzen Liste, wähle **Vollständige Rangliste**. Noti
 
 Öffne [Auswertung → MailBeez → E-Mail-Performance](/mailbeez-results/email-performance). Im **Beez-O-Graph** bezieht sich die Klickrate auf die erfassten Öffnungen. Der Graph zeigt den gewählten Zeitraum. Liefen darin mehrere Kampagnen, ziehe für den Vergleich die Zahlen der einzelnen Aussendungen heran.
 
-Angenommen, die frühere Ausgabe hatte 600 erfasste Öffnungen und 60 Klicks. Das sind 10 %. Bei der neuen Ausgabe ergeben 300 Öffnungen und 30 Klicks ebenfalls 10 %. Die geringere Zahl der Öffnungen erklärt hier bereits den Rückgang der Klicks. Prüfe anhand der Versandmenge, ob auch die Zielgruppe kleiner war.
+Angenommen, die frühere Ausgabe hatte 600 erfasste Öffnungen und 60 Klicks. Das sind 10 %. Bei der neuen Ausgabe ergeben 300 Öffnungen und 30 Klicks ebenfalls 10 %. Beide Ausgaben haben hier dieselbe Klickrate. Bei der neueren Ausgabe hat MailBeez halb so viele Öffnungen und halb so viele Klicks erfasst. Prüfe anhand der Versandmenge, ob auch die Zielgruppe kleiner war.
 [/doc-step]
 [doc-step]
 **Den nächsten Schritt wählen**

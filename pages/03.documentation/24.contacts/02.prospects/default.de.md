@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Ein Interessent ist jemand, dessen E-Mail-Adresse du bereits kennst und der noch kein Kundenkonto in deinem Shop hat. Das kann zum Beispiel jemand sein, der deinen Newsletter abonniert, um von neuen Produkten zu erfahren.
+Als Interessenten führt MailBeez Kontakte, deren E-Mail-Adresse du kennst und die noch kein Kundenkonto in deinem Shop haben. Dazu gehört zum Beispiel eine Leserin, die deinen Newsletter ohne Kundenkonto abonniert hat.
 
 ## Interessenten erfassen
 

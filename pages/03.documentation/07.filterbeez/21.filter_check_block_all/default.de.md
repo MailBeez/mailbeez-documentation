@@ -43,7 +43,7 @@ metadata:
 #  last_modified: true
 ---
 
-Eine Versandsperre kann eine Adresse aus mehreren Kampagnen ausschließen, auch wenn der Kontakt die Bedingungen eines Flows erfüllt. An der Adresse kannst du prüfen, für welche Module die Sperre gilt.
+Eine Versandsperre kann eine Adresse aus mehreren Kampagnen ausschließen, auch wenn der Kontakt die Bedingungen eines Flows erfüllt. Suche nach der E-Mail-Adresse, um zu prüfen, für welche Kampagnen die Sperre gilt.
 
 ## Den Umfang einer Sperre prüfen
 

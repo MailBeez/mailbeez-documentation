@@ -13,7 +13,7 @@ taxonomy:
         - "Winback testen"
 ---
 
-Prüfe in einem Testshop mit **Inaktive Kunden zurückgewinnen**, welche früheren Käufer für die erste Erinnerung infrage kommen. Verwende zwei Konten, die sich nur beim Zeitpunkt der letzten versendeten Bestellung unterscheiden.
+Prüfe in einem Testshop mit **Inaktive Kunden zurückgewinnen**, welche früheren Käufer für die erste Erinnerung infrage kommen. Wähle zwei Kunden, deren letzte Bestellungen den gewählten Versandstatus an unterschiedlichen Tagen erreicht haben. Alle anderen Bedingungen sollen bei beiden erfüllt sein.
 
 [doc-example]
 Du wählst 90 Tage Wartezeit. Eine Bestellung wurde vor 95 Tagen verschickt, die andere vor 80. Beide Käufer erfüllen die übrigen Bedingungen. Welche Adresse erwartest du heute im Simulationsergebnis?
@@ -23,7 +23,7 @@ Du wählst 90 Tage Wartezeit. Eine Bestellung wurde vor 95 Tagen verschickt, die
 [doc-step]
 **Zwei Testbestellungen aussuchen**
 
-Suche zwei Kunden, deren letzte Bestellung noch den Versandstatus hat. Bei einem liegt der Wechsel in diesen Status 95 Tage zurück, beim anderen 80. Beide erfüllen die übrigen Bedingungen und haben die erste Erinnerung noch nicht erhalten. Notiere, welche E-Mail-Adresse zu welcher Bestellung gehört.
+Suche zwei Kunden, deren letzte Bestellung noch den Versandstatus hat. Bei der einen Bestellung liegt der Statuswechsel 95 Tage zurück, bei der anderen 80. Beide erfüllen die übrigen Bedingungen und haben die erste Erinnerung noch nicht erhalten. Notiere, welche E-Mail-Adresse zu welcher Bestellung gehört.
 [/doc-step]
 [doc-step]
 **Zeitraum und Postfach festlegen**

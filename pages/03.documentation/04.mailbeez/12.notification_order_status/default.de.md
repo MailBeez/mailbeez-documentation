@@ -50,7 +50,7 @@ metadata:
 #  last_modified: true
 ---
 
-MailBeez kann Kunden per E-Mail informieren, wenn eine Bestellung einen ausgewählten Status erreicht. Verwende einen Status, dessen Bedeutung für dein Team eindeutig ist.
+Steht eine Bestellung zur Abholung bereit, kann MailBeez dem Kunden per E-Mail Bescheid geben. Du wählst, welcher Bestellstatus in deinem Shop die Nachricht auslöst und wie lange MailBeez vor dem Versand wartet.
 
 [doc-example]
 „Kann ich meine Espressomaschine schon abholen?“ Ist die Reparatur fertig, kann die Werkstatt dem Kunden diese Nachfrage ersparen. Sobald dein Team den Bestellstatus auf „Abholbereit“ setzt, kann MailBeez dem Kunden schreiben, wann er vorbeikommen kann und ob er seinen Abholschein mitbringen soll.

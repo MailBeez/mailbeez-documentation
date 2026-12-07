@@ -9,7 +9,7 @@ taxonomy:
     category: [docs]
 ---
 
-Damit MailBeez fällige E-Mails automatisch verschicken kann, braucht die Versandverarbeitung einen Auslöser. Wenn du MailBeez selbst hostest, kannst du dafür einen Cronjob beim Hoster oder die Erweiterung **Versand bei Besuch** nutzen. Bei gehosteten Konten startet MailBeez Services die Verarbeitung.
+MailBeez verschickt fällige E-Mails beim nächsten Versandlauf. Wenn du MailBeez selbst hostest, kannst du dafür einen Cronjob beim Hoster oder die Erweiterung **Versand bei Besuch** nutzen. Bei gehosteten Konten kümmert sich MailBeez Services um die Versandläufe.
 
 ## Cronjob beim Hoster einrichten
 

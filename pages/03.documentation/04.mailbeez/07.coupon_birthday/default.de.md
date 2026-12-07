@@ -50,7 +50,7 @@ metadata:
 #  last_modified: true
 ---
 
-MailBeez verschickt Geburtstagsgrüße anhand des Geburtsdatums im Kundenprofil. Du kannst den Gruß am Geburtstag oder einige Tage vorher verschicken und auf Wunsch einen Rabatt anbieten. Die Bestellhäufigkeit spielt dabei keine Rolle. MailBeez prüft, wer in diesem Jahr bereits einen Gruß erhalten hat.
+Ist im Kundenprofil ein Geburtsdatum hinterlegt, kann MailBeez dem Kunden automatisch per E-Mail gratulieren. Du bestimmst, ob MailBeez am Geburtstag selbst oder schon einige Tage vorher gratuliert. Auf Wunsch kannst du einen Rabatt anbieten. Die Bestellhäufigkeit spielt dabei keine Rolle. MailBeez prüft, wer in diesem Jahr bereits einen Gruß erhalten hat.
 
 [doc-example]
 Du betreibst eine Confiserie und möchtest deinen Kunden zum Geburtstag gratulieren. MailBeez kann den Gruß automatisch verschicken. Wenn du dazu einen Rabatt auf Pralinen anbieten möchtest, schicke einen [persönlichen Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) mit. Sollen die Kunden ihre Pralinen schon für die Feier bestellen können, verschicke den Gruß ein paar Tage vorher.
@@ -66,7 +66,7 @@ Für die Planung einer Feier kannst du Kunden schon [30 Tage vor dem Geburtstag 
 [doc-step]
 **Den Versandtag festlegen**
 
-Wähle unter **Versand vor dem Geburtstag** eine 0 für den Geburtstag selbst oder eine 3, wenn MailBeez den Gruß bis zu drei Tage vorher verschicken darf. Unter **Nachträgliche Glückwünsche zulassen** legst du fest, ob der nächste Lauf einen verpassten Geburtstag nachholen darf.
+Wähle unter **Versand vor dem Geburtstag** eine 0 für den Geburtstag selbst oder eine 3, wenn MailBeez den Gruß bis zu drei Tage vorher verschicken darf. Unter **Nachträgliche Glückwünsche zulassen** legst du fest, wie lange MailBeez nach dem Geburtstag noch gratulieren darf.
 [/doc-step]
 [doc-step]
 **Den Geburtstagsrabatt festlegen**

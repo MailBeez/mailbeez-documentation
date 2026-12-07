@@ -17,12 +17,12 @@ Verlinken zwei E-Mails auf dasselbe Probierpaket, gib den Kampagnen unterschiedl
 2. Prüfe die Abfrageparameter und **Links in Text-E-Mails kennzeichnen**. Ist eine Anbieterintegration installiert, findest du ihre Einstellungen darunter.
 3. Prüfe je einen Link in der HTML- und Textversion einer Test-E-Mail. Folge dem Link und kontrolliere, ob der Anbieter die Kampagne erkennt.
 
-Die MailBeez-eigene Erfassung richtest du unter [Öffnungs- & Klick-Tracking](/configbeez/config_analytics) ein.
+Ob MailBeez selbst Öffnungen und Klicks erfasst, entscheidest du unter [Öffnungs- & Klick-Tracking](/configbeez/config_analytics).
 
 ## Anleitungen für Anbieter
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/configbeez/config_analytics_econda" title="Econda-Tracking" new-tab="false" /]
 [doc-link-card href="/de/configbeez/config_googleanalytics" title="Google Analytics" new-tab="false" /]
-[doc-link-card href="/de/configbeez/config_analytics_piwik" title="Matomo-(Piwik-)Tracking" new-tab="false" /]
+[doc-link-card href="/de/configbeez/config_analytics_piwik" title="Tracking mit Matomo (Piwik)" new-tab="false" /]
 [/doc-grid]

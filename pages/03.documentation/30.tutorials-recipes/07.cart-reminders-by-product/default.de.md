@@ -46,4 +46,4 @@ Prüfe die gespeicherten Warenkörbe von Testkonten. Ein Warenkorb nur mit Filte
 
 Prüfe vor der Aktivierung auch, ob die [vorgefertigte Warenkorberinnerung](/mailbeez/abandoned_cart_advanced) dieselben Kunden anschreiben würde.
 
-Prüfe in einem modified-Shop genau die Produkte, die du ausgewählt hast. Speichert der Shop eine mehrstellige Produktnummer ohne Zusätze im Warenkorb, kann die aktuelle Produktregel den Artikel übersehen. Fehlt ein erwarteter Warenkorb in der Zielgruppe, lasse den Flow inaktiv, bis du die Auswahl geprüft hast.
+Nutzt du modified, teste die Auswahl mit den tatsächlichen Artikelnummern deines Shops. Speichert der Shop eine mehrstellige Produktnummer ohne Zusätze im Warenkorb, kann die aktuelle Produktregel den Artikel übersehen. Fehlt ein erwarteter Warenkorb in der Zielgruppe, lasse den Flow inaktiv, bis du die Auswahl geprüft hast.

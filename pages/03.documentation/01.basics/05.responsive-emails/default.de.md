@@ -48,6 +48,6 @@ Dein Newsletter stellt eine neue Kaffeemühle vor. Am Computer steht das Produkt
 
 Verwende für den Test eine fertige E-Mail mit Produktbild, Text und Link. Blende die Bilder einmal aus und prüfe, ob das Angebot und das Ziel des Links verständlich bleiben.
 
-1. <span id="mailbeez-kann-responsive-"></span>Prüfe die Vorschau in Desktop- und Mobilbreite. Achte darauf, wie Spalten umbrechen, ob das Bild mitskaliert und ob sich der wichtigste Link gut antippen lässt.
+1. <span id="mailbeez-kann-responsive-"></span>Öffne die Vorschau für Computer und Smartphone. Prüfe, wie sich die Spalten anordnen, ob das Bild auf den Bildschirm passt und ob sich der wichtigste Link gut antippen lässt.
 2. <span id="mobile-endgeraete-welche-"></span>Schicke dir eine Test-E-Mail und öffne sie in einem E-Mail-Programm deiner Kunden. Manche Programme zeigen auch auf dem Smartphone das Desktop-Layout.
 3. Ragt ein Bild über den Rand hinaus, prüfe seine Breitenangabe in der Vorlage. Ersetze lange sichtbare URLs durch kurze, aussagekräftige Linktexte. Kontrolliere Vorschau und Test-E-Mail erneut.

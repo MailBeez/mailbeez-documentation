@@ -59,10 +59,10 @@ metadata:
 
 <span id="beispiel-kaffee-nachbeste"></span>
 
-MailBeez schreibt Kunden nach einer Bestellpause. Du bestimmst, wie lange die letzte Bestellung zurückliegen muss und ob weitere Erinnerungen folgen. Eine neue Bestellung beendet die Erinnerungen für diesen Kunden. Du kannst eine bis drei E-Mails einrichten und danach regelmäßig erinnern.
+MailBeez findet automatisch Kunden, die schon länger nicht mehr bei dir bestellt haben, und schickt ihnen eine personalisierte E-Mail. Du legst fest, wie lange MailBeez nach dem Versand der letzten Bestellung wartet und ob weitere Erinnerungen folgen. Bestellt ein Kunde wieder, enden die Erinnerungen zur vorherigen Bestellung.
 
 [doc-example]
-Eine Stammkundin bestellt sonst alle zwei Monate Espressobohnen bei dir. Diesmal sind drei Monate vergangen. Du schreibst ihr „Brauchst du wieder Kaffee?“ und verlinkst ihre Lieblingsbohnen. Bleibt die Bestellung aus, kannst du zwei Wochen später noch einmal schreiben und ihr zum Beispiel einen [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) anbieten.
+Eine Stammkundin bestellt sonst alle zwei Monate Espressobohnen bei dir. Diesmal sind drei Monate vergangen. „Brauchst du wieder Kaffee?“ steht in der ersten E-Mail. Ein Link führt direkt zu den Bohnen. Bestellt sie weiterhin nicht, kann MailBeez ihr zwei Wochen später eine zweite E-Mail schicken, zum Beispiel mit einem [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine).
 [/doc-example]
 
 <span id="wer-kommt-fuer-die-erste-"></span>
@@ -71,7 +71,7 @@ Eine Stammkundin bestellt sonst alle zwei Monate Espressobohnen bei dir. Diesmal
 
 Angenommen, du möchtest 90 Tage warten. Die Frist beginnt, sobald die letzte Bestellung den von dir gewählten Versandstatus erreicht.
 
-Wenn du den Flow einschaltest, liegt dieser Statuswechsel bei manchen Kunden schon mehr als 90 Tage zurück. Mit einem Rückblick von 120 Tagen erfasst der erste Lauf auch Erinnerungen, die seit bis zu einem Monat fällig sind. Möchtest du mit weniger älteren Bestellungen starten, wähle zum Beispiel 100 Tage. Dann holst du nur die Erinnerungen der letzten zehn Tage nach.
+Wenn du den Flow einschaltest, liegt dieser Statuswechsel bei manchen Kunden schon mehr als 90 Tage zurück. Blickt MailBeez 120 Tage zurück, berücksichtigt der erste Lauf auch Kunden, deren erste Erinnerung schon bis zu 30 Tage überfällig ist. Möchtest du anfangs weniger Kunden anschreiben, wähle zum Beispiel 100 Tage. Dann holst du nur die Erinnerungen der letzten zehn Tage nach.
 
 Danach wandert das Zeitfenster bei jedem Lauf mit. Weitere Kunden kommen für die erste E-Mail infrage, sobald die 90 Tage verstrichen sind. MailBeez merkt sich, wer die erste Erinnerung zu einer Bestellung schon bekommen hat. Auch wenn die Bestellung morgen noch ins Zeitfenster fällt, verschickt MailBeez die erste Erinnerung nur einmal.
 
@@ -97,7 +97,7 @@ Bei **3 Schritten** oder **Loop** legst du unter **Verzögerung der Dritten Akti
 [doc-step]
 **E-Mails schreiben und Gutschein auswählen**
 
-Verlinke in der ersten E-Mail direkt zu deinen Kaffeebohnen. Möchtest du in der zweiten einen Gutschein anbieten, wähle unter **Gutschein Vorlage - Zweite Aktivierung** eine Vorlage und lege die Gültigkeit fest.
+Setze in der ersten E-Mail einen Link zu den Kaffeebohnen. Möchtest du in der zweiten E-Mail einen Gutschein anbieten, wähle unter **Gutschein Vorlage - Zweite Aktivierung** eine Vorlage und lege die Gültigkeit fest.
 
 Mit **Live Content** im E-Mail-Editor kannst du im selben Text unterschiedliche Produkte zeigen. Bietet dein Shop eine Produktquelle auf Basis früherer Käufe, kannst du darüber passende Bohnen empfehlen. MailBeez stellt die Auswahl beim Versand für jeden Empfänger zusammen.
 [/doc-step]
@@ -117,4 +117,4 @@ Für diese Erinnerung zählt der **Kauf der Maschine**. Unter [Eigene Flows](/ma
 
 ## Gutschein einrichten
 
-Öffne die Vorschau beider Erinnerungen aus dem Beispiel. Die erste sollte direkt zu den Bohnen führen. In der zweiten sollte der Käufer seinen Code und die Einlösefrist sehen. Lässt du die Gutscheinvorlage leer, sollte auch der Text nur zum erneuten Besuch einladen.
+Öffne die Vorschau beider Erinnerungen aus dem Beispiel. Die erste sollte direkt zu den Bohnen führen. In der zweiten sollte der Käufer seinen Code und die Einlösefrist sehen. Hast du keine Gutscheinvorlage gewählt, lade im Text zum nächsten Besuch ein, ohne einen Rabatt zu versprechen.

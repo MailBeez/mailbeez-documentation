@@ -50,7 +50,7 @@ metadata:
 #  last_modified: true
 ---
 
-MailBeez informiert Kunden, wenn ein Artikel ihrer Bestellung im Rückstand ist. Du kannst einen erwarteten Liefertermin, Änderungen an diesem Termin und regelmäßige Zwischenmeldungen verschicken. Pflege dafür das Verfügbarkeitsdatum am Artikel.
+Ist ein bestellter Artikel im Rückstand, kann MailBeez dem Kunden per E-Mail mitteilen, wann du wieder mit dem Artikel rechnest. Halte dafür das Verfügbarkeitsdatum in den Artikeldaten aktuell. Du kannst Kunden bei Terminänderungen benachrichtigen lassen und regelmäßige Zwischenmeldungen einrichten.
 
 [doc-example]
 Ein Kunde wartet auf ein Ersatzventil für seine Kaffeemaschine. Dein Lieferant erwartet das Teil erst in zwei Wochen. Bevor der Kunde nachfragen muss, kann MailBeez ihm schreiben, welches Teil fehlt und wann du damit rechnest. Gib dem Kunden die Möglichkeit zu antworten, falls zwei Wochen zu lang sind.

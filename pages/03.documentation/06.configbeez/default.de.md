@@ -57,8 +57,8 @@ metadata:
 ## Auswertung & Tracking
 
 [doc-grid columns="2"]
-[doc-link-card href="/de/configbeez/tracking-codes" title="Tracking-Codes" new-tab="false" /]
-[doc-link-card href="/de/configbeez/config_analytics" title="Öffnungs- & Klick-Tracking" new-tab="false" /]
+[doc-link-card href="/de/configbeez/tracking-codes" title="Tracking-Codes" description="Kennzeichne Links, damit du Besuche aus deinen E-Mails im Analysedienst wiederfindest." new-tab="false" /]
+[doc-link-card href="/de/configbeez/config_analytics" title="Öffnungs- & Klick-Tracking" description="Lege fest, welche Reaktionen auf deine E-Mails MailBeez selbst erfasst." new-tab="false" /]
 [/doc-grid]
 
 ## Datenschutz & Compliance
@@ -72,9 +72,9 @@ metadata:
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/configbeez/config_process_control" title="Prozesskonfiguration" new-tab="false" /]
-[doc-link-card href="/de/configbeez/config_simulation" title="Simulationsmodus" new-tab="false" /]
+[doc-link-card href="/de/configbeez/config_simulation" title="Simulationsmodus" description="Prüfe Empfänger und E-Mails in einem Probelauf und sende Kopien an dein Testpostfach." new-tab="false" /]
 [doc-link-card href="/de/configbeez/common_services/config_coupon_engine" title="Gutschein-Engine" new-tab="false" /]
-[doc-link-card href="/de/configbeez/vorschau-testdaten" title="Vorschau- & Testdaten" new-tab="false" /]
+[doc-link-card href="/de/configbeez/vorschau-testdaten" title="Vorschau- & Testdaten" description="Wähle das Kundenkonto und die Bestellung für deine E-Mail-Vorschau." new-tab="false" /]
 [doc-link-card href="/de/configbeez/config_api" title="API-Zugang" new-tab="false" /]
 [doc-link-card href="/de/configbeez/sprachzuordnung" title="Sprache & Zuordnung" new-tab="false" /]
 [/doc-grid]

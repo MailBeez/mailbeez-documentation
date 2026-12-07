@@ -52,7 +52,7 @@ metadata:
 #  last_modified: true
 ---
 
-MailBeez kann Käufern einen Link zur Bewertung deines Google-Unternehmensprofils schicken. Prüfe bei mehreren Standorten, zu welchem Profil der Link führt.
+MailBeez kann Käufer per E-Mail bitten, dein Geschäft auf Google zu bewerten. Der Link in der Einladung führt zu deinem Google-Unternehmensprofil. Prüfe bei mehreren Standorten, zu welchem Profil der Link führt.
 
 [doc-example]
 Du lieferst am Freitag einen Blumenstrauß aus. Am Montag kannst du die Kundin bitten, auf Google zu bewerten, ob die Blumen frisch und pünktlich angekommen sind.
@@ -79,7 +79,7 @@ Wähle unter **Bestell-Status für Bewertungen** den Status für abgeschlossene 
 [doc-step]
 **Regelmäßige Bestellungen berücksichtigen**
 
-Lege unter **Mindestabstand zwischen Einladungen** einen Abstand für Kunden fest, die oft Blumen bestellen. **Zusätzliche Wartezeit bei Auslandslieferungen** ergänzt Tage bei Lieferungen ins Ausland. Bedeutet dein auslösender Status bereits „Zugestellt“, prüfe, ob diese zusätzliche Wartezeit nötig ist.
+Lege unter **Mindestabstand zwischen Einladungen** einen Abstand für Kunden fest, die oft Blumen bestellen. Unter **Zusätzliche Wartezeit bei Auslandslieferungen** kannst du für Lieferungen ins Ausland mehr Zeit einplanen. Bedeutet dein auslösender Status bereits „Zugestellt“, prüfe, ob diese zusätzliche Wartezeit nötig ist.
 [/doc-step]
 [/doc-steps]
 

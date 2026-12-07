@@ -61,7 +61,7 @@ Wähle **Tabellen prüfen**, um zu sehen, welche Tabellen das Zusatzmodul kennt.
 [doc-step]
 **Kundengruppe und Anmeldung festlegen**
 
-Prüfe, welcher Gruppe das Konto anschließend angehören soll und ob eine Anmeldung möglich sein soll. Das ist besonders wichtig, wenn nur Gastkonten zusammenpassen. **Konten pro Durchlauf** begrenzt den Umfang eines Laufs. Sobald du die Simulation ausschaltest, können nachfolgende Läufe echte Kundendatensätze ändern.
+Prüfe, welcher Gruppe das Konto anschließend angehören soll und ob eine Anmeldung möglich sein soll. Das ist besonders wichtig, wenn alle Konten mit derselben E-Mail-Adresse Gastkonten sind. **Konten pro Durchlauf** begrenzt den Umfang eines Laufs. Sobald du die Simulation ausschaltest, können nachfolgende Läufe echte Kundendatensätze ändern.
 [/doc-step]
 
 [/doc-steps]

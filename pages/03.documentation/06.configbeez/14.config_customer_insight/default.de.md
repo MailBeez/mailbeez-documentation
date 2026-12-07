@@ -37,7 +37,7 @@ metadata:
 #  last_modified: true
 ---
 
-Das Kundenpanel zeigt deinem Supportteam die Kundendaten direkt in der geöffneten Bestellung. Über die E-Mail-Adresse lässt sich prüfen, ob das Profil zur Bestellung gehört.
+Das Kundenpanel zeigt deinem Supportteam die Kundendaten direkt in der geöffneten Bestellung. Vergleiche die E-Mail-Adresse im Profil mit der Adresse in der Bestellung. So kannst du prüfen, ob du das richtige Kundenkonto geöffnet hast.
 
 ## Das Panel für den Kundenservice einrichten
 

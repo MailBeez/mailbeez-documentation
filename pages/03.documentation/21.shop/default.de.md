@@ -20,7 +20,7 @@ Eine Kundin bestellt im Mai zum ersten Mal und im Juni noch zweimal. Für Juni z
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/shop/overview" title="Überblick" description="In den Shop-Einblicken siehst du, welche Berichte dein Shop anbietet." new-tab="false" /]
-[doc-link-card href="/de/shop/customers" title="Kunden" description="Sieh nach, wie viele Kunden sich im gewählten Zeitraum registriert, bestellt oder erneut gekauft haben." new-tab="false" /]
+[doc-link-card href="/de/shop/customers" title="Kunden" description="Vergleiche neue Kundenkonten mit der Zahl der Käufer und Wiederkäufer im selben Zeitraum." new-tab="false" /]
 [doc-link-card href="/de/shop/reviews" title="Bewertungen" description="Prüfe, wie viele Bewertungen eingegangen sind, wie sich die Sterne verteilen und was Käufer geschrieben haben." new-tab="false" /]
 [/doc-grid]
 

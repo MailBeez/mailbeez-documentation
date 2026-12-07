@@ -32,4 +32,4 @@ Ist der Lauf abgeschlossen, obwohl keine E-Mail verschickt wurde? Das kann vorko
 
 Öffne **System → Konfiguration** und wähle **Prozess Konfiguration**.
 
-Vergleiche den letzten Start- und Abschlusszeitpunkt. Fehlt eine Kampagnen-E-Mail, suche unter [Versand & Status](/sending-status) nach einem Versandprotokolleintrag, bevor du einen weiteren Lauf startest.
+Prüfe, wann der letzte Lauf begonnen hat und ob er bereits abgeschlossen ist. Fehlt eine Kampagnen-E-Mail, suche unter [Versand & Status](/sending-status) nach der E-Mail-Adresse des Empfängers, bevor du einen weiteren Lauf startest.

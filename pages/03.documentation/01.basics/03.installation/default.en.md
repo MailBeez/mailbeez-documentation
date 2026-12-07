@@ -19,7 +19,7 @@ summary:
 taxonomy:
     migration_status: done
     category: [docs]
-    tag: []
+    tag: ["Commerce:SEO 2.0"]
 # added collection selector
 
 author:

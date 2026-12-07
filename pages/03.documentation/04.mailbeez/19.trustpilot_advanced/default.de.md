@@ -51,7 +51,7 @@ metadata:
 #  last_modified: true
 ---
 
-MailBeez stößt die Bewertungseinladung beim automatischen Einladungsservice von Trustpilot an. Die E-Mail an den Käufer verschickt Trustpilot.
+MailBeez meldet die Bestellung an den automatischen Einladungsservice von Trustpilot. Trustpilot schickt dem Käufer anschließend die E-Mail mit der Bitte um eine Bewertung.
 
 [doc-example]
 Ein Kaffeeabo beginnt mit der ersten Lieferung. Plane die Meldung an Trustpilot so, dass der Kunde das Paket bei der Einladung schon erhalten hat.
@@ -84,4 +84,4 @@ Lege für die Abo-Lieferungen unter **Mindestabstand zwischen Einladungen** eine
 [/doc-step]
 [/doc-steps]
 
-Fehlt die Einladung, prüfe zuerst den [Versand des Auslösers in MailBeez](/sending-status). Ging der Auslöser an die Serviceadresse, schaue im nächsten Schritt im Trustpilot-Konto nach der Einladung.
+Fehlt die Einladung, prüfe zuerst den [Versand des Auslösers in MailBeez](/sending-status). Hat MailBeez die Nachricht an die Serviceadresse verschickt, schaue im nächsten Schritt im Trustpilot-Konto nach der Einladung.

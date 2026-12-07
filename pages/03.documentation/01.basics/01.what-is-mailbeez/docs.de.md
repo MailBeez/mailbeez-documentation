@@ -13,7 +13,7 @@ MailBeez nutzt die Daten, die dein Shop bereits erfasst, für dein E-Mail-Market
 ## Den Anlass für eine Nachricht wählen
 
 - **Einen fertigen MailBeez Flow nutzen**<br>
-  Wähle unter [Automatisierung](/mailbeez) einen installierten Flow. Zeitpunkt und Text bestimmst du. Bitte etwa um eine [Produktbewertung](/mailbeez/review_advanced), nachdem die Kundin ihre Mühle ausprobiert hat. Mit der [Kundenrückgewinnung](/mailbeez/winback_advanced) kannst du dich melden, wenn die gewohnte Bestellung ausbleibt.
+  Wähle unter [Automatisierung](/mailbeez) einen installierten Flow. Zeitpunkt und Text bestimmst du. Bitte etwa um eine [Produktbewertung](/mailbeez/review_advanced), wenn die Käuferin Zeit hatte, ihre neue Kaffeemühle auszuprobieren. Mit der [Kundenrückgewinnung](/mailbeez/winback_advanced) kannst du Kunden wieder einladen, die schon länger nichts bei dir bestellt haben.
 - **Einen eigenen Flow für eine Zielgruppe aufbauen**<br>
   Auch wer gestern Bohnen bestellt hat, kann einen Ersatzfilter brauchen. Wähle Käufer des passenden Maschinenmodells und schließe diejenigen aus, die den Filter schon haben. Du kannst neue Besitzer auch mit einem kurzen E-Mail-Kurs begleiten oder passendes Zubehör empfehlen. Unter [Eigene Flows](/mailbeez/eigene-flows) findest du Beispiele für Käufe und offene Warenkörbe.
 - **Einen Newsletter zu einem festen Termin verschicken**<br>

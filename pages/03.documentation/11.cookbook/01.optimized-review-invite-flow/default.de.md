@@ -21,7 +21,7 @@ taxonomy:
 
 ---
 
-Für eine Shopbewertung kannst du zum Beispiel fragen „Ist dein Paket pünktlich angekommen?“ Geht es darum, wie zufrieden der Käufer mit dem Artikel ist, bitte ihn um eine Produktbewertung.
+„Ist dein Paket pünktlich angekommen?“ ist eine Frage für die Shopbewertung. Geht es darum, wie zufrieden der Käufer mit dem Artikel ist, bitte ihn um eine Produktbewertung.
 
 Wähle die Wartezeit passend zur Frage. Die Lieferung kann der Käufer beim Auspacken beurteilen. Um ein neues Produkt auszuprobieren, braucht er ein paar Tage.
 
@@ -32,7 +32,7 @@ Wähle die Wartezeit passend zur Frage. Die Lieferung kann der Käufer beim Ausp
 
 ## Eine Testbestellung verfolgen
 
-Erreicht die Bestellung am Montag den Versandstatus, fällt das Ende der fünftägigen Wartezeit auf Samstag. Prüfe, welcher [Versandlauf](/configbeez/automatische-verarbeitung) die dann fälligen Bestellungen erfasst.
+Erreicht die Bestellung am Montag den Versandstatus, ist die Einladung bei fünf Tagen Wartezeit am Samstag fällig. Prüfe, welcher [Versandlauf](/configbeez/automatische-verarbeitung) die dann fälligen Bestellungen erfasst.
 
 Öffne die Testmail auf dem Handy. Führt der Bewertungslink zum richtigen Produkt oder Shop? Wenn du zusätzlich einen Kontakt zum Kundenservice anbietest, gib ihm einen eigenen, verständlichen Link.
 

@@ -8,10 +8,10 @@ taxonomy:
     category: [docs]
 ---
 
-Das Dashboard zeigt dir die wichtigsten Informationen zu deinem Shop und deinen E-Mails auf einen Blick. Klicke auf eine Kachel, um die Details zu öffnen.
+Auf dem Dashboard kannst du zum Beispiel nachsehen, wie viele Kunden bei dir kaufen und wie sich der E-Mail-Versand entwickelt. Klicke auf die passende Kachel, um den Bericht zu öffnen.
 
 [doc-grid columns="2"]
-[doc-link-card href="/de/mailbeez-results/email-performance" title="E-Mail-Performance" description="Prüfe Veränderungen bei Versandmenge oder Klicks für denselben Zeitraum." new-tab="false" /]
-[doc-link-card href="/de/shop/customers" title="Kunden" description="Vergleiche kaufende Kunden mit neuen Konten und Wiederkäufern." new-tab="false" /]
-[doc-link-card href="/de/sending-status" title="Versand & Status" description="Gehe einer einzelnen Nachricht nach, die nicht angekommen ist." new-tab="false" /]
+[doc-link-card href="/de/mailbeez-results/email-performance" title="E-Mail-Performance" description="Vergleiche Versandmenge und Klicks über zwei gleich lange Zeiträume." new-tab="false" /]
+[doc-link-card href="/de/shop/customers" title="Kunden" description="Sieh nach, wie viele Kunden ein Konto eröffnet, etwas gekauft oder erneut bestellt haben." new-tab="false" /]
+[doc-link-card href="/de/sending-status" title="Versand & Status" description="Suche nach einer E-Mail, auf die ein Kunde wartet." new-tab="false" /]
 [/doc-grid]

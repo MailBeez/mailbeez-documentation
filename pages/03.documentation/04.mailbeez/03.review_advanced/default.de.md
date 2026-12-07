@@ -55,9 +55,9 @@ metadata:
 #  last_modified: true
 ---
 
-MailBeez lädt Käufer ein, bestellte Artikel auf der Produktseite zu bewerten. Wähle die Wartezeit so, dass die Käufer ihre Artikel ausprobieren können.
+MailBeez lädt Käufer per E-Mail ein, die Artikel aus ihrer Bestellung zu bewerten. Du legst fest, wie viele Tage nach dem Versand der Bestellung die Einladung fällig ist. Plane dabei Zeit für die Lieferung und das Ausprobieren ein.
 
-Pro E-Mail-Stufe gilt derselbe Text für alle Produkte. MailBeez ergänzt die Bewertungslinks zu den Artikeln aus der jeweiligen Bestellung. Hat der Kunde eine Mühle und Kaffeebohnen bestellt und die Bohnen schon bewertet, erscheint nur die Mühle in seiner Einladung.
+Für die Einladung und jede weitere Erinnerung kannst du einen eigenen Text schreiben. Innerhalb einer E-Mail gilt dieser Text für alle Produkte. Hat der Kunde eine Mühle und Kaffeebohnen bestellt und die Bohnen schon bewertet, erscheint nur die Mühle in seiner Einladung.
 
 [doc-example]
 Eine Handmühle lässt sich erst nach ein paar Tassen Espresso beurteilen. Eine Woche nach der Lieferung kann der Käufer beschreiben, wie gut sich der Mahlgrad einstellen lässt.

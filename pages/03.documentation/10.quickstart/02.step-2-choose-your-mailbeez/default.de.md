@@ -63,4 +63,4 @@ Schicke dir eine Testmail. Erkennst du beim Lesen, von wem die Begrüßung kommt
 
 Deine Begrüßung ist bereit für den [Test im Simulationsmodus](/quickstart/step-3-set-forget).
 
-Für einen späteren Versuch eignet sich auch [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced). Dort richtet sich der Zeitpunkt danach, wie lange die letzte Bestellung zurückliegt.
+Für einen späteren Versuch eignet sich auch [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced). Dort zählt, wann die letzte Bestellung des Kunden den gewählten Versandstatus erreicht hat.

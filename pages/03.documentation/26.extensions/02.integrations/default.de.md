@@ -10,7 +10,7 @@ taxonomy:
 
 ## Integrationen
 
-Mit ECG-CHECK prüfst du Empfängeradressen. Unter SiteZen verbindest du deinen Shop mit deinem SiteZen-Konto.
+Mit ECG-CHECK kannst du Empfängeradressen mit der ECG-Liste abgleichen. Unter SiteZen erfährst du, wie du die Verbindung zu deinem Shop einrichtest oder für ein gehostetes Konto anfragst.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/configbeez/integrations/config_ecgcheck_integration" title="ECG-CHECK" new-tab="false" /]

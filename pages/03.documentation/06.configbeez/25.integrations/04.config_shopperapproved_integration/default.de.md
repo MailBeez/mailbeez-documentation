@@ -52,7 +52,7 @@ metadata:
 #  last_modified: true
 ---
 
-Du willst neue Kunden in deinem Tierbedarfsshop willkommen heißen. Dazu passt der Erfahrungsbericht eines Käufers, der bei euch das erste Futter für seinen Welpen bestellt hat. Prüfe zuerst, ob die Bewertung in MailBeez ankommt und zum richtigen Shop gehört. Gerade bei zwei Shops unter derselben Marke ist das leicht zu übersehen.
+MailBeez kann Bewertungen aus deinem Shopper-Approved-Konto importieren, damit du sie in deinen E-Mails verwenden kannst. Für die Willkommensmail eines Tierbedarfsshops eignet sich zum Beispiel der Kommentar eines Käufers zu seiner ersten Futterlieferung. Betreibst du mehrere Shops, prüfe, ob der Kommentar aus dem richtigen Shop stammt.
 
 ## Bewertungen für einen Shop importieren
 

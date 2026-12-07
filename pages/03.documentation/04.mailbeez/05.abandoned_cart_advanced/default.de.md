@@ -47,9 +47,9 @@ metadata:
 #  last_modified: true
 ---
 
-MailBeez erinnert Kunden an Artikel in ihrem gespeicherten Warenkorb. Dafür braucht der Flow ein Kundenkonto mit E-Mail-Adresse. Du bestimmst den Zeitpunkt und den Text jeder Erinnerung.
+Verlässt ein Kunde deinen Shop, ohne die Artikel in seinem Warenkorb zu bestellen, kann MailBeez ihm die ausgewählten Produkte noch einmal per E-Mail zeigen. Dafür muss der Warenkorb in einem Kundenkonto mit E-Mail-Adresse gespeichert sein.
 
-Für jede Erinnerungsstufe gibt es eine gemeinsame Vorlage. Du legst Text und Wartezeit fest und kannst einen [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) ergänzen. MailBeez fügt die Produkte aus dem jeweiligen Warenkorb ein. Dafür braucht der Flow ein Kundenkonto mit E-Mail-Adresse und gespeichertem Warenkorb.
+Für jede Erinnerungsstufe gibt es eine gemeinsame Vorlage. Du legst Text und Wartezeit fest und kannst einen [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) ergänzen. MailBeez fügt beim Versand die Artikel aus dem Warenkorb des jeweiligen Kunden ein.
 
 Für diesen Test aktivierst du im Flow **Zum ersten Kauf einladen** die Option **Leeren Warenkorb voraussetzen**. Im Flow **An offene Warenkörbe erinnern** lässt du **Auf vorherige Bestellungen prüfen?** ausgeschaltet, damit Kunden ohne frühere Bestellung infrage kommen.
 
@@ -65,7 +65,7 @@ Lea und Sam haben sich am selben Tag in deinem Kaffeeshop registriert. Beide hab
 [doc-step]
 **Passende Warenkörbe auswählen**
 
-Unter **Erste E-Mail: Wartezeit** legst du für alle passenden Warenkörbe dieselbe Frist fest, zum Beispiel zwei Tage. **Höchstalter für den Einstieg** legt fest, wie alt der Warenkorb beim Einstieg sein darf. Möchtest du nur bisherige Käufer anschreiben, aktiviere **Auf vorherige Bestellungen prüfen?**.
+Unter **Erste E-Mail: Wartezeit** legst du für alle passenden Warenkörbe dieselbe Frist fest, zum Beispiel zwei Tage. Unter **Höchstalter für den Einstieg** gibst du an, wie weit MailBeez bei der Auswahl der Warenkörbe für die erste Erinnerung zurückblickt. Möchtest du nur bisherige Käufer anschreiben, aktiviere **Auf vorherige Bestellungen prüfen?**.
 [/doc-step]
 [doc-step]
 **Abstand zwischen den Nachrichten festlegen**

@@ -18,6 +18,7 @@ summary:
     size: 128
 taxonomy:
     category: docs
+    tag: ["Commerce:SEO 2.0"]
 # added collection selector
 
 author:
@@ -41,7 +42,7 @@ Wähle zuerst dein Shopsystem. Bei GambioCloud aktivierst du die mitgelieferte A
 ## Im Shop installieren oder aktivieren
 
 [doc-grid columns="2"]
-[doc-link-card href="/de/grundlagen/installation/basic-installation-gambio-gx-4" title="Gambio auf eigenem Server" description="Aktiviere das vorintegrierte Modul im Modul-Center." icon="platforms/gambio.svg" new-tab="false" /]
+[doc-link-card href="/de/grundlagen/installation/basic-installation-gambio-gx-4" title="Gambio auf eigenem Server" description="Aktiviere MailBeez im Modul-Center deines Shops." icon="platforms/gambio.svg" new-tab="false" /]
 [doc-link-card href="/de/grundlagen/installation/basic-installation-gambiocloud" title="GambioCloud" description="Aktiviere MailBeez in deinem Cloud-Shop." icon="platforms/gambio.svg" new-tab="false" /]
 [doc-link-card href="/de/grundlagen/installation/basic-installation-zen-cart-2-x" title="ZenCart" description="Kopiere die Installationsdateien und starte MailBeez im Adminbereich." icon="platforms/zen-cart.svg" new-tab="false" /]
 [doc-link-card href="/de/grundlagen/installation/basic-installation-modified-shop-2" title="ModifiedShop" description="Wähle das Integrationspaket für deine Shopversion." icon="platforms/modified-shop.svg" new-tab="false" /]

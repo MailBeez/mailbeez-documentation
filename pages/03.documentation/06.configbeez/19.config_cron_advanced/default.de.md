@@ -50,7 +50,7 @@ metadata:
 #  last_modified: true
 ---
 
-Mit einem Versandfenster legst du fest, an welchen Tagen und zu welchen Uhrzeiten ein Modul E-Mails verschicken darf. Fällige Nachrichten können verschickt werden, wenn ein Verarbeitungslauf in dieses Fenster fällt.
+Mit einem Versandfenster legst du fest, an welchen Tagen und zu welchen Uhrzeiten ein Modul E-Mails verschicken darf. Damit MailBeez die fälligen Nachrichten verschickt, muss in diesem Zeitraum ein Versandlauf starten.
 
 [doc-example]
 Die Buchhaltung ist am Dienstagmorgen für Rückfragen erreichbar. Für Zahlungserinnerungen wählst du deshalb 8 bis 9 Uhr. Ein Lauf um 8:30 Uhr kann die Erinnerungen verschicken. Um 9:30 Uhr ist das Fenster geschlossen.

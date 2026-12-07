@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Mit einem eigenen Flow kannst du Käufern den Einstieg in ein Produkt erleichtern oder sie an eine Nachbestellung erinnern. Den Zeitpunkt bestimmst du anhand des gekauften Produkts und des Kaufdatums. Die Beispiele verwenden Kunden mit Newsletter-Abo und die Bestellstatus für abgeschlossene Käufe in deinem Shop.
+Mit einem eigenen Flow kannst du Käufern den Einstieg in ein Produkt erleichtern oder sie rechtzeitig ans Nachbestellen erinnern. Den Zeitpunkt bestimmst du anhand des gekauften Produkts und des Kaufdatums. Die Beispiele verwenden Kunden mit Newsletter-Abo und die Bestellstatus für abgeschlossene Käufe in deinem Shop.
 
 ## Die erste Tasse
 
@@ -30,7 +30,7 @@ Wähle für die Folge-E-Mail **Nächste E-Mail**, trage unter **Tage** eine 7 ei
 
 ## Mühle pflegen
 
-Für eine Pflegeanleitung wählst du Käufer des jeweiligen Mühlenmodells. Ist die erste Reinigung nach einem Monat fällig, sollte ein Käufer von vor einem Monat in der Auswahl stehen, ein Käufer von gestern noch nicht. Verlinke die Anleitung für genau dieses Modell.
+Für eine Pflegeanleitung wählst du Käufer des jeweiligen Mühlenmodells. Ist die erste Reinigung nach einem Monat fällig, sollte die Auswahl Kunden enthalten, die ihre Mühle vor einem Monat gekauft haben. Wer sie erst gestern bestellt hat, ist noch nicht an der Reihe. Verlinke die Anleitung für genau dieses Modell.
 
 ## Bohnen nachbestellen
 

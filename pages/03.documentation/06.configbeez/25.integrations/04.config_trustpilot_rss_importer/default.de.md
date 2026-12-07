@@ -63,7 +63,7 @@ MailBeez liest Bewertungen aus dem öffentlichen Trustpilot-Feed deines Shops. P
 [doc-step]
 **Die öffentliche Feed-Adresse eingeben**
 
-Füge unter **URL des Trustpilot-RSS-Feeds** die vollständige öffentliche Adresse des RSS-Feeds ein. Die Adresse findest du am RSS-Feed des Shops. Ein Link zum Profil oder zum Bewertungsformular eignet sich dafür nicht.
+Füge unter **URL des Trustpilot-RSS-Feeds** die vollständige öffentliche Adresse des RSS-Feeds ein. Übernimm dafür die Adresse des Feeds deines Shops. Profil und Bewertungsformular haben eigene Adressen.
 [/doc-step]
 
 [doc-step]

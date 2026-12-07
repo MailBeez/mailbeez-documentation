@@ -53,9 +53,9 @@ metadata:
 #  last_modified: true
 ---
 
-MailBeez erinnert Kunden an eine Nachbestellung. Der Flow richtet sich nach der letzten Bestellung und ihrem Status. Lege die Wartezeit passend zum üblichen Verbrauch fest.
+Verkaufst du Artikel, die deine Kunden regelmäßig nachkaufen, kann MailBeez sie per E-Mail ans Nachbestellen erinnern. Du legst fest, wie lange MailBeez wartet, nachdem die letzte Bestellung den gewählten Versandstatus erreicht hat. Orientiere dich daran, wie lange der Vorrat üblicherweise reicht.
 
-Der fertige Flow prüft die letzte Bestellung des Kunden und ihren Status. Möchtest du gezielt an eine bestimmte Packungsgröße erinnern, nutze einen [eigenen Flow auf Basis des Produktkaufs](/tutorials-und-rezepte/e-mails-nach-dem-kauf#bohnen-nachbestellen).
+Möchtest du die Wartezeit auf ein bestimmtes Produkt oder eine Packungsgröße abstimmen, nutze einen [eigenen Flow auf Basis des Produktkaufs](/tutorials-und-rezepte/e-mails-nach-dem-kauf#bohnen-nachbestellen).
 
 [doc-example]
 Verkaufst du Hundefutter, hast du vielleicht schon ein Gefühl dafür, wie lange ein Sack reicht. Bestellen deine Kunden einen Vier-Kilo-Sack ungefähr einmal im Monat, kannst du sie zum Beispiel 25 Tage nach dem Versand automatisch ans Nachbestellen erinnern. So bleibt noch Zeit für die Lieferung. Du kannst einen [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) beilegen und selbst entscheiden, ob auch Erstkäufer die Erinnerung bekommen sollen.
@@ -72,12 +72,12 @@ Verkaufst du Hundefutter, hast du vielleicht schon ein Gefühl dafür, wie lange
 [doc-step]
 **Die Wartezeit ab Versand festlegen**
 
-Wähle unter **Bestell-Status** deinen Versandstatus und trage unter **Wartezeit nach dem Statuswechsel** 25 Tage ein. Setze **Höchstalter des Statuswechsels** höher als die Wartezeit. Hat der Kunde inzwischen wieder bestellt, zählt die ältere Bestellung nicht mehr als seine letzte.
+Wähle unter **Bestell-Status** deinen Versandstatus und trage unter **Wartezeit nach dem Statuswechsel** 25 Tage ein. Setze **Höchstalter des Statuswechsels** höher als die Wartezeit. Hat der Kunde inzwischen wieder bestellt, entfällt die Erinnerung zur früheren Bestellung.
 [/doc-step]
 [doc-step]
 **Den Gutschein für Stammkunden einrichten**
 
-Mit **Bestell-Status für Mindest-Anzahl an Bestellungen** legst du fest, welche Bestellungen für **Mindest-Anzahl Bestellung** zählen. Wähle beispielsweise abgeschlossene Bestellungen und als Mindestanzahl zwei. Das Limit zählt alle erfassten Erinnerungen pro Kunde, auch E-Mails ohne Gutschein.
+Mit **Bestell-Status für Mindest-Anzahl an Bestellungen** legst du fest, welche Bestellungen für **Mindest-Anzahl Bestellung** zählen. Wähle beispielsweise abgeschlossene Bestellungen und als Mindestanzahl zwei. Für das Limit pro Kunde zählen alle erfassten Erinnerungen, auch E-Mails ohne Gutschein.
 [/doc-step]
 [doc-step]
 **Angebot und Warenkorb prüfen**

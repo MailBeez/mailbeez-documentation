@@ -35,7 +35,7 @@ Dein Newsletter hat eine eigene Farbpalette. Du verwendest dafür eine zweite Ha
 
 ## Gemeinsame Stile ändern
 
-Öffne die Hauptvorlage zur Bearbeitung. Passe im Styling-Editor zum Beispiel die Schrift, Hintergrundfarben oder Schaltflächenfarben an. E-Mails, die diese Hauptvorlage verwenden, übernehmen die gemeinsamen Stile. Eine Schaltfläche, die ihre Farben aus der Hauptvorlage bezieht, übernimmt deren neue Farben. Hast du für eine Schaltfläche im E-Mail-Editor eine eigene Farbe gewählt, behält sie diese Farbe.
+Öffne die Hauptvorlage zur Bearbeitung. Passe im Styling-Editor zum Beispiel die Schrift, Hintergrundfarben oder Schaltflächenfarben an. Änderst du zum Beispiel die Schaltflächenfarbe, wirkt sich das auf die E-Mails aus, die diese Farbe aus der Hauptvorlage übernehmen. Hast du einer Schaltfläche im E-Mail-Editor eine eigene Farbe gegeben, behält sie diese.
 
 ## Die E-Mail in der Vorschau prüfen
 

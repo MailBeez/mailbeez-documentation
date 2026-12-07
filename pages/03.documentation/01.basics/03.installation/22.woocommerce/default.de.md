@@ -6,7 +6,7 @@ taxonomy:
     category: docs
 ---
 
-Ein Connector verbindet deinen WooCommerce-Shop mit MailBeez.io. Für die Einrichtung kannst du bei MailBeez Services ein Angebot anfragen.
+Für die Anbindung deines WooCommerce-Shops an MailBeez.io brauchst du einen Connector. MailBeez Services klärt mit dir die Einrichtung und erstellt dir auf Anfrage ein Angebot.
 
 ## Anbindung anfragen
 

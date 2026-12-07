@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Die E-Mail-Performance zeigt, wie viele E-Mails MailBeez verschickt und wie viele Öffnungen und Klicks erfasst wurden. Vergleiche die Werte über gleich lange Zeiträume, um Veränderungen einzuordnen.
+In der E-Mail-Performance siehst du, wie viele E-Mails MailBeez im gewählten Zeitraum verschickt hat. Daneben stehen die erfassten Öffnungen und Klicks. Vergleiche die Werte über gleich lange Zeiträume, um Veränderungen einzuordnen.
 
 1. Öffne **Auswertung → MailBeez → E-Mail-Performance → Übersicht**. Wähle einen Zeitraum, der den Versand einschließt.
 2. Vergleiche im **Beez-O-Graph** Versandmenge, erfasste Öffnungen und Klicks mit dem vorherigen Zeitraum. Die Klickrate bezieht sich hier auf die erfassten Öffnungen.

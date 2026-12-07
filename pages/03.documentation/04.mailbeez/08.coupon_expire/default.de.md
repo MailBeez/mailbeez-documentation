@@ -43,7 +43,7 @@ metadata:
 
 ---
 
-MailBeez erinnert Kunden an einen ausgestellten Gutschein, bevor er abläuft. Der Flow prüft die verbleibende Gültigkeit und die zulässigen Einlösungen. Rabatt und Ablaufdatum bleiben erhalten.
+Bevor ein Gutschein abläuft, kann MailBeez den Kunden per E-Mail daran erinnern, ihn einzulösen. Dazu prüft MailBeez, wie lange der Code noch gültig ist und ob der Kunde ihn noch verwenden kann. Rabatt und Ablaufdatum bleiben erhalten.
 
 [doc-example]
 „Ich hatte doch noch einen Gutschein für die Kaffeebohnen …“ Läuft der Code nächste Woche ab, kann MailBeez deiner Kundin die Suche im Postfach ersparen. Schicke ihr eine Erinnerung mit dem vorhandenen Code, dem Ablaufdatum und einem Link zu den Bohnen.

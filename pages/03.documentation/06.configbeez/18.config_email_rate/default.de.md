@@ -43,7 +43,7 @@ Das Hilfsmodul **Link für E-Mail-Feedback** liefert die Links für positive und
 [doc-step]
 **Die Frage in die Erinnerung aufnehmen**
 
-Setze beide Links direkt unter die Frage zur E-Mail. Gib der Produktbewertung für den Filter einen eigenen Link. So bleibt klar, was der Kunde bewertet.
+Setze beide Links direkt unter die Frage zur E-Mail. Bittest du in derselben E-Mail auch um eine Produktbewertung, gib ihr einen eigenen Link. So weiß der Kunde, ob er den Artikel oder die E-Mail bewertet.
 [/doc-step]
 
 [doc-step]

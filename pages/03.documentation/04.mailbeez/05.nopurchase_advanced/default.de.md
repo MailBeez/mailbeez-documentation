@@ -53,9 +53,9 @@ metadata:
 #  last_modified: true
 ---
 
-Mit diesem Flow kannst du Kunden nach der Registrierung Hilfe bei der ersten Bestellung anbieten. Sobald ein Kunde über sein Konto bestellt, enden die Einladungen.
+Hat ein Kunde ein Konto eröffnet und noch nichts bestellt, kann MailBeez ihm per E-Mail Hilfe beim ersten Einkauf anbieten. Du bestimmst, wie viele Tage du ihm nach der Registrierung zum Stöbern lässt.
 
-Du entscheidest, ob es bei dieser Nachricht bleibt. Hat der Kunde weiterhin nichts bestellt, kannst du noch einmal nachfragen.
+Du kannst es bei einer Einladung belassen oder MailBeez später noch einmal nachfragen lassen.
 
 Wenn du dem Kunden einen Rabatt auf den ersten Einkauf anbieten möchtest, kannst du in jeder dieser Nachrichten einen [persönlichen Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) mitschicken. Sobald der Kunde über sein Konto bestellt, bekommt er keine weiteren Einladungen aus dieser Serie.
 

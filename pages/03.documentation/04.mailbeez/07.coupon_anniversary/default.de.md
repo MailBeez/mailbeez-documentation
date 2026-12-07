@@ -50,7 +50,7 @@ metadata:
 #  last_modified: true
 ---
 
-MailBeez gratuliert Kunden zum Jahrestag der Registrierung im Shop. Das Registrierungsdatum bestimmt den Jahrestag. MailBeez prüft, ob der Gruß für das jeweilige Jahr bereits verschickt wurde.
+Ein Jahr nachdem ein Kunde sein Konto in deinem Shop eröffnet hat, kann MailBeez ihm zum ersten Mal per E-Mail gratulieren. Für jedes Jahr verschickt MailBeez den Gruß nur einmal.
 
 [doc-example]
 Am 12. Juni ist es ein Jahr her, dass eine Kundin in deinem Teeshop ein Konto eröffnet hat. MailBeez kann der Kundin zum Jahrestag automatisch einen Gruß schicken. Ein paar persönliche Worte des Dankes können genügen. Wenn du möchtest, kannst du auch einen Rabatt auf die nächste Dose Tee anbieten.
@@ -64,7 +64,7 @@ Am 12. Juni ist es ein Jahr her, dass eine Kundin in deinem Teeshop ein Konto er
 [doc-step]
 **Den Tag für den Gruß wählen**
 
-Trage für den Jahrestag selbst unter **Versand vor dem Jahrestag der Registrierung** eine 0 ein. Mit dem Wert 3 darf MailBeez den Gruß bis zu drei Tage früher verschicken. **Nachträgliche Glückwünsche zulassen** gibt dem nächsten geplanten Lauf Zeit, einen verpassten Jahrestag nachzuholen. Wähle den Zeitraum passend zum Text.
+Trage für den Jahrestag selbst unter **Versand vor dem Jahrestag der Registrierung** eine 0 ein. Mit dem Wert 3 darf MailBeez den Gruß bis zu drei Tage früher verschicken. **Nachträgliche Glückwünsche zulassen** erlaubt MailBeez, den Gruß beim nächsten geplanten Lauf nachzuholen. Wähle den Zeitraum passend zum Text.
 [/doc-step]
 [doc-step]
 **Einen Jubiläumsrabatt einrichten**

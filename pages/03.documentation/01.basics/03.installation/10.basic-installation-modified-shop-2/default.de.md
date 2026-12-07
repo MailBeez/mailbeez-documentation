@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-<span id="integrations-pakete"></span>Schaue zuerst in deiner Shopverwaltung nach, welche Version und Revision von modified-shop bei dir laufen. Mit diesen beiden Angaben findest du das passende Paket. Die Revision gibt den genauen Stand einer Version an. Für modified-shop 3.0.2 mit PHP 8.2 ist das zum Beispiel r15701.
+<span id="integrations-pakete"></span>Schaue zuerst in deiner Shopverwaltung nach, welche Version und Revision von modified-shop bei dir laufen. Mit diesen beiden Angaben findest du das passende Paket. Die Revision bezeichnet den Entwicklungsstand innerhalb einer Version. Für modified-shop 3.0.2 mit PHP 8.2 findest du das Paket zum Beispiel unter r15701.
 
 Vergleiche vor dem Zusammenführen deine Shopdateien mit denen im Paket. Achte besonders auf eigene Änderungen an den Bewertungen oder am Adminmenü.
 

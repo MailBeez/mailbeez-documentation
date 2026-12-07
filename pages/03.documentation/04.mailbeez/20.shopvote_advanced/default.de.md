@@ -52,10 +52,10 @@ metadata:
 #  last_modified: true
 ---
 
-MailBeez lädt Käufer nach der Lieferung zur Shopbewertung bei SHOPVOTE ein. Du kannst festlegen, wie viel Zeit bis zur nächsten Einladung desselben Kunden vergehen soll.
+MailBeez kann Käufer per E-Mail bitten, deinen Shop auf SHOPVOTE zu bewerten. Plane ab dem Versand genug Zeit für die Lieferung ein. Für Stammkunden kannst du festlegen, wie früh sie bei einer weiteren Bestellung wieder eine Einladung erhalten dürfen.
 
 [doc-example]
-Manche Kunden bestellen Nachschub so regelmäßig, dass du sie jeden Monat um eine Bewertung bitten könntest. Denk an einen Stammkunden, der immer denselben Sack Katzenfutter kauft. Du möchtest ihn bitten, Lieferung und Service auf SHOPVOTE zu bewerten. Eine Einladung nach jedem Sack wäre schnell zu viel. Mit diesem Flow kannst du die Lieferung abwarten und festlegen, wie bald derselbe Käufer wieder eine Einladung erhalten darf.
+Ein Stammkunde kauft jeden Monat denselben Sack Katzenfutter. Du möchtest wissen, ob er mit Lieferung und Service zufrieden ist. Wählst du einen Mindestabstand von 90 Tagen, löst seine Bestellung im nächsten Monat noch keine neue Einladung aus.
 [/doc-example]
 
 ## Flow einrichten

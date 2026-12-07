@@ -41,7 +41,7 @@ metadata:
 #  last_modified: true
 ---
 
-Du kannst das Tracking von Klicks und Öffnungen getrennt einstellen. Die Auswertung berücksichtigt nur Ereignisse, die bei eingeschaltetem Tracking erfasst wurden.
+Du entscheidest getrennt, ob MailBeez Öffnungen und Klicks erfasst. War die Erfassung in einem Zeitraum ausgeschaltet, fehlen die entsprechenden Daten in der Auswertung.
 
 Möchtest du wissen, ob jemand über eine E-Mail in den Shop kam, suche in deinem Analysedienst nach den Kampagnenparametern des Links.
 

@@ -21,7 +21,7 @@ metadata:
     author: admin
 ---
 
-Mit dem Kampagnennamen erkennst du in Econda, welche Besuche über einen Link in deiner E-Mail in den Shop kamen.
+Am Kampagnennamen in Econda erkennst du, über welche E-Mail jemand in deinen Shop gekommen ist.
 
 1. Öffne **System → Konfiguration → Tracking-Codes** und prüfe die Einstellungen des installierten Anbieters.
 2. Schicke dir eine Testmail und öffne einen Link zum Shop. Suche in der Zieladresse nach `newsletter`. MailBeez fasst Kampagne und Stichwort in diesem Parameter zusammen. An diesem Wert kannst du die Aussendung in Econda erkennen.

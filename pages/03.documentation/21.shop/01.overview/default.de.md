@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Unter **Shop-Einblicke** findest du die Auswertungen für deinen Shop. Welche Bereiche du siehst, hängt von den Funktionen deines Shops ab.
+Unter **Shop-Einblicke** siehst du, wie viele Kunden bei dir einkaufen oder erneut bestellen. Ist der Bewertungsbericht in deinem Shop verfügbar, kannst du dort auch Sterne und Kommentare nachlesen.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/shop/customers" title="Kunden" description="Registrierungen, Käufe und Wiederkäufe im Zeitverlauf." new-tab="false" /]

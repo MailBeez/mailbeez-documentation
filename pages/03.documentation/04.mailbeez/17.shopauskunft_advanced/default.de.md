@@ -44,7 +44,7 @@ metadata:
 
 ---
 
-MailBeez lädt Käufer zu einer Bewertung bei Shopauskunft ein. Der Link für die konfigurierte Shop-ID enthält Bestellnummer, Kundennummer und E-Mail-Adresse der Bestellung. Prüfe das Ziel mit einem Testkunden.
+MailBeez schickt Käufern einen Link, über den sie deinen Shop bei Shopauskunft bewerten können. Mit der Shop-ID bestimmst du, zu welchem Shop der Link führt. Da er Bestellnummer, Kundennummer und E-Mail-Adresse enthält, prüfe ihn mit einer Testbestellung.
 
 [doc-example]
 Du verschickst einen zerlegten Eichentisch per Spedition. Am Versandtag kann der Käufer noch kaum sagen, wie die Lieferung gelaufen ist. Braucht die Spedition etwa eine Woche, könntest du MailBeez die Einladung zu Shopauskunft zum Beispiel nach zehn Tagen schicken lassen. Dann hatte der Käufer auch Zeit, die Kartons zu öffnen.

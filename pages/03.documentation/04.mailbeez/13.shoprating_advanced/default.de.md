@@ -54,7 +54,7 @@ metadata:
 #  last_modified: true
 ---
 
-MailBeez lädt Käufer ein, den Einkauf in deinem Shop zu bewerten. Richte zuerst die [Shopbewertungen](/configbeez/config_shopvoting) ein. Für Rückmeldungen zu einzelnen Artikeln gibt es den Flow [Um Produktbewertungen bitten](/mailbeez/review_advanced).
+MailBeez lädt Käufer per E-Mail ein, ihre Erfahrung mit deinem Shop zu bewerten. Der Link führt zum Bewertungsformular auf deiner eigenen Website. Richte zuerst die [Shopbewertungen](/configbeez/config_shopvoting) ein. Für Rückmeldungen zu einzelnen Artikeln gibt es den Flow [Um Produktbewertungen bitten](/mailbeez/review_advanced).
 
 [doc-example]
 Eine Kundin hat bei dir sechs Weingläser bestellt. Die Gläser sind heil angekommen. Eine Frage zur Lieferung konntest du noch am selben Nachmittag beantworten. Möchtest du wissen, wie die Kundin den Einkauf erlebt hat? MailBeez kann ihr eine Einladung mit einem direkten Link zur Shopbewertung auf deiner Website schicken.

@@ -43,7 +43,7 @@ metadata:
 #  last_modified: true
 ---
 
-Mit Einwilligungsarten ordnest du die Auswahl im Anmeldeformular dem jeweiligen Versandzweck zu. So kannst du die Anmeldung zum Newsletter und die Zustimmung zu Bewertungsanfragen getrennt verwalten.
+Wer deinen Newsletter abonniert, kann im Anmeldeformular gesondert angeben, ob er auch Bewertungsanfragen erhalten möchte. Dafür legst du für jeden Versandzweck eine eigene Einwilligungsart an und ordnest sie der passenden Auswahl im Formular zu.
 
 ## Eine Einwilligung ihrem Zweck zuordnen
 

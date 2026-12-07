@@ -9,7 +9,7 @@ module:
     category: [mailbeez]
 ---
 
-Eine Bestellung kommt später als angekündigt. Bevor dein Kunde nachfragen muss, kannst du ihn über die Verzögerung informieren. Wähle dafür die Bestellstatus, an denen MailBeez den Verzug erkennt. Du entscheidest, wie lange MailBeez bis zur ersten Nachricht wartet und wann es erneut schreibt.
+Eine Bestellung kommt später als angekündigt. Bevor dein Kunde nachfragen muss, kannst du ihn über die Verzögerung informieren. Wähle dafür die Bestellstatus, an denen MailBeez den Verzug erkennt. Du legst fest, nach wie vielen Tagen MailBeez die erste E-Mail verschickt und wann eine weitere Nachricht folgen soll.
 
 ## Einen Kulanzgutschein beilegen
 

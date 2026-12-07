@@ -71,7 +71,7 @@ Ist der Gutschein einen Monat gültig, wähle die Aufbewahrungsfrist so, dass di
 [doc-step]
 **Den Link vor dem Aufräumen prüfen**
 
-Öffne eine neu archivierte Testmail im Browser und prüfe Text und Bilder. Mit **Abgelaufene Archiveinträge automatisch löschen** entfernt die Bereinigung Einträge nach Ablauf ihrer Frist. Bei null Tagen ist das schon bei der nächsten Bereinigung möglich. Danach lässt sich die E-Mail über den Link nicht mehr öffnen.
+Öffne eine neu archivierte Testmail im Browser und prüfe Text und Bilder. Aktivierst du **Abgelaufene Archiveinträge automatisch löschen**, entfernt MailBeez abgelaufene Kopien beim nächsten Bereinigungslauf. Bei null Tagen ist das schon bei der nächsten Bereinigung möglich. Danach lässt sich die E-Mail über den Link nicht mehr öffnen.
 [/doc-step]
 
 [/doc-steps]

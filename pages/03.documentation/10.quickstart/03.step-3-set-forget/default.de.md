@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-In [Schritt 2](/quickstart/step-2-choose-your-mailbeez) hast du die Willkommensemail für neue Kunden eingerichtet. Lege jetzt im Shop ein Testkonto an. Beim nächsten automatischen Lauf soll MailBeez das neue Konto auswählen und die persönliche Begrüßung im Simulationsmodus vorbereiten.
+In [Schritt 2](/quickstart/step-2-choose-your-mailbeez) hast du die Willkommensemail für neue Kunden eingerichtet. Schalte jetzt die Simulation ein und lege anschließend im Shop ein Testkonto an. So kannst du beim nächsten automatischen Lauf prüfen, ob MailBeez dein Konto für die Begrüßung auswählt.
 
 ## Den ersten Lauf prüfen
 

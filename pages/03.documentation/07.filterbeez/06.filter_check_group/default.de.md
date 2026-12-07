@@ -61,7 +61,7 @@ Mit dem Kundengruppenfilter legst du für jeden Flow fest, welche Kundengruppen 
 [doc-step]
 **Gruppen einem Modul zuordnen**
 
-Öffne **Gruppen zuordnen**, suche den Nachbestell-Flow und wähle die Privatkundengruppe. Prüfe die Zuordnung auch nach der Installation eines weiteren Flows. Ist für ein Modul keine Gruppe freigegeben, schließt es Kunden mit zugehörigem Shopkonto aus.
+Öffne **Gruppen zuordnen**, suche den Nachbestell-Flow und wähle die Privatkundengruppe. Prüfe die Zuordnung auch nach der Installation eines weiteren Flows. Gibst du für einen Flow keine Gruppe frei, schließt der Filter alle Empfänger mit zugehörigem Kundenkonto aus.
 [/doc-step]
 
 [doc-step]

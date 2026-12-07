@@ -77,7 +77,7 @@ Mit einem eigenen Flow kannst du [neue Abonnenten passend zu ihrem Interesse beg
 [doc-step]
 **Den Zeitpunkt für den Gruß wählen**
 
-Mit **Wartezeit nach der Registrierung** auf 0 kann MailBeez die Begrüßung beim nächsten geplanten Lauf verschicken. Möchtest du einen Tag warten, trage 1 ein. Das **Höchstalter des Kundenkontos** muss größer als die Wartezeit sein. Mit 7 Tagen kommen beim Start nur Konten infrage, die vor weniger als einer Woche angelegt wurden.
+Trägst du unter **Wartezeit nach der Registrierung** eine 0 ein, kann MailBeez die Begrüßung beim nächsten geplanten Lauf verschicken. Möchtest du einen Tag warten, trage 1 ein. Das **Höchstalter des Kundenkontos** muss größer als die Wartezeit sein. Mit 7 Tagen kommen beim Start nur Konten infrage, die vor weniger als einer Woche angelegt wurden.
 [/doc-step]
 [doc-step]
 **Die persönliche Begrüßung schreiben**

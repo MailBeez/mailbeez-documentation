@@ -12,4 +12,4 @@ Unter **Kontakte → Kunden** findest du die Kundenkonten aus deinem Shop. Wenn 
 
 Öffne ein Kundenprofil, um die Bestellungen und E-Mails zu diesem Konto zu sehen. Bei einer Rückfrage helfen dir die E-Mail-Adresse und die Bestellnummer, das passende Profil und die Bestellung zu finden.
 
-Wenn du eine bestimmte E-Mail suchst, kannst du unter [Versand & Status](/sending-status) nach der Empfängeradresse suchen. Der [Kundenbericht](/shop/customers) zeigt dir, wie sich die Kundenzahlen im gesamten Shop entwickeln.
+Suchst du eine bestimmte E-Mail, gib unter [Versand & Status](/sending-status) die Empfängeradresse ein. Der [Kundenbericht](/shop/customers) zeigt dir, wie sich die Kundenzahlen im gesamten Shop entwickeln.

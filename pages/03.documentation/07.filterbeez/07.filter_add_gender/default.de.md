@@ -43,7 +43,7 @@ metadata:
 #  last_modified: true
 ---
 
-Mit der im Kundenkonto hinterlegten Angabe kannst du die Anrede einer E-Mail personalisieren. Lege auch eine neutrale Begrüßung für Kontakte ohne passende Angabe fest.
+Du kannst die Anrede in der E-Mail an die Geschlechtsangabe im Kundenkonto anpassen. Lege auch eine neutrale Begrüßung für Kontakte ohne passende Angabe fest.
 
 ## Eine neutrale Anrede vorsehen
 

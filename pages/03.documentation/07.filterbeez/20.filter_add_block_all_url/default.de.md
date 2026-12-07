@@ -53,4 +53,4 @@ In den Sperreinstellungen kann dein Shop einzelne Module von der vollständigen 
 
 Das Hilfsmodul stellt der Vorlage den persönlichen Abmeldelink bereit. Verwende den für die jeweilige Nachricht erzeugten Link. Kopierst du ihn aus einer fremden E-Mail, gehört er weiterhin zu deren Empfänger.
 
-Prüfe die Fußzeile in einer Nachricht an dein eigenes Testkonto. Bietest du zusätzlich die Abmeldung von einer einzelnen Kampagne an, lies beide Linktexte nebeneinander. Wie du eine vorhandene Sperre nachsiehst, erfährst du unter [E-Mail-Sperren](/filterbeez/filter_check_block_all).
+Prüfe die Fußzeile in einer Nachricht an dein eigenes Testkonto. Bietest du zusätzlich die Abmeldung von einer einzelnen Kampagne an, lies beide Linktexte nebeneinander. Wie du prüfst, für welche Kampagnen eine Adresse gesperrt ist, erfährst du unter [E-Mail-Sperren](/filterbeez/filter_check_block_all).

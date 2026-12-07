@@ -54,6 +54,6 @@ Mit einer Verteilungsregel legst du fest, welcher Anteil der Bestellungen eine E
 
 Enthält der aktive Filter bereits ungültige gespeicherte Regeln, blockiert er den Versand, bis sie korrigiert sind. Prüfe die Regeln zuerst, wenn nach einer Änderung auch andere Flows ausbleiben.
 
-Wähle **Regeln bearbeiten**. Nutze die Bestellnummer, wenn jede Bestellung ein festes Ziel erhalten soll. Mit der Kundennummer landen auch spätere Bestellungen desselben Kunden beim gleichen Dienst. Die Regeln gelten für die genannten Einladungsmodule. Bestellstatus und Wartezeit prüft jeder Flow weiterhin selbst.
+Wähle **Regeln bearbeiten**. Nutze die Bestellnummer, wenn jede Bestellung ein festes Ziel erhalten soll. Wählst du die Kundennummer, verweist MailBeez diesen Kunden auch bei späteren Einladungen an denselben Bewertungsdienst. Die Regeln gelten für die genannten Einladungsmodule. Bestellstatus und Wartezeit prüft jeder Flow weiterhin selbst.
 
 Ein vollständiges Regelpaar für etwa zwei Drittel Google-Einladungen findest du unter [Einladungen auf zwei Bewertungsdienste verteilen](/kochbuch/optimierter-ablauf-bitte-um-bewertung#bewertungseinladungen-verteilen).

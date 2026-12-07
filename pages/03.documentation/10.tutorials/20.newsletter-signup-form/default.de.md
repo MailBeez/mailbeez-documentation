@@ -21,7 +21,7 @@ Mit der Newsletter-API kannst du ein eigenes Anmeldeformular in deine Website ei
 
 Möchtest du das fertige Formular verwenden, folge der Anleitung [Anmeldeformular einbinden](/contacts/signup-confirmation#anmeldeformular).
 
-Du brauchst Newsletter Profi ab Version 3.72 mit der öffentlichen [Newsletter-API](/configbeez/config_api/mb_newsletter_api) und Zugriff auf HTML und JavaScript der Anmeldeseite.
+Das [Formularbeispiel](#formular-in-die-seite-ein) setzt Newsletter Profi ab Version 3.72 mit der öffentlichen Newsletter-API voraus. Um es einzubauen, brauchst du Zugriff auf das HTML und JavaScript der Anmeldeseite.
 
 [doc-example]
 Deine Rösterei verschickt einen monatlichen Newsletter über neue Kaffees und Brühtipps. Auf einer eigenen Seite können Besucher die Themen auswählen, über die sie lesen möchten.
@@ -65,7 +65,7 @@ In einem mehrsprachigen Shop kannst du ein verstecktes Feld mit dem Namen `lng_i
 
 ## Anmeldung an MailBeez senden
 
-Speichere den folgenden Code als `newsletter-signup.js` am Pfad aus dem Script-Tag. Er überträgt die Formularfelder und liest die JSON-Antwort von MailBeez. Während die Anfrage läuft, bleibt die Schaltfläche gesperrt.
+Speichere den folgenden Code in der Datei `newsletter-signup.js`. Der Pfad im `src`-Attribut des Script-Tags muss auf diese Datei zeigen. Er überträgt die Formularfelder und liest die JSON-Antwort von MailBeez. Während die Anfrage läuft, bleibt die Schaltfläche gesperrt.
 
 [codesh lang="javascript" title="newsletter-signup.js" wrap="true"]
 const form = document.getElementById("newsletter-signup");

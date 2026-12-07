@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-Unter **System → Erweiterungen** findest du Zusatzmodule und Anbindungen an externe Dienste. Zusatzmodule erweitern die Funktionen deines Shops. Über Integrationen bindest du beispielsweise einen Bewertungsanbieter an.
+Unter **System → Erweiterungen** findest du Zusatzmodule und Anbindungen an externe Dienste. Mit einem Zusatzmodul kannst du zum Beispiel den täglichen Versand begrenzen. Über eine Integration kannst du Bewertungen von einem externen Dienst einlesen.
 
 Bei den geplanten gehosteten Anbindungen für Shopify, WooCommerce, JTL-Shop und Shopware zeigt dein Konto nur einen Teil dieser Einstellungen. Prüfe unter [Kompatibilität](/kompatibilitat), welche Module du selbst verwalten kannst.
 

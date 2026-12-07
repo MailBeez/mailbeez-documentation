@@ -14,7 +14,7 @@ Use the Newsletter API to embed your own signup form on your website. Visitors c
 
 For the built-in form, follow [Embed a signup form](/contacts/signup-confirmation#signup-form).
 
-You’ll need Newsletter Advanced 3.72 or later with the public [Newsletter API](/configbeez/config_api/mb_newsletter_api), plus access to the HTML and JavaScript on the signup page.
+The [signup form example](#add-the-form-to-your-page) requires Newsletter Advanced 3.72 or later with the public Newsletter API. To add it to your site, you need access to the signup page’s HTML and JavaScript.
 
 [doc-example]
 Your coffee shop sends a monthly newsletter about new coffees and brewing tips. On a dedicated signup page, visitors can choose the topics they want to read about.

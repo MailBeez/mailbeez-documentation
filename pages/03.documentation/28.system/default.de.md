@@ -15,7 +15,7 @@ Bleiben Geburtstagsgrüße und Bewertungseinladungen gleichzeitig aus, schaue un
 [doc-grid columns="2"]
 [doc-link-card href="/de/configbeez" title="Konfiguration" description="Prüfe vor dem ersten Versand den Absender, den Versanddienst und die Simulationseinstellungen." new-tab="false" /]
 [doc-link-card href="/de/extensions" title="Erweiterungen" description="Unter Zusatzmodule findest du Filter und Versandregeln. Unter Externe Dienste verbindest du deinen Shop mit einem Anbieter." new-tab="false" /]
-[doc-link-card href="/de/sending-status" title="Versand & Status" description="Gehe einer fehlenden Nachricht anhand der Empfängeradresse und des ungefähren Versandzeitpunkts nach." new-tab="false" /]
+[doc-link-card href="/de/sending-status" title="Versand & Status" description="Suche nach der Empfängeradresse und prüfe, ob MailBeez die erwartete Nachricht verschickt hat." new-tab="false" /]
 [/doc-grid]
 
 Die Ergebnisse einer ganzen Aussendung findest du unter [MailBeez-Ergebnisse](/mailbeez-results).

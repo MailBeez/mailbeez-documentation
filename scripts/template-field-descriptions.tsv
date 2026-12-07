@@ -1,7 +1,7 @@
 Placeholder	Scope	English description	German description	English example	German example
 firstname	module	First name, if given	Vorname, falls angegeben	Alex
 lastname	module	Last name	Nachname	Weber
-email_address	module	Delivery address, sometimes the review service’s	Versandadresse, teils die des Bewertungsdienstes	alex@example.test
+email_address	module	Delivery address, sometimes the review service’s	E-Mail-Adresse, an die das Modul sendet. Das kann auch die Adresse des Bewertungsdienstes sein.	alex@example.test
 customers_id	module	Shop account ID	Kundennummer im Shop	381
 storename	shared	Shop name	Shopname	Café Uno
 storeowner	shared	Shop owner	Shopinhaber	Kim Weber
@@ -81,8 +81,8 @@ products[product].image_path	review_advanced	Image URL for the Image Engine	Bild
 products[product].image_src	review_advanced	Image filename or relative path	Bilddateiname oder relativer Pfad	espresso.jpg
 products[product].image	review_advanced	Shop’s product image HTML	HTML des Produktbilds	<img …>
 products[product].button	review_advanced	Shop’s review button, if available	Bewertungsschaltfläche, falls vorhanden	Write a review	Bewertung schreiben
-coupon_code	module	Coupon code at checkout	Gutscheincode an der Kasse	COFFEE10
-coupon	module	Coupon layouts. Referral step 2 supplies data	Gutscheinlayouts, im Empfehlungsschritt 2 Gutscheindaten	Coupon block	Gutscheinblock
+coupon_code	module	Coupon code at checkout	Code, den der Kunde an der Kasse eingibt	COFFEE10
+coupon	module	Coupon layouts. Referral step 2 supplies data	Layouts für die Gutscheinanzeige. Im zweiten Schritt einer Empfehlung enthält das Feld die Gutscheindaten.	Coupon block	Gutscheinblock
 coupon_amount	module	Formatted discount or percentage	Formatierter Rabattbetrag oder Prozentsatz	10 %
 coupon_data_array	module	Coupon data with shop-specific keys	Gutscheindaten mit shopspezifischen Feldern	COFFEE10 (…)
 coupon_name	module	Coupon name shown to customers	Gutscheinname für Kunden	Coffee refill	Kaffeenachschub
@@ -104,10 +104,10 @@ reward_coupon_data.1.coupon.coupon_type	module	Reward type for tier 1 (also 2 or
 reward_coupon_data.1.coupon_out.coupon_amount	module	Tier 1 discount, if set	Rabatt der ersten Stufe, falls festgelegt	€5.00	5,00 €
 sharepage	module	Personal referral link	Persönlicher Empfehlungslink	https://…/refer/…
 redeem_count	module	Redemptions for this referral	Einlösungen dieser Empfehlung	2
-redeem_customer_id	module	Redeeming customer’s account ID	Kundennummer des Einlösenden	492
-redeem_customer_firstname	module	Redeeming customer’s first name	Vorname des Einlösenden	Sam
-redeem_customer_lastname	module	Redeeming customer’s last name	Nachname des Einlösenden	König
-redeem_order_id	module	Order ID for the redemption	Bestellnummer der Einlösung	1047
+redeem_customer_id	module	Redeeming customer’s account ID	Kundennummer der Person, die den Gutschein eingelöst hat	492
+redeem_customer_firstname	module	Redeeming customer’s first name	Vorname der Person, die den Gutschein eingelöst hat	Sam
+redeem_customer_lastname	module	Redeeming customer’s last name	Nachname der Person, die den Gutschein eingelöst hat	König
+redeem_order_id	module	Order ID for the redemption	Nummer der Bestellung, bei der der Gutschein eingelöst wurde	1047
 redeem_order_date	module	Order date for the redemption	Bestelldatum der Einlösung	16 Jun 2026	16.06.2026
 redeem_status_date	module	Qualifying order status change date	Datum des maßgeblichen Bestellstatuswechsels	17 Jun 2026	17.06.2026
 account_balance	module	Store credit balance	Guthaben im Shop	€8.00	8,00 €

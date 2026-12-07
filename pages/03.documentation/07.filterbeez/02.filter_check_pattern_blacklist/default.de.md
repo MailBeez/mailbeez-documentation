@@ -46,7 +46,7 @@ metadata:
 #  last_modified: true
 ---
 
-Mit diesem Filter kannst du Adressen anhand eines gemeinsamen Textbestandteils vom Versand ausschließen.
+Mit diesem Filter schließt du E-Mail-Adressen vom Versand aus, die eine bestimmte Zeichenfolge enthalten, etwa die Domain deines Testshops.
 
 [doc-example]
 Dein Team verwendet für Testbestellungen eine eigene E-Mail-Domain. Mit einer Regel für diese Domain kannst du die Testadressen vom Kundenversand ausschließen.
