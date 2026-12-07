@@ -29,8 +29,8 @@ module:
     price: '49 EUR'
     title_en: 'Notification: Order Status Update'
     teaser_en: 'Notify your customers about an specific order status update, e.g. to send a delivery tracking link'
-    title_de: 'Benachrichtigung: Bestell-Status Änderung'
-    teaser_de: 'Benachrichtigen Sie Ihre Kunden bei speziellen Bestell-Status Änderungen, z.B. um einen Link zur Paket-Verfolgung zu schicken'
+    title_de: 'Über den Bestellstatus informieren'
+    teaser_de: 'Wähle, bei welchen Statusänderungen MailBeez deine Kunden per E-Mail informiert.'
     author: 'MailBeez.com'
 # added collection selector
 
@@ -50,10 +50,10 @@ metadata:
 #  last_modified: true
 ---
 
-Steht eine Bestellung zur Abholung bereit, kann MailBeez dem Kunden per E-Mail Bescheid geben. Du wählst, welcher Bestellstatus in deinem Shop die Nachricht auslöst und wie lange MailBeez vor dem Versand wartet.
+MailBeez kann deine Kunden per E-Mail über jeden Bestellstatus in deinem Shop informieren. Du legst fest, welche Statusänderungen eine Nachricht auslösen und wie lange MailBeez mit dem Versand wartet.
 
 [doc-example]
-„Kann ich meine Espressomaschine schon abholen?“ Ist die Reparatur fertig, kann die Werkstatt dem Kunden diese Nachfrage ersparen. Sobald dein Team den Bestellstatus auf „Abholbereit“ setzt, kann MailBeez dem Kunden schreiben, wann er vorbeikommen kann und ob er seinen Abholschein mitbringen soll.
+Ein Versandhändler wählt „Versendet“, um Kunden mitzuteilen, dass ihr Paket unterwegs ist. Eine Werkstatt wählt „Abholbereit“ und nennt in der E-Mail die Adresse und die Öffnungszeiten für die Abholung.
 [/doc-example]
 
 Für eine Anleitung zum gekauften Artikel eignet sich ein [eigener Flow mit Pflegetipps nach dem Versand](/mailbeez/eigene-flows#pflege-nach-dem-versand).
@@ -64,19 +64,19 @@ Für eine Anleitung zum gekauften Artikel eignet sich ein [eigener Flow mit Pfle
 
 [doc-steps]
 [doc-step]
-**Den auslösenden Status wählen**
+**Auslöser und Wartezeit festlegen**
 
-Wähle unter **Bestellungen mit diesem Status bearbeiten** deinen Status für abholbereite Bestellungen. Lege unter **Wartezeit nach dem Statuswechsel** fest, wie lange MailBeez ab dem Wechsel wartet. Setze **Höchstalter des Statuswechsels** höher, damit auch der nächste geplante Lauf die Bestellung noch finden kann.
+Wähle unter **Bestellungen mit diesem Status bearbeiten** einen oder mehrere Bestellstatus aus. Unter **Wartezeit nach dem Statuswechsel** legst du fest, wie viele Tage MailBeez vor dem Versand wartet. Wähle für **Höchstalter des Statuswechsels** einen längeren Zeitraum als die Wartezeit. Beim nächsten geplanten Lauf muss die Bestellung noch einen der gewählten Status haben und der Statuswechsel innerhalb dieses Zeitfensters liegen.
 [/doc-step]
 [doc-step]
 **Den Status nach dem Versand bestimmen**
 
-Unter **Bestellstatus nach dem Versand** entscheidest du, ob der bisherige Status bestehen bleibt. Führt dein Team einen Status wie „Abholung angekündigt“, wähle die Statusänderung und trage ihn unter **Neuer Bestellstatus** ein. Prüfe, ob dein Shop beim selben Wechsel schon eine Abholmail verschickt.
+Unter **Bestellstatus nach dem Versand** entscheidest du, ob die Bestellung ihren Status behält, nachdem MailBeez die E-Mail verschickt hat. Soll sie einen anderen Status erhalten, wähle **Status ändern** und dann unter **Neuer Bestellstatus** den gewünschten Status.
 [/doc-step]
 [doc-step]
-**Die Übergabe prüfen**
+**Die Benachrichtigung testen**
 
-Nenne in der E-Mail Abholadresse, Öffnungszeiten und Bestellnummer. Probiere den Ablauf im Testshop mit einer eigens dafür angelegten Bestellung aus. Lies die E-Mail und öffne danach die Bestellung. So siehst du auch den Status, mit dem dein Team weiterarbeitet.
+Setze eine Bestellung im Testshop auf einen der ausgewählten Status. Prüfe nach dem Versand, ob die E-Mail den neuen Stand verständlich erklärt und ob dein Shop zum selben Statuswechsel bereits eine eigene Nachricht verschickt. Öffne anschließend die Bestellung und prüfe, ob sie den erwarteten Status hat.
 [/doc-step]
 [/doc-steps]
 

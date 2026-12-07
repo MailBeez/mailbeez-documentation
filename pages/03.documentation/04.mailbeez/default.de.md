@@ -82,7 +82,7 @@ Halte Käufer über ihre Bestellung auf dem Laufenden oder erinnere sie an eine 
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/mailbeez/payment_inadvance_dunning" title="Vorkasse-Erinnerung" description="Schicke die Zahlungsdaten erneut, wenn die Überweisung noch aussteht." new-tab="false" /]
-[doc-link-card href="/de/mailbeez/notification_order_status" title="Bestellstatus" description="Gib Kunden Bescheid, sobald ihre Bestellung den gewählten Status erreicht und die Wartezeit abgelaufen ist." new-tab="false" /]
+[doc-link-card href="/de/mailbeez/notification_order_status" title="Bestellstatus" description="Wähle, bei welchen Statusänderungen MailBeez deine Kunden per E-Mail informiert." new-tab="false" /]
 [doc-link-card href="/de/mailbeez/notification_backorder" title="Lieferrückstand" description="Teile Käufern mit, wann ein fehlender Artikel voraussichtlich wieder verfügbar ist." new-tab="false" /]
 [doc-link-card href="/de/mailbeez/payment_invoice_dunning" title="Offene Rechnungen" description="Erinnere an eine Rechnung, die in deinem Shop noch als offen gekennzeichnet ist." new-tab="false" /]
 [/doc-grid]
