@@ -22,7 +22,9 @@ An email service provider (ESP) sends email on your behalf. SMTP is the protocol
 | **SMTP** | Your provider’s SMTP server and login | Provider log or bounce mailbox |
 | **MailBeez.Email** | Your service account | **Updates** and **Bounces** in MailBeez V5 |
 
-If your order confirmations already arrive reliably, **Shop** lets you use that same route. Choose **SMTP** to connect MailBeez directly to your mail provider. If your support team needs to trace a reminder without leaving MailBeez, choose **MailBeez.Email**.
+With **Shop**, MailBeez uses the same sending route as your order confirmations. Before sending newsletters or other bulk email, check with your hosting provider whether the mail server supports bulk sending and which sending limits apply.
+
+Choose **SMTP** to connect MailBeez directly to your mail provider. If your support team needs to trace a reminder without leaving MailBeez, choose **MailBeez.Email**.
 
 If you manage your own installation, open [Sending method](/configbeez/config_email_engine) to set up the connection. For a hosted MailBeez account, MailBeez Services manages these settings.
 
@@ -34,7 +36,8 @@ When you choose **Shop**, Gambio stores each MailBeez email in its
 
 To keep future MailBeez messages out of that archive, choose **SMTP** in
 MailBeez. If Gambio uses SMTP for order confirmations, enter the same
-server, port, encryption setting and login. You can also choose
+server, port, encryption setting and login. The same sending limits then
+apply to MailBeez as to your shop. You can also choose
 **MailBeez.Email**. Both methods bypass Gambio’s mail archive.
 
 ### What MailBeez.Email handles

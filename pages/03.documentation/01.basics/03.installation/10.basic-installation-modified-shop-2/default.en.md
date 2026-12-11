@@ -36,14 +36,17 @@ metadata:
 #  last_modified: true
 ---
 
-<span id="integration-packs"></span>Look up the modified-shop version and revision in your shop admin before choosing a package. You need both to pick the right files. For example, the 3.0.2 package below is for revision r15701 with PHP 8.2. Compare the revision in your shop before merging files.
+<span id="integration-packs"></span>Look up the modified-shop version and revision in your shop admin before choosing a package. You need both to pick the right files. A revision number identifies a particular build within a release.
 
-A revision number identifies a particular build within a release. Check it before merging files, especially if the shop already contains changes to reviews or the administration menu.
+<div id="modified-shop-v3-1-0-php8"></div>
+
+[doc-link-card href="https://mailbeez-support.com/cloudfiles/modified-shop_3.1.0-r16069_delta.zip" title="Download the latest integration package" description="modified-shop 3.1.0 · PHP 8.3 · Revision r16069" icon="platforms/modified-shop.svg" new-tab="false" /]
+
+[doc-details title="Integration packages for older versions"]
 
 | Shop release | Integration package |
 | --- | --- |
 | <span id="modified-shop-v3"></span><span id="modified-shop-v3-0-2-php8"></span>3.0.2  · PHP 8.2 | [Download r15701](https://mailbeez-support.com/cloudfiles/modified-shop_3.0.2-r15701_delta.zip) |
-| <span id="modified-shop-v3-1-0-php8"></span>3.1.0  · PHP 8.3 | [Download r16069](https://mailbeez-support.com/cloudfiles/modified-shop_3.1.0-r16069_delta.zip) |
 | <span id="modified-shop-v2"></span><span id="modified-shop-v2-0-0"></span>2.0.0 | [Download r6510](https://mailbeez-support.com/cloudfiles/modified-shop-2.00r6510-delta.zip) |
 | <span id="modified-shop-v2-0-1"></span>2.0.1 | [Download r10403](https://mailbeez-support.com/cloudfiles/modified-shop_2.0.1.0-r10403-delta.zip) |
 | <span id="modified-shop-v2-0-2-1"></span>2.0.2.1 | [Download r10607](https://mailbeez-support.com/cloudfiles/modified-shop_2.0.2.1-r10607-delta.zip) |
@@ -54,6 +57,10 @@ A revision number identifies a particular build within a release. Check it befor
 | <span id="modified-shop-v2-0-6-x"></span>2.0.6.x | [Download r13500](https://mailbeez-support.com/cloudfiles/modified-shop_2.0.6.0-r13500-delta.zip) |
 | <span id="modified-shop-v2-0-7-x"></span>2.0.7.x | [Download r14473](https://mailbeez-support.com/cloudfiles/modified-shop_2.0.7.0-r14473-delta.zip) |
 | <span id="modified-shop-v2-0-7-2-ph"></span>2.0.7.2+  · PHP 8.1 | [Download r14622](https://mailbeez-support.com/cloudfiles/modified-shop_2.0.7.2-r14622-delta.zip) |
+
+[/doc-details]
+
+Compare your shop files with the package before merging. Pay particular attention to custom changes to reviews or the administration menu.
 
 ## Install the package
 

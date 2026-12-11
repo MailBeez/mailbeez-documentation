@@ -36,17 +36,19 @@ metadata:
 #  last_modified: true
 ---
 
-The updater can replace locally modified Core files. Before starting, record the installed version and save a separate copy of any local changes. You can then compare them with the updated files.
+On MailBeez.io, MailBeez keeps the Core system up to date for you.
+
+If MailBeez runs on your shop server, available updates are offered automatically in the MailBeez administration. <span id="update-using-ftp"></span>You start the update there without needing FTP access.
 
 ## Update from a notification
 
-1. <span id="update-after-receiving-no"></span>Open the version notification in MailBeez and start the update tool.
+Before starting, record the installed version. Save a separate copy of any changes you made to Core files, since the updater can replace those files.
+
+1. <span id="update-after-receiving-no"></span>Open the available updates menu in MailBeez and choose **Update Core**.
 2. The tool checks the server, downloads the package and checks that it can write every required file. Resolve any permission errors before continuing.
-3. Let it back up `/mailhive` and write the new files. Return to the administration and check the update notification.
+3. Let the updater back up `/mailhive` and write the new files. Return to the administration and check the installed version.
 
 
 ## Start the updater manually
 
 <span id="update-manually"></span>On the shop’s MailBeez admin URL, set the query parameter `cloudloader_mode=update_core`. For example, open `https://shop.example/admin/mailbeez.php?cloudloader_mode=update_core` and follow the same checks.
-
-<span id="update-using-ftp"></span>If the updater cannot finish, download the [Core package](https://apps.mailbeez.com/api/public/v1/core/get), unpack it locally and upload the files to the corresponding locations on the shop server using FTP.

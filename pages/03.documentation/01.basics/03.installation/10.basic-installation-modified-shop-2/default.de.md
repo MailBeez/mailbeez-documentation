@@ -36,14 +36,17 @@ metadata:
 #  last_modified: true
 ---
 
-<span id="integrations-pakete"></span>Schaue zuerst in deiner Shopverwaltung nach, welche Version und Revision von modified-shop bei dir laufen. Mit diesen beiden Angaben findest du das passende Paket. Die Revision bezeichnet den Entwicklungsstand innerhalb einer Version. Für modified-shop 3.0.2 mit PHP 8.2 findest du das Paket zum Beispiel unter r15701.
+<span id="integrations-pakete"></span>Schaue zuerst in deiner Shopverwaltung nach, welche Version und Revision von modified-shop bei dir laufen. Mit diesen beiden Angaben findest du das passende Paket. Die Revision bezeichnet den Entwicklungsstand innerhalb einer Version.
 
-Vergleiche vor dem Zusammenführen deine Shopdateien mit denen im Paket. Achte besonders auf eigene Änderungen an den Bewertungen oder am Adminmenü.
+<div id="modified-shop-v3-1-0-php8"></div>
+
+[doc-link-card href="https://mailbeez-support.com/cloudfiles/modified-shop_3.1.0-r16069_delta.zip" title="Aktuelles Integrationspaket herunterladen" description="modified-shop 3.1.0 · PHP 8.3 · Revision r16069" icon="platforms/modified-shop.svg" new-tab="false" /]
+
+[doc-details title="Integrationspakete für ältere Versionen"]
 
 | Shopversion | Integrationspaket |
 | --- | --- |
 | <span id="modified-shop-v3"></span><span id="modified-shop-v3-0-2-php8"></span>3.0.2  · PHP 8.2 | [Download r15701](https://mailbeez-support.com/cloudfiles/modified-shop_3.0.2-r15701_delta.zip) |
-| <span id="modified-shop-v3-1-0-php8"></span>3.1.0  · PHP 8.3 | [Download r16069](https://mailbeez-support.com/cloudfiles/modified-shop_3.1.0-r16069_delta.zip) |
 | <span id="modified-shop-v2"></span><span id="modified-shop-v2-0-0"></span>2.0.0 | [Download r6510](https://mailbeez-support.com/cloudfiles/modified-shop-2.00r6510-delta.zip) |
 | <span id="modified-shop-v2-0-1"></span>2.0.1 | [Download r10403](https://mailbeez-support.com/cloudfiles/modified-shop_2.0.1.0-r10403-delta.zip) |
 | <span id="modified-shop-v2-0-2-1"></span>2.0.2.1 | [Download r10607](https://mailbeez-support.com/cloudfiles/modified-shop_2.0.2.1-r10607-delta.zip) |
@@ -54,6 +57,10 @@ Vergleiche vor dem Zusammenführen deine Shopdateien mit denen im Paket. Achte b
 | <span id="modified-shop-v2-0-6-x"></span>2.0.6.x | [Download r13500](https://mailbeez-support.com/cloudfiles/modified-shop_2.0.6.0-r13500-delta.zip) |
 | <span id="modified-shop-v2-0-7-x"></span>2.0.7.x | [Download r14473](https://mailbeez-support.com/cloudfiles/modified-shop_2.0.7.0-r14473-delta.zip) |
 | <span id="modified-shop-v2-0-7-2-ph"></span>2.0.7.2+  · PHP 8.1 | [Download r14622](https://mailbeez-support.com/cloudfiles/modified-shop_2.0.7.2-r14622-delta.zip) |
+
+[/doc-details]
+
+Vergleiche vor dem Zusammenführen deine Shopdateien mit denen im Paket. Achte besonders auf eigene Änderungen an den Bewertungen oder am Adminmenü.
 
 ## Paket installieren
 

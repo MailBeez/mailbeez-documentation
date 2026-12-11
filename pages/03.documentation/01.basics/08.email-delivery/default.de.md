@@ -22,7 +22,9 @@ Ein E-Mail-Versanddienst (Email Service Provider, kurz ESP) verschickt Nachricht
 | **SMTP** | SMTP-Zugang beim Anbieter | Protokoll oder Rückläufer beim Anbieter |
 | **MailBeez.Email** | Konto bei MailBeez | **Meldungen** und **Rückläufer** in MailBeez V5 |
 
-Kommen deine Bestellbestätigungen zuverlässig an, kannst du mit **Shop** denselben Versandweg nutzen. Wähle **SMTP**, wenn sich MailBeez direkt mit deinem Versanddienst verbinden soll. Möchte dein Support eine Erinnerung direkt in MailBeez nachverfolgen, eignet sich **MailBeez.Email**.
+Mit **Shop** nutzt MailBeez denselben Versandweg wie deine Bestellbestätigungen. Kläre vor dem Versand von Newslettern oder anderen Rundmails mit deinem Serverhoster, ob der Mailserver für den Massenversand geeignet ist und welche Versandlimits gelten.
+
+Wähle **SMTP**, wenn sich MailBeez direkt mit deinem Versanddienst verbinden soll. Möchte dein Support eine Erinnerung direkt in MailBeez nachverfolgen, eignet sich **MailBeez.Email**.
 
 Im selbst betriebenen Shop richtest du die Verbindung unter [Versandmethode](/configbeez/config_email_engine) ein. Bei einem gehosteten MailBeez-Konto verwaltet MailBeez Services diese Einstellungen.
 
@@ -35,7 +37,8 @@ füllt das Gambio-Archiv also mit 5.000 zusätzlichen Nachrichten.
 Wenn du künftige MailBeez-Nachrichten außerhalb des Gambio-Archivs
 versenden möchtest, wähle in MailBeez **SMTP**. Verschickt Gambio deine
 Bestellbestätigungen über SMTP, übernimm Server, Port, Verschlüsselung
-und Zugangsdaten aus diesen Einstellungen. Du kannst auch
+und Zugangsdaten aus diesen Einstellungen. Dabei gelten für MailBeez
+dieselben Versandlimits wie für deinen Shop. Du kannst auch
 **MailBeez.Email** wählen. Beide Versandwege umgehen das Gambio-Archiv.
 
 ### Was MailBeez.Email übernimmt

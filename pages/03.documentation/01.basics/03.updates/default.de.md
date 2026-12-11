@@ -35,17 +35,19 @@ metadata:
 #  last_modified: true
 ---
 
-Das Updatewerkzeug kann die Dateien des Grundsystems ersetzen. Notiere vor dem Update die installierte Version und sichere eigene Änderungen separat. So kannst du sie mit den neu installierten Dateien vergleichen.
+Auf MailBeez.io hält MailBeez das Grundsystem für dich auf dem aktuellen Stand.
+
+Läuft MailBeez auf deinem Shopserver, werden dir verfügbare Updates automatisch in der MailBeez-Administration angeboten. <span id="aktualisierung-per-ftp"></span>Du startest das Update direkt dort und brauchst dafür keinen FTP-Zugang.
 
 ## Update über eine Benachrichtigung starten
 
-1. <span id="aktualisieren-bei-anzeige"></span>Öffne den Versionshinweis in MailBeez und starte das Updatewerkzeug.
+Notiere vor dem Update die installierte Version. Sichere eigene Änderungen an Dateien des Grundsystems separat, da das Updatewerkzeug diese Dateien ersetzen kann.
+
+1. <span id="aktualisieren-bei-anzeige"></span>Öffne in MailBeez das Menü für verfügbare Updates und wähle **Update Core**.
 2. Das Werkzeug prüft den Server, lädt das Paket herunter und prüft die Schreibrechte für alle benötigten Dateien. Behebe gemeldete Rechteprobleme, bevor du fortfährst.
-3. Warte, bis das Werkzeug `/mailhive` gesichert und die neuen Dateien geschrieben hat. Öffne die Administration wieder und prüfe den Updatehinweis.
+3. Warte, bis das Werkzeug `/mailhive` gesichert und die neuen Dateien geschrieben hat. Öffne die Administration wieder und prüfe die installierte Version.
 
 
 ## Updatewerkzeug direkt öffnen
 
 <span id="manuelles-aktualisieren"></span>Setze in der URL deiner MailBeez-Administration den Parameter `cloudloader_mode=update_core`, etwa `https://shop.example/admin/mailbeez.php?cloudloader_mode=update_core`. Folge denselben Prüfschritten.
-
-<span id="aktualisierung-per-ftp"></span>Kann das Werkzeug das Update nicht abschließen, lade das [Core-Paket](https://apps.mailbeez.com/api/public/v1/core/get) herunter, entpacke es lokal und übertrage die Dateien per FTP in die entsprechenden Shopverzeichnisse.
