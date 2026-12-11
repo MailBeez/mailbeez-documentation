@@ -25,6 +25,12 @@ A customer is waiting for a review invitation. Search for the email address on t
 ## Look up an email
 
 1. Open **System → Sending & status → Email delivery → Sends**. Choose a date range and search by recipient address, module or send ID.
-2. Open **Send details**. **Updates** shows the latest event from the delivery service. **Bounces** shows the reason for a rejection when the service provides one. For help interpreting a status, see [Read delivery events](/basics/email-delivery#delivery-events).
+2. Open **Send details**:
+   - **Updates** shows the latest event from the delivery service.
+   - **Bounces** shows the reason for a rejection, if the service provides one.
+
+   For help interpreting a status, see [Read delivery events](/basics/email-delivery#delivery-events).
 
 If an expected entry is missing, check the campaign’s recipient criteria and any [opt-outs or blocks](/mailbeez-results/contacts). For runs in [Simulation](/configbeez/config_simulation), copies go to the simulation address when enabled.
+
+Practice this in the Academy: [Trace one message from your shop](https://academy.mailbeez.com/en/courses/prepare-shop-email/delivery-status).

@@ -75,3 +75,5 @@ Prüfe, was die [automatische Verarbeitung](/configbeez/automatische-verarbeitun
 [/doc-step]
 
 [/doc-steps]
+
+Übe das in der Academy: [Den ersten passenden Lauf finden](https://academy.mailbeez.com/de/courses/schedule-a-module/three-clocks).

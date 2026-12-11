@@ -65,7 +65,12 @@ Choose the status that specifically means advance payment is outstanding under *
 [doc-step]
 **Time the first request and any follow-up**
 
-Allow time to reconcile payments. Set **First reminder: waiting period** to the number of days to wait after the status change. If you send another request, **Wait before email 2** counts from the first email. Check the amount, payment reference and bank details against a test order.
+- **First reminder: waiting period**<br>
+  Days after the status change. Allow time to reconcile payments.
+- **Wait before email 2**<br>
+  Counted from the first email.
+
+Check amount, payment reference and bank details against a test order.
 [/doc-step]
 [doc-step]
 **Review the cancellation stage**

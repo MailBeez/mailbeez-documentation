@@ -51,6 +51,8 @@ Open **System → Extensions → Add-ons → Consent and blocking** and select *
 
 Look up the email address used on the order under [Reports → MailBeez → Contacts](/mailbeez-results/contacts) in **Opt-outs & blocks**.
 
-Check whether the entry applies to all modules or names a particular campaign. A module explicitly excluded from global blocking can still send. A block on review invitations alone would leave the reorder reminder to investigate separately.
+Check whether the entry applies to all modules or names a particular campaign. A module explicitly excluded from global blocking can still send. If the block covers only review invitations, check the reorder reminder separately.
 
 If you find no applicable block, check the flow’s order status and delay, then look up the address under [Sending & status](/sending-status). A gap in the sending history on its own cannot tell you whether the customer opted out.
+
+Practice this in the Academy: [Check which emails the customer blocked](https://academy.mailbeez.com/en/courses/understand-unsubscribe-scope/check-the-block).

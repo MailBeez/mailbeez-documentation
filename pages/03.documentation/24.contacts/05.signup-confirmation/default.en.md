@@ -8,32 +8,33 @@ taxonomy:
     category: [docs]
 ---
 
-Test the newsletter signup with an inbox you can open. Enter your own test address on the form, open the email that arrives and follow its confirmation link. MailBeez can use different messages for prospects and people who already have a shop account. Try the route your readers will take.
+New subscribers get an email with a confirmation link (double opt-in, DOI). Prospects and existing customers can get different messages. Test each route with your own address.
 
 1. Open **Contacts → Signup Confirmation** and start at **Signup Form**.
-2. Under **DOI Email**, open **Prospects** or **Customers** and check the message containing the confirmation link. DOI stands for double opt-in.
-3. Follow the link from a test email to **DOI Confirm Page**. If you also send a confirmation email or offer a coupon, check the final step for the same type of subscriber.
-4. Repeat with the other signup path if your shop accepts both. The **DOI Quick Guide** on the page explains how the steps fit together.
+2. Under **DOI Email**, open **Prospects** or **Customers** and check the message with the confirmation link.
+3. Follow the link in a test email to the **DOI Confirm Page**. If you send a confirmation email or a coupon afterward, check that too.
+4. Repeat for the other route if your shop uses both. The **DOI Quick Guide** on the page shows how the steps fit together.
 
 ## Signup form
 
-Add a newsletter form where shoppers are likely to subscribe, such as your footer or a dedicated newsletter page.
-Your shop needs the signup form integration (Advanced Module) and support for newsletter subscribers.
+Add a newsletter form where shoppers are likely to subscribe, such as your footer or a newsletter page. Tell visitors what they’ll get, for example “a monthly email about our newest roasts”.
 
-Tell visitors what they’ll receive. A coffee shop might promise a monthly email introducing its newest roasts.
+**You need:** the signup form integration (Advanced Module) and support for newsletter subscribers.
 
 1. In **Contacts → Signup Confirmation**, find **Signup Form**.
 2. Open the signup trigger menu and choose **Integration code**.
 3. Under **Site signup integration**, copy the JavaScript for your shop. Paste it into the storefront page where you want the form to appear.
 4. Submit the form with a test address and follow the confirmation link. Try both the prospect and customer paths if your shop uses both.
 
-The integration script loads asynchronously. By default it adds a floating button that opens the responsive form. After a visitor first opens the form, the button stays visible in a less prominent state. Visitors without a shop account can subscribe, and existing customers can use the same form to give their newsletter consent.
+By default, the script adds a floating button that opens the form. Both prospects and existing customers can use it.
 
 ### Install the script on your storefront
 
-- **Gambio** — Paste the script into **Shopeinstellungen → SEO → Trackingcode → Tracking-Code (Body)**, then clear the page cache.
-- **modified eCommerce** — Create `includes/extra/application_bottom/20_sitebeez.php` and paste in the integration code as provided, outside any PHP tags.
-- **Other websites** — Add the integration code to the page template or through a tag manager wherever you want the signup button to appear.
+| Shop | Where to paste the script |
+| --- | --- |
+| Gambio | **Shopeinstellungen → SEO → Trackingcode → Tracking-Code (Body)**. Then clear the page cache. |
+| modified eCommerce | A new file `includes/extra/application_bottom/20_sitebeez.php`, outside any PHP tags |
+| Other websites | The page template, or a tag manager |
 
 ### Use your own signup button
 
@@ -88,3 +89,5 @@ If you have filesystem access to the newsletter module, you can override the Sma
 ## Tutorial
 
 [Connect a newsletter signup form](/tutorials/newsletter-signup-form)
+
+Practice this in the Academy: [Test newsletter signup as a shopper](https://academy.mailbeez.com/en/courses/test-newsletter-signup).

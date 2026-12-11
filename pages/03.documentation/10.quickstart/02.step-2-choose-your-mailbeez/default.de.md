@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-Mit dem fertigen Flow [Willkommensemail](/mailbeez/create_account) kannst du jedem neuen Kunden deinen Shop vorstellen. Im nächsten Schritt probierst du die Begrüßung mit einem Testkonto aus.
+Mit dem fertigen Flow [Willkommensemail](/mailbeez/create_account) stellst du jedem neuen Kunden deinen Shop vor. Richte ihn hier ein und teste ihn im nächsten Schritt.
 
 [doc-steps]
 [doc-step]
@@ -47,20 +47,20 @@ Mit dem fertigen Flow [Willkommensemail](/mailbeez/create_account) kannst du jed
 [doc-step]
 **Wartezeit einstellen**
 
-Öffne [doc-options-icon /] **Optionen → Konfigurieren**. Stelle die **Wartezeit nach der Registrierung** für diesen Test auf 0 Tage. So kann MailBeez dein neues Konto beim nächsten geplanten Lauf im Versandfenster auswählen.
+Öffne [doc-options-icon /] **Optionen → Konfigurieren**. Stelle die **Wartezeit nach der Registrierung** für diesen Test auf 0 Tage.
 [/doc-step]
 [doc-step]
 **Begrüßung gestalten**
 
-Öffne die Willkommensemail im E-Mail-Editor. Schreibe einen Betreff, an dem Kunden deinen Shop erkennen. Stelle dein Team kurz vor und zeige, wie Kunden euch erreichen können.
+Öffne die Willkommensemail im E-Mail-Editor. Schreibe einen Betreff, an dem Kunden deinen Shop erkennen. Stelle dein Team kurz vor und zeige, wie Kunden euch erreichen.
 [/doc-step]
 [doc-step]
 **Testmail lesen**
 
-Schicke dir eine Testmail. Erkennst du beim Lesen, von wem die Begrüßung kommt und wie du eine Frage stellen kannst? Probiere den Kontaktlink aus, falls du einen eingefügt hast.
+Schicke dir eine Testmail. Ist klar, von wem sie kommt und wo man eine Frage stellen kann? Probiere den Kontaktlink aus, falls du einen eingefügt hast.
 [/doc-step]
 [/doc-steps]
 
-Deine Begrüßung ist bereit für den [Test im Simulationsmodus](/quickstart/step-3-set-forget).
+Weiter geht es mit dem [Test im Simulationsmodus](/quickstart/step-3-set-forget).
 
-Für einen späteren Versuch eignet sich auch [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced). Dort zählt, wann die letzte Bestellung des Kunden den gewählten Versandstatus erreicht hat.
+Lieber mit einem anderen Flow beginnen? Probiere [Inaktive Kunden zurückgewinnen](/mailbeez/winback_advanced).

@@ -52,3 +52,5 @@ Eine Versandsperre kann eine Adresse aus mehreren Kampagnen ausschließen, auch 
 Suche unter [Auswertung → MailBeez → Kontakte](/mailbeez-results/contacts) in **Abmeldungen & Sperren** nach der E-Mail-Adresse der Bestellung. Gilt der Eintrag für alle Module oder für eine einzelne Kampagne? Module, die dein Shop ausdrücklich von der globalen Sperre ausnimmt, können weiterhin senden. Betrifft der Eintrag nur Bewertungseinladungen, prüfe die Nachbestell-Erinnerung gesondert.
 
 Findest du keine passende Sperre, kontrolliere den Bestellstatus und die Wartezeit des Flows. Suche die Adresse anschließend unter [Versand & Status](/sending-status). Eine Lücke im Versandverlauf allein belegt noch keine Abmeldung.
+
+Übe das in der Academy: [Welche E-Mails sind für diese Adresse gesperrt?](https://academy.mailbeez.com/de/courses/understand-unsubscribe-scope/check-the-block).

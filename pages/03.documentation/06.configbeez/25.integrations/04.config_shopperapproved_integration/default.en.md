@@ -44,7 +44,7 @@ metadata:
     author: admin
 ---
 
-You’re preparing a welcome email for your pet shop. A buyer’s account of their first puppy-food delivery would fit nicely alongside the introduction. First make sure the review reaches MailBeez. If it belongs to the shop’s second storefront, even a perfectly configured email template will show the wrong customer experience.
+MailBeez can import reviews from your Shopper Approved account so you can use them in your emails. A buyer’s comment on their first puppy-food delivery, for example, fits well in a pet shop’s welcome email. If you run several storefronts, check that the comment comes from the right one.
 
 ## Import reviews for one storefront
 

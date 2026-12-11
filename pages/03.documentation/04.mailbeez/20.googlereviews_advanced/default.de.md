@@ -74,7 +74,12 @@ Kopiere den Bewertungslink des richtigen Google-Unternehmensprofils in **Ihre Go
 [doc-step]
 **Die Einladung planen**
 
-Wähle unter **Bestell-Status für Bewertungen** den Status für abgeschlossene Zustellungen. Stehen unter **Wartezeit nach dem Statuswechsel** drei Tage, ist die Einladung bei einem Wechsel am Freitag ab Montag fällig. Wann sie verschickt wird, hängt vom nächsten geplanten Lauf ab. Setze **Höchstalter des Statuswechsels** höher als die Wartezeit.
+- **Bestell-Status für Bewertungen**<br>
+  Dein Status für abgeschlossene Zustellungen.
+- **Wartezeit nach dem Statuswechsel**<br>
+  Zum Beispiel 3: Bei einem Wechsel am Freitag ist die Einladung ab Montag fällig, beim nächsten geplanten Lauf.
+- **Höchstalter des Statuswechsels**<br>
+  Länger als die Wartezeit.
 [/doc-step]
 [doc-step]
 **Regelmäßige Bestellungen berücksichtigen**

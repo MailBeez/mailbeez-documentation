@@ -65,7 +65,14 @@ Enter the ID for the correct storefront under **Your Shopauskunft ID**. Check **
 [doc-step]
 **Allow for delivery**
 
-Select your dispatch status under **Set Order Status** and set **Wait after the order status changes** to 10 for the table example. Keep **Maximum age of the status change** longer than the wait. If freight takes longer abroad, use **Additional delay for international deliveries** to add days for those orders.
+- **Set Order Status**<br>
+  Your dispatch status.
+- **Wait after the order status changes**<br>
+  For example 10 days for the table.
+- **Maximum age of the status change**<br>
+  Longer than the wait.
+- **Additional delay for international deliveries**<br>
+  Extra days if freight takes longer abroad.
 [/doc-step]
 [doc-step]
 **Choose how often to ask**

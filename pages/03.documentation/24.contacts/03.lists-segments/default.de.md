@@ -8,59 +8,46 @@ taxonomy:
     category: [docs]
 ---
 
-Eine Liste legt fest, welche Kontakte du mit einem Newsletter oder einer Automatisierung erreichst. Zuerst wählst du die Quelle, zum Beispiel Kunden mit Newsletter-Abo. Mit Filtern kannst du daraus etwa die Käufer eines bestimmten Artikels auswählen.
+Eine Liste legt fest, wer einen Newsletter oder eine Automatisierung erhält. Du wählst eine Quelle als Ausgangsgruppe und grenzt sie mit Filtern ein.
 
-## Die passende Quelle wählen
+## Quelle wählen
 
 Welche Quellen zur Auswahl stehen, hängt von deinem Shop und der geplanten Aussendung ab.
 
-| Quelle | Wann du sie verwendest |
+| Quelle | Wofür |
 | --- | --- |
-| Kunden mit Newsletter-Abo | Für einen Newsletter an Kunden, die in deinem Shop ein Konto und ein aktives Abo haben. |
-| Alle Kunden im Shop | Für eine Auswahl anhand der Kundenkonten, unabhängig vom Newsletter-Abo. Ein Konto allein sagt nichts über die Anmeldung zum Newsletter aus. |
-| Kunden ohne Newsletter-Abo | Wenn du gezielt Kundenkonten ohne aktives Abo auswählen möchtest. |
-| Verlassene Warenkörbe | Für eine Warenkorberinnerung an Kunden, die noch Artikel im Warenkorb haben. |
-| Interessenten | Für Kontakte ohne Kundenkonto. Wenn du ihnen per Newsletter deinen Shop vorstellen möchtest, prüfe, ob die Anmeldung bestätigt ist. |
-| Interessenten-Liste xtcommerce | Wenn dein Shop Newsletter-Anmeldungen in der eigenen xtcommerce-Liste verwaltet und du diese Adressen verwenden möchtest. |
+| Kunden mit Newsletter-Abo | Kunden mit Kundenkonto und aktivem Newsletter-Abo. |
+| Alle Kunden im Shop | Alle Kundenkonten, unabhängig vom Newsletter-Abo. |
+| Kunden ohne Newsletter-Abo | Kundenkonten ohne aktives Newsletter-Abo. |
+| Verlassene Warenkörbe | Kunden, die noch Artikel im Warenkorb haben. |
+| Interessenten | Kontakte ohne Kundenkonto. Prüfe, ob die Anmeldung bestätigt ist. |
+| Interessenten-Liste xtcommerce | Adressen aus der eigenen xtcommerce-Newsletterliste deines Shops. |
 
-Eröffnet ein [Interessent](/contacts/prospects) mit derselben E-Mail-Adresse ein Kundenkonto, erkennt MailBeez den Kontakt als Kunden. Ob der Kunde einen Newsletter abonniert hat, ist eine eigene Angabe.
+## Liste anlegen
 
-In Deutschland kannst du Bestandskunden unter bestimmten Voraussetzungen auch ohne Newsletter-Abo per E-Mail auf eigene ähnliche Angebote hinweisen. Dafür musst du die Adresse beim Verkauf erhalten haben. Der Kunde darf der Werbung nicht widersprochen haben. Schon bei der Erhebung und in jeder Werbe-E-Mail musst du deutlich auf das jederzeitige Widerspruchsrecht hinweisen. Für den Widerspruch dürfen höchstens die üblichen Übermittlungskosten entstehen. [§ 7 Abs. 3 UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html)
+1. Öffne **Kontakte → Listen und Segmente → Neue Zielgruppe**.
+2. Gib der Liste einen Namen und wähle die Quelle. Die Quelle lässt sich später nicht mehr ändern.
+3. Lege die Filter fest. Prüfe die Empfängerzahl und einige der Kontakte.
+4. Wähle die Liste als **Zielgruppe** für deinen Newsletter oder deine Automatisierung.
 
-## Eine Liste verwenden
+MailBeez aktualisiert die Liste vor jedem Versand. Neue Kontakte, Abmeldungen und Sperren werden dabei berücksichtigt.
 
-1. Öffne **Kontakte → Listen und Segmente → Neue Zielgruppe**. Gib der Liste einen Namen und wähle die Quelle. Die Quelle lässt sich nach dem Anlegen der Liste nicht mehr ändern.
-2. Lege die Filter fest. Prüfe die Empfängerzahl und einige der ausgewählten Kontakte.
-3. Wähle die Liste beim Erstellen des Newsletters als **Zielgruppe** aus. MailBeez aktualisiert die Auswahl vor dem Versand und berücksichtigt dabei auch neue Kontakte, Abmeldungen und Sperren.
+## Ideen für Filter
 
-## Zielgruppen mit Filtern eingrenzen
+| Ziel | Quelle | Filter |
+| --- | --- | --- |
+| Käufern der bisherigen Espressoröstung die neue anbieten | Alle Kunden im Shop | Gekaufter Artikel |
+| Kunden 30 Tage vor dem Geburtstag einladen | Kunden mit Newsletter-Abo | Geburtstag: 30 bis 30 Tage |
+| Abonnenten zu einem Workshop für Erwachsene einladen | Kunden mit Newsletter-Abo | Alter: ab 18 Jahren |
+| Fragen zu einer Kamera im Warenkorb beantworten | Verlassene Warenkörbe | Artikel im Warenkorb |
+| Pflegeanleitung für versendete Wanderschuhe schicken | Beliebige Kundenquelle | Gekaufter Artikel und Bestellstatus |
 
-[doc-example]
-**Nach einem Kauf**
+Geburtstags- und Altersfilter verwenden das im Shop hinterlegte Geburtsdatum.
 
-Du verkaufst Kaffee und hast eine neue Espressoröstung im Sortiment. Wähle **Alle Kunden im Shop** als Quelle und filtere nach Käufern deiner bisherigen Espressoröstung. Prüfe vor dem Versand, welche dieser Käufer du für das Angebot anschreiben darfst.
-[/doc-example]
+Übe das in der Academy: [Kunden für ein Zubehörangebot finden](https://academy.mailbeez.com/de/courses/build-and-test-an-audience).
 
-[doc-example]
-**Vor dem Geburtstag**
+## Gut zu wissen
 
-Dein Partyshop möchte Kunden Zeit für die Planung ihrer Feier geben. Wähle **Kunden mit Newsletter-Abo** und trage im Geburtstagsfilter als Minimum und Maximum jeweils **30 Tage** ein. So wählst du beim Versand genau die Kunden aus, deren Geburtstag in 30 Tagen ist.
-[/doc-example]
-
-[doc-example]
-**Nach Alter**
-
-Für einen Workshop für Erwachsene wählst du unter deinen Newsletter-Abonnenten Kunden ab 18 Jahren aus. Der Altersfilter verwendet das im Shop hinterlegte Geburtsdatum.
-[/doc-example]
-
-[doc-example]
-**Nach Warenkorbinhalt**
-
-Wähle **Verlassene Warenkörbe** und filtere nach der Kamera, für die du eine Kaufberatung anbietest. So kannst du in der Erinnerung genau die Fragen zu diesem Modell aufgreifen.
-[/doc-example]
-
-[doc-example]
-**Nach Bestellstatus**
-
-Du möchtest eine Pflegeanleitung für Wanderschuhe schicken. Filtere nach dem gekauften Modell und wähle den Bestellstatus, den dein Shop für versendete Bestellungen verwendet. So berücksichtigt die Auswahl nur passende Bestellungen mit diesem Status.
-[/doc-example]
+- Ein Kundenkonto allein sagt nichts über eine Newsletter-Einwilligung aus. Startest du mit **Alle Kunden im Shop**, prüfe, wen du anschreiben darfst.
+- Eröffnet ein [Interessent](/contacts/prospects) mit derselben E-Mail-Adresse ein Kundenkonto, behandelt MailBeez den Kontakt als Kunden. Das Newsletter-Abo wird getrennt gespeichert.
+- In Deutschland darfst du Bestandskunden ohne Newsletter-Abo auf eigene ähnliche Angebote hinweisen, wenn du die Adresse beim Verkauf erhalten hast und der Kunde nicht widersprochen hat. Auf das jederzeitige Widerspruchsrecht musst du schon bei der Erhebung und in jeder Werbe-E-Mail deutlich hinweisen. Für den Widerspruch dürfen höchstens die üblichen Übermittlungskosten entstehen. [§ 7 Abs. 3 UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html)

@@ -63,7 +63,14 @@ Trage unter **Ihre Shopauskunft ID** die ID des richtigen Shops ein. Bei einer �
 [doc-step]
 **Die Lieferzeit berücksichtigen**
 
-Wähle unter **Bestell-Status für Bewertungen** deinen Versandstatus und trage für den Tisch unter **Wartezeit nach dem Statuswechsel** zehn Tage ein. Wähle für **Höchstalter des Statuswechsels** einen längeren Zeitraum. Dauert die Lieferung ins Ausland länger, gib unter **Zusätzliche Wartezeit bei Auslandslieferungen** zusätzliche Tage an.
+- **Bestell-Status für Bewertungen**<br>
+  Dein Versandstatus.
+- **Wartezeit nach dem Statuswechsel**<br>
+  Zum Beispiel 10 Tage für den Tisch.
+- **Höchstalter des Statuswechsels**<br>
+  Länger als die Wartezeit.
+- **Zusätzliche Wartezeit bei Auslandslieferungen**<br>
+  Zusätzliche Tage, wenn die Lieferung ins Ausland länger dauert.
 [/doc-step]
 [doc-step]
 **Den Abstand zwischen Einladungen wählen**

@@ -59,3 +59,5 @@ Open **System → Extensions → Add-ons → Filters** and select **Block email 
 Enter one literal string per line under **Email address text to block**. The match is case-sensitive and can occur anywhere in the address. Asterisks are treated as text.
 
 For example, `@test.example` matches `alex@test.example` and also `alex@test.example.org`. It leaves `alex@shop.example` alone. Compare the intended matches with a similar address you want to keep before enabling the rule. To block a particular customer across campaigns, see [Customer blocks](/filterbeez/filter_check_block_all).
+
+Practice this in the Academy: [Keep checkout test addresses out of mailings](https://academy.mailbeez.com/en/courses/block-address-patterns).

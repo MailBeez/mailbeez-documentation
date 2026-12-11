@@ -11,7 +11,7 @@ taxonomy:
 Unter **Inhalte → Haupt-Vorlagen** verwaltest du den gemeinsamen Kopf- und Fußbereich deiner Kampagnen-E-Mails. Eine Änderung gilt für alle E-Mails, die dieselbe Hauptvorlage verwenden.
 
 [doc-example]
-Du ersetzt das Logo für Geburtstagsgrüße und Newsletter. Prüfe beide in der Vorschau. Ein breites Logo kann über einem kurzen Gruß gut aussehen und im Newsletter die ersten Produkte weit nach unten schieben.
+Du ersetzt das Logo für Geburtstagsgrüße und Newsletter. Prüfe beide in der Vorschau. Ein breites Logo kann über einem kurzen Gruß gut aussehen, im Newsletter aber die ersten Produkte weit nach unten schieben.
 [/doc-example]
 
 1. Öffne **Inhalte → Haupt-Vorlagen**, wähle das verwendete Design und öffne **Vorschau**.
@@ -23,3 +23,5 @@ Du ersetzt das Logo für Geburtstagsgrüße und Newsletter. Prüfe beide in der 
 [doc-grid columns="2"]
 [doc-link-card href="/de/tutorials/anpassung-der-hauptvorlage" title="Eine Haupt-Vorlage bearbeiten" new-tab="false" /]
 [/doc-grid]
+
+Übe das in der Academy: [So erkennen Kunden deinen Shop](https://academy.mailbeez.com/de/courses/prepare-shop-email/shared-design).

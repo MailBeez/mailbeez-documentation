@@ -43,13 +43,13 @@ The helper **Email feedback link** supplies the positive and negative links to t
 [doc-step]
 **Add the question to the reminder**
 
-Place the two feedback links next to a question about this particular email. Keep the link for reviewing the filter itself separate so you know what the buyer rated.
+Place the two feedback links right below a question about this email. If the same email also asks for a product review, give that its own link, so the customer knows whether they’re rating the product or the email.
 [/doc-step]
 
 [doc-step]
 **Check both choices**
 
-Send a copy to your own test address. Open each link from a separate test message and check where it leads. If you use **Custom feedback URL (optional)**, the custom address needs a matching server rewrite rule. Check that the feedback page opens from the message.
+Send two test messages to your own address. Open the positive link in one and the negative link in the other, and check where each leads. If you use **Custom feedback URL (optional)**, the custom address needs a matching server rewrite rule. Check that the feedback page opens from the message.
 [/doc-step]
 
 [/doc-steps]

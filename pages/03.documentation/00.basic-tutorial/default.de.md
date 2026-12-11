@@ -29,7 +29,7 @@ metadata:
     author: admin
 ---
 
-Mit einem Testkonto kannst du ausprobieren, wie deine Begrüßung bei neuen Kunden ankommt. Richte dazu den Willkommens-Flow ein und registriere dich mit deiner Testadresse im Shop. Im Simulationsergebnis siehst du, ob MailBeez dein Konto ausgewählt hat. Lässt du dir eine Simulationskopie schicken, kannst du die Begrüßung auch im eigenen Postfach lesen.
+Richte deine erste Automatisierung in drei Schritten ein. Du verwendest dafür die Willkommensemail, ein Testkonto und den Simulationsmodus. So erhält kein Kunde eine E-Mail.
 
 [doc-grid columns="1"]
 [doc-link-card href="/de/quickstart/step-1-download-install-mailhive" title="1. MailBeez installieren" description="Wähle die Anleitung für deine Shopversion und installiere oder aktiviere MailBeez." icon="heroicons/outline/arrow-down-tray.svg" new-tab="false" /]

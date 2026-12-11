@@ -20,17 +20,35 @@ metadata:
     author: admin
 ---
 
-The sending mode is always visible in the upper-right corner of MailBeez. Open the menu there to switch between **Simulation** and **Production** at any time.
+Simulation mode lets you test MailBeez with real shop data without emailing your customers.
 
-- **Simulation:** MailBeez selects eligible customers and builds each email with real data from your shop. With simulation copies enabled, the finished emails go to your configured simulation address. Customers receive no email.
-- **Production:** MailBeez sends the emails to the selected customers. Check the mode in the upper right before starting a run.
+## Simulation and Production
 
-**Emergency stop:** Switch to **Simulation** to stop further MailBeez emails from going to customers. Emails already handed to the delivery service cannot be recalled this way. Switch back to **Production** when customer sending should resume.
+The current mode is shown in the upper-right corner of MailBeez. Open the menu there to switch at any time.
 
-## Check and repeat a run
+- **Simulation**<br>
+  MailBeez selects customers and builds each email with real data. Customers receive nothing. If simulation copies are on, the emails go to your simulation address.
+- **Production**<br>
+  MailBeez sends the emails to the selected customers.
 
-1. Open **System → Configuration → Simulation Mode**. Enter your test inbox under **Simulation recipient** and enable **Send copies during simulation**. To test an automatic run, allow scheduled simulations as well.
-2. Start the run in **Simulation**. Open the finished email in your test inbox and check the greeting, products and links. If it contains a coupon, the code may be redeemable in your shop.
-3. MailBeez records simulated sends when simulation logging is enabled. To test the same case again, choose **Reset Simulation** beside the mode switch in the upper right. Restarting clears the previous simulation results, so MailBeez can evaluate the recipients again on the next run.
+> [!TIP]
+> To stop emails to customers immediately, switch to **Simulation**. Emails already handed to the delivery service can’t be recalled.
+
+## Test a run
+
+1. Open **System → Configuration → Simulation Mode**.
+2. Enter your test inbox under **Simulation recipient** and enable **Send copies during simulation**. To test automatic runs, also allow scheduled simulations.
+3. Start the run in **Simulation**.
+4. Open the email in your test inbox. Check the greeting, products and links.
+
+## Test the same case again
+
+When simulation logging is on, MailBeez records who it selected. To test the same customers again, choose **Reset Simulation** beside the mode switch. This clears the previous simulation results, so the next run checks the recipients again.
+
+Practice this in the Academy: [Check the first scheduled run](https://academy.mailbeez.com/en/courses/first-winback/verify-first-scheduled-run).
+
+## Good to know
+
+- A coupon code in a simulation email may be redeemable in your shop.
 
 Try it with [two orders in the winback flow](/tutorials-and-recipes/test-winback).

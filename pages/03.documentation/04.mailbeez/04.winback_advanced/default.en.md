@@ -56,19 +56,11 @@ metadata:
 
 <span id="example-coffee-reorders"></span>
 
-MailBeez can email customers after a gap between orders. You choose how long to wait and whether to follow up. A new order ends the reminders for that customer. You can set up one to three emails and follow them with a recurring reminder.
+MailBeez emails customers who haven’t ordered for a while. You choose how long to wait and how many reminders to send. A new order stops the reminders.
 
 [doc-example]
-Imagine you run an online coffee shop. A regular customer usually orders a bag of beans every two months. This time, three months go by. A short email asking “Running low on coffee?” gives them an easy way back to their favourite beans. You might send a second email two weeks later, perhaps with a [coupon](/tutorials/creating-template-coupons#personalized-coupons).
+A regular customer orders beans every two months. This time, three months go by. An email asking “Running low on coffee?” links straight to their favorite beans. Two weeks later, a second email can add a [coupon](/tutorials/creating-template-coupons#personalized-coupons).
 [/doc-example]
-
-<span id="who-qualifies-for-the-fir"></span>
-
-## How far back should the first run look?
-
-Suppose you want to wait 90 days after a customer’s latest order reached your shipped status. When you switch the flow on, some customers have already been waiting longer. A 120-day lookback picks up about a month of overdue reminders on that first run. To reach fewer customers at launch, use 100 days instead. That picks up about ten days of overdue reminders.
-
-From then on, the window moves forward with each run. As customers reach 90 days, they can receive their first email. MailBeez checks its sending history, so tomorrow’s run won’t send the first email again for the same order.
 
 ## Set up the flow
 
@@ -78,36 +70,61 @@ Open **Campaigns → Automations → MailBeez Flows → Win back inactive custom
 [doc-step]
 **Choose the orders and timing**
 
-Under **Target Order Status**, choose the status your shop uses when it ships an order. You can select more than one. For the coffee example, set **Target Days Since Last Purchase** to 90 and **Target Days to Look Back** to 120.
+- **Target Order Status**<br>
+  The status your shop uses for shipped orders. You can select more than one.
+- **Target Days Since Last Purchase**<br>
+  How long to wait, for example 90.
+- **Target Days to Look Back**<br>
+  How far back the first run looks, for example 120. See [below](#who-qualifies-for-the-fir).
 [/doc-step]
 [doc-step]
 **Choose how many emails to send**
 
-Under **Workflow - Number of Winback Emails (1-4+)**, choose **1 Step**, **2 Steps**, **3 Steps** or **Loop**. For the coffee shop, choose **2 Steps** and set **Second Winback Email Delay** to 14 days. The two weeks start when the first email is sent. If the customer orders again, the remaining reminders for the earlier order stop.
+Under **Workflow - Number of Winback Emails (1-4+)**, choose a sequence.
 
-For **3 Steps** or **Loop**, set **Third Winback Email Delay** to the number of days to wait after email two. With **Loop**, the customer receives the first three emails and then a recurring reminder. **Winback Email Loop Delay and Period** sets both the wait after email three and the interval between repeats.
+| Option | What happens |
+| --- | --- |
+| **1 Step** | One email |
+| **2 Steps** | A second email after **Second Winback Email Delay**, counted from the first email |
+| **3 Steps** | A third email after **Third Winback Email Delay**, counted from the second |
+| **Loop** | Three emails, then a repeating reminder. **Winback Email Loop Delay and Period** sets the wait and the interval. |
+
+For the coffee example, choose **2 Steps** with a 14-day delay.
 [/doc-step]
 [doc-step]
-**Write the emails and choose an offer**
+**Write the emails**
 
-For the first email, link straight to your beans. If you want to offer a coupon in the second, choose a template under **Coupon Template - Second Winback Email** and set how long the coupon is valid.
+Link the first email straight to your beans. To add a coupon to the second, choose a template under **Coupon Template - Second Winback Email**.
 
-To show different products in the same email, add **Live Content** in the editor. If your shop offers a source based on past purchases, you can use it to recommend beans each customer might like. MailBeez selects the products for that recipient at send time.
+To show each customer different products, add **Live Content** in the editor. MailBeez picks the products at send time.
 [/doc-step]
 [/doc-steps]
 
 <span id="check-the-first-run"></span>
 
-Before activation, [check the first run](/quickstart/step-3-set-forget#check-the-first-run) or [try Winback with two test orders](/tutorials-and-recipes/test-winback).
+Before you switch it on, [check the first run](/quickstart/step-3-set-forget#check-the-first-run) or [test it with two orders](/tutorials-and-recipes/test-winback).
 
-If you also send cart reminders, **Check For Empty Customer Basket** lets you limit Winback to customers with an empty cart. If you accept guest orders, test the follow-up separately. MailBeez needs a matching customer account to send that second email.
+<span id="who-qualifies-for-the-fir"></span>
 
-## When a Custom Flow fits better
+## How far back the first run looks
 
-A customer who bought beans last week might still need a new water filter for a machine they bought six months ago.
+When you switch the flow on, some customers are already overdue. The lookback decides how many of them the first run picks up.
 
-For that reminder, the date of the **machine purchase** matters. The [Custom Flows guide](/mailbeez/custom-flows) shows how to reach buyers of a particular product, with recipes for replacement parts, refills and emails that teach customers how to use their purchase.
+| Wait | Lookback | First run includes |
+| --- | --- | --- |
+| 90 days | 120 days | Customers up to 30 days overdue |
+| 90 days | 100 days | Customers up to 10 days overdue |
+
+After that, each run picks up customers as they reach 90 days. Nobody gets the same reminder twice for the same order.
+
+Practice this in the Academy: [Bring past customers back with a ready-made flow](https://academy.mailbeez.com/en/courses/first-winback).
+
+## Good to know
+
+- If you also send cart reminders, **Check For Empty Customer Basket** limits winback to customers with an empty cart.
+- Follow-up emails need a customer account. Test separately if you accept guest orders.
+- To remind buyers about a specific product, such as a water filter six months after a machine purchase, use a [Custom Flow](/mailbeez/custom-flows) instead.
 
 ## Coupon settings
 
-Choose a coupon separately for each reminder. Preview each active step. A step without a template sends a welcome-back message without a discount.
+Choose a coupon for each reminder separately and preview each step. A step without a coupon template sends a welcome-back message without a discount.

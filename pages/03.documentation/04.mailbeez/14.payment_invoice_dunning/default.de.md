@@ -54,7 +54,7 @@ metadata:
 MailBeez kann Kunden per E-Mail an eine offene Rechnung erinnern. Ob eine Zahlung noch aussteht, erkennt MailBeez am Bestellstatus in deinem Shop. Buche eingegangene Zahlungen vor dem nächsten Lauf, damit bereits bezahlte Rechnungen keine Erinnerung auslösen.
 
 [doc-example]
-Ein Café hat bei dir zwei Kartons Kaffeefilter auf Rechnung bestellt. Die Filter sind angekommen, im Shop steht die Rechnung noch als offen. MailBeez kann dem Café eine freundliche Erinnerung mit Rechnungsnummer, Betrag und Zahlungsdaten schicken. Lasse in der Nachricht Raum für eine Antwort. Vielleicht hat die Buchhaltung die Überweisung schon veranlasst.
+Ein Café hat bei dir zwei Kartons Kaffeefilter auf Rechnung bestellt. Die Filter sind angekommen, im Shop steht die Rechnung noch als offen. MailBeez kann dem Café eine freundliche Erinnerung mit Rechnungsnummer, Betrag und Zahlungsdaten schicken. Lass in der Nachricht Raum für eine Antwort. Vielleicht hat die Buchhaltung die Überweisung schon veranlasst.
 [/doc-example]
 
 ## Flow einrichten
@@ -70,14 +70,25 @@ Wähle unter **Bestellstatus für offene Rechnungen** den Status, den dein Shop 
 [doc-step]
 **Fristen für die Erinnerungen festlegen**
 
-Trage unter **Erste Erinnerung: Wartezeit** die Wartezeit ab dem Wechsel in den auslösenden Status ein. Passe sie an die Zahlungsfrist an, die du deinen Kunden einräumst. **Wartezeit vor E-Mail 2** zählt ab der ersten E-Mail.
+- **Erste Erinnerung: Wartezeit**<br>
+  Tage ab dem Wechsel in den auslösenden Status, passend zu deiner Zahlungsfrist.
+- **Wartezeit vor E-Mail 2**<br>
+  Zählt ab der ersten E-Mail, zum Beispiel sieben Tage für eine weitere Woche.
 
-Möchtest du dem Café danach eine weitere Woche geben, trage sieben Tage ein. Prüfe auch den Bestellstatus nach jeder Mahnstufe.
+Prüfe auch den Bestellstatus nach jeder Mahnstufe.
 [/doc-step]
 [doc-step]
 **Empfänger der letzten Benachrichtigung prüfen**
 
-Nutzt dein Shop die Inkassostufe, stimme **Inkassoankündigung: Wartezeit**, **Bestellstatus für Inkasso** und **Benachrichtigung per Email (Inkasso)** mit der Person ab, die offene Rechnungen bearbeitet. Nach dem Versand der vierten E-Mail setzt MailBeez die Bestellung auf den gewählten Inkassostatus. Die letzte Benachrichtigung geht an die hinterlegte E-Mail-Adresse. Prüfe Empfänger und Inhalt vor der Aktivierung im Testshop.
+Nutzt du die Inkassostufe, stimme diese Einstellungen mit der Person ab, die offene Rechnungen bearbeitet:
+
+- **Inkassoankündigung: Wartezeit**
+- **Bestellstatus für Inkasso**<br>
+  Diesen Status setzt MailBeez nach der vierten E-Mail.
+- **Benachrichtigung per Email (Inkasso)**<br>
+  Erhält die letzte Benachrichtigung.
+
+Prüfe Empfänger und Inhalt vor dem Einschalten im Testshop.
 [/doc-step]
 [/doc-steps]
 

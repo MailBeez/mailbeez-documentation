@@ -53,33 +53,51 @@ metadata:
 #  last_modified: true
 ---
 
-Für jeden Newsletter legst du fest, wer ihn bekommt und wann MailBeez ihn verschickt. MailBeez führt Kunden und Interessenten in getrennten Empfängerlisten. So kannst du jeder Gruppe ein anderes Angebot schicken.
+Für jeden Newsletter legst du fest, wer ihn bekommt und wann MailBeez ihn verschickt.
 
-## Kunden und Interessenten gezielt anschreiben
+## Empfänger wählen
 
-Als **Kunden** führt MailBeez alle Kontakte mit einem Kundenkonto in deinem Shop, auch wenn sie noch nichts bestellt haben. **Interessenten** sind Kontakte, deren E-Mail-Adresse du kennst und die noch kein Kundenkonto haben. Dazu gehören zum Beispiel Besucher, die beim Stöbern deinen Newsletter abonnieren.
+MailBeez unterscheidet zwei Gruppen.
 
-Für einen Newsletter an bisherige Käufer wählst du unter [Kontakte → Listen und Segmente](/contacts/lists-segments) die Quelle **Alle Kunden im Shop**. Grenze die Liste auf Kunden mit mindestens einem Kauf ein und wähle für die Aussendung diejenigen aus, zu deren Einkauf dein Angebot passt.
+- **Kunden**<br>
+  Kontakte mit einem Kundenkonto in deinem Shop, auch wenn sie noch nichts bestellt haben.
+- **Interessenten**<br>
+  Kontakte ohne Kundenkonto, zum Beispiel Besucher, die deinen Newsletter abonniert haben.
 
-In Deutschland kannst du diese Kunden auch ohne Newsletter-Anmeldung per E-Mail auf eigene ähnliche Waren oder Dienstleistungen hinweisen. Dafür musst du ihre E-Mail-Adresse beim Verkauf erhalten haben. Schließe Kunden aus, die der Werbung widersprochen haben. Weise schon bei der Erhebung der Adresse und in jeder Werbe-E-Mail klar darauf hin, dass Kunden jederzeit widersprechen können und dafür höchstens die Übermittlungskosten nach dem Basistarif anfallen. [§ 7 Abs. 3 UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html)
+Wähle unter [Kontakte → Listen und Segmente](/contacts/lists-segments) die passende Quelle.
 
-Für eine Ausgabe, die nur an Kunden mit aktivem Newsletter-Abo gehen soll, wählst du **Kunden mit Newsletter-Abo**. Für ein Willkommensangebot an Kontakte ohne Kundenkonto wählst du **Interessenten** und grenzt die Liste auf bestätigte Newsletter-Anmeldungen ein.
+| Du möchtest … | Quelle |
+| --- | --- |
+| nur Kunden mit aktivem Newsletter-Abo erreichen | Kunden mit Newsletter-Abo |
+| bisherigen Käufern ein passendes Angebot schicken | Alle Kunden im Shop, eingegrenzt auf Kunden mit mindestens einem Kauf |
+| Kontakten ohne Kundenkonto ein Willkommensangebot schicken | Interessenten, eingegrenzt auf bestätigte Anmeldungen |
 
 [doc-example]
-Am Freitag erscheint deine Frühjahrskollektion. Kunden, die bei dir eine Regenjacke gekauft haben, zeigst du die neuen Farben dieses Modells. Interessenten mit bestätigter Newsletter-Anmeldung schickst du in einer eigenen Ausgabe einen Willkommensgutschein für ihre erste Bestellung.
+Am Freitag erscheint deine Frühjahrskollektion. Kunden, die bei dir eine Regenjacke gekauft haben, zeigst du die neuen Farben dieses Modells. Interessenten mit bestätigter Anmeldung schickst du in einer eigenen Ausgabe einen Willkommensgutschein.
 [/doc-example]
 
 ## Newsletter vorbereiten
 
 1. Öffne **Kampagnen → Newsletter → Neuer Newsletter**.
-2. Wähle unter **Zielgruppe** die Empfänger und unter **Vorlage** das Ausgangslayout. Hast du mit einer Zielgruppe oder Vorlage begonnen, kann der Assistent den entsprechenden Schritt überspringen.
-3. Prüfe unter **Details** den Versandzeitpunkt und gegebenenfalls den Gutschein. Über **Weiterarbeiten** gelangst du zur Bearbeitung der E-Mail.
-4. Schicke dir eine Testmail und prüfe Absender, Betreff, Links und Inhalt. Kontrolliere Empfängerliste und Versandtermin, bevor du die Aussendung aktivierst.
+2. Wähle unter **Zielgruppe** die Empfänger.
+3. Wähle unter **Vorlage** das Ausgangslayout. Hast du mit einer Zielgruppe oder Vorlage begonnen, überspringt der Assistent diesen Schritt.
+4. Prüfe unter **Details** den Versandzeitpunkt und gegebenenfalls den Gutschein. Über **Weiterarbeiten** gelangst du zur Bearbeitung der E-Mail.
+5. Schicke dir eine Testmail. Prüfe Absender, Betreff, Links und Inhalt.
+6. Kontrolliere Empfängerliste und Versandtermin und aktiviere dann die Aussendung.
 
-Öffne bei einem geplanten Newsletter den [Kalender](/calendar) und prüfe den Versandtag. Nach dem Versand findest du die Zahlen zur Aussendung unter [Auswertung → MailBeez → Flows & Newsletter](/mailbeez-results/flows-newsletters).
+## Nach der Planung
 
-Wie du die Empfänger auswählst und den Termin im Kalender prüfst, zeigt das Tutorial [Einen Newsletter für Freitag planen](/tutorials-und-rezepte/newsletter-planen).
+- Prüfe den Versandtag im [Kalender](/calendar).
+- Nach dem Versand findest du die Zahlen unter [Auswertung → MailBeez → Flows & Newsletter](/mailbeez-results/flows-newsletters).
 
 ## Gutschein einrichten
 
-Wähle die gewünschte Gutscheinvorlage, damit MailBeez für jeden Empfänger automatisch einen persönlichen Gutschein erstellt.
+Wähle eine Gutscheinvorlage, damit jeder Empfänger seinen eigenen persönlichen Gutschein erhält.
+
+Übe das in der Academy: [Einen saisonalen Newsletter planen](https://academy.mailbeez.com/de/courses/send-a-seasonal-newsletter).
+
+## Gut zu wissen
+
+- In Deutschland darfst du Käufer auch ohne Newsletter-Anmeldung auf eigene ähnliche Waren oder Dienstleistungen hinweisen. Dafür musst du ihre E-Mail-Adresse beim Verkauf erhalten haben. Schließe Kunden aus, die der Werbung widersprochen haben. Weise schon bei der Erhebung der Adresse und in jeder Werbe-E-Mail darauf hin, dass Kunden jederzeit widersprechen können und dafür höchstens die Übermittlungskosten nach dem Basistarif anfallen. [§ 7 Abs. 3 UWG](https://www.gesetze-im-internet.de/uwg_2004/__7.html)
+
+Eine vollständige Anleitung findest du im Tutorial [Einen Newsletter für Freitag planen](/tutorials-und-rezepte/newsletter-planen).

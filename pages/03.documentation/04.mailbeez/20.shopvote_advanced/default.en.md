@@ -50,7 +50,7 @@ metadata:
 MailBeez invites buyers to review your shop on SHOPVOTE after delivery. You can set an interval before inviting the same buyer again.
 
 [doc-example]
-Some customers order often enough to qualify for a review invitation every month. Think of a regular who keeps coming back for the same bag of cat food. You’d like a SHOPVOTE review about delivery and service, but asking after every bag would soon wear out the invitation. This flow lets you wait for delivery and leave a gap before asking the same buyer again.
+A regular customer buys the same bag of cat food every month. You’d like a SHOPVOTE review of your delivery and service, but not after every bag. With a 90-day minimum interval, next month’s order doesn’t trigger another invitation.
 [/doc-example]
 
 ## Set up the flow
@@ -64,17 +64,29 @@ Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on SHOPV
 [doc-step]
 **Use the shop’s review link**
 
-Paste the SHOPVOTE review link for your store into **Your ShopVote URL**. Open a preview and follow the link. Check that a buyer can recognise your store on the page that opens.
+Paste the SHOPVOTE review link for your store into **Your ShopVote URL**. Open a preview and follow the link. Check that a buyer can recognize your store on the page that opens.
 [/doc-step]
 [doc-step]
 **Choose the first eligible day**
 
-Under **Set Order Status**, choose the status that means the parcel has shipped. Set **Wait after the order status changes** to allow for delivery and **Maximum age of the status change** above that wait. If parcels take longer abroad, add those days under **Additional delay for international deliveries**.
+- **Set Order Status**<br>
+  Your shipped status.
+- **Wait after the order status changes**<br>
+  Enough time for delivery.
+- **Maximum age of the status change**<br>
+  Longer than the wait.
+- **Additional delay for international deliveries**<br>
+  Extra days for deliveries abroad.
 [/doc-step]
 [doc-step]
 **Set a gap for regular customers**
 
-Set **Minimum interval between invitations** to 90 days for the monthly cat-food order. Compare two otherwise eligible buyers. One received a SHOPVOTE invitation last month, the other has never received one. The second can qualify now. The first is still inside the 90-day interval.
+Set **Minimum interval between invitations**, for example 90 days for a monthly cat-food order.
+
+| Buyer | Qualifies now? |
+| --- | --- |
+| Got a SHOPVOTE invitation last month | No, still inside the 90 days |
+| Never got one | Yes |
 [/doc-step]
 [/doc-steps]
 

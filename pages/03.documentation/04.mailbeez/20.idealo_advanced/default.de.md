@@ -65,7 +65,12 @@ MailBeez kann Käufern einen Link zu deinem Bewertungsformular bei idealo schick
 [doc-step]
 **Händler und Angaben im Link festlegen**
 
-Trage deine **Idealo Händler ID** ein. Mit **Daten Vor-Ausfüllen** ergänzt MailBeez den Link um Bestellnummer und E-Mail-Adresse aus der Bestellung. Ohne diese Option führt der Link ebenfalls zum Händler. Verwende zum Prüfen der übergebenen Angaben eine Testbestellung.
+- **Idealo Händler ID**<br>
+  Deine Händler-ID bei idealo.
+- **Daten Vor-Ausfüllen**<br>
+  Ergänzt den Link um Bestellnummer und E-Mail-Adresse. Ohne die Option führt der Link ebenfalls zu deinem Shop.
+
+Prüfe die übergebenen Angaben mit einer Testbestellung.
 [/doc-step]
 [doc-step]
 **Zeit für die Zustellung lassen**

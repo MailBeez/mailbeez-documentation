@@ -51,9 +51,9 @@ metadata:
 #  last_modified: true
 ---
 
-Mit MailBeez kannst du jeden neuen Kunden nach der Registrierung persönlich in deinem Shop begrüßen. Stelle deinen Shop und dein Team kurz vor und zeige, an wen sich der Kunde mit einer Frage wenden kann. Falls dein Shopsystem eine automatische Kontobestätigung verschickt, erhält der Kunde die Willkommensmail zusätzlich. Den Zeitpunkt für deinen Gruß legst du in MailBeez fest.
+Begrüße jeden neuen Kunden nach der Registrierung persönlich. Stelle dein Team kurz vor und zeige, an wen man sich mit Fragen wendet.
 
-Die Registrierung löst den Flow aus. Auch wer direkt danach bestellt, kann den Gruß bekommen. Möchtest du gezielt Kunden vor ihrer ersten Bestellung anschreiben, nutze [Erstkauf fördern](/mailbeez/nopurchase_advanced).
+Die Registrierung startet den Flow. Auch wer sofort bestellt, bekommt den Gruß. Für Kunden, die noch nicht bestellt haben, nutze [Erstkauf fördern](/mailbeez/nopurchase_advanced).
 
 [doc-example]
 
@@ -77,7 +77,10 @@ Mit einem eigenen Flow kannst du [neue Abonnenten passend zu ihrem Interesse beg
 [doc-step]
 **Den Zeitpunkt für den Gruß wählen**
 
-Trägst du unter **Wartezeit nach der Registrierung** eine 0 ein, kann MailBeez die Begrüßung beim nächsten geplanten Lauf verschicken. Möchtest du einen Tag warten, trage 1 ein. Das **Höchstalter des Kundenkontos** muss größer als die Wartezeit sein. Mit 7 Tagen kommen beim Start nur Konten infrage, die vor weniger als einer Woche angelegt wurden.
+- **Wartezeit nach der Registrierung**<br>
+  0 versendet beim nächsten geplanten Lauf, 1 wartet einen Tag.
+- **Höchstalter des Kundenkontos**<br>
+  Muss länger als die Wartezeit sein. Mit 7 Tagen erfasst der erste Lauf nur Konten der letzten Woche.
 [/doc-step]
 [doc-step]
 **Die persönliche Begrüßung schreiben**
@@ -86,10 +89,20 @@ Trägst du unter **Wartezeit nach der Registrierung** eine 0 ein, kann MailBeez 
 [/doc-step]
 [/doc-steps]
 
-Öffne die Vorschau mit einem Testkonto. Steht der richtige Vorname in der Anrede? Schicke dir eine Testmail und antworte darauf, um zu sehen, ob die Antwort bei deinem Team ankommt. Unter [Den ersten Lauf prüfen](/quickstart/step-3-set-forget#den-ersten-lauf-pruefen) kannst du vor dem Versand auch die Empfängerauswahl kontrollieren.
+Bevor du den Flow einschaltest:
+
+- Öffne die Vorschau mit einem Testkonto und prüfe den Vornamen.
+- Schicke dir eine Testmail und antworte darauf. Prüfe, ob die Antwort bei deinem Team ankommt.
+- [Prüfe den ersten Lauf](/quickstart/step-3-set-forget#den-ersten-lauf-pruefen), um zu sehen, welche Konten infrage kommen.
+
+Übe das in der Academy: [Eine Willkommensmail mit optionalem Gutschein schreiben](https://academy.mailbeez.com/de/courses/write-with-optional-fields).
+
+## Gut zu wissen
+
+Verschickt dein Shop eine automatische Kontobestätigung, kommt die Willkommensmail als eigene E-Mail.
 
 ## Einen Willkommensgutschein anbieten
 
-Möchtest du neuen Kunden einen Rabatt anbieten, wähle unter **Willkommensgutschein** eine Gutscheinvorlage. Jeder Empfänger erhält einen persönlichen Code. Unter **Gültigkeit in Tagen** sind 14 Tage ab Versand voreingestellt. Für eine Begrüßung ohne Rabatt lasse **Kein Gutschein** ausgewählt.
-
-Öffne die Willkommensmail im E-Mail-Editor. Fehlt der Gutschein im Entwurf, füge dort einen Gutscheinblock ein, wo du den Rabatt anbietest. In der Vorschau siehst du den Beispielcode und das Ablaufdatum.
+1. Wähle unter **Willkommensgutschein** eine Vorlage. Jeder Empfänger erhält einen persönlichen Code. Ohne Rabatt lässt du **Kein Gutschein** ausgewählt.
+2. Unter **Gültigkeit in Tagen** sind 14 Tage ab Versand voreingestellt.
+3. Zeigt die E-Mail den Gutschein noch nicht, füge im E-Mail-Editor einen Gutscheinblock ein. Die Vorschau zeigt einen Beispielcode und das Ablaufdatum.

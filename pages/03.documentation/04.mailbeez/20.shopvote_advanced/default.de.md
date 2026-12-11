@@ -74,12 +74,24 @@ Trage unter **Ihre ShopVote URL** den SHOPVOTE-Bewertungslink deines Shops ein. 
 [doc-step]
 **Den frühesten Versandtag bestimmen**
 
-Wähle unter **Bestell-Status für Bewertungen** den Status für verschickte Pakete. Plane unter **Wartezeit nach dem Statuswechsel** genug Zeit für die Lieferung ein und setze **Höchstalter des Statuswechsels** höher als diese Wartezeit. Für längere Lieferwege ins Ausland gibt es **Zusätzliche Wartezeit bei Auslandslieferungen**.
+- **Bestell-Status für Bewertungen**<br>
+  Dein Versandstatus.
+- **Wartezeit nach dem Statuswechsel**<br>
+  Genug Zeit für die Lieferung.
+- **Höchstalter des Statuswechsels**<br>
+  Länger als die Wartezeit.
+- **Zusätzliche Wartezeit bei Auslandslieferungen**<br>
+  Zusätzliche Tage für Lieferungen ins Ausland.
 [/doc-step]
 [doc-step]
 **Einen Abstand für Stammkunden setzen**
 
-Wähle für die monatliche Futterbestellung unter **Mindestabstand zwischen Einladungen** zum Beispiel 90 Tage. Vergleiche zwei sonst passende Käufer. Einer hat letzten Monat eine SHOPVOTE-Einladung erhalten, der andere noch nie. Der zweite kommt jetzt infrage. Beim ersten sind die 90 Tage noch nicht um.
+Lege **Mindestabstand zwischen Einladungen** fest, zum Beispiel 90 Tage bei einer monatlichen Futterbestellung.
+
+| Käufer | Kommt jetzt infrage? |
+| --- | --- |
+| Hat letzten Monat eine SHOPVOTE-Einladung erhalten | Nein, die 90 Tage sind noch nicht um |
+| Hat noch nie eine erhalten | Ja |
 [/doc-step]
 [/doc-steps]
 

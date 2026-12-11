@@ -38,10 +38,10 @@ metadata:
 #  last_modified: true
 ---
 
-<span id="was-sind-responsive-email"></span><span id="wussten-sie"></span>Eine responsive E-Mail passt ihr Layout an den Platz an, den das E-Mail-Programm zum Lesen bietet. Deine Kunden können dieselbe Nachricht am Computer und auf dem Handy lesen. Auf dem Handy bleibt der Text gut lesbar, ohne dass sie zoomen oder seitlich scrollen müssen. Auch der Link zum Shop lässt sich mit dem Finger antippen.
+<span id="was-sind-responsive-email"></span><span id="wussten-sie"></span>Eine responsive E-Mail passt ihr Layout an den Platz an, den das E-Mail-Programm zum Lesen bietet. Deine Kunden können dieselbe Nachricht am Computer und auf dem Handy lesen. Auf dem Handy bleibt der Text gut lesbar, ohne dass sie zoomen oder seitlich scrollen müssen. Und der Link zum Shop lässt sich leicht antippen.
 
 [doc-example]
-Dein Newsletter stellt eine neue Kaffeemühle vor. Am Computer steht das Produktfoto neben der Beschreibung. Auf dem Handy rückt die Beschreibung unter das Foto. Preis und Schaltfläche „Mühle ansehen“ bleiben beim Lesen direkt beieinander.
+Dein Newsletter stellt eine neue Kaffeemühle vor. Am Computer steht das Produktfoto neben der Beschreibung. Auf dem Handy rückt die Beschreibung unter das Foto. Preis und Schaltfläche „Mühle ansehen“ bleiben zusammen.
 [/doc-example]
 
 ## Die Darstellung prüfen

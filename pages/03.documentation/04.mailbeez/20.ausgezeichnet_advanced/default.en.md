@@ -49,7 +49,7 @@ metadata:
 MailBeez invites buyers to review your shop on AUSGEZEICHNET.org. Set the delay after dispatch to allow for delivery.
 
 [doc-example]
-If you ship ceramic mixing bowls, the right time to ask for a review depends partly on how far the parcel has to travel. A local buyer may have unpacked the bowls a week after dispatch while an international parcel is still in transit. Give both buyers time to receive the goods before inviting them to review your shop on AUSGEZEICHNET.org.
+If you ship ceramic mixing bowls, the right time to ask for a review depends partly on how far the parcel has to travel. A local buyer may have unpacked the bowls a week after dispatch, while an international parcel is still in transit. Give both buyers time to receive the goods before inviting them to review your shop on AUSGEZEICHNET.org.
 [/doc-example]
 
 ## Set up the flow
@@ -68,7 +68,14 @@ Enter **Your Domain** and **Your PIN** from the same AUSGEZEICHNET.org account. 
 [doc-step]
 **Time domestic and international invitations**
 
-Choose the dispatch status under **Set Order Status**. Set **Wait after the order status changes** to seven days and **Additional delay for international deliveries** to four more for international deliveries. Two parcels shipped on the same day can then qualify after seven and eleven days respectively. Set **Maximum age of the status change** above the initial wait.
+- **Set Order Status**<br>
+  Your dispatch status.
+- **Wait after the order status changes**<br>
+  For example 7 days.
+- **Additional delay for international deliveries**<br>
+  For example 4 more days. An international parcel then qualifies after 11 days.
+- **Maximum age of the status change**<br>
+  Longer than the first wait.
 [/doc-step]
 [doc-step]
 **Space out invitations to regular buyers**

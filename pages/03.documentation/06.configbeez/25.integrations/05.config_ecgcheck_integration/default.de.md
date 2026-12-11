@@ -60,7 +60,11 @@ Speichere den **ECG-CHECK API-Schlüssel** und wähle **Verbindung testen**. Dab
 [doc-step]
 **Den Zeitpunkt des Abgleichs festlegen**
 
-Prüfe **Bei regulären MailBeez-Läufen prüfen**, bevor du **Adressen abgleichen** wählst. Der Abgleich kann sofort globale Sperren setzen. Er berücksichtigt Kunden und bei aktivem Newsletter auch geeignete Interessenten. Bereits global gesperrte Empfänger werden übersprungen. Eine Adresse kann zu mehreren Empfängerdatensätzen gehören. Deshalb können die ausgewiesenen Treffer und Sperrvorgänge voneinander abweichen.
+Prüfe **Bei regulären MailBeez-Läufen prüfen**, bevor du **Adressen abgleichen** wählst. Der Abgleich kann sofort globale Sperren setzen.
+
+- Er berücksichtigt Kunden und bei aktivem Newsletter auch geeignete Interessenten.
+- Bereits global gesperrte Empfänger werden übersprungen.
+- Treffer zählen Adressen. Eine Adresse kann zu mehreren Empfängerdatensätzen gehören, daher können Treffer und Sperrvorgänge abweichen.
 [/doc-step]
 
 [/doc-steps]

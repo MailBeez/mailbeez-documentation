@@ -63,7 +63,12 @@ Open **Campaigns → Automations → MailBeez Flows → Send order status update
 [doc-step]
 **Select the status that triggers the email**
 
-Under **Process Order Status**, select your ready-for-pickup status. Set **Wait after the order status changes** to the wait you need after the change. Choose a longer **Maximum age of the status change** so the order can still qualify on a later processing run.
+- **Process Order Status**<br>
+  Your ready-for-pickup status.
+- **Wait after the order status changes**<br>
+  The wait you need after the change.
+- **Maximum age of the status change**<br>
+  Longer than the wait, so a later run can still pick up the order.
 [/doc-step]
 [doc-step]
 **Decide what happens to the order**

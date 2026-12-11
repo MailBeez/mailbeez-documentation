@@ -70,7 +70,12 @@ Wähle unter **Bestellstatus von offenen Vorkasse Bestellungen** den Status, der
 [doc-step]
 **Erste Erinnerung und Folge-E-Mail planen**
 
-Plane Zeit für die Zuordnung eingegangener Zahlungen ein. Lege unter **Erste Erinnerung: Wartezeit** fest, wie viele Tage nach dem Statuswechsel vergehen sollen. Verschickst du eine weitere Erinnerung, zählt **Wartezeit vor E-Mail 2** ab der ersten E-Mail. Vergleiche Betrag, Verwendungszweck und Bankverbindung mit einer Testbestellung.
+- **Erste Erinnerung: Wartezeit**<br>
+  Tage nach dem Statuswechsel. Plane Zeit für die Zuordnung von Zahlungen ein.
+- **Wartezeit vor E-Mail 2**<br>
+  Zählt ab der ersten E-Mail.
+
+Vergleiche Betrag, Verwendungszweck und Bankverbindung mit einer Testbestellung.
 [/doc-step]
 [doc-step]
 **Die Stornierung prüfen**

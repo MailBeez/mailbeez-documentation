@@ -146,3 +146,5 @@ MailBeez übergibt die Erinnerung an den Versanddienst. Der Dienst versucht, sie
 Vor einem Zustellversuch kann **In Warteschlange** erscheinen, später auch eine **Beschwerde** oder **Abmeldung**. Stelle bei einer Beschwerde oder Abmeldung den Werbeversand an diese Adresse ein. Öffnungs- und Klicksignale werden getrennt von der Zustellung erfasst.
 
 Um eine versendete Nachricht zu finden, suche unter [Versand & Status](/sending-status) nach Adresse und Versanddatum. Prüfe zuerst die Versandzeit und ob bei der Übergabe ein Fehler auftrat. War die Übergabe erfolgreich, zeigt dir die letzte Meldung des Versanddienstes, wie weit die Nachricht gekommen ist.
+
+Übe das in der Akademie: [Den Versandweg auswählen](https://academy.mailbeez.com/de/courses/prepare-shop-email/sending-route).

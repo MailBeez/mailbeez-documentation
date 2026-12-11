@@ -66,7 +66,14 @@ Für eine Anleitung zum gekauften Artikel eignet sich ein [eigener Flow mit Pfle
 [doc-step]
 **Auslöser und Wartezeit festlegen**
 
-Wähle unter **Bestellungen mit diesem Status bearbeiten** einen oder mehrere Bestellstatus aus. Unter **Wartezeit nach dem Statuswechsel** legst du fest, wie viele Tage MailBeez vor dem Versand wartet. Wähle für **Höchstalter des Statuswechsels** einen längeren Zeitraum als die Wartezeit. Beim nächsten geplanten Lauf muss die Bestellung noch einen der gewählten Status haben und der Statuswechsel innerhalb dieses Zeitfensters liegen.
+- **Bestellungen mit diesem Status bearbeiten**<br>
+  Einer oder mehrere Bestellstatus.
+- **Wartezeit nach dem Statuswechsel**<br>
+  Wie viele Tage MailBeez vor dem Versand wartet.
+- **Höchstalter des Statuswechsels**<br>
+  Länger als die Wartezeit.
+
+Beim nächsten geplanten Lauf muss die Bestellung noch einen der gewählten Status haben und der Statuswechsel in diesem Zeitfenster liegen.
 [/doc-step]
 [doc-step]
 **Den Status nach dem Versand bestimmen**

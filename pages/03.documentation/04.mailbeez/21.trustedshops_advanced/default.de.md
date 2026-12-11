@@ -73,7 +73,14 @@ Trage unter **Ihre Trustedshops Händler ID** die ID des Kochgeschirr-Shops ein.
 [doc-step]
 **Die Wartezeit ab Versand planen**
 
-Wähle unter **Bestell-Status für Bewertungen** deinen Versandstatus. Trifft die Pfanne üblicherweise innerhalb einer Woche ein, bieten sich unter **Wartezeit nach dem Statuswechsel** sieben Tage an. Setze **Höchstalter des Statuswechsels** höher und nutze **Zusätzliche Wartezeit bei Auslandslieferungen**, wenn grenzüberschreitende Lieferungen länger dauern.
+- **Bestell-Status für Bewertungen**<br>
+  Dein Versandstatus.
+- **Wartezeit nach dem Statuswechsel**<br>
+  Zum Beispiel 7 Tage, wenn die Pfanne meist innerhalb einer Woche ankommt.
+- **Höchstalter des Statuswechsels**<br>
+  Länger als die Wartezeit.
+- **Zusätzliche Wartezeit bei Auslandslieferungen**<br>
+  Zusätzliche Tage für Lieferungen ins Ausland.
 [/doc-step]
 [doc-step]
 **Den Zeitpunkt für eine weitere Einladung wählen**

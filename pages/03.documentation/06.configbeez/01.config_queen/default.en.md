@@ -1,7 +1,7 @@
 ---
 # http://learn.getgrav.org/content/headers
 title: "Core Settings"
-module_subtitle: "Choose which order statuses count towards reported revenue"
+module_subtitle: "Choose which order statuses count toward reported revenue"
 slug: config_queen
 routes:
     aliases:
@@ -41,7 +41,7 @@ metadata:
 #  last_modified: true
 ---
 
-The order statuses you select determine whether cancelled orders count towards revenue. Leave the cancelled status out if those orders should drop out of the total. If two reports disagree about revenue, compare the statuses they include.
+The order statuses you select determine whether cancelled orders count toward revenue. Leave the cancelled status out if those orders should drop out of the total. If two reports disagree about revenue, compare the statuses they include.
 
 Open **System → Configuration** and select **Core Settings**.
 

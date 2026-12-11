@@ -47,9 +47,9 @@ metadata:
     author: admin
 ---
 
-Send each new customer a personal welcome when they register with your shop. Introduce the people behind the store and let the customer know who to ask for help. If your shop sends an automatic account confirmation, the customer receives your welcome email as a separate message. You choose when MailBeez sends it.
+Send each new customer a personal welcome after they register. Introduce the people behind your shop and say who to ask for help.
 
-Registration triggers the flow, so a customer who orders straight away can still receive your welcome. To reach customers who have yet to place an order, use [Encourage a first order](/mailbeez/nopurchase_advanced).
+Registration starts the flow, so customers who order straight away get the welcome too. To reach customers who haven’t ordered yet, use [First order](/mailbeez/nopurchase_advanced).
 
 [doc-example]
 
@@ -73,7 +73,10 @@ Open **Campaigns → Automations → MailBeez Flows → Welcome new customers**,
 [doc-step]
 **Choose when to send the welcome**
 
-Set **Wait after registration** to 0 so MailBeez can send the welcome on its next scheduled run. To wait a day, enter 1. Set **Maximum account age** higher than the wait. With a maximum age of 7 days, the first run only includes accounts opened less than a week ago.
+- **Wait after registration**<br>
+  0 sends on the next scheduled run, 1 waits a day.
+- **Maximum account age**<br>
+  Must be longer than the wait. With 7 days, the first run only includes accounts from the past week.
 [/doc-step]
 [doc-step]
 **Write a personal greeting**
@@ -82,10 +85,20 @@ Open the welcome email in the email editor. Insert the first-name placeholder in
 [/doc-step]
 [/doc-steps]
 
-Preview the email with a test account. Does the greeting use the right first name? Send yourself a test email and reply to it to make sure the reply reaches your team. To check which accounts qualify before sending, see [Check the first run](/quickstart/step-3-set-forget#check-the-first-run).
+Before you switch it on:
+
+- Preview the email with a test account and check the first name.
+- Send yourself a test and reply to it. Check that the reply reaches your team.
+- [Check the first run](/quickstart/step-3-set-forget#check-the-first-run) to see which accounts qualify.
+
+Practice this in the Academy: [Write a welcome email with an optional coupon](https://academy.mailbeez.com/en/courses/write-with-optional-fields).
+
+## Good to know
+
+If your shop also sends an automatic account confirmation, the welcome arrives as a separate email.
 
 ## Offer a welcome coupon
 
-To offer new customers a discount, select a template under **Welcome coupon**. Each recipient gets a personal code. **Coupon validity in days** defaults to 14 days from sending. To send a welcome message without a discount, leave **No coupon** selected.
-
-Open the welcome email in the email editor. If the design doesn’t already show the coupon, add a coupon block where you mention the offer. The preview shows a sample code and its expiry date.
+1. Select a template under **Welcome coupon**. Each recipient gets a personal code. For no discount, leave **No coupon** selected.
+2. **Coupon validity in days** defaults to 14 days from sending.
+3. If the email doesn’t show the coupon yet, add a coupon block in the email editor. The preview shows a sample code and expiry date.

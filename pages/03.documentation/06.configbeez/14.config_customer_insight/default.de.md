@@ -46,3 +46,5 @@ Das Kundenpanel zeigt deinem Supportteam die Kundendaten direkt in der geöffnet
 Öffne die Bestellung mit den Rechten deines Supportteams. Klappe das Kundenpanel auf und vergleiche die Adresse mit der Anfrage. Welche Informationen erscheinen, hängt von der Shopanbindung, den Zugriffsrechten und den installierten Modulen ab.
 
 Fehlt der Reiter auf einer bestimmten Seite, prüfe **Adminseiten ausschließen**. Verdeckt der Reiter dort eine Schaltfläche, passe **Abstand des Panel-Reiters** an und öffne die Bestellung erneut.
+
+Übe das in der Academy: [Eine Kundenfrage mit dem Kundeneinblick beantworten](https://academy.mailbeez.com/de/courses/use-customer-insight).

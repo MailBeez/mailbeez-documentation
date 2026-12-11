@@ -35,8 +35,11 @@ metadata:
 #  last_modified: true
 ---
 
-When someone asks for a copy of their data, first confirm who is making the request and which email address they used in your shop. If the customer ordered under more than one address, establish which address the export should cover before sharing the file.
+When someone asks for a copy of their data, first confirm who is making the request and which email address they used in your shop. If the customer ordered under more than one address, ask which address the export should cover before sharing the file.
 
 Open **System → Configuration** and select **GDPR Data Export**.
 
-Check which data the export for this email address contains. Customer Insight supplies a CSV. Connected systems may hold additional data. Review the file before sharing it. The export is available according to your role.
+Customer Insight creates a CSV for this email address. Your role must allow the export.
+
+- Review the file before you share it.
+- Check connected systems for more data about the address.

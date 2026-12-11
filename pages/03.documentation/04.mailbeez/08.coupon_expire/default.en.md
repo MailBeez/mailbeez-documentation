@@ -63,7 +63,7 @@ Open **Campaigns → Automations → MailBeez Flows → Remind shoppers to use t
 [doc-step]
 **Choose how close to expiry to write**
 
-For a reminder about a week ahead, enter 5 under **Minimum remaining validity** and 8 under **Maximum remaining validity**. The lower limit is included and the upper limit is excluded. This gives the scheduled run days five, six and seven before expiry to pick up eligible coupons.
+For a reminder about a week ahead, enter 5 under **Minimum remaining validity** and 8 under **Maximum remaining validity**. The lower limit is included and the upper limit is excluded. The scheduled run then picks up coupons with five, six or seven days left.
 [/doc-step]
 [doc-step]
 **Include the coupon terms in the reminder**

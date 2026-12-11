@@ -21,7 +21,7 @@ metadata:
     author: admin
 ---
 
-CloudLoader manages modules and licences for each shop. Have the shop domain and module name ready when checking a licence.
+CloudLoader manages modules and licenses for each shop. Have the shop domain and module name ready when checking a license.
 
 Open **System → Configuration** and select **CloudLoader & licenses**.
 

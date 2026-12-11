@@ -35,4 +35,10 @@ Open **System → Extensions → Add-ons → Customer data and content** and sel
 
 Use `$data.order.invoice_number` for the number and `$data.order.invoice_date` for the date in the template. The shop creates the invoice. This add-on reads its details for the order.
 
-Compare a test message for an invoiced order with the actual document. A template preview can show a sample number. A missing order record can yield `n/a`, and an order that has yet to be invoiced can have an empty number. Check the record before referring the buyer to that invoice.
+Compare a test message for an invoiced order with the actual document. Check the record before referring the buyer to that invoice.
+
+| You see | Because |
+| --- | --- |
+| A sample number | It’s a template preview. |
+| `n/a` | The order record is missing. |
+| Nothing | The order hasn’t been invoiced yet. |

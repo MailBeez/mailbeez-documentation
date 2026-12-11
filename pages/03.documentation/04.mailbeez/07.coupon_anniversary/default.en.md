@@ -50,7 +50,7 @@ metadata:
 MailBeez marks the anniversary of a customer’s shop registration. It uses the signup date and checks whether the greeting has already been sent for that year.
 
 [doc-example]
-On 12 June it’ll be a year since a customer opened an account at your tea shop. MailBeez can mark the occasion with a message from you, even if it’s been months since their last order. A few words of thanks might be all you want to send. You could also offer a discount on their next tin of tea.
+A customer opened an account at your tea shop a year ago on June 12. That day, they get a short thank-you, perhaps with a discount on their next tin of tea, even if they haven’t ordered for months.
 [/doc-example]
 
 ## Set up the flow
@@ -61,12 +61,17 @@ Open **Campaigns → Automations → MailBeez Flows → Celebrate customer anniv
 [doc-step]
 **Choose the day for the greeting**
 
-Use 0 under **Send before the registration anniversary** for the anniversary itself. Use 3 if the greeting can arrive up to three days early. **Allow belated greetings** lets a later scheduled run pick up a missed anniversary. Choose a window that still makes sense for your wording.
+- **Send before the registration anniversary**<br>
+  0 for the day itself, 3 for up to three days early.
+- **Allow belated greetings**<br>
+  Lets a later run pick up a missed anniversary.
+
+Choose a window that fits your wording.
 [/doc-step]
 [doc-step]
 **Set up an anniversary discount**
 
-To offer a discount, your shop needs coupon support. Under **Coupon Template**, choose the [template for the offer](/tutorials/creating-template-coupons#personalized-coupons). Set **Coupon validity** to 14 if you want the coupon to be valid for two weeks. The two weeks start when the email goes out. Mention any minimum spend or other restriction from the template.
+If your shop supports coupons, choose a [template](/tutorials/creating-template-coupons#personalized-coupons) under **Coupon Template** and set **Coupon validity**, for example 14 days from sending. Mention any minimum spend or other restriction.
 [/doc-step]
 [doc-step]
 **Check the year, code and expiry**
@@ -75,17 +80,15 @@ Use an account whose registration anniversary falls inside your sending window. 
 [/doc-step]
 [/doc-steps]
 
-## Predict the anniversary greeting
+## Check with two test accounts
 
-[doc-example]
-Lea opened her shop account on 12 June last year. Sam opens an account on 12 June this year, before the afternoon run. Both can receive email. The flow runs daily, with the early and late allowances both set to 0. Neither has received an anniversary greeting this year. Whose address should appear on 12 June? When is the other customer’s first anniversary?
-[/doc-example]
+Use two test accounts registered on today’s date: one last year, one this year. Run the flow in [simulation mode](/configbeez/config_simulation). Only last year’s account should appear. The other has its first anniversary next year.
 
-Lea has completed a year and qualifies on 12 June. Sam’s first anniversary falls on 12 June **next year**. To check the rule today, use two test accounts with today’s month and day of registration, one from last year and one from this year. Run the flow in [simulation mode](/configbeez/config_simulation) and compare the selected address with the registration dates. Only the account from last year should appear.
+Practice this in the Academy: [Choose an account for the test](https://academy.mailbeez.com/en/courses/celebrate-customer-anniversaries/compare-accounts).
 
-[Compare two customer accounts in the Academy](https://academy.mailbeez.com/en/courses/celebrate-customer-anniversaries/compare-accounts).
+## Good to know
 
-If you allow a late greeting, “Thank you for a year with us” works even when the sending day falls just after the anniversary.
+If you allow belated greetings, use wording such as “Thank you for a year with us” that still fits a few days later.
 
 ## Coupon settings
 

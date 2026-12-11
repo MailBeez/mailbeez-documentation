@@ -35,7 +35,7 @@ module:
     title_en: 'Reorder Advanced'
     teaser_en: 'Say thanks to your customers, and send them a reorder coupon towards their next purchase'
     title_de: 'Gutschein für die nächste Bestellung'
-    teaser_de: 'Lade Kunden kurz nach dem Kauf zu einer weiteren Bestellung ein. Ein persönlicher Gutschein kann ihnen die Entscheidung erleichtern.'
+    teaser_de: 'Erinnere Kunden rechtzeitig an die nächste Bestellung. Ein persönlicher Gutschein kann ihnen die Entscheidung erleichtern.'
     author: 'MailBeez.com'
 author:
     name: admin
@@ -53,13 +53,13 @@ metadata:
 #  last_modified: true
 ---
 
-Kurz nach einem Einkauf sind Kunden oft offen für eine weitere Bestellung. Vielleicht fehlt ihnen noch passendes Zubehör, vielleicht haben sie schon einen anderen Artikel im Auge. MailBeez lädt sie wenige Tage nach dem Versand ihrer letzten Bestellung per E-Mail wieder in deinen Shop ein. Mit einem persönlichen Gutschein kannst du ihnen die Kaufentscheidung erleichtern.
+MailBeez erinnert Kunden eine festgelegte Zeit nach ihrer letzten Bestellung an die nächste. Du kannst einen [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) mitschicken und festlegen, ob auch Erstkäufer ihn bekommen.
+
+Um nur Käufer eines bestimmten Produkts zu erinnern, etwa einer Packungsgröße, richtest du einen [eigenen Flow nach Produkt](/tutorials-und-rezepte/e-mails-nach-dem-kauf#bohnen-nachbestellen) ein.
 
 [doc-example]
-Eine Kundin kauft in deinem Fahrradshop einen Helm. Fünf Tage nach dem Versand bedankst du dich per E-Mail für ihren Einkauf und schickst ihr einen Gutschein über fünf Euro. Den kann sie zum Beispiel für das Rücklicht einlösen, das ihr beim Stöbern gefallen hat.
+Wenn du Hundefutter verkaufst, weißt du ungefähr, wie lange ein Sack reicht. Angenommen, Kunden bestellen etwa einmal im Monat einen Vier-Kilo-Sack. MailBeez erinnert sie 25 Tage nach dem Versand, damit der nächste Sack noch rechtzeitig ankommt.
 [/doc-example]
-
-Für eine Erinnerung an den nächsten Kauf eines Verbrauchsartikels richtest du einen [eigenen Flow](/mailbeez/eigene-flows) ein. Dort kannst du Käufer eines bestimmten Produkts oder einer Produktkategorie auswählen und die Wartezeit auf den üblichen Verbrauch abstimmen. Das Beispiel [Bohnen nachbestellen](/tutorials-und-rezepte/e-mails-nach-dem-kauf#bohnen-nachbestellen) zeigt, wie das für einen Kilobeutel Kaffee funktioniert.
 
 ## Flow einrichten
 
@@ -70,20 +70,32 @@ Für eine Erinnerung an den nächsten Kauf eines Verbrauchsartikels richtest du 
 
 [doc-steps]
 [doc-step]
-**Die Wartezeit ab Versand festlegen**
+**Den Zeitpunkt der Erinnerung festlegen**
 
-Wähle unter **Bestell-Status** den Status, den dein Shop beim Versand setzt. Trage unter **Wartezeit nach dem Statuswechsel** für das Beispiel fünf Tage ein. Wähle für **Höchstalter des Statuswechsels** einen längeren Zeitraum, etwa zehn Tage. Hat der Kunde inzwischen wieder bestellt, entfällt die Einladung zur früheren Bestellung.
+- **Bestell-Status**<br>
+  Dein Versandstatus.
+- **Wartezeit nach dem Statuswechsel**<br>
+  Zum Beispiel 25 Tage.
+- **Höchstalter des Statuswechsels**<br>
+  Länger als die Wartezeit.
+
+Eine neuere Bestellung ersetzt die ältere als letzte Bestellung des Kunden.
 [/doc-step]
 [doc-step]
-**Festlegen, wer die Einladung erhält**
+**Festlegen, wer das Angebot erhält**
 
-Unter **Bestell-Status für Mindest-Anzahl an Bestellungen** wählst du, welche Bestellungen zählen. Wähle für das Beispiel deinen Versandstatus und setze **Mindest-Anzahl Bestellung** auf eins. So können auch Erstkäufer die E-Mail erhalten. Möchtest du Kunden erst nach dem zweiten Einkauf einladen, setze die Mindestanzahl auf zwei. Für das Limit pro Kunde zählen auch Einladungen ohne Gutschein.
+- **Bestell-Status für Mindest-Anzahl an Bestellungen**<br>
+  Welche Bestellungen für die Mindestanzahl zählen.
+- **Mindest-Anzahl Bestellung**<br>
+  Zum Beispiel 2, um nur Wiederkäufern zu danken.
+- **Maximale Anzahl an Erinnerungen pro Kunde**<br>
+  Zählt jede Erinnerung, mit oder ohne Gutschein.
 [/doc-step]
 [doc-step]
-**Gutschein und Warenkorb berücksichtigen**
+**Die Nachricht an einer Bestellung prüfen**
 
-Möchtest du einen [persönlichen Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) mitschicken, wähle unter **Gutschein Vorlage** die passende Vorlage. Für eine Einladung ohne Rabatt lässt du die Vorlage frei. Aktiviere **Leeren Warenkorb voraussetzen**, wenn Kunden mit Artikeln im Warenkorb bereits eine eigene Erinnerung erhalten.
+Wähle das Angebot unter **Gutschein Vorlage** und prüfe Code und Gültigkeit in einer Testmail. Aktiviere **Leeren Warenkorb voraussetzen**, wenn Kunden mit Futter im Warenkorb bereits eine eigene Erinnerung erhalten.
 [/doc-step]
 [/doc-steps]
 
-Vergleiche zwei Kunden, deren erste Bestellung vor sechs Tagen den Versandstatus erreicht hat. Wer seitdem nichts mehr bestellt hat, sollte in der Empfängerliste stehen. Wer gestern erneut bestellt hat, sollte dort fehlen. Prüfe bei einer Einladung mit Gutschein auch den Code und die Gültigkeit in der Testmail.
+Um die Mindestanzahl von zwei Bestellungen zu testen, vergleiche einen Kunden mit zwei abgeschlossenen Bestellungen und einen mit nur einer. Nur der erste sollte in der Empfängerliste stehen.

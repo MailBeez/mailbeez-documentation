@@ -56,13 +56,13 @@ Open **System → Extensions → External services** and select **Import reviews
 [doc-step]
 **Identify your shop**
 
-Enter the token supplied by Shopauskunft under **Shopauskunft partner token**. Under **Reviews requested from Shopauskunft**, zero requests up to 100 reviews. The service may return fewer.
+Enter the token supplied by Shopauskunft under **Shopauskunft partner token**. Under **Reviews requested from Shopauskunft**, 0 requests up to 100 reviews. The service may return fewer.
 [/doc-step]
 
 [doc-step]
 **Check the next request**
 
-Set **Review cache duration (minutes)** and save. Once the cache expires, the next request fetches the feed again. Choose **Test feed** and look for the comment about the print. Check that its date and shop match the original review.
+Set **Review cache duration (minutes)** and save. Once the cache expires, the next request fetches the feed again. Choose **Test feed** and look for a review you know from your Shopauskunft profile. Compare its date, shop name and comment with the original.
 [/doc-step]
 
 [/doc-steps]

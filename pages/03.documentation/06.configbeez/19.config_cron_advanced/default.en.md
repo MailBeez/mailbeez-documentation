@@ -68,3 +68,5 @@ Check what starts [automatic processing](/configbeez/automatic-processing). A ti
 [/doc-step]
 
 [/doc-steps]
+
+Practice this in the Academy: [Find the first run that can send](https://academy.mailbeez.com/en/courses/schedule-a-module/three-clocks).

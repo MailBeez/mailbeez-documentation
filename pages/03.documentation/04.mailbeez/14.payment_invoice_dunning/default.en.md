@@ -65,14 +65,25 @@ Select your outstanding invoice status under **Order Status for Unpaid Invoices*
 [doc-step]
 **Set the first and later waits**
 
-Set **First reminder: waiting period** from the change to the trigger status, in line with your invoicing process. Set **Wait before email 2** from the first reminder. For example, if you want to give the café a further week after that email, enter seven days. Review the status assigned at each reminder stage.
+- **First reminder: waiting period**<br>
+  Days after the change to the trigger status, in line with your payment terms.
+- **Wait before email 2**<br>
+  Counted from the first reminder, for example seven days for one more week.
+
+Review the status assigned at each reminder stage.
 [/doc-step]
 [doc-step]
 **Check who receives an escalation**
 
-If you use the debt collection stage, review **Debt collection notice: waiting period**, **Order Status for Debt Collection** and **Debt Collection Notification Email** with the colleague who handles overdue invoices.
+If you use the debt collection stage, agree these settings with the colleague who handles overdue invoices:
 
-When the fourth email goes out, MailBeez changes the order to the status you chose for debt collection. The final notification goes to the configured email address. Check the recipient and contents using a test shop before enabling the sequence.
+- **Debt collection notice: waiting period**
+- **Order Status for Debt Collection**<br>
+  MailBeez sets this status when the fourth email goes out.
+- **Debt Collection Notification Email**<br>
+  Receives the final notification.
+
+Check recipient and content in a test shop before you switch it on.
 [/doc-step]
 [/doc-steps]
 

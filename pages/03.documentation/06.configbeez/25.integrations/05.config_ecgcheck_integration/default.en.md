@@ -30,7 +30,7 @@ metadata:
     author: admin
 ---
 
-You’re getting a seasonal newsletter ready for your outdoor shop and want to check its intended recipients against the ECG list before sending. First establish that MailBeez can reach the service with your saved credentials. Checking customer addresses is a separate decision because matching recipients can be blocked across all MailBeez mailings.
+MailBeez can check which recipient addresses are on the ECG list before you send. Test the connection to the service first. Once you start the address check, MailBeez can block matching addresses for all MailBeez mailings.
 
 <span id="settings-to-check"></span>
 
@@ -49,7 +49,11 @@ Save the **ECG-CHECK API key**, then choose **Test connection**. The test checks
 [doc-step]
 **Choose when addresses are checked**
 
-Review **Check during regular MailBeez runs** before using **Check addresses**. The address check can apply global blocks immediately. It screens customer addresses and, if Newsletter is active, eligible prospects. Already globally blocked recipients are skipped. A match count refers to addresses, so it can differ from the number of recipient records reported for blocking.
+Review **Check during regular MailBeez runs** before you use **Check addresses**. The check can apply global blocks immediately.
+
+- It screens customers and, if Newsletter is active, eligible prospects.
+- Recipients already blocked globally are skipped.
+- Matches count addresses, so they can differ from the number of recipient records blocked.
 [/doc-step]
 
 [/doc-steps]

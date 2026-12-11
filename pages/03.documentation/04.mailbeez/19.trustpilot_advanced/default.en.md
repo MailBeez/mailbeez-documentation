@@ -68,7 +68,14 @@ Copy the Automatic Feedback Service address from your Trustpilot account into **
 [doc-step]
 **Add up both waits**
 
-Choose the dispatch status under **Set Order Status**. If **Wait after the order status changes** is three days and your Trustpilot account waits two more, the invitation is due about five days after dispatch. Allow for the next scheduled run. Keep **Maximum age of the status change** above the MailBeez wait and add extra days for international delivery where needed.
+- **Set Order Status**<br>
+  Your dispatch status.
+- **Wait after the order status changes**<br>
+  For example 3 days. If Trustpilot waits 2 more, the invitation is due about 5 days after dispatch, at the next scheduled run.
+- **Maximum age of the status change**<br>
+  Longer than the MailBeez wait.
+
+Add extra days for international delivery where needed.
 [/doc-step]
 [doc-step]
 **Give frequent buyers a break**

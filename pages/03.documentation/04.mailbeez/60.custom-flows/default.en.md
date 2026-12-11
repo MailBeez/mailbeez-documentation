@@ -9,32 +9,47 @@ taxonomy:
     category: [docs]
 ---
 
-With a Custom Flow, you choose the audience, trigger and sequence. Filters let you select buyers of a particular product and exclude those who already bought the matching accessory.
+With a Custom Flow, you choose the audience, trigger and sequence. Filters let you select buyers of a particular product and leave out those who already bought the matching accessory.
 
 [doc-example]
-A customer orders beans every month. Six months after buying an espresso machine, they may also need a water filter. A general winback reminder would miss this regular customer. With a Custom Flow you can look for people who bought that machine and still need the filter. Someone who bought beans yesterday can qualify.
+Six months after buying an espresso machine, a customer may need a water filter. A winback reminder would miss her because she orders beans every month. A Custom Flow can find machine buyers who haven’t bought the filter yet.
 [/doc-example]
 
-## Choose the audience
+<span id="choose-the-audience"></span><span id="prepare-the-email"></span>
 
-Start in [Contacts → Lists and Segments](/contacts/lists-segments). Choose **New List** and build an audience of subscribed customers that you can use for an automation.
+[doc-steps]
+[doc-step]
+**Build the audience**
 
-For the filter reminder, select the machine as the purchased product and exclude buyers of its matching filter. Include the current order statuses that count as a purchase in your shop. Set the age of the last matching machine purchase to around six months.
+In [Contacts → Lists and Segments](/contacts/lists-segments), choose **New List** and start from subscribed customers. Select:
 
-Before you write the email, check two customers. A machine owner who recently ordered beans should still appear. Another who already bought the filter in a qualifying order should drop out.
+- the machine as the purchased product, last bought about six months ago
+- buyers of the matching filter as excluded
+- the order statuses that count as a purchase in your shop
+[/doc-step]
+[doc-step]
+**Check two customers**
 
-## Prepare the email
+A machine owner who recently ordered beans should appear. One who already bought the filter should not.
+[/doc-step]
+[doc-step]
+**Write the email**
 
-Open **Campaigns → Automations → Custom Flows → New Automation** and select your saved audience. If your audience offers **Set up with MAIA**, you can start there and follow the prompts to a draft. Write a subject the buyer will recognise, such as “Which water filter fits your espresso machine?” Link directly to the compatible filter.
+Open **Campaigns → Automations → Custom Flows → New Automation** and select the audience. If the audience offers **Set up with MAIA**, you can start a draft there. Use a subject the buyer recognizes, such as “Which water filter fits your espresso machine?”, and link straight to the filter.
+[/doc-step]
+[doc-step]
+**Check before you switch it on**
 
-Review the audience, email and timing before activation. Check whether the same buyers already get a maintenance email about that filter. If they do, add the link to that email so one message covers both needs.
+Review audience, email and timing. If the same buyers already get a maintenance email, add the filter link there instead, so one email covers both.
+[/doc-step]
+[/doc-steps]
 
 ## 30 days before a birthday
 
 A birthday filter lets a Custom Flow reach customers when their next birthday is exactly 30 days away. MailBeez needs a date of birth in the customer profile.
 
 [doc-example]
-Your chocolate shop makes pralines to order for birthday parties. A month ahead, customers still have time to choose flavours and agree on quantities with your team. Link to the selection and tell customers when to place their order.
+Your chocolate shop makes pralines to order for birthday parties. A month ahead, customers still have time to choose flavors and agree on quantities with your team. Link to the selection and tell customers when to place their order.
 [/doc-example]
 
 1. In **Contacts → Lists and Segments**, create an audience with **Customers with Optin** as the source. Set both the minimum and maximum birthday range to **30 days**.
@@ -49,7 +64,11 @@ A newsletter topic lets you tailor the introduction to an interest the customer 
 A nursery offers the topic “Balcony vegetables” at signup. A new customer who chose it gets a planting calendar and a way to ask the team about planting dates.
 [/doc-example]
 
-Create a list of subscribed customers. Filter by the chosen topic and limit account age to the first few days after registration. Use that list in a Custom Flow with one introductory email. Preview two equally new subscribed accounts with different topics. Only the one that chose balcony vegetables should qualify. If your welcome flow already greets everyone, use the calendar as a follow-up.
+1. Create a list of subscribed customers, filtered by the topic and limited to accounts from the first few days after registration.
+2. Use the list in a Custom Flow with one introductory email.
+3. Check with two new accounts that chose different topics. Only the balcony-vegetables account should qualify.
+
+If your welcome flow already greets everyone, send the calendar as a follow-up.
 
 ## Care after dispatch
 
@@ -59,7 +78,9 @@ Combine a purchased product with its order status to send instructions that appl
 Your shop sells cast-iron pans. The dispatch notification tells buyers their parcel is on its way. A separate email explains how to season the pan before cooking the first meal.
 [/doc-example]
 
-Select subscribed buyers, the pan model and the status your shop uses for dispatched orders. Allow time for delivery before sending the care instructions. Check the audience with a dispatched pan order, a pan order still awaiting dispatch and a dispatched order containing only a spatula. Only the first should qualify.
+1. Select subscribed buyers, the pan model and your status for dispatched orders.
+2. Allow time for delivery before sending the care instructions.
+3. Check with three test orders: a dispatched pan order, a pan order not yet dispatched and a dispatched order with only a spatula. Only the first should qualify.
 
 ## Examples to try
 
@@ -75,3 +96,5 @@ For a refill or a spare part, start with what the customer bought. For a reminde
 [/doc-grid]
 
 For an email everyone should get on the same date, such as the launch of a seasonal roast, [plan a newsletter](/tutorials-and-recipes/plan-a-newsletter).
+
+Practice this in the Academy: [Build a custom flow from purchase history](https://academy.mailbeez.com/en/courses/automate-after-a-purchase).

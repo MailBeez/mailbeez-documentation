@@ -8,18 +8,57 @@ taxonomy:
     category: [docs]
 ---
 
-Email performance shows send volume, recorded opens and clicks. Compare periods of equal length to see how engagement changes alongside the number of emails sent.
+Email performance shows how many emails MailBeez sent and how recipients responded. The report has three tabs: **Overview**, **Sending & results** and **Send timing**.
 
-1. Open **Reports → MailBeez → Email performance → Overview**. Select a reporting period that includes the send.
-2. In **Beez-O-Graph**, compare sends, recorded opens and clicks with the previous period. The graph shows clicks as a percentage of recorded opens.
-3. Check attributed orders and revenue alongside the engagement figures. The attributed orders show which purchases MailBeez linked to email activity. To estimate additional sales caused by a campaign, you would need a comparison group.
+## Overview
 
-## Read the click rate
+1. Open **Reports → MailBeez → Email performance → Overview**.
+2. Select a period that includes the send.
+3. In **Beez-O-Graph**, compare sends, opens and clicks with the previous period.
 
-In this 90-day example, MailBeez recorded 43,528 sends, 17,181 opens and 1,115 clicks. Dividing 1,115 by 17,181 gives the 6.5% shown under **clicked**.
+The **clicked** figure is clicks divided by opens. In this 90-day example, 1,115 clicks ÷ 17,181 opens = 6.5%.
 
 [doc-image src="opens-clicks-en.jpg" alt="Beez-O-Graph with 17,181 opens, 1,115 clicks and a 6.5% click rate" /]
 
-To investigate which campaign contributed to the change, open [Flows & newsletters](/mailbeez-results/flows-newsletters).
+<span id="sending-results"></span>
 
-To work through a fall from 60 clicks to 30, follow [Find out why newsletter clicks fell](/tutorials-and-recipes/investigate-newsletter-clicks).
+## Sending & results
+
+| Figure | How it’s calculated |
+| --- | --- |
+| **Delivery rate (calculated)** | Emails without a hard or soft bounce ÷ all sends |
+| **Open rate** | Opened emails ÷ calculated deliveries |
+| **Click rate** | Clicked emails ÷ opened emails |
+| **Hard bounce rate** | Permanently rejected emails ÷ all sends |
+| **Soft bounce rate** | Temporarily refused emails ÷ all sends |
+
+**Good to know**
+
+- “Delivered” means not bounced. It doesn’t confirm the email reached the inbox rather than spam.
+- A click also counts as an open. Some email apps load images automatically, which can raise the open rate.
+- If the hard bounce rate rises, check [email delivery](/basics/email-delivery).
+
+<span id="send-timing"></span>
+
+## Send timing
+
+**Send timing** helps you choose when to send. It looks at the first open or click within seven days, in your shop’s time zone.
+
+| View | What it shows |
+| --- | --- |
+| **Send time** | How emails performed by the weekday and time they were sent. Choose **Recorded open rate**, **Unique click rate** or **Attributed order rate**. |
+| **Response delay** | How long recipients took to open or click. |
+| **Open & click times** | When recipients open and click, by weekday and time of day. |
+
+[doc-example]
+Your Friday newsletter goes out at 6:00, but **Open & click times** shows most clicks arrive between 18:00 and 21:00. Send the next edition at 17:00. Then compare the **Unique click rate** of both windows in **Send time**.
+[/doc-example]
+
+A send window with only a few emails can look good by chance. Check the number of delivered emails before changing your schedule.
+
+## Next steps
+
+- To see which campaign caused a change, open [Flows & newsletters](/mailbeez-results/flows-newsletters).
+- To investigate a drop in clicks, follow [Find out why newsletter clicks fell](/tutorials-and-recipes/investigate-newsletter-clicks).
+
+Practice this in the Academy: [Read the numbers behind the percentage](https://academy.mailbeez.com/en/courses/compare-newsletter-results/compare-two-sends).

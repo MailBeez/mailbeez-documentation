@@ -21,3 +21,5 @@ Unter **Kontakte → Interessenten** kannst du nach Name, E-Mail-Adresse oder In
 ## Wenn ein Interessent ein Kundenkonto eröffnet
 
 Eröffnet ein Interessent später mit derselben E-Mail-Adresse ein Kundenkonto, erkennt MailBeez den Wechsel zum Kunden automatisch. Das Kundenprofil findest du unter [Kunden](/contacts/customers). Schon die Registrierung zählt, auch wenn die erste Bestellung noch aussteht.
+
+Übe das in der Academy: [Thema und Bestätigung vor dem Import prüfen](https://academy.mailbeez.com/de/courses/import-contacts-into-a-topic/prepare-import).

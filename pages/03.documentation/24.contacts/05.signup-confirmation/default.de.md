@@ -8,32 +8,33 @@ taxonomy:
     category: [docs]
 ---
 
-Wer sich zum Newsletter anmeldet, erhält eine E-Mail mit einem Bestätigungslink. MailBeez kann dafür bei Kunden mit Shopkonto eine andere Nachricht verwenden als bei Interessenten. Prüfe den jeweiligen Anmeldeweg mit einer eigenen Testadresse, vom Formular bis zur Bestätigung.
+Neue Abonnenten erhalten eine E-Mail mit Bestätigungslink (Double-Opt-in, DOI). Interessenten und bestehende Kunden können unterschiedliche Nachrichten bekommen. Teste jeden Weg mit deiner eigenen Adresse.
 
 1. Öffne **Kontakte → Anmeldung** und beginne beim **Anmeldeformular**.
-2. Wähle unter **DOI-E-Mail** den Pfad **Interessenten** oder **Kunden**. Prüfe die Nachricht mit dem Bestätigungslink. DOI steht für Double-Opt-in.
-3. Folge dem Link aus einer Test-E-Mail zur **DOI-Bestätigungsseite**. Versendest du zusätzlich eine Bestätigung oder einen Gutschein, prüfe den letzten Schritt für denselben Anmeldetyp.
-4. Teste den zweiten Pfad, wenn dein Shop beide Anmeldetypen unterstützt. Der **DOI Quick Guide** auf der Seite erklärt den Ablauf.
+2. Wähle unter **DOI-E-Mail** den Pfad **Interessenten** oder **Kunden** und prüfe die Nachricht mit dem Bestätigungslink.
+3. Folge dem Link in einer Test-E-Mail zur **DOI-Bestätigungsseite**. Versendest du danach eine Bestätigung oder einen Gutschein, prüfe auch diese.
+4. Teste den zweiten Weg, wenn dein Shop beide nutzt. Der **DOI Quick Guide** auf der Seite zeigt den Ablauf.
 
 ## Anmeldeformular
 
-Binde das Newsletter-Formular dort ein, wo sich Besucher anmelden möchten, etwa im Fußbereich oder auf einer eigenen Newsletter-Seite.
-Dein Shop braucht dafür die Formularintegration (Profi-Modul) und muss Newsletter-Abonnenten verwalten können.
+Binde das Formular dort ein, wo sich Besucher anmelden möchten, etwa im Fußbereich oder auf einer Newsletter-Seite. Erkläre, was Leser erhalten, zum Beispiel „Einmal im Monat stellen wir dir unsere neuen Kaffees vor.“
 
-Erkläre direkt am Formular, welche E-Mails deine Leser erhalten und wie oft du schreibst. Für eine Rösterei passt zum Beispiel „Einmal im Monat stellen wir dir unsere neuen Kaffees vor.“
+**Voraussetzung:** die Formularintegration (Profi-Modul) und die Verwaltung von Newsletter-Abonnenten.
 
 1. Öffne **Kontakte → Anmeldung** und suche im Ablauf das **Anmeldeformular**.
 2. Wähle im Menü des Anmeldeauslösers **Integrationscode**.
 3. Kopiere unter **Site Signup Integration** das JavaScript für deinen Shop. Füge es auf der Shopseite ein, auf der das Formular erscheinen soll.
 4. Melde dich mit einer Testadresse an und folge dem Bestätigungslink. Probiere das für Interessenten und für Kunden aus, wenn dein Shop beide Anmeldewege nutzt.
 
-Das JavaScript lädt asynchron. Standardmäßig erscheint eine schwebende Schaltfläche, die das responsive Anmeldeformular öffnet. Nach dem ersten Öffnen bleibt die Schaltfläche sichtbar und wird dezenter dargestellt. Interessenten können sich ohne Kundenkonto anmelden. Bestehende Kunden können im selben Formular in den Newsletter-Versand einwilligen.
+Standardmäßig fügt das Skript eine schwebende Schaltfläche ein, die das Formular öffnet. Interessenten und bestehende Kunden können es nutzen.
 
 ### Integrationscode im Shop einfügen
 
-- **Gambio** — Füge den Code unter **Shopeinstellungen → SEO → Trackingcode → Tracking-Code (Body)** ein. Leere danach den Seiten-Cache.
-- **modified eCommerce** — Lege die Datei `includes/extra/application_bottom/20_sitebeez.php` an und füge den Integrationscode wie kopiert außerhalb von PHP-Tags ein.
-- **Andere Websites** — Füge den Integrationscode in die Seitenvorlage ein oder binde ihn über einen Tag-Manager ein. Wähle die Seiten, auf denen die Schaltfläche erscheinen soll.
+| Shop | Wo du den Code einfügst |
+| --- | --- |
+| Gambio | **Shopeinstellungen → SEO → Trackingcode → Tracking-Code (Body)**. Leere danach den Seiten-Cache. |
+| modified eCommerce | Neue Datei `includes/extra/application_bottom/20_sitebeez.php`, außerhalb von PHP-Tags |
+| Andere Websites | Seitenvorlage oder Tag-Manager |
 
 ### Eigene Schaltfläche verwenden
 
@@ -88,3 +89,5 @@ Mit Dateizugriff auf das Newsletter-Modul kannst du die Smarty-Vorlage überschr
 ## Anleitung
 
 [Newsletter-Anmeldeformular anbinden](/tutorials/erstellen-eines-newsletter-anmeldeformulars)
+
+Übe das in der Academy: [Die Newsletter-Anmeldung selbst ausprobieren](https://academy.mailbeez.com/de/courses/test-newsletter-signup).

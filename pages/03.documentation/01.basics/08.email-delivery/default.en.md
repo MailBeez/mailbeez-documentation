@@ -141,3 +141,5 @@ MailBeez hands the reminder to the sending service. The service attempts deliver
 You may also see **Queued** before a delivery attempt, or a **Complaint** or **Unsubscribe** afterwards. A complaint or unsubscribe is a reason to stop marketing to that address. Opens and clicks are separate engagement signals.
 
 To trace a sent message, find the address and send date under [Sending & status](/sending-status). Start with the send time and any handoff error. If the handoff succeeded, look for the latest provider update to see how far the message got.
+
+Practise this in the Academy: [Choose how your shop sends](https://academy.mailbeez.com/en/courses/prepare-shop-email/sending-route).

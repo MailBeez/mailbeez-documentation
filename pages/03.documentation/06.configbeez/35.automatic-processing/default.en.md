@@ -21,6 +21,12 @@ Open **System → Configuration → Automatic processing**. A cron job starts pr
 
 ## Use shop visits as the trigger
 
-Open **System → Extensions** and find **Send on shop visits** under **Sending and scheduling**. Open the add-on’s configuration and set the minimum interval between runs. Once that interval has elapsed, the next shop visit can start processing. If nobody visits, processing waits for the next visit. [Set up sending on shop visits](/configbeez/config_cron_simple)
+1. Open **System → Extensions** and find **Send on shop visits** under **Sending and scheduling**.
+2. In its configuration, set the minimum interval between runs.
+3. After that interval, the next shop visit starts processing. Without visits, processing waits.
+
+See [Set up sending on shop visits](/configbeez/config_cron_simple).
 
 To restrict days or hours for one flow, open [Schedule sending by module](/configbeez/config_cron_advanced).
+
+Practice this in the Academy: [Set a module’s sending hours](https://academy.mailbeez.com/en/courses/schedule-a-module).

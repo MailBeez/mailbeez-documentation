@@ -870,3 +870,5 @@ Für den Gutschein in der E-Mail kannst du im Editor einen Gutscheinblock einfü
 <td data-label="Beispiel">Testshop</td>
 <td data-label="Module">MailBeez Feedback<br>Update-Prüfung</td></tr>
 </tbody></table>
+
+Übe das in der Akademie: [Aus einer E-Mail zwei Vorschauen erstellen](https://academy.mailbeez.com/de/courses/write-with-optional-fields/preview-both-versions).

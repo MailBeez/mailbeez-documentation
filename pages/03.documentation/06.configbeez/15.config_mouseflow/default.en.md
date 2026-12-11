@@ -37,7 +37,7 @@ Open **System → Extensions → External services → Feedback and analytics** 
 [doc-step]
 **Choose the traffic you want to see**
 
-Under **Recording channels**, enter `MailBeez` for visits from your emails, `Other` for other visits, or `MailBeez, Other` for both. Use **Excluded IP addresses** to keep an office or agency out of the recordings. An excluded address also affects your own test.
+Under **Recording channels**, enter `MailBeez` for visits from your emails, `Other` for other visits, or `MailBeez, Other` for both. Use **Excluded IP addresses** to keep an office or agency out of the recordings. This also excludes your own tests from that address.
 [/doc-step]
 
 [doc-step]

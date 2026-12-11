@@ -25,18 +25,16 @@ Dein Shop bekommt ein neues Logo. Der Geburtstagsgruß und die Bewertungseinladu
 
 ## Eine oder mehrere Hauptvorlagen verwenden
 
-Du kannst einer E-Mail eine andere Hauptvorlage zuweisen, wenn sie ein eigenes Design bekommen soll.
+Braucht eine E-Mail ein eigenes Design, etwa ein Newsletter mit eigenen Farben, weise ihr eine eigene Hauptvorlage zu.
 
-[doc-example]
-Dein Newsletter hat eine eigene Farbpalette. Du verwendest dafür eine zweite Hauptvorlage. Änderst du dort die Farben, behalten Geburtstagsgruß und Bewertungseinladung ihr bisheriges Design.
-[/doc-example]
-
-Öffne **Inhalte → Haupt-Vorlagen**, erstelle eine Vorlage aus der Galerie und gib ihr einen aussagekräftigen Namen. Wähle im Menü des E-Mail-Editors unter **Haupt-Vorlage** das Design für die jeweilige Nachricht.
+1. Öffne **Inhalte → Haupt-Vorlagen**.
+2. Erstelle eine Vorlage aus der Galerie und gib ihr einen klaren Namen.
+3. Wähle im Menü des E-Mail-Editors unter **Haupt-Vorlage** die Vorlage für die jeweilige E-Mail.
 
 ## Gemeinsame Stile ändern
 
-Öffne die Hauptvorlage zur Bearbeitung. Passe im Styling-Editor zum Beispiel die Schrift, Hintergrundfarben oder Schaltflächenfarben an. Änderst du zum Beispiel die Schaltflächenfarbe, wirkt sich das auf die E-Mails aus, die diese Farbe aus der Hauptvorlage übernehmen. Hast du einer Schaltfläche im E-Mail-Editor eine eigene Farbe gegeben, behält sie diese.
+Öffne die Hauptvorlage und ändere im Styling-Editor Schrift, Hintergrund- oder Schaltflächenfarben. Alle E-Mails mit dieser Vorlage übernehmen die Änderung. Eine Schaltfläche mit eigener Farbe aus dem E-Mail-Editor behält diese Farbe.
 
 ## Die E-Mail in der Vorschau prüfen
 
-Öffne nach einer Änderung die Vorschau einer E-Mail, die die Hauptvorlage verwendet. Prüfe auf dem Handy, ob das Logo, der Anfang der Nachricht und die Schaltfläche gut zu sehen sind. Wenn du dieselbe Vorlage sowohl für kurze Grüße als auch für Newsletter nutzt, prüfe je eine Nachricht.
+Prüfe nach einer Änderung die Vorschau einer E-Mail mit dieser Vorlage auf dem Handy. Achte auf Logo, Anfang der Nachricht und Schaltfläche. Nutzt du die Vorlage für Grüße und Newsletter, prüfe je eine E-Mail.

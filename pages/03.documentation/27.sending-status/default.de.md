@@ -26,6 +26,12 @@ Ein Kunde wartet auf eine Bewertungsanfrage. Suche nach der E-Mail-Adresse aus d
 ## Eine E-Mail nachschlagen
 
 1. Öffne **System → Versand & Status → E-Mail-Zustellung → Versand**. Wähle den Zeitraum und suche nach Empfängeradresse, Modul oder Versand-ID.
-2. Öffne die **Versanddetails**. Unter **Meldungen** siehst du die letzte Rückmeldung des Zustelldienstes. Unter **Rückläufer** findest du den Grund für eine Ablehnung, sofern der Dienst ihn meldet. Weitere Erläuterungen findest du unter [Zustellmeldungen lesen](/grundlagen/e-mail-zustellung#zustellmeldungen).
+2. Öffne die **Versanddetails**:
+   - **Meldungen** zeigt die letzte Rückmeldung des Zustelldienstes.
+   - **Rückläufer** zeigt den Grund für eine Ablehnung, sofern der Dienst ihn meldet.
+
+   Mehr dazu unter [Zustellmeldungen lesen](/grundlagen/e-mail-zustellung#zustellmeldungen).
 
 Fehlt ein erwarteter Eintrag, prüfe die Empfängerauswahl der Kampagne und mögliche [Abmeldungen oder Sperren](/mailbeez-results/contacts). Bei einem Lauf im [Simulationsmodus](/configbeez/config_simulation) gehen aktivierte Versandkopien an die Simulationsadresse.
+
+Übe das in der Academy: [Eine Testmail bis zur Zustellmeldung verfolgen](https://academy.mailbeez.com/de/courses/prepare-shop-email/delivery-status).

@@ -49,7 +49,7 @@ metadata:
 This flow invites buyers to review their purchase on Trusted Shops. The configured merchant ID determines which store profile the link opens.
 
 [doc-example]
-If you sell cookware through a retail shop and a separate trade storefront, you’ll want each buyer’s review to reach the shop they actually used. A buyer orders a cast-iron pan from the cookware shop. When they open your Trusted Shops invitation, they should recognise the same store name they saw at checkout. The configured Trusted Shops ID determines which store they review.
+You sell cookware in a retail shop and in a separate trade shop. Each review should reach the shop the buyer actually used. Someone who orders a cast-iron pan from the retail shop should see that shop’s name when they open the invitation. The Trusted Shops ID decides which shop they review.
 [/doc-example]
 
 ## Set up the flow
@@ -68,7 +68,14 @@ Enter the cookware store’s ID under **Your Trustedshops Dealer ID**. Follow th
 [doc-step]
 **Start the wait from dispatch**
 
-Select your shipped status under **Set Order Status**. If the pan usually arrives within the week, try seven days under **Wait after the order status changes**. Set **Maximum age of the status change** above that wait and use **Additional delay for international deliveries** if cross-border delivery needs more time.
+- **Set Order Status**<br>
+  Your shipped status.
+- **Wait after the order status changes**<br>
+  For example 7 days, if the pan usually arrives within a week.
+- **Maximum age of the status change**<br>
+  Longer than the wait.
+- **Additional delay for international deliveries**<br>
+  Extra days for cross-border deliveries.
 [/doc-step]
 [doc-step]
 **Choose how soon to invite the buyer again**

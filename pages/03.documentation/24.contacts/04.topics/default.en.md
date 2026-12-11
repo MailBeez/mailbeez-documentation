@@ -11,7 +11,7 @@ taxonomy:
 Topics work like tags. You can assign a topic to customers and prospects, then use it to filter an audience for a mailing.
 
 [doc-example]
-At a cycling show, several visitors ask you to email them the bikes you’re exhibiting. A topic lets you find those visitors again when you’re ready to send the newsletter.
+At a cycling show, several visitors ask you to email them an overview of the bikes you’re exhibiting. A topic lets you find those visitors again when you’re ready to send the newsletter.
 [/doc-example]
 
 ## Email the people you met at a trade fair
@@ -21,3 +21,5 @@ At a cycling show, several visitors ask you to email them the bikes you’re exh
 3. Create an audience under [Lists and Segments](/contacts/lists-segments). Choose the contact source you need and filter by the “Cycling Show” topic. Selecting this audience for the newsletter limits the mailing to show contacts from that source.
 
 Visitors can select public topics themselves on your signup form. For a label that only your team should see, use **Internal Segments**.
+
+Practice this in the Academy: [Use the names people saw at signup](https://academy.mailbeez.com/en/courses/import-contacts-into-a-topic/choose-topic).

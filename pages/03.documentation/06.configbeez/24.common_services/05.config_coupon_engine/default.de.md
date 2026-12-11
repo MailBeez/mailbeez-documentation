@@ -48,20 +48,32 @@ metadata:
 #  last_modified: true
 ---
 
-Eine [Gutscheinvorlage](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) legt fest, wie viel Rabatt ein Kunde bekommt und wofür er den Code einlösen kann. Wie lange sein persönlicher Code gültig ist, stellst du im Versandschritt der Kampagne ein.
+Die Gutschein-Engine erzeugt für jeden Empfänger einen persönlichen Code. Zwei Einstellungen greifen ineinander:
 
-Öffne **System → Konfiguration** und wähle **Gutschein-Engine**.
+| Wo | Was du festlegst |
+| --- | --- |
+| [Gutscheinvorlage](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) | Rabatt und Einschränkungen |
+| Kampagnenschritt, etwa im Geburtstags-Flow | Wie lange der Code gilt |
 
-Wähle eine Vorlage, die dein Gutscheinsystem unterstützt, und prüfe Rabatt, Einschränkungen und Gültigkeit. Erzeugte Codes findest du unter **Inhalte → Gutscheine → Generierte**.
+## Vorlage wählen
+
+1. Öffne **System → Konfiguration** und wähle **Gutschein-Engine**.
+2. Wähle eine Vorlage, die dein Gutscheinsystem unterstützt. Prüfe Rabatt, Einschränkungen und Gültigkeit.
+3. Ausgestellte Codes findest du unter **Inhalte → Gutscheine → Generierte**.
 
 ## Gutscheinbedingungen beschreiben
 
-Öffne die Vorlage unter **Inhalte → Gutscheine → Vorlagen**. Gilt dein Geburtstagsangebot nur für Kaffeebohnen, wähle die passenden Artikel aus und trage unter **Beschreibung** „Nur für Kaffeebohnen gültig“ ein. Hat deine Vorlage für jede Sprache ein eigenes Beschreibungsfeld, fülle es für alle Sprachen aus, in denen du E-Mails verschickst.
+1. Öffne die Vorlage unter **Inhalte → Gutscheine → Vorlagen**.
+2. Gilt das Angebot nur für Kaffeebohnen, wähle diese Artikel aus und trage unter **Beschreibung** „Nur für Kaffeebohnen gültig“ ein. Gibt es eine Beschreibung je Sprache, fülle jede Sprache aus, in der du verschickst.
 
-Jeder aus der Vorlage erzeugte Gutschein übernimmt die Beschreibung. Wie du die Beschreibung in der E-Mail anzeigst, steht unter [Gutschein läuft ab](/mailbeez/coupon_expire).
+Jeder aus der Vorlage erzeugte Code übernimmt diese Beschreibung. Wie du sie neben dem Code anzeigst, steht unter [Gutschein läuft ab](/mailbeez/coupon_expire).
 
 ## Persönlichen Gutschein testen
 
-Nutze eine Vorlage wie `template_birthday` für Rabatt und Einschränkungen. Lege die Gültigkeit im Kampagnenschritt fest, zum Beispiel 14 Tage ab Versand. Bei einer Simulation kann ein echter, einlösbarer Gutscheincode entstehen.
+1. Nutze eine Vorlage wie `template_birthday` und lege die Gültigkeit im Kampagnenschritt fest, zum Beispiel 14 Tage ab Versand.
+2. Starte eine Simulation und prüfe Wert und Ablaufdatum mit deiner Testadresse.
 
-Prüfe mit deiner Testadresse den Wert und das Ablaufdatum. Sind bereits viele Codes vergeben, erleichtern längere Codes die Erzeugung eines eindeutigen Gutscheins.
+## Gut zu wissen
+
+- Eine Simulation kann einen echten, einlösbaren Code erzeugen.
+- Sind in deinem Shop schon viele Codes vergeben, erleichtert eine größere Codelänge die Erzeugung eines eindeutigen Codes.

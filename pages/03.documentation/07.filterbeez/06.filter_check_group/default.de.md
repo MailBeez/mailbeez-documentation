@@ -73,3 +73,5 @@ Wähle ein Privat- und ein Großhandelskonto mit ähnlichen Bestellungen. Von di
 [/doc-steps]
 
 Dein Shop muss Kundengruppen bereitstellen.
+
+Übe das in der Academy: [Kundengruppen für ein Mailing auswählen](https://academy.mailbeez.com/de/courses/select-customer-groups).

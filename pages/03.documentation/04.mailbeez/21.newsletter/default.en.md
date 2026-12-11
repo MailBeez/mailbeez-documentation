@@ -53,23 +53,30 @@ metadata:
 #  last_modified: true
 ---
 
-A newsletter reaches your customers and subscribers on a date you choose. In the Newsletter module, select an audience you have permission to email. Send a test email before scheduling.
+A newsletter goes to an audience you choose, on a date you choose. You need the Newsletter module.
 
 [doc-example]
-Your spring collection launches on Friday. You can write the invitation today and have MailBeez send it when the collection opens. You’ll need the Newsletter module and an audience you have permission to email. Before scheduling, send yourself a test and follow the collection link from your inbox.
+Your spring collection launches on Friday. Write the invitation today and let MailBeez send it when the collection opens.
 [/doc-example]
 
 ## Prepare a newsletter
 
 1. Open **Campaigns → Newsletter → New Newsletter**.
-2. In **Audience**, choose the recipients. In **Template**, choose a starting layout. If you started with an audience or a template, the wizard can skip that step.
-3. In **Details**, review the sending time and optional coupon. Continue to **Confirmation** and open the email for editing.
-4. Check the sender, subject, links and content. Review the recipients and schedule before activating the mailing.
+2. In **Audience**, choose the recipients. Pick an audience you have permission to email.
+3. In **Template**, choose a starting layout. If you started from an audience or a template, the wizard skips that step.
+4. In **Details**, check the sending time and the optional coupon. Continue to **Confirmation** and open the email for editing.
+5. Send yourself a test. Check the sender, subject, links and content.
+6. Check the recipients and schedule, then activate the mailing.
 
-For a scheduled newsletter, check the sending day in the [Calendar](/calendar). After the send, look up that mailing under [Reports → MailBeez → Flows & newsletters](/mailbeez-results/flows-newsletters).
+## After scheduling
 
-For a mailing that starts with a prospect list, follow [Plan a newsletter for Friday](/tutorials-and-recipes/plan-a-newsletter).
+- Check the sending day in the [Calendar](/calendar).
+- After the send, find the results under [Reports → MailBeez → Flows & newsletters](/mailbeez-results/flows-newsletters).
 
-## Coupon settings
+## Coupons
 
-Select a coupon template to have MailBeez automatically generate a personalized coupon for each recipient.
+Select a coupon template to give each recipient their own personal coupon.
+
+For a full walkthrough with a prospect list, follow [Plan a newsletter for Friday](/tutorials-and-recipes/plan-a-newsletter).
+
+Practice this in the Academy: [Plan a seasonal newsletter](https://academy.mailbeez.com/en/courses/send-a-seasonal-newsletter).

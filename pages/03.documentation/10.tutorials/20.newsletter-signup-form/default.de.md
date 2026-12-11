@@ -21,7 +21,10 @@ Mit der Newsletter-API kannst du ein eigenes Anmeldeformular in deine Website ei
 
 Möchtest du das fertige Formular verwenden, folge der Anleitung [Anmeldeformular einbinden](/contacts/signup-confirmation#anmeldeformular).
 
-Das [Formularbeispiel](#formular-in-die-seite-ein) setzt Newsletter Profi ab Version 3.72 mit der öffentlichen Newsletter-API voraus. Um es einzubauen, brauchst du Zugriff auf das HTML und JavaScript der Anmeldeseite.
+**Voraussetzungen:**
+
+- Newsletter Profi ab Version 3.72 mit der öffentlichen Newsletter-API
+- Zugriff auf HTML und JavaScript der Anmeldeseite
 
 [doc-example]
 Deine Rösterei verschickt einen monatlichen Newsletter über neue Kaffees und Brühtipps. Auf einer eigenen Seite können Besucher die Themen auswählen, über die sie lesen möchten.
@@ -31,8 +34,10 @@ Deine Rösterei verschickt einen monatlichen Newsletter über neue Kaffees und B
 
 ## Themen und Bestätigungsmail vorbereiten
 
-1. Öffne **Kontakte → Themen**. Suche die beiden Themen, die du im Formular anbietest, oder lege sie an. Notiere ihre IDs. Im Beispiel steht `1,3` für neue Kaffees und Brühtipps. Ersetze die Zahlen durch deine IDs. Verschickst du einen Newsletter ohne Themenauswahl, lasse das Feld `topic_ids` weg.
-2. Öffne **Kontakte → Anmeldung** und prüfe die Bestätigungsmail für Interessenten und Kunden. An der E-Mail-Adresse erkennt MailBeez, welcher Ablauf passt. Frage im Formular nur nach der Adresse und der Einwilligung. Nach der Bestätigung können Interessenten auf der Standardseite ihren Namen ergänzen. Bei Kunden gelten die Angaben im Shopkonto.
+1. Öffne **Kontakte → Themen**. Suche die Themen, die du im Formular anbietest, oder lege sie an, und notiere ihre IDs.
+   Im Beispiel steht `1,3` für neue Kaffees und Brühtipps. Ohne Themen lässt du das Feld `topic_ids` weg.
+2. Öffne **Kontakte → Anmeldung** und prüfe die Bestätigungsmail für Interessenten und Kunden.
+   MailBeez erkennt den Ablauf an der E-Mail-Adresse, daher fragt das Formular nur nach Adresse und Einwilligung. Nach der Bestätigung können Interessenten ihren Namen ergänzen; bei Kunden gelten die Angaben im Shopkonto.
 
 <span id="erstellen-eines-anmeldeformulares"></span>
 
@@ -65,7 +70,7 @@ In einem mehrsprachigen Shop kannst du ein verstecktes Feld mit dem Namen `lng_i
 
 ## Anmeldung an MailBeez senden
 
-Speichere den folgenden Code in der Datei `newsletter-signup.js`. Der Pfad im `src`-Attribut des Script-Tags muss auf diese Datei zeigen. Er überträgt die Formularfelder und liest die JSON-Antwort von MailBeez. Während die Anfrage läuft, bleibt die Schaltfläche gesperrt.
+Speichere den folgenden Code in der Datei `newsletter-signup.js`. Der Pfad im `src`-Attribut des Script-Tags muss auf diese Datei zeigen. Der Code überträgt die Formularfelder und liest die JSON-Antwort von MailBeez. Während die Anfrage läuft, bleibt die Schaltfläche gesperrt.
 
 [codesh lang="javascript" title="newsletter-signup.js" wrap="true"]
 const form = document.getElementById("newsletter-signup");
@@ -115,4 +120,11 @@ form.addEventListener("submit", async (event) => {
 2. Wiederhole den Test mit einem Kundenkonto ohne Newsletter-Abo. Prüfe die Bestätigungsmail für Kunden und die Anmeldung unter **Kontakte → Kunden**.
 3. Gib die bereits bestätigte Adresse erneut ein. Das Formular sollte das bestehende Abo melden. Lässt du das Häkchen für die Einwilligung weg oder gibst du eine unvollständige E-Mail-Adresse ein, sollte der Browser dich zur Korrektur auffordern.
 
-Meldet das Formular einen Fehler beim Senden, öffne in den Entwicklerwerkzeugen des Browsers **Netzwerk** und schicke das Formular erneut ab. Suche die POST-Anfrage an `newsletter/add/`. Erhältst du eine Shopseite oder den Status 404, prüfe die Adresse in `action`. Bei HTTP 429 hast du ein Anfragelimit erreicht. Warte, bevor du es erneut versuchst.
+## Wenn das Formular einen Fehler meldet
+
+Öffne in den Entwicklerwerkzeugen des Browsers **Netzwerk**, schicke das Formular erneut ab und suche die POST-Anfrage an `newsletter/add/`.
+
+| Antwort | Ursache |
+| --- | --- |
+| Eine Shopseite oder 404 | Die Adresse in `action` stimmt nicht. |
+| 429 | Zu viele Anfragen. Warte, bevor du es erneut versuchst. |

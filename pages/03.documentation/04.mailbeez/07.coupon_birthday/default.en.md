@@ -47,10 +47,10 @@ metadata:
     author: admin
 ---
 
-MailBeez sends birthday greetings using the date of birth in the customer profile. Choose the birthday itself or send the greeting a few days early, with an optional discount. Order frequency does not affect eligibility. MailBeez checks who has already received a greeting that year.
+MailBeez sends a birthday greeting using the date of birth in the customer profile, on the day or a few days early. Each customer gets one greeting a year, however often they order.
 
 [doc-example]
-You run a chocolate shop and would like to wish your customers a happy birthday. MailBeez can send the greeting automatically. If you’d like to offer a discount on truffles, include a [personal coupon](/tutorials/creating-template-coupons#personalized-coupons). Send the greeting a few days early if you want customers to have time to order for their celebration.
+Your chocolate shop sends birthday wishes three days early with a [personal coupon](/tutorials/creating-template-coupons#personalized-coupons) for truffles, so customers can still order for their party.
 [/doc-example]
 
 To help customers plan a party, use a [Custom Flow to reach them 30 days before their birthday](/mailbeez/custom-flows#30-days-before-a-birthday).
@@ -63,17 +63,17 @@ Open **Campaigns → Automations → MailBeez Flows → Send birthday wishes**, 
 [doc-step]
 **Choose when to send the greeting**
 
-Set **Send before the birthday** to 0 for a greeting on the day or 3 for an early greeting. With **Allow belated greetings**, choose whether a missed run may still send birthday wishes afterwards.
+Set **Send before the birthday** to 0 for a greeting on the day or 3 for an early greeting. With **Allow belated greetings**, choose whether a missed run may still send birthday wishes afterward.
 [/doc-step]
 [doc-step]
 **Set the birthday discount**
 
-Your shop needs coupon support. Choose the template for the discount on truffles under **Coupon Template** and set **Coupon validity**. Fourteen days means fourteen days from sending, even for an early greeting. Include the actual expiry date so the customer knows when to order.
+If your shop supports coupons, choose a template under **Coupon Template** and set **Coupon validity**. The validity counts from sending, even for an early greeting. Show the expiry date in the email.
 [/doc-step]
 [doc-step]
 **Read the greeting with a birthday in mind**
 
-Preview the email with a suitable test profile. If the wording says “Today is your birthday”, use a same-day window. For an early email, try “A birthday discount on your favourite truffles”. Check the code and its terms under [Coupons](/content/coupons).
+Preview the email with a suitable test profile. Match the wording to the timing: “Today is your birthday” only fits a same-day greeting. Check the code and its terms under [Coupons](/content/coupons).
 [/doc-step]
 [/doc-steps]
 
@@ -82,3 +82,5 @@ To celebrate the date a customer joined your shop, use [Celebrate customer anniv
 ## Coupon settings
 
 Leave the coupon selection empty to send birthday wishes on their own. With a coupon selected, check that both the greeting and the offer appear in the birthday email preview.
+
+Practice this in the Academy: [Send birthday wishes at the right time](https://academy.mailbeez.com/en/courses/send-birthday-wishes).

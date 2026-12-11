@@ -8,7 +8,7 @@ taxonomy:
     category: [docs]
 ---
 
-A prospect is someone whose email address you know who doesn’t yet have an account in your shop. For example, someone might subscribe to hear about new products before deciding to buy.
+A prospect is someone whose email address you have but who doesn’t have an account in your shop yet. For example, someone might subscribe to hear about new products before deciding to buy.
 
 ## Add prospects
 
@@ -20,4 +20,6 @@ You can find a prospect by name, email address or prospect ID and narrow the res
 
 ## When a prospect opens a shop account
 
-When a prospect opens an account using the same email address, MailBeez automatically recognises the change from prospect to customer. You can find the account under [Customers](/contacts/customers), even before the customer places a first order.
+When a prospect opens an account using the same email address, MailBeez automatically recognizes the change from prospect to customer. You can find the account under [Customers](/contacts/customers), even before the customer places a first order.
+
+Practice this in the Academy: [Check the topic and confirmation before importing](https://academy.mailbeez.com/en/courses/import-contacts-into-a-topic/prepare-import).

@@ -64,9 +64,12 @@ Ein Kunde wartet auf ein Ersatzventil für seine Kaffeemaschine. Dein Lieferant 
 [doc-step]
 **Festlegen, wer den Rückstand kennzeichnet**
 
-Wähle unter **Benachrichtigen bei** den Status, mit dem dein Shop Bestellungen im Rückstand kennzeichnet. Setzt dein Team den Rückstandsstatus von Hand, lasse **Automatisch prüfen** leer.
+Wähle unter **Benachrichtigen bei** deinen Rückstandsstatus. Lege dann fest, wer ihn setzt:
 
-Für die automatische Prüfung wählst du die zu prüfenden Bestellstatus und unter **Bei Rückstand setzen** den Rückstandsstatus aus. Wähle denselben Rückstandsstatus auch unter **Benachrichtigen bei**.
+| Wer setzt den Status | Einstellungen |
+| --- | --- |
+| Dein Team, von Hand | Lass **Automatisch prüfen** leer. |
+| MailBeez | Wähle unter **Automatisch prüfen** die zu prüfenden Status. Wähle den Rückstandsstatus unter **Bei Rückstand setzen** und auch unter **Benachrichtigen bei**. |
 [/doc-step]
 [doc-step]
 **Zeitpunkte für Nachrichten wählen**

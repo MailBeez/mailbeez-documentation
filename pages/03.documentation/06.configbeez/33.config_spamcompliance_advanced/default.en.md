@@ -31,4 +31,6 @@ A customer wants to keep the newsletter and stop review requests. Check whether 
 
 Try opting a test address out of one module and check which other messages the address can still receive.
 
-Use the invitation email itself for the test. The wording beside its unsubscribe link is what tells the recipient whether they are stopping one type of message or all mail.
+Use the invitation email itself for the test. The wording beside its unsubscribe link tells the recipient whether they are stopping one type of message or all email.
+
+Practice this in the Academy: [What did this customer unsubscribe from?](https://academy.mailbeez.com/en/courses/understand-unsubscribe-scope).

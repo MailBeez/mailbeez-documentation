@@ -56,7 +56,7 @@ Open **System → Extensions → External services** and select **Import reviews
 [doc-step]
 **Enter the public feed address**
 
-Paste the complete public RSS feed URL into **Trustpilot RSS feed URL**. Use the address of the feed itself. A profile page and the link customers follow to write a review serve different purposes.
+Paste the complete public RSS feed URL into **Trustpilot RSS feed URL**. Use the address of the feed itself. Your profile page and the review form have their own addresses.
 [/doc-step]
 
 [doc-step]
@@ -67,4 +67,4 @@ Choose **Test feed** and look for a recent review from your shop’s profile. Se
 
 [/doc-steps]
 
-If the customer has yet to write a review, the [Trustpilot invitation flow](/mailbeez/trustpilot_advanced) can start that process.
+To ask a customer for a new review, use the [Trustpilot invitation flow](/mailbeez/trustpilot_advanced).

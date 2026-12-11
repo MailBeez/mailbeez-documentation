@@ -24,18 +24,16 @@ Your shop has a new logo. Your birthday greeting and review invitation use the s
 
 ## Use one main template or several
 
-Assign a separate main template to emails that need their own design.
+Give an email its own main template when it needs a different design, such as a newsletter with its own colors.
 
-[doc-example]
-Your newsletter has its own colour palette, so you give it a second main template. Changing that palette updates the newsletter while the birthday greeting and review invitation keep their existing design.
-[/doc-example]
-
-Open **Content → Main Templates**, create a template from the gallery and give it a descriptive name. In the email editor menu, choose the design for each message under **Main-Template**.
+1. Open **Content → Main Templates**.
+2. Create a template from the gallery and give it a clear name.
+3. In the email editor menu, choose the template for each email under **Main-Template**.
 
 ## Change shared styles
 
-Open the main template for editing. In the styling editor, adjust settings such as fonts, background colours or button colours. Emails that use this main template inherit its shared styles. A button that takes its colours from the main template picks up the new colours. If you chose a custom colour for a button in the email editor, that button keeps its colour.
+Open the main template and change fonts, background or button colors in the styling editor. Every email that uses the template picks up the change. A button with its own color from the email editor keeps that color.
 
 ## Preview the email
 
-After changing a main template, preview an email that uses it. On a phone, check that the logo, the start of the message and the button are easy to see. If the template serves both short greetings and newsletters, preview one of each.
+After a change, preview an email that uses the template on a phone. Check the logo, the start of the message and the button. If the template is used for both greetings and newsletters, preview one of each.

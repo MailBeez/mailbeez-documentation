@@ -51,7 +51,7 @@ Open **System → Extensions → Add-ons → Customer data and content** and sel
 [doc-step]
 **Select enough detail for the reader**
 
-Set **Reviews per email** and **Minimum rating**. With **Minimum comment length (characters)** you can leave out one-word ratings when the email needs a comment buyers can actually read.
+Set **Reviews per email** and **Minimum rating**. With **Minimum comment length (characters)** you can leave out one-word ratings if you want to show reviews with real comments.
 [/doc-step]
 
 [doc-step]

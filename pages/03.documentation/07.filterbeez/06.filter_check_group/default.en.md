@@ -55,7 +55,7 @@ Open **System → Extensions → Add-ons → Filters** and select **Choose which
 [doc-step]
 **Assign groups to the module**
 
-Open **Assign groups**, find the refill flow and select the retail group. Review the selection when you install another flow. With no allowed groups for a module, customers with a matching account are excluded from that module.
+Open **Assign groups**, find the refill flow and select the retail group. Review the selection when you install another flow. If you allow no group for a module, the filter excludes everyone with a customer account from it.
 [/doc-step]
 
 [doc-step]
@@ -67,3 +67,5 @@ Choose a retail and a wholesale account with otherwise similar orders. Only the 
 [/doc-steps]
 
 The shop must provide customer groups.
+
+Practice this in the Academy: [Choose customer groups for a mailing](https://academy.mailbeez.com/en/courses/select-customer-groups).

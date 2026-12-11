@@ -21,42 +21,29 @@ Your roastery is introducing a decaf espresso. You want to tell subscribers whos
 > How many newsletter subscribers placed their last order at least 60 days
 > ago? Show me the count and the criteria you used.
 
-The audience preview counts matching contacts. You can change the cutoff to
-90 days and compare the two results. Individual email addresses stay out of
-the preview. Ask the assistant to save the selection as an audience once
-an administrator approves it. You can also use an existing audience from
-[Lists and Segments](/contacts/lists-segments).
+The assistant shows a count, without individual addresses. You can change the cutoff to 90 days and compare. Once an administrator approves, the assistant can save the selection as an audience. You can also use an existing audience from [Lists and Segments](/contacts/lists-segments).
 
 > Draft an email about our new decaf espresso for that audience. Use the
 > Coffee Club campaign. Show me the subject line and the preview text
 > customers will see in their inbox.
 
-Here, Coffee Club is a campaign you’ve already created in MailBeez.
-The assistant saves an inactive newsletter. In **Campaigns → Newsletter**,
-you can open the preview and read the subject line, preview text and message
-together. Creating the draft won’t send an email.
-[Prepare a newsletter](/mailbeez/newsletter)
+The assistant saves an inactive newsletter in your existing Coffee Club campaign. No email is sent. Check subject, preview text and message in **Campaigns → Newsletter**. See [Prepare a newsletter](/mailbeez/newsletter).
 
 ## What could you ask?
 
 - **“Which three Flows had the highest click rate in the last 30 days?”**<br>
-  Ask for the number of emails sent alongside each rate so you can tell
-  whether a result comes from 20 emails or 2,000.
-  [Flows & newsletters](/mailbeez-results/flows-newsletters)
+  Ask for the number of emails sent too, so you can tell whether a rate comes from 20 emails or 2,000. See [Flows & newsletters](/mailbeez-results/flows-newsletters).
 - **“Could a first-time shopper with a saved cart get two reminders?”**<br>
-  If your cart reminder and first-order invitation are both active, the
-  assistant can flag settings that could put the same shopper in both
-  Flows. You can then review the rules that decide who receives each email.
-  [Cart reminder](/mailbeez/abandoned_cart_advanced)
+  The assistant can flag settings that put the same shopper in both the [cart reminder](/mailbeez/abandoned_cart_advanced) and the first-order invitation.
 
 ## Who controls access?
 
-Under **System → Configuration → AI Access (MCP) → AI connections**,
-you’ll choose permissions for each connected workspace. Analytics access
-is enough to compare click rates. The audience preview and newsletter
-draft require permission to create drafts.
+Set permissions per connected workspace under **System → Configuration → AI Access (MCP) → AI connections**.
 
-To save a new audience or activate a newsletter through the assistant,
-the connection also needs permission to apply changes. A MailBeez
-administrator must approve the exact version being applied. You can
-revoke access at any time by disabling the connection.
+| To let the assistant… | It needs |
+| --- | --- |
+| Compare click rates | Analytics access |
+| Preview an audience or draft a newsletter | Permission to create drafts |
+| Save an audience or activate a newsletter | Permission to apply changes, plus an administrator’s approval of the exact version |
+
+Disable the connection to revoke access at any time.

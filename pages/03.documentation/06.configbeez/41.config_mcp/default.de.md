@@ -21,44 +21,29 @@ Deine Rösterei nimmt einen entkoffeinierten Espresso ins Sortiment. Du möchtes
 > Bei wie vielen Newsletter-Abonnenten liegt die letzte Bestellung
 > mindestens 60 Tage zurück? Zeige mir die Anzahl und die Auswahlkriterien.
 
-Die Vorschau zählt die passenden Kontakte. Du kannst die Frist auf 90 Tage
-ändern und beide Ergebnisse vergleichen. Die einzelnen Adressen bleiben
-in der Vorschau verborgen. Nach Freigabe durch einen Administrator kann
-der Assistent die Auswahl als Zielgruppe speichern. Eine vorhandene
-Zielgruppe findest du unter [Listen und Segmente](/contacts/lists-segments).
+Der Assistent zeigt eine Anzahl, ohne einzelne Adressen. Du kannst die Frist auf 90 Tage ändern und vergleichen. Nach Freigabe durch einen Administrator kann er die Auswahl als Zielgruppe speichern. Du kannst auch eine vorhandene Zielgruppe aus [Listen und Segmente](/contacts/lists-segments) verwenden.
 
 > Entwirf für diese Zielgruppe einen Newsletter über unseren neuen
 > entkoffeinierten Espresso. Verwende die Kampagne „Kaffeeclub“. Zeige mir
 > den Betreff und den Vorschautext für den Posteingang.
 
-„Kaffeeclub“ ist in diesem Beispiel eine Kampagne, die du bereits in
-MailBeez angelegt hast. Der Assistent speichert den Newsletter als
-inaktiven Entwurf. Unter **Kampagnen → Newsletter** kannst du die
-Vorschau öffnen und prüfen, ob
-Betreff, Vorschautext und Nachricht zusammenpassen. Beim Anlegen wird
-keine E-Mail verschickt. [Newsletter vorbereiten](/mailbeez/newsletter)
+Der Assistent speichert einen inaktiven Newsletter in deiner bestehenden Kampagne „Kaffeeclub“. Es wird keine E-Mail verschickt. Prüfe Betreff, Vorschautext und Nachricht unter **Kampagnen → Newsletter**. Siehe [Newsletter vorbereiten](/mailbeez/newsletter).
 
 ## Was kannst du fragen?
 
 - **„Welche drei Flows hatten in den letzten 30 Tagen die höchste Klickrate?“**<br>
-  Lasse dir zu jeder Klickrate auch die Anzahl der versendeten E-Mails
-  zeigen. So siehst du, ob eine Rate auf 20 oder auf 2.000 E-Mails beruht.
-  [Flows & Newsletter](/mailbeez-results/flows-newsletters)
+  Lass dir auch die Zahl der versendeten E-Mails zeigen. So siehst du, ob eine Rate auf 20 oder 2.000 E-Mails beruht. Siehe [Flows & Newsletter](/mailbeez-results/flows-newsletters).
 - **„Kann ein Neukunde mit gefülltem Warenkorb zwei Erinnerungen bekommen?“**<br>
-  Sind die Warenkorberinnerung und die Einladung zum ersten Kauf aktiv,
-  kann der Assistent dir zeigen, ob die Einstellungen beider Flows auf
-  dieselben Kunden zutreffen könnten. Damit weißt du, welche Auswahlregeln
-  du prüfen solltest. [Warenkorberinnerung](/mailbeez/abandoned_cart_advanced)
+  Der Assistent kann Einstellungen zeigen, durch die derselbe Kunde sowohl die [Warenkorberinnerung](/mailbeez/abandoned_cart_advanced) als auch die Einladung zum ersten Kauf bekommt.
 
 ## Wer legt die Berechtigungen fest?
 
-Unter **System → Konfiguration → KI-Zugriff (MCP) → KI-Verbindungen**
-legst du die Berechtigungen je Arbeitsbereich fest. Für den Vergleich der
-Klickraten genügt der Zugriff auf Auswertungen. Für die Zielgruppenvorschau
-und den Newsletter-Entwurf braucht die Verbindung die Berechtigung für
-Entwürfe.
+Die Berechtigungen legst du je Arbeitsbereich unter **System → Konfiguration → KI-Zugriff (MCP) → KI-Verbindungen** fest.
 
-Soll der Assistent eine neue Zielgruppe speichern oder einen Newsletter
-aktivieren, braucht er zusätzlich die Berechtigung, Änderungen anzuwenden.
-Ein Administrator muss genau die vorliegende Version in MailBeez freigeben.
-Du kannst den Zugriff jederzeit entziehen, indem du die Verbindung deaktivierst.
+| Damit der Assistent… | braucht er |
+| --- | --- |
+| Klickraten vergleichen kann | Zugriff auf Auswertungen |
+| eine Zielgruppe in der Vorschau zeigen oder einen Newsletter entwerfen kann | die Berechtigung für Entwürfe |
+| eine Zielgruppe speichern oder einen Newsletter aktivieren kann | die Berechtigung, Änderungen anzuwenden, und die Freigabe genau dieser Version durch einen Administrator |
+
+Deaktiviere die Verbindung, um den Zugriff jederzeit zu entziehen.

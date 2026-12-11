@@ -61,3 +61,5 @@ Trage unter **Gesperrte E-Mail-Adressbestandteile** pro Zeile eine feste Zeichen
 So trifft `@test.example` auf `alex@test.example` und auch auf `alex@test.example.org` zu. `alex@shop.example` bleibt unberührt.
 
 Vergleiche vor dem Aktivieren gewünschte Treffer mit einer ähnlichen Adresse, die weiter E-Mails erhalten soll. Für die Sperre eines einzelnen Kunden helfen dir die [E-Mail-Sperren](/filterbeez/filter_check_block_all).
+
+Übe das in der Academy: [Testadressen vom E-Mail-Versand ausschließen](https://academy.mailbeez.com/de/courses/block-address-patterns).

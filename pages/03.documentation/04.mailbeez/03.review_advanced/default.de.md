@@ -74,7 +74,12 @@ Eine Handmühle lässt sich erst nach ein paar Tassen Espresso beurteilen. Eine 
 [doc-step]
 **Zeit zum Ausprobieren einplanen**
 
-Wähle unter **Bestell-Status** deinen Versandstatus. Plane unter **Wartezeit nach dem Statuswechsel** Zeit für die Lieferung und das Ausprobieren ein, zum Beispiel zehn Tage. Diese Frist gilt für alle passenden Bestellungen. Gib unter **Höchstalter des Statuswechsels** an, wie weit der Flow zurückschauen soll. Wähle dafür einen größeren Wert als für die Wartezeit.
+- **Bestell-Status**<br>
+  Dein Versandstatus.
+- **Wartezeit nach dem Statuswechsel**<br>
+  Zeit für Lieferung und Ausprobieren, zum Beispiel zehn Tage. Gilt für alle passenden Bestellungen.
+- **Höchstalter des Statuswechsels**<br>
+  Länger als die Wartezeit. Begrenzt, wie weit der Flow zurückschaut.
 [/doc-step]
 [doc-step]
 **Einladung und Erinnerungen festlegen**
@@ -90,14 +95,15 @@ Wähle unter **Anzahl der E-Mails** eine E-Mail, wenn du nur einmal einladen mö
 [/doc-step]
 [/doc-steps]
 
-## Die erste Einladung vorhersagen
+## Den Zeitpunkt prüfen
 
-[doc-example]
-Lea und Sam haben je eine Handmühle gekauft. Leas Bestellung hast du am 1. Juni auf **Versendet** gesetzt, Sams Bestellung am 4. Juni, jeweils am Vormittag. Der Flow wartet zehn Tage, schaut 30 Tage zurück und läuft jeden Nachmittag. Beide dürfen die Einladung erhalten. Keiner hat die Mühle schon bewertet oder eine Einladung bekommen. Welche Adresse erwartest du am 11. Juni? Wann ist die andere Einladung fällig?
-[/doc-example]
+Die Wartezeit zählt ab dem Statuswechsel. Bei zehn Tagen ist eine am 1. Juni versendete Bestellung am 11. Juni fällig, eine vom 4. Juni am 14. Juni.
 
-Zähle ab dem Wechsel auf **Versendet**. Leas Einladung ist am 11. Juni fällig, Sams am 14. Juni. Für den Test in deinem Shop nimm zwei Bestellungen, die vor zehn beziehungsweise sieben Tagen auf **Versendet** gesetzt wurden. Starte den Flow im [Simulationsmodus](/configbeez/config_simulation), sobald die zehn Tage für die erste Bestellung verstrichen sind. Suche die erste Adresse unter den ausgewählten Empfängern. Für die zweite fehlen noch drei Tage.
+Für einen Test heute nimm eine Bestellung, die vor zehn Tagen, und eine, die vor sieben Tagen auf **Versendet** gesetzt wurde. Starte den Flow im [Simulationsmodus](/configbeez/config_simulation). Nur der erste Käufer sollte erscheinen.
 
-Das Rezept [Bewertungseinladung planen](/kochbuch/optimierter-ablauf-bitte-um-bewertung) führt dich vom Versandstatus bis zum Formular. Wartet ein Käufer auf die E-Mail, prüfe den [geplanten Lauf](/quickstart/step-3-set-forget) und den [Versandeintrag](/sending-status).
+## Weiterführend
 
-Probiere die [Übung zum Versandzeitpunkt in der MailBeez Academy](https://academy.mailbeez.com/de/courses/ask-for-product-reviews/trace-invitation) aus. Wähle einen Shop und berechne, wann seine Käufer genug Zeit zum Ausprobieren hatten.
+- [Bewertungseinladung planen](/kochbuch/optimierter-ablauf-bitte-um-bewertung): vom Versandstatus bis zum Formular.
+- Wartet ein Käufer auf die E-Mail? Prüfe den [geplanten Lauf](/quickstart/step-3-set-forget) und den [Versandeintrag](/sending-status).
+
+Übe das in der Academy: [Zeit zum Ausprobieren einplanen](https://academy.mailbeez.com/de/courses/ask-for-product-reviews/trace-invitation).

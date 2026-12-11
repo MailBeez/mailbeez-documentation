@@ -38,10 +38,15 @@ taxonomy:
 
 ## Gekauften Geschenkgutschein versenden
 
-<span id="problem-1"></span><span id="lsung-1"></span><span id="anlegen-eines-produktes-geschenk-gutschein"></span><span id="erstellen-einer-dynamischen-empfngerliste-1"></span>Lege in deinem Shop einen Geschenkgutschein über 25 € als eigenen Artikel an.
+<span id="problem-1"></span><span id="lsung-1"></span><span id="anlegen-eines-produktes-geschenk-gutschein"></span><span id="erstellen-einer-dynamischen-empfngerliste-1"></span><span id="erstellen-der-geschenk-gutschein-email"></span>
 
-Wähle für die Empfängerliste die Kunden aus, die den Gutscheinartikel gekauft haben, und ordne der Gutscheinmail die Vorlage über 25 € zu. Prüfe, welche Bestellstatus deine Einrichtung berücksichtigt, bevor du eine Bestellung als bezahlt behandelst.
+1. Lege in deinem Shop einen Geschenkgutschein über 25 € als Artikel an.
+2. Erstelle eine Liste der Käufer dieses Artikels.
+3. Ordne der Gutscheinmail eine Vorlage über 25 € zu.
+4. Prüfe, welche Bestellstatus deine Einrichtung als bezahlt behandelt.
+5. Lege im Testshop eine bezahlte Gutscheinbestellung und eine gewöhnliche Bestellung an. Nur der Gutscheinkäufer sollte einen einlösbaren Code über 25 € erhalten.
 
-<span id="erstellen-der-geschenk-gutschein-email"></span>Teste eine bezahlte Gutscheinbestellung und eine Bestellung mit gewöhnlichen Artikeln. Nur der Käufer des Gutscheins soll einen einlösbaren Code über 25 € erhalten.
+## Gut zu wissen
 
-Prüfe eine Bestellmenge von zwei Stück, bevor du mehrere Gutscheine in einer Bestellung anbietest. Für einen anderen Nennwert verwendest du einen eigenen Artikel mit passender Vorlage.
+- Teste eine Bestellung mit zwei Gutscheinen, bevor du mehrere pro Bestellung zulässt.
+- Für einen anderen Wert verwendest du einen eigenen Artikel mit passender Vorlage.

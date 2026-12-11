@@ -60,7 +60,12 @@ Open **Campaigns → Automations → MailBeez Flows → Keep buyers informed abo
 [doc-step]
 **Decide who marks a backorder**
 
-Under **Notify orders with**, select the backorder status used for notifications. If your team assigns it by hand, leave **Check automatically** empty. For automatic checks, select the order statuses to inspect and choose **Set when backordered**. Include that status under **Notify orders with** too.
+Under **Notify orders with**, select your backorder status. Then choose who sets it:
+
+| Who sets the status | Settings |
+| --- | --- |
+| Your team, by hand | Leave **Check automatically** empty. |
+| MailBeez | Under **Check automatically**, select the statuses to inspect. Choose the backorder status under **Set when backordered** and also under **Notify orders with**. |
 [/doc-step]
 [doc-step]
 **Choose when to send news**

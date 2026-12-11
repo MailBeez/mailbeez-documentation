@@ -58,13 +58,3 @@ Wähle dein Shopsystem, um bei MailBeez Services ein Angebot für die Anbindung 
 [doc-link-card href="/de/grundlagen/installation/jtl-shop" title="JTL-Shop" icon="platforms/jtl-shop.svg" new-tab="false" /]
 [doc-link-card href="/de/grundlagen/installation/shopware" title="Shopware" icon="platforms/shopware.svg" new-tab="false" /]
 [/doc-grid]
-
-[doc-details title="Installationsanleitung als MailBeez-Partner teilen"]
-
-Kopiere die Adresse der passenden Anleitung und hänge `?a=DEIN_CODE` an. Ersetze `DEIN_CODE` durch deinen Partnercode.
-
-Für die deutsche Übersicht lautet der Link zum Beispiel `https://guide.mailbeez.com/de/grundlagen/installation?a=DEIN_CODE`. Enthält die Adresse bereits ein `?`, hänge `&a=DEIN_CODE` an. Ein Sprungziel mit `#` bleibt am Ende der Adresse.
-
-Öffnet dein Kunde den Link, merkt sich die Dokumentation den gültigen Code für diesen Browser-Tab und entfernt ihn aus der Adressleiste. Links zu weiteren Anleitungen und zu MailBeez-Downloads enthalten den Code auch nach einem Sprachwechsel. Kopiere zur Kontrolle einen Downloadlink aus der Anleitung und prüfe, ob seine Adresse `a=DEIN_CODE` enthält.
-
-[/doc-details]

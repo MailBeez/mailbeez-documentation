@@ -59,21 +59,11 @@ metadata:
 
 <span id="beispiel-kaffee-nachbeste"></span>
 
-MailBeez findet automatisch Kunden, die schon länger nicht mehr bei dir bestellt haben, und schickt ihnen eine personalisierte E-Mail. Du legst fest, wie lange MailBeez nach dem Versand der letzten Bestellung wartet und ob weitere Erinnerungen folgen. Bestellt ein Kunde wieder, enden die Erinnerungen zur vorherigen Bestellung.
+MailBeez schreibt Kunden an, die schon länger nicht bestellt haben. Du legst fest, wie lange MailBeez wartet und wie viele Erinnerungen folgen. Eine neue Bestellung beendet die Erinnerungen.
 
 [doc-example]
-Eine Stammkundin bestellt sonst alle zwei Monate Espressobohnen bei dir. Diesmal sind drei Monate vergangen. „Brauchst du wieder Kaffee?“ steht in der ersten E-Mail. Ein Link führt direkt zu den Bohnen. Bestellt sie weiterhin nicht, kann MailBeez ihr zwei Wochen später eine zweite E-Mail schicken, zum Beispiel mit einem [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine).
+Eine Stammkundin bestellt sonst alle zwei Monate Espressobohnen. Diesmal sind drei Monate vergangen. „Brauchst du wieder Kaffee?“ steht in der ersten E-Mail, mit einem Link direkt zu den Bohnen. Zwei Wochen später kann eine zweite E-Mail einen [Gutschein](/tutorials/erstellen-von-vorlagen-gutscheinen#personalisierte-gutscheine) enthalten.
 [/doc-example]
-
-<span id="wer-kommt-fuer-die-erste-"></span>
-
-## Wie weit soll der erste Lauf zurückblicken?
-
-Angenommen, du möchtest 90 Tage warten. Die Frist beginnt, sobald die letzte Bestellung den von dir gewählten Versandstatus erreicht.
-
-Wenn du den Flow einschaltest, liegt dieser Statuswechsel bei manchen Kunden schon mehr als 90 Tage zurück. Blickt MailBeez 120 Tage zurück, berücksichtigt der erste Lauf auch Kunden, deren erste Erinnerung schon bis zu 30 Tage überfällig ist. Möchtest du anfangs weniger Kunden anschreiben, wähle zum Beispiel 100 Tage. Dann holst du nur die Erinnerungen der letzten zehn Tage nach.
-
-Danach wandert das Zeitfenster bei jedem Lauf mit. Weitere Kunden kommen für die erste E-Mail infrage, sobald die 90 Tage verstrichen sind. MailBeez merkt sich, wer die erste Erinnerung zu einer Bestellung schon bekommen hat. Auch wenn die Bestellung morgen noch ins Zeitfenster fällt, verschickt MailBeez die erste Erinnerung nur einmal.
 
 ## Flow einrichten
 
@@ -83,38 +73,61 @@ Danach wandert das Zeitfenster bei jedem Lauf mit. Weitere Kunden kommen für di
 [doc-step]
 **Bestellungen und Zeitraum auswählen**
 
-Wähle unter **Bestell-Status** den Status, den dein Shop beim Versand vergibt. Du kannst auch mehrere auswählen. Trage für das Kaffeebeispiel unter **Alter der letzten Bestellung (Status)** 90 Tage und unter **Höchst-Alter der Bestellung** 120 Tage ein.
+- **Bestell-Status**<br>
+  Der Status, den dein Shop beim Versand vergibt. Du kannst mehrere auswählen.
+- **Alter der letzten Bestellung (Status)**<br>
+  Wie lange MailBeez wartet, zum Beispiel 90 Tage.
+- **Höchst-Alter der Bestellung**<br>
+  Wie weit der erste Lauf zurückblickt, zum Beispiel 120 Tage. Siehe [unten](#wer-kommt-fuer-die-erste-).
 [/doc-step]
 [doc-step]
-**Anzahl und Abstand der E-Mails festlegen**
+**Anzahl der E-Mails festlegen**
 
-Unter **Prozess-Ablauf - Anzahl an Aktivierungsversuchen (1-Loop)** stehen **1 Schritt**, **2 Schritten**, **3 Schritten** und **Loop** zur Wahl.
+Wähle unter **Prozess-Ablauf - Anzahl an Aktivierungsversuchen (1-Loop)** den Ablauf.
 
-Wähle für den Kaffeeshop die Option **2 Schritten** und trage unter **Verzögerung der Zweiten Aktivierung** 14 Tage ein. Die zwei Wochen beginnen mit dem Versand der ersten E-Mail. Bestellt der Kunde wieder, entfallen die weiteren Erinnerungen zur früheren Bestellung.
+| Option | Was passiert |
+| --- | --- |
+| **1 Schritt** | Eine E-Mail |
+| **2 Schritte** | Eine zweite E-Mail nach **Verzögerung der Zweiten Aktivierung**, gezählt ab der ersten E-Mail |
+| **3 Schritte** | Eine dritte E-Mail nach **Verzögerung der Dritten Aktivierung**, gezählt ab der zweiten |
+| **Loop** | Drei E-Mails, danach eine wiederkehrende Erinnerung. **Verzögerung vor Start und Periode der Schleife** legt Wartezeit und Abstand fest. |
 
-Bei **3 Schritten** oder **Loop** legst du unter **Verzögerung der Dritten Aktivierung** fest, wie viele Tage nach der zweiten E-Mail die dritte folgt. Mit **Loop** kommt nach den ersten drei E-Mails eine wiederkehrende Erinnerung hinzu. **Verzögerung vor Start und Periode der Schleife** bestimmt sowohl die Wartezeit nach der dritten E-Mail als auch den Abstand zwischen den Wiederholungen.
+Für das Kaffeebeispiel wählst du **2 Schritte** mit 14 Tagen Verzögerung.
 [/doc-step]
 [doc-step]
-**E-Mails schreiben und Gutschein auswählen**
+**E-Mails schreiben**
 
-Setze in der ersten E-Mail einen Link zu den Kaffeebohnen. Möchtest du in der zweiten E-Mail einen Gutschein anbieten, wähle unter **Gutschein Vorlage - Zweite Aktivierung** eine Vorlage und lege die Gültigkeit fest.
+Verlinke in der ersten E-Mail direkt die Bohnen. Für einen Gutschein in der zweiten wähle eine Vorlage unter **Gutschein Vorlage - Zweite Aktivierung**.
 
-Mit **Live Content** im E-Mail-Editor kannst du im selben Text unterschiedliche Produkte zeigen. Bietet dein Shop eine Produktquelle auf Basis früherer Käufe, kannst du darüber passende Bohnen empfehlen. MailBeez stellt die Auswahl beim Versand für jeden Empfänger zusammen.
+Mit **Live Content** im Editor zeigst du jedem Kunden passende Produkte. MailBeez wählt sie beim Versand aus.
 [/doc-step]
 [/doc-steps]
 
 <span id="den-ersten-lauf-pruefen"></span>
 
-Prüfe vor dem Einschalten den [ersten Lauf](/quickstart/step-3-set-forget#den-ersten-lauf-pruefen) oder [teste die Rückgewinnung mit zwei Bestellungen](/tutorials-und-rezepte/rueckgewinnung-testen). Verschickst du auch Warenkorberinnerungen, kannst du die Rückgewinnung mit **Auf leeren Warenkorb prüfen?** auf Kunden mit leerem Warenkorb beschränken.
+Bevor du den Flow einschaltest, prüfe den [ersten Lauf](/quickstart/step-3-set-forget#den-ersten-lauf-pruefen) oder [teste ihn mit zwei Bestellungen](/tutorials-und-rezepte/rueckgewinnung-testen).
 
-Prüfe bei Gastbestellungen die Folge-E-Mail separat. MailBeez braucht für den Versand der zweiten Nachricht ein passendes Kundenkonto.
+<span id="wer-kommt-fuer-die-erste-"></span>
 
-## Wann sich ein eigener Flow lohnt
+## Wie weit der erste Lauf zurückblickt
 
-Eine Kundin hat letzte Woche Bohnen bestellt. Trotzdem braucht sie vielleicht einen neuen Wasserfilter für die Maschine, die sie vor sechs Monaten gekauft hat.
+Beim Einschalten sind manche Kunden schon überfällig. Der Rückblick bestimmt, wie viele davon der erste Lauf erfasst.
 
-Für diese Erinnerung zählt der **Kauf der Maschine**. Unter [Eigene Flows](/mailbeez/eigene-flows) findest du Rezepte für Ersatzteile, Nachbestellungen und E-Mails, die Kunden den Einstieg mit ihrem neuen Produkt erleichtern.
+| Wartezeit | Rückblick | Der erste Lauf erfasst |
+| --- | --- | --- |
+| 90 Tage | 120 Tage | Kunden, die bis zu 30 Tage überfällig sind |
+| 90 Tage | 100 Tage | Kunden, die bis zu 10 Tage überfällig sind |
+
+Danach kommen Kunden bei jedem Lauf hinzu, sobald sie 90 Tage erreichen. Niemand erhält dieselbe Erinnerung zur selben Bestellung zweimal.
+
+Übe das in der Academy: [Mit einem fertigen Flow Kunden zurückgewinnen](https://academy.mailbeez.com/de/courses/first-winback).
+
+## Gut zu wissen
+
+- Verschickst du auch Warenkorberinnerungen, beschränkt **Auf leeren Warenkorb prüfen?** die Rückgewinnung auf Kunden mit leerem Warenkorb.
+- Folge-E-Mails brauchen ein Kundenkonto. Teste sie separat, wenn du Gastbestellungen annimmst.
+- Für eine Erinnerung zu einem bestimmten Produkt, etwa einem Wasserfilter sechs Monate nach dem Maschinenkauf, verwende einen [eigenen Flow](/mailbeez/eigene-flows).
 
 ## Gutschein einrichten
 
-Öffne die Vorschau beider Erinnerungen aus dem Beispiel. Die erste sollte direkt zu den Bohnen führen. In der zweiten sollte der Käufer seinen Code und die Einlösefrist sehen. Hast du keine Gutscheinvorlage gewählt, lade im Text zum nächsten Besuch ein, ohne einen Rabatt zu versprechen.
+Wähle für jede Erinnerung einen eigenen Gutschein und prüfe jeden Schritt in der Vorschau. Ohne Gutscheinvorlage lädt die E-Mail zum nächsten Besuch ein, ohne einen Rabatt zu versprechen.

@@ -9,25 +9,40 @@ taxonomy:
     category: [docs]
 ---
 
-Mit einem eigenen Flow legst du Zielgruppe, Auslöser und Ablauf selbst fest. Über Filter kannst du etwa Käufer eines bestimmten Produkts auswählen und Kunden ausschließen, die ein passendes Zubehör bereits bestellt haben.
+Mit einem eigenen Flow legst du Zielgruppe, Auslöser und Ablauf selbst fest. Über Filter wählst du etwa Käufer eines bestimmten Produkts aus und schließt Kunden aus, die das passende Zubehör schon bestellt haben.
 
 [doc-example]
-Eine Kundin bestellt jeden Monat Kaffeebohnen. Ein halbes Jahr nach dem Kauf ihrer Espressomaschine braucht sie vielleicht einen neuen Wasserfilter. Solange die Kundin regelmäßig Bohnen kauft, gibt es kaum eine Kaufpause, die eine Rückgewinnung auslösen würde. Mit einem eigenen Flow kannst du gezielt Käufer dieser Maschine anschreiben, denen der passende Filter noch fehlt. Auch wer gestern Bohnen bestellt hat, kommt dafür infrage.
+Ein halbes Jahr nach dem Kauf ihrer Espressomaschine braucht eine Kundin vielleicht einen neuen Wasserfilter. Eine Rückgewinnung erreicht sie nicht, weil sie jeden Monat Bohnen bestellt. Ein eigener Flow findet Maschinenkäufer, denen der Filter noch fehlt.
 [/doc-example]
 
-## Zielgruppe auswählen
+<span id="zielgruppe-auswaehlen"></span><span id="e-mail-vorbereiten"></span>
 
-Öffne [Kontakte → Listen und Segmente](/contacts/lists-segments). Wähle **Neue Zielgruppe** und erstelle für deine Automation eine Liste von Kunden mit Newsletter-Abo.
+[doc-steps]
+[doc-step]
+**Zielgruppe anlegen**
 
-Wähle für die Filtererinnerung die Maschine als gekauftes Produkt. Schließe Käufer aus, die den passenden Filter bereits bestellt haben. Berücksichtige die aktuellen Bestellstatus, die in deinem Shop als Kauf zählen. Der letzte Kauf dieser Maschine soll etwa sechs Monate zurückliegen.
+Lege unter [Kontakte → Listen und Segmente](/contacts/lists-segments) über **Neue Zielgruppe** eine Zielgruppe aus Kunden mit Newsletter-Abo an. Wähle:
 
-Prüfe die Auswahl anhand von zwei Kunden. Wer die Maschine besitzt und kürzlich Bohnen bestellt hat, sollte weiterhin in der Liste stehen. Wer den Filter schon mit einem der ausgewählten Bestellstatus gekauft hat, sollte fehlen.
+- die Maschine als gekauftes Produkt, letzter Kauf vor etwa sechs Monaten
+- Käufer des passenden Filters als ausgeschlossen
+- die Bestellstatus, die in deinem Shop als Kauf zählen
+[/doc-step]
+[doc-step]
+**Zwei Kunden prüfen**
 
-## E-Mail vorbereiten
+Wer die Maschine besitzt und kürzlich Bohnen bestellt hat, sollte erscheinen. Wer den Filter schon gekauft hat, nicht.
+[/doc-step]
+[doc-step]
+**E-Mail schreiben**
 
-Öffne **Kampagnen → Automatisierung → Eigene Flows → Neue Automation** und wähle deine gespeicherte Zielgruppe. Siehst du bei der Zielgruppe **Mit MAIA einrichten**, kannst du auch dort beginnen. Der Assistent führt dich zum Entwurf. Nenne im Betreff das Anliegen des Käufers, etwa „Welcher Wasserfilter passt zu deiner Espressomaschine?“ Verlinke direkt zum passenden Filter.
+Öffne **Kampagnen → Automatisierung → Eigene Flows → Neue Automation** und wähle die Zielgruppe. Bietet die Zielgruppe **Mit MAIA einrichten** an, kannst du dort einen Entwurf beginnen. Nenne im Betreff das Anliegen des Käufers, etwa „Welcher Wasserfilter passt zu deiner Espressomaschine?“, und verlinke direkt den Filter.
+[/doc-step]
+[doc-step]
+**Vor dem Einschalten prüfen**
 
-Prüfe vor der Aktivierung Empfänger, Text und Zeitpunkt. Erhalten dieselben Käufer schon eine E-Mail zur Pflege dieser Maschine? Dann kannst du den Filter dort verlinken. So bekommt der Kunde beide Informationen in einer Nachricht.
+Prüfe Empfänger, Text und Zeitpunkt. Bekommen dieselben Käufer schon eine Pflege-E-Mail, verlinke den Filter dort. So reicht eine E-Mail für beides.
+[/doc-step]
+[/doc-steps]
 
 ## 30 Tage vor der Feier
 
@@ -49,7 +64,11 @@ Deine Confiserie fertigt Pralinen für Geburtstagsfeiern auf Bestellung. Einen M
 Eine Gärtnerei bietet bei der Anmeldung das Thema „Balkongemüse“ an. Neue Kunden, die es auswählen, erhalten einen Pflanzkalender und die E-Mail-Adresse des Teams für Fragen zur Aussaat.
 [/doc-example]
 
-Erstelle eine Liste von Kunden mit Newsletter-Abo. Filtere nach dem gewählten Thema und begrenze das Kontoalter auf die ersten Tage nach der Registrierung. Wähle die Liste für einen eigenen Flow mit einer E-Mail. Prüfe die Auswahl mit zwei Kunden, die sich am selben Tag registriert und unterschiedliche Themen abonniert haben. Nur das Konto mit dem Thema „Balkongemüse“ sollte erscheinen. Begrüßt dein Willkommens-Flow bereits alle neuen Kunden, verschicke den Pflanzkalender als Folgemail.
+1. Erstelle eine Liste von Kunden mit Newsletter-Abo, gefiltert nach dem Thema und begrenzt auf Konten aus den ersten Tagen nach der Registrierung.
+2. Wähle die Liste für einen eigenen Flow mit einer E-Mail.
+3. Prüfe mit zwei neuen Konten mit unterschiedlichen Themen. Nur das Konto mit „Balkongemüse“ sollte erscheinen.
+
+Begrüßt dein Willkommens-Flow bereits alle neuen Kunden, verschicke den Pflanzkalender als Folgemail.
 
 ## Pflege nach dem Versand
 
@@ -59,7 +78,9 @@ Kombiniere das gekaufte Produkt mit dem Bestellstatus, wenn du eine Anleitung zu
 Dein Shop verkauft gusseiserne Pfannen. Die Versandbestätigung kündigt das Paket an. In einer eigenen E-Mail erklärst du, wie Käufer die Pfanne vor dem ersten Kochen einbrennen.
 [/doc-example]
 
-Wähle Kunden mit Newsletter-Abo, das Pfannenmodell und den Bestellstatus für versendete Ware. Plane vor dem Versand der Anleitung Zeit für die Lieferung ein. Prüfe die Zielgruppe mit drei Testbestellungen. Eine versendete Pfanne gehört dazu. Eine noch offene Pfannenbestellung und eine versendete Bestellung mit nur einem Pfannenwender sollten fehlen.
+1. Wähle Kunden mit Newsletter-Abo, das Pfannenmodell und deinen Status für versendete Ware.
+2. Plane vor dem Versand der Anleitung Zeit für die Lieferung ein.
+3. Prüfe mit drei Testbestellungen: eine versendete Pfanne, eine noch offene Pfannenbestellung und eine versendete Bestellung mit nur einem Pfannenwender. Nur die erste sollte erscheinen.
 
 ## Beispiele zum Ausprobieren
 
@@ -75,3 +96,5 @@ Für Nachbestellungen und Ersatzteile zählt, was jemand gekauft hat. Für eine 
 [/doc-grid]
 
 Sollen alle die E-Mail am selben Tag erhalten, etwa zur ersten Röstung eines Saisonkaffees, [plane einen Newsletter](/tutorials-und-rezepte/newsletter-planen).
+
+Übe das in der Academy: [Nach dem Kauf passende E-Mails verschicken](https://academy.mailbeez.com/de/courses/automate-after-a-purchase).

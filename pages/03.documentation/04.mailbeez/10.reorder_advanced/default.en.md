@@ -40,7 +40,7 @@ module:
     cert: 'true'
     price: '99 EUR'
     title_en: 'Reorder Advanced'
-    teaser_en: 'Say thanks to your customers, and send them a reorder coupon towards their next purchase'
+    teaser_en: 'Say thanks to your customers, and send them a reorder coupon toward their next purchase'
     title_de: 'Gutschein für die nächste Bestellung'
     teaser_de: 'Bedanken Sie sich beim Kunden für den Einkauf mit einem Gutschein für die nächste Bestellung'
     author: MailBeez.com
@@ -50,11 +50,9 @@ metadata:
     author: admin
 ---
 
-MailBeez sends reorder reminders based on the customer’s latest order and its status. Choose a delay that fits how quickly customers use the product.
+MailBeez sends a reorder reminder a set time after the customer’s latest order. You can add a [coupon](/tutorials/creating-template-coupons#personalized-coupons) and choose whether first-time buyers get it too.
 
-You can include a [coupon](/tutorials/creating-template-coupons#personalized-coupons) and decide whether the reminder should also go to first-time buyers.
-
-This ready-made flow checks the customer’s latest order and its status. To remind only buyers of one particular bag size, use a [product-based Custom Flow](/tutorials-and-recipes/post-purchase-emails#coffee-refills).
+To remind only buyers of one product, such as one bag size, use a [product-based Custom Flow](/tutorials-and-recipes/post-purchase-emails#coffee-refills).
 
 [doc-example]
 If you sell dog food, you probably have a feel for how long a bag lasts. Say customers usually order a four-kilo bag once a month. MailBeez can remind them 25 days after dispatch, while there’s still time for the next bag to arrive.
@@ -71,14 +69,24 @@ Open **Campaigns → Automations → MailBeez Flows → Remind customers to reor
 [doc-step]
 **Time the reminder**
 
-Choose your shipped status under **Order Status Trigger** and enter 25 in **Wait after the order status changes**. Set **Maximum age of the status change** higher than the wait. If the customer has placed a newer order, the older one no longer qualifies as their latest order.
+- **Order Status Trigger**<br>
+  Your shipped status.
+- **Wait after the order status changes**<br>
+  For example 25 days.
+- **Maximum age of the status change**<br>
+  Longer than the wait.
+
+A newer order replaces the older one as the customer’s latest order.
 [/doc-step]
 [doc-step]
 **Choose who gets the offer**
 
-Use **Order Status to Count** to specify which orders count towards **Number of Orders Before Sending a Reorder Coupon**.
-
-For example, choose completed orders and set the minimum to two if the coupon is a thank-you for repeat buyers. The **Reorder reminder limit per customer** counts every tracked reminder, including reminders without a coupon.
+- **Order Status to Count**<br>
+  Which orders count toward the minimum.
+- **Number of Orders Before Sending a Reorder Coupon**<br>
+  For example 2, to thank repeat buyers only.
+- **Reorder reminder limit per customer**<br>
+  Counts every reminder, with or without a coupon.
 [/doc-step]
 [doc-step]
 **Check the message against an order**
@@ -87,4 +95,4 @@ Choose the offer under **Coupon Template** and check the code and validity in a 
 [/doc-step]
 [/doc-steps]
 
-For the two-order offer, compare a customer with two completed orders and another with only one. If both latest orders are old enough, the minimum order count explains why only the first qualifies.
+To test the two-order minimum, compare a customer with two completed orders and one with a single order. Only the first should qualify.

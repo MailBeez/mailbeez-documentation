@@ -35,4 +35,10 @@ Ist das Rechnungsnummernmodul in deinem Shop aktiv, kannst du die Rechnungsnumme
 
 Verwende in der Vorlage `$data.order.invoice_number` für die Nummer und `$data.order.invoice_date` für das Datum. Die Rechnung erstellt dein Shop. Das Zusatzmodul liest die Angaben zur Bestellung aus.
 
-Vergleiche eine Testnachricht zu einer bereits abgerechneten Bestellung mit dem Beleg. In der Vorlagenvorschau kann eine Beispielnummer stehen. Fehlt der Bestelldatensatz, kann `n/a` erscheinen. Bei einer Bestellung ohne Rechnung kann das Nummernfeld leer sein. Prüfe den Beleg, bevor du den Käufer darauf verweist.
+Vergleiche eine Testnachricht zu einer bereits abgerechneten Bestellung mit dem Beleg. Prüfe den Beleg, bevor du den Käufer darauf verweist.
+
+| Du siehst | Weil |
+| --- | --- |
+| Eine Beispielnummer | Es ist eine Vorlagenvorschau. |
+| `n/a` | Der Bestelldatensatz fehlt. |
+| Nichts | Die Bestellung ist noch nicht abgerechnet. |

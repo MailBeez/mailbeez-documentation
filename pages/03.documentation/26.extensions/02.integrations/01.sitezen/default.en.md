@@ -15,7 +15,7 @@ taxonomy:
         - "Connect your store to SiteZen"
 ---
 
-Suppose your roastery keeps the live catalogue in one shop and tests new products in another. Before connecting SiteZen, decide which one you want to work with and get the token issued for that shop. A token from the test shop won’t confirm a connection to the live one.
+Suppose your roastery keeps the live catalog in one shop and tests new products in another. Before connecting SiteZen, decide which one you want to work with and get the token issued for that shop. A token from the test shop won’t confirm a connection to the live one.
 
 ## If your account shows the connection settings
 

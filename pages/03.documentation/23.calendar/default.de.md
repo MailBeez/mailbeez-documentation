@@ -19,5 +19,5 @@ Im Kalender siehst du, wann Newsletter und Automatisierungen eingeplant sind. So
 Mit einem Kalenderabo sieht dein Team geplante Aussendungen neben den eigenen Terminen in Google Kalender, Apple Kalender oder Outlook. Ist die Option für Live-Kennzahlen aktiviert, siehst du nach dem Versand im selben Kalendereintrag auch die erfassten Öffnungen sowie die der Aussendung zugeordneten Bestellungen und Umsätze. Die Zahlen erscheinen, sobald die Kalender-App das Abo aktualisiert.
 
 1. Öffne **Kampagnen → Kalender → Abonnieren**. Wähle Newsletter, Automationen oder beides.
-2. Lege unter **Erweiterte Einstellungen** fest, ob dein Team die Versandresultate sehen soll (**Live-Kennzahlen einbeziehen**).
+2. Lege unter **Erweiterte Einstellungen** fest, ob dein Team die Versandergebnisse sehen soll (**Live-Kennzahlen einbeziehen**).
 3. Wähle **Kalender hinzufügen** für deine eigene Kalender-App. Für dein Team kannst du den privaten HTTPS-Link aus den erweiterten Einstellungen kopieren. Jedes Teammitglied kann damit den MailBeez-Kalender in der eigenen App per URL abonnieren.

@@ -54,4 +54,4 @@ Open **System → Extensions → Add-ons → Customer data and content** and sel
 
 For the company name, the template field is `$data.customer.company`. MailBeez reads the company name from the default address on the customer account. A parcel’s delivery address can be different. Use the saved company name only where the message concerns the customer account.
 
-Choose two profiles under [Preview & Test Data](/configbeez/preview-test-data). Preview the template with the café, then with a private customer. Check that the company appears for the café and that a missing name leaves a complete sentence for the private customer.
+Choose two profiles under [Preview & Test Data](/configbeez/preview-test-data). Preview the template with a business customer, such as a café, then with a private customer. Check that the company appears for the café and that a missing name leaves a complete sentence for the private customer.

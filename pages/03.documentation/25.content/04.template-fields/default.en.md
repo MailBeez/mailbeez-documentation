@@ -870,3 +870,5 @@ To display the coupon in the email, you can insert a coupon block in the editor.
 <td data-label="Example">Test shop</td>
 <td data-label="Modules">MailBeez Feedback<br>Update check</td></tr>
 </tbody></table>
+
+Practise this in the Academy: [Make two previews from the same email](https://academy.mailbeez.com/en/courses/write-with-optional-fields/preview-both-versions).

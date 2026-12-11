@@ -8,42 +8,46 @@ taxonomy:
     category: [docs]
 ---
 
-Mit eigenen Flows kannst du den Text einer Warenkorberinnerung auf die ausgewählten Artikel abstimmen.
+Schicke je nach Artikel im Warenkorb eine andere Warenkorberinnerung.
 
-Das Rezept setzt einen selbst gehosteten Shop voraus, in dem die Zielgruppenquelle **Verlassene Warenkörbe** und die Produktregeln für den Warenkorb verfügbar sind. In der gehosteten Version ist diese Quelle derzeit ausgeblendet.
+**Voraussetzung:** ein selbst gehosteter Shop mit der Zielgruppenquelle **Verlassene Warenkörbe**. In der gehosteten Version ist diese Quelle derzeit ausgeblendet. Für eine gemeinsame Erinnerung mit den Artikeln aus dem jeweiligen Warenkorb verwende die [Warenkorberinnerung](/mailbeez/abandoned_cart_advanced).
 
 [doc-example]
-Bei einem Wasserfilter hilft ein Hinweis auf die passenden Maschinenmodelle. Bei Kaffeebohnen ist der Röstgrad interessanter. Für diese beiden Warenkörbe bereitest du unterschiedliche E-Mails vor.
+Bei einem Wasserfilter hilft ein Hinweis auf die passenden Maschinen. Bei Kaffeebohnen ist der Röstgrad interessanter. Jeder Warenkorb bekommt seine eigene E-Mail.
 [/doc-example]
-
-Für einen gemeinsamen Erinnerungstext mit den Artikeln aus dem jeweiligen Warenkorb gibt es die [Warenkorberinnerung](/mailbeez/abandoned_cart_advanced).
 
 ## Zwei Zielgruppen anlegen
 
 [doc-steps]
 [doc-step]
-**Warenkörbe mit dem Wasserfilter auswählen**
+**Warenkörbe mit dem Wasserfilter**
 
-Öffne [Kontakte → Listen und Segmente](/contacts/lists-segments), wähle **Neue Zielgruppe** und dann **Verlassene Warenkörbe**. Gib der Zielgruppe einen Namen wie „Warenkorb mit Wasserfilter“ und speichere sie.
-
-Öffne **Segmentierung konfigurieren** und wähle unter **Produkte - im Warenkorb** den passenden Ersatzfilter aus. Speichere die Regel.
+Öffne [Kontakte → Listen und Segmente](/contacts/lists-segments), wähle **Neue Zielgruppe** und dann **Verlassene Warenkörbe**. Nenne sie „Warenkorb mit Wasserfilter“ und speichere. Öffne **Segmentierung konfigurieren**, wähle unter **Produkte - im Warenkorb** den Filter aus und speichere.
 [/doc-step]
 [doc-step]
-**Warenkörbe mit den Espressobohnen auswählen**
+**Warenkörbe mit Espressobohnen**
 
-Lege eine zweite Zielgruppe mit der Quelle **Verlassene Warenkörbe** an. Wähle unter **Produkte - im Warenkorb** deinen Hausespresso aus. Trage unter **Produkte - darf nicht im Warenkorb sein** den Wasserfilter ein. Wer beides im Warenkorb hat, kommt damit nur für die E-Mail zum Wasserfilter infrage.
+Lege eine zweite Zielgruppe mit **Verlassene Warenkörbe** an. Wähle unter **Produkte - im Warenkorb** deinen Hausespresso und unter **Produkte - darf nicht im Warenkorb sein** den Wasserfilter. Wer beides im Warenkorb hat, bekommt nur die Filter-E-Mail.
 [/doc-step]
 [doc-step]
-**Für jede Zielgruppe eine E-Mail schreiben**
+**Eine E-Mail pro Zielgruppe**
 
-Öffne **Kampagnen → Automatisierung → Eigene Flows → Neue Automation** und wähle die Zielgruppe „Warenkorb mit Wasserfilter“. Erkläre in der E-Mail, wo man die Modellnummer der Maschine findet, und verlinke die Liste der passenden Modelle. Lege eine zweite Automation für die Espresso-Zielgruppe an. Hier passt etwa die Frage „Wie dunkel ist unser Hausespresso geröstet?“ mit einem Link zum Geschmacksprofil.
+Öffne **Kampagnen → Automatisierung → Eigene Flows → Neue Automation** und wähle die Filter-Zielgruppe. Erkläre in der E-Mail, wo man die Modellnummer der Maschine findet, und verlinke die passenden Modelle. Lege eine zweite Automation für die Espresso-Zielgruppe an, etwa mit „Wie dunkel ist unser Hausespresso geröstet?“ und einem Link zum Geschmacksprofil.
 [/doc-step]
 [/doc-steps]
 
-## Die Empfängerauswahl prüfen
+## Prüfen, wer welche E-Mail bekommt
 
-Prüfe die gespeicherten Warenkörbe von Testkonten. Ein Warenkorb nur mit Filter sollte in der ersten Zielgruppe erscheinen, einer nur mit Bohnen in der zweiten. Liegt beides im Warenkorb, sollte das Konto nur in der Zielgruppe für Wasserfilter erscheinen. Enthält der Warenkorb ausschließlich andere Artikel, sollte das Konto in beiden Gruppen fehlen.
+Teste mit gespeicherten Warenkörben von Testkonten.
 
-Prüfe vor der Aktivierung auch, ob die [vorgefertigte Warenkorberinnerung](/mailbeez/abandoned_cart_advanced) dieselben Kunden anschreiben würde.
+| Im Warenkorb | Filter-E-Mail | Espresso-E-Mail |
+| --- | --- | --- |
+| Nur Wasserfilter | Ja | Nein |
+| Nur Bohnen | Nein | Ja |
+| Beides | Ja | Nein |
+| Keins von beiden | Nein | Nein |
 
-Nutzt du modified, teste die Auswahl mit den tatsächlichen Artikelnummern deines Shops. Speichert der Shop eine mehrstellige Produktnummer ohne Zusätze im Warenkorb, kann die aktuelle Produktregel den Artikel übersehen. Fehlt ein erwarteter Warenkorb in der Zielgruppe, lasse den Flow inaktiv, bis du die Auswahl geprüft hast.
+## Gut zu wissen
+
+- Prüfe, ob die [vorgefertigte Warenkorberinnerung](/mailbeez/abandoned_cart_advanced) dieselben Kunden anschreiben würde.
+- In Modified Shop kann die Warenkorbregel einen Artikel übersehen, dessen Produktnummer eine reine mehrstellige Zahl ist. Teste mit deinen echten Artikeln. Fehlt ein erwarteter Warenkorb, lass den Flow inaktiv.

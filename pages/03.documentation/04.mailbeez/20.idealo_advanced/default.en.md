@@ -59,10 +59,15 @@ Open **Campaigns → Automations → MailBeez Flows → Ask for reviews on ideal
 [doc-step]
 **Choose the retailer and the data in the link**
 
-Enter your **Idealo Dealer ID**. With **Pre-fill Data** enabled, MailBeez adds the order number and order email address to the idealo link. With it off, the link still selects the retailer. Use a test order when checking which details are passed.
+- **Idealo Dealer ID**<br>
+  Your idealo retailer ID.
+- **Pre-fill Data**<br>
+  Adds the order number and email address to the idealo link. Without it, the link still selects your shop.
+
+Check which details are passed with a test order.
 [/doc-step]
 [doc-step]
-**Give the buyer time to receive the filter**
+**Give the buyer time to receive the order**
 
 Choose your shipped status under **Target Order Status**. For an invitation a week after dispatch, set **Wait after the order status changes** to seven days. Keep **Maximum age of the status change** above seven so a later run can still pick up eligible orders.
 [/doc-step]

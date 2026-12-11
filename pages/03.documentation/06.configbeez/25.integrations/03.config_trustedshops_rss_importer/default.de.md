@@ -69,7 +69,12 @@ Trage die Kennung deines Shops unter **Trusted-Shops-ID** ein. Speichere und wä
 [doc-step]
 **Die Aktualisierung einstellen**
 
-Die **Cache-Dauer für Bewertungen (Minuten)** legt fest, wie lange MailBeez die bereits geladenen Bewertungen verwendet. Nach Ablauf der Frist ruft MailBeez den Feed bei der nächsten Anfrage erneut ab. Wie viele Bewertungen erscheinen, hängt auch vom Feed und von der Anzeige ab. **Maximal importierte Bewertungen** ist eine ältere Einstellung. Die tatsächlich angezeigte Anzahl kann abweichen.
+- **Cache-Dauer für Bewertungen (Minuten)**<br>
+  Wie lange MailBeez geladene Bewertungen weiterverwendet. Danach ruft die nächste Anfrage den Feed neu ab.
+- **Maximal importierte Bewertungen**<br>
+  Eine ältere Einstellung. Die angezeigte Anzahl kann abweichen.
+
+Wie viele Bewertungen erscheinen, hängt auch vom Feed und von der Anzeige ab.
 [/doc-step]
 
 [/doc-steps]

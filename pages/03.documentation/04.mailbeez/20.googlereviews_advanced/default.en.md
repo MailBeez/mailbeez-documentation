@@ -69,7 +69,12 @@ Copy the review link for the correct Google Business Profile into **Your Google 
 [doc-step]
 **Schedule the invitation**
 
-Under **Set Order Status**, choose the status your shop uses for completed deliveries. With **Wait after the order status changes** set to three, a Friday status change makes the invitation eligible on Monday. The next scheduled run determines when it goes out. Set **Maximum age of the status change** above the wait.
+- **Set Order Status**<br>
+  Your status for completed deliveries.
+- **Wait after the order status changes**<br>
+  For example 3: a Friday status change makes the invitation due on Monday, at the next scheduled run.
+- **Maximum age of the status change**<br>
+  Longer than the wait.
 [/doc-step]
 [doc-step]
 **Allow for repeat orders**

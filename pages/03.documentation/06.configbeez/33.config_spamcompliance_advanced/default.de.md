@@ -46,3 +46,5 @@ Ein Kunde möchte seinen Newsletter behalten, aber keine Bewertungsanfragen mehr
 Melde eine Testadresse von einem einzelnen Modul ab und prüfe, welche anderen Nachrichten sie noch erhalten kann.
 
 Teste mit der tatsächlichen Einladungsnachricht. Am Text neben dem Abmeldelink erkennt der Empfänger, ob er eine Art von Nachricht oder alle E-Mails abbestellt.
+
+Übe das in der Academy: [Wovon hat sich die Kundin abgemeldet?](https://academy.mailbeez.com/de/courses/understand-unsubscribe-scope).

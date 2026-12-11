@@ -20,6 +20,16 @@ For a list of settings, put each exact app label in bold on its own line. Start 
   Enter the number of days the recipient can use their code after the email is sent.
 ```
 
+Keep each guide simple and uncluttered:
+
+1. Open with one or two sentences that say what the page helps the reader do.
+2. Give each step one action. Move side remarks out of the steps.
+3. Use at most one `[doc-example]` per section. Turn several examples or test cases into a table.
+4. Put caveats, edge cases and legal notes in a short **Good to know** / **Gut zu wissen** list near the end, or link to the guide that covers them.
+5. Put prerequisites in a **You need:** / **Voraussetzung:** line before the steps.
+6. Use bold only for app labels. Keep paragraphs to three sentences or fewer.
+7. Keep every fact when you shorten a guide. When English and German differ on purpose, keep each language’s own content. Keep anchor spans that other guides link to.
+
 ## Update hosted platform compatibility
 
 Settings under **System → Configuration** apply to every supported shop system. Helios uses that sidebar branch to omit per-guide platform tables and to show hosted settings as managed by MailBeez Services in the Compatibility resource. Extensions with `/configbeez` URLs follow their own module compatibility data.

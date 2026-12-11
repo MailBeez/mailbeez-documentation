@@ -36,31 +36,39 @@ metadata:
 #  last_modified: true
 ---
 
-In [Schritt 2](/quickstart/step-2-choose-your-mailbeez) hast du die Willkommensemail für neue Kunden eingerichtet. Schalte jetzt die Simulation ein und lege anschließend im Shop ein Testkonto an. So kannst du beim nächsten automatischen Lauf prüfen, ob MailBeez dein Konto für die Begrüßung auswählt.
+Lege im Shop ein Testkonto an und prüfe, ob der nächste automatische Lauf es erfasst. Im Simulationsmodus erreicht die Willkommensemail keine echten Kunden.
 
 ## Den ersten Lauf prüfen
 
 [doc-steps]
 [doc-step]
-**Den automatischen Lauf vorbereiten**
+**Simulation einschalten**
 
-Wähle oben rechts **Simulation**. Erlaube unter [Simulationsmodus](/configbeez/config_simulation) geplante Simulationen. Möchtest du die fertige Begrüßung lesen, aktiviere die Simulationskopien und trage dein Testpostfach ein.
+Wähle oben rechts **Simulation**. Erlaube unter [Simulationsmodus](/configbeez/config_simulation) geplante Simulationen. Möchtest du die E-Mail selbst lesen, aktiviere die Simulationskopien und trage dein Testpostfach ein.
 [/doc-step]
 [doc-step]
-**Ein Kundenkonto registrieren**
+**Ein Testkonto registrieren**
 
-Öffne deinen Shop so, wie ihn ein neuer Kunde besucht. Registriere dich mit einer eigenen E-Mail-Adresse, für die es noch kein Kundenkonto gibt. Notiere die Adresse und die Uhrzeit. Für die Willkommensemail genügt die Registrierung.
+Öffne deinen Shop und registriere dich mit einer eigenen E-Mail-Adresse, für die es noch kein Kundenkonto gibt. Notiere die Uhrzeit.
 [/doc-step]
 [doc-step]
-**Den geplanten Lauf abwarten**
+**Den nächsten Lauf abwarten**
 
-Mit einer **Wartezeit nach der Registrierung** von 0 Tagen kommt das Konto beim nächsten automatischen Lauf im Versandfenster des Flows infrage. Hast du eine längere Wartezeit eingestellt, prüfe den ersten Lauf nach Ablauf dieser Frist.
+Mit einer **Wartezeit nach der Registrierung** von 0 Tagen aus [Schritt 2](/quickstart/step-2-choose-your-mailbeez) kommt das Konto beim nächsten automatischen Lauf im Versandfenster des Flows infrage.
 [/doc-step]
 [doc-step]
-**Das Testkonto im Ergebnis finden**
+**Das Konto im Ergebnis finden**
 
-Öffne nach dem Lauf das Simulationsergebnis für **Willkommensemail**. Steht die Adresse des Testkontos unter den ausgewählten Empfängern, hat MailBeez die Registrierung erfasst. Wenn du Kopien aktiviert hast, öffne die Begrüßung im Simulationspostfach und prüfe Anrede und Text. Eine separate Kontobestätigung deines Shops kann schon bei der Registrierung eintreffen.
+Öffne das Simulationsergebnis für **Willkommensemail**. Deine Testadresse sollte unter den ausgewählten Empfängern stehen. Wenn du Kopien aktiviert hast, lies die E-Mail in deinem Testpostfach.
 [/doc-step]
 [/doc-steps]
 
-Fehlt die Adresse, prüfe zuerst, ob seit der Registrierung ein automatischer Lauf stattgefunden hat. Bei einem selbst gehosteten Shop kannst du unter [Automatische Verarbeitung](/configbeez/automatische-verarbeitung) nachsehen, was den Lauf auslöst. Hat der Lauf stattgefunden, vergleiche den Zeitpunkt der Registrierung mit der Wartezeit und dem **Höchstalter des Kundenkontos** in der [Willkommensemail](/mailbeez/create_account).
+## Wenn die Adresse fehlt
+
+1. Prüfe, ob seit der Registrierung ein automatischer Lauf stattgefunden hat. Bei einem selbst gehosteten Shop erklärt [Automatische Verarbeitung](/configbeez/automatische-verarbeitung), was einen Lauf auslöst.
+2. Vergleiche die Uhrzeit der Registrierung mit der Wartezeit und dem **Höchstalter des Kundenkontos** in der [Willkommensemail](/mailbeez/create_account).
+
+## Gut zu wissen
+
+- Dein Shop schickt bei der Registrierung vielleicht eine eigene Kontobestätigung. Diese E-Mail kommt nicht von MailBeez.
+- Hast du eine längere Wartezeit eingestellt, prüfe den ersten Lauf nach Ablauf dieser Frist.

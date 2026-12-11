@@ -50,7 +50,7 @@ metadata:
 #  last_modified: true
 ---
 
-Use the information stored in the customer account to personalise the salutation. Provide a neutral greeting for contacts whose account lacks the relevant detail.
+Use the information stored in the customer account to personalize the salutation. Provide a neutral greeting for contacts whose account lacks the relevant detail.
 
 ## Give the greeting a neutral fallback
 

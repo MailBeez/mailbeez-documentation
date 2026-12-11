@@ -56,7 +56,7 @@ Open **System → Extensions → Add-ons → Consent and blocking** and select *
 [doc-step]
 **Name the choice**
 
-Choose **Edit types**. Give the consent a name that matches the wording on your form and enter its translations. Creating the type makes it available to your forms. The shopper records their choice through the connected signup or consent process.
+Choose **Edit types**. Give the consent a name that matches the wording on your form and enter its translations. Creating the type makes it available to your forms. A shopper’s choice is only recorded through the connected signup or consent process.
 [/doc-step]
 
 [doc-step]

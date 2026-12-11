@@ -21,6 +21,12 @@ MailBeez verschickt fällige E-Mails beim nächsten Versandlauf. Wenn du MailBee
 
 ## Shopbesuche als Auslöser nutzen
 
-Öffne **System → Erweiterungen** und wähle unter **Versand und Zeitplanung** die Erweiterung **Versand bei Besuch**. Lege unter **Konfigurieren** den **Mindestabstand bei Shopbesuchen (Stunden)** fest. Nach Ablauf dieser Zeit kann der nächste Shopbesuch einen Lauf starten. Bleiben die Besuche aus, wartet die Verarbeitung bis zum nächsten Besuch. [Versand bei Besuch einrichten](/configbeez/config_cron_simple)
+1. Öffne **System → Erweiterungen** und wähle unter **Versand und Zeitplanung** die Erweiterung **Versand bei Besuch**.
+2. Lege unter **Konfigurieren** den **Mindestabstand bei Shopbesuchen (Stunden)** fest.
+3. Nach Ablauf dieser Zeit startet der nächste Shopbesuch einen Lauf. Ohne Besuche wartet die Verarbeitung.
+
+Siehe [Versand bei Besuch einrichten](/configbeez/config_cron_simple).
 
 Wochentage und Uhrzeiten für einzelne Flows legst du unter [Versandzeiten je Modul festlegen](/configbeez/config_cron_advanced) fest.
+
+Übe das in der Academy: [Versandzeiten für ein Modul festlegen](https://academy.mailbeez.com/de/courses/schedule-a-module).

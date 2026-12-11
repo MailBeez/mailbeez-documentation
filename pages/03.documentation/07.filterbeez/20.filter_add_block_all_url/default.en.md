@@ -49,7 +49,7 @@ An unsubscribe link in the footer lets recipients opt out of multiple MailBeez c
 
 Open **System → Extensions → Add-ons → Consent and blocking** and select **Add an unsubscribe link for all emails**.
 
-If the sender has excluded a module in the email-blocking settings, the global unsubscribe does not cover it. Check those exclusions before promising which messages will stop.
+If a module is excluded in the blocking settings, the global unsubscribe doesn’t cover it. Check those exclusions before promising which messages will stop.
 
 This helper supplies the recipient’s global opt-out link to the email template. Use the link generated for that message. Copying a link from someone else’s email would carry their recipient details into your test.
 

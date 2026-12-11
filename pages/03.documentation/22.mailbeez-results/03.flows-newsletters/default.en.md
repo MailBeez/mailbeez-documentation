@@ -8,8 +8,23 @@ taxonomy:
     category: [docs]
 ---
 
-Under **Reports → MailBeez → Flows & newsletters**, you can review individual mailings and the orders attributed to them. Compare campaigns with similar purposes over the same period.
+Flows & newsletters shows the results of each automation and newsletter, so you can compare them.
 
-1. Choose **Flows** for automated sequences or **Newsletters** for individual mailings.
-2. Select a period that includes the activity you want to compare. Check how many messages were sent before comparing clicks or attributed revenue. A daily flow has more opportunities to send than a one-off newsletter.
-3. Once you have identified a campaign, open [Automations](/mailbeez) or [Newsletter](/mailbeez/newsletter) to review its audience, timing and content.
+1. Open **Reports → MailBeez → Flows & newsletters**.
+2. Choose **Flows** or **Newsletters**, and a period.
+3. Choose how to rank the list:
+   - **Revenue**: highest [attributed revenue](/mailbeez-results#attribution) first.
+   - **Revenue / Email**: attributed revenue divided by emails sent, lowest first. This shows what sends a lot but rarely leads to an order.
+4. To see every entry, select **Full leaderboard**. You can search and sort it.
+5. To change a campaign, open it in [Automations](/mailbeez) or [Newsletter](/mailbeez/newsletter).
+
+[doc-example]
+Your winback flow sent 2,000 emails and earned €1,200: €0.60 per email. Your birthday flow sent 150 and earned €450: €3.00 per email. Winback leads under **Revenue**, but under **Revenue / Email** it shows up as earning less per email.
+[/doc-example]
+
+Practice this in the Academy: [Which flow fits these two orders?](https://academy.mailbeez.com/en/courses/choose-your-next-automation/brief-a-flow).
+
+## Good to know
+
+- One order can count for several flows, so the rows add up to more than the [total](/mailbeez-results/overview).
+- A daily flow has more chances to collect orders than a one-off newsletter. Compare campaigns with a similar purpose and volume.

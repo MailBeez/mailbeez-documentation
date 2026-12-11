@@ -19,7 +19,7 @@ taxonomy:
 
 <span id="personalisierte-gutscheine"></span>Die Gutschein-Engine von MailBeez V5 erstellt aus einer Gutscheinvorlage für jeden Empfänger einen eigenen Code. In der Vorlage legst du fest, welchen Rabatt der Code gewährt, wie lange er gilt und unter welchen Bedingungen er eingelöst werden kann. Dein Shop braucht dafür ein unterstütztes Gutscheinsystem.
 
-Nenne das Ablaufdatum in der E-Mail, damit der Kunde weiß, bis wann er seinen Code einlösen kann. Kurz vor Ablauf kann MailBeez ihn per E-Mail daran erinnern. Welche Einlösegrenzen du festlegen kannst, etwa eine Einlösung pro Code, hängt vom Gutscheinsystem deines Shops ab. [Gutscheinablauf-Erinnerung](/mailbeez/coupon_expire)
+Nenne das Ablaufdatum in der E-Mail, damit der Kunde weiß, bis wann er seinen Code einlösen kann. Mit der [Gutscheinablauf-Erinnerung](/mailbeez/coupon_expire) erinnert MailBeez ihn kurz vor Ablauf per E-Mail daran. Welche Einlösegrenzen du festlegen kannst, etwa eine Einlösung pro Code, hängt vom Gutscheinsystem deines Shops ab.
 
 ## Gutscheinvorlage in einer E-Mail verwenden
 
@@ -30,3 +30,5 @@ Nenne das Ablaufdatum in der E-Mail, damit der Kunde weiß, bis wann er seinen C
 ## Einlösungen nachvollziehen
 
 Unter **Inhalte → Gutscheine → Generierte** findest du die ausgestellten Codes. Suche nach dem Code aus der E-Mail, um die Daten des einzelnen Gutscheins zu prüfen. Wenn dein Shopsystem Einlösungen erfasst, kannst du nachvollziehen, ob der persönliche Code verwendet wurde.
+
+Übe das in der Academy: [Ein Angebot für mehrere Kampagnen vorbereiten](https://academy.mailbeez.com/de/courses/prepare-shop-email/coupon-template).

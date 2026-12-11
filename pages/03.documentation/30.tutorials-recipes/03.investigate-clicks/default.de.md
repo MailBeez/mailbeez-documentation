@@ -8,32 +8,42 @@ taxonomy:
     category: [docs]
 ---
 
-Vergleiche bei zwei Newslettern zuerst Versandmenge, erfasste Öffnungen und Klicks. So erkennst du, an welcher Stelle sich die Zahlen verändert haben.
+Dein Newsletter hat weniger Klicks bekommen. Vergleiche Versendungen, Öffnungen und Klicks beider Ausgaben, um zu sehen, wo sich die Zahlen verändert haben.
 
 [doc-example]
-Dein letzter Newsletter hatte 60 Klicks, der aktuelle 30. Hat MailBeez bei der neuen Ausgabe auch nur halb so viele Öffnungen erfasst, kann der Anteil der Klicks an den Öffnungen gleich geblieben sein.
+Dein letzter Newsletter hatte 60 Klicks, der aktuelle 30. Haben sich auch die Öffnungen halbiert, ist der Anteil der Leser mit Klick gleich geblieben.
 [/doc-example]
 
 [doc-steps]
 [doc-step]
-**Zwei passende Aussendungen auswählen**
+**Beide Newsletter finden**
 
-Öffne [Auswertung → MailBeez → Flows & Newsletter](/mailbeez-results/flows-newsletters) und wähle **Newsletter**. Öffne beide Newsletter über ihren Namen.
-
-Fehlt eine Ausgabe in der kurzen Liste, wähle **Vollständige Rangliste**. Notiere für jede Ausgabe den Versandtag, die Versandmenge, die erfassten Öffnungen und die Klicks. Vergleiche ähnliche Zielgruppen und lasse nach beiden Aussendungen etwa gleich viel Zeit verstreichen. Eine erst vor einer Stunde versandte E-Mail konnte bisher nur wenige Klicks sammeln.
+Öffne [Auswertung → MailBeez → Flows & Newsletter](/mailbeez-results/flows-newsletters) und wähle **Newsletter**. Fehlt eine Ausgabe, öffne die **Vollständige Rangliste**. Notiere für beide Versendungen, Öffnungen und Klicks.
 [/doc-step]
 [doc-step]
-**Die Klickrate nachrechnen**
+**Die Klickrate berechnen**
 
-Öffne [Auswertung → MailBeez → E-Mail-Performance](/mailbeez-results/email-performance). Im **Beez-O-Graph** bezieht sich die Klickrate auf die erfassten Öffnungen. Der Graph zeigt den gewählten Zeitraum. Liefen darin mehrere Kampagnen, ziehe für den Vergleich die Zahlen der einzelnen Aussendungen heran.
+Teile für jede Ausgabe die Klicks durch die Öffnungen.
 
-Angenommen, die frühere Ausgabe hatte 600 erfasste Öffnungen und 60 Klicks. Das sind 10 %. Bei der neuen Ausgabe ergeben 300 Öffnungen und 30 Klicks ebenfalls 10 %. Beide Ausgaben haben hier dieselbe Klickrate. Bei der neueren Ausgabe hat MailBeez halb so viele Öffnungen und halb so viele Klicks erfasst. Prüfe anhand der Versandmenge, ob auch die Zielgruppe kleiner war.
+| | Öffnungen | Klicks | Klickrate | Bedeutung |
+| --- | --- | --- | --- | --- |
+| Fall A, ältere Ausgabe | 600 | 60 | 10 % | |
+| Fall A, neuere Ausgabe | 300 | 30 | 10 % | Weniger Empfänger haben geöffnet. Prüfe, ob weniger verschickt wurde. |
+| Fall B, neuere Ausgabe | 600 | 30 | 5 % | Geöffnet, aber seltener geklickt. Prüfe den Inhalt. |
 [/doc-step]
 [doc-step]
-**Den nächsten Schritt wählen**
+**Die E-Mail prüfen**
 
-Hatten dagegen beide Ausgaben jeweils 600 erfasste Öffnungen, ergeben 30 Klicks nur 5 %. Öffne die neuere E-Mail auf dem Handy und probiere den wichtigsten Link aus. Ist das Angebot gut zu finden? Wohin führt der Link? Landest du bei der falschen Kollektion, weißt du, was du für die nächste Ausgabe ändern kannst.
+Ist die Klickrate gesunken, öffne die neuere E-Mail auf dem Handy und probiere den Hauptlink aus. Prüfe das Angebot, seine Position in der E-Mail und das Linkziel.
 [/doc-step]
 [/doc-steps]
 
-Deine nächste Ausgabe kannst du mit dem Tutorial [Newsletter planen](/tutorials-und-rezepte/newsletter-planen) vorbereiten.
+Übe das in der Academy: [Eine konkrete Prüfung auswählen](https://academy.mailbeez.com/de/courses/compare-newsletter-results/choose-one-check).
+
+## Gut zu wissen
+
+- Gib beiden Ausgaben gleich viel Zeit, Klicks zu sammeln. Ein Newsletter von vor einer Stunde hatte kaum eine Chance.
+- Vergleiche Newsletter mit ähnlichen Zielgruppen.
+- Die [E-Mail-Performance](/mailbeez-results/email-performance) umfasst alle Kampagnen eines Zeitraums. Für zwei einzelne Newsletter verwende ihre eigenen Zahlen.
+
+Deine nächste Ausgabe bereitest du mit dem Tutorial [Newsletter planen](/tutorials-und-rezepte/newsletter-planen) vor.

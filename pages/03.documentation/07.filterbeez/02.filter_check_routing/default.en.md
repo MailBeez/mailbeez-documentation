@@ -54,6 +54,13 @@ Open **System → Extensions → Add-ons → Filters** and select **Split invita
 
 If an active filter already contains invalid saved rules, it blocks sending until they are corrected. Check the rules first if unrelated flows stop after a change.
 
-Choose **Edit rules**. Use the order number when each purchase should have a stable destination. Use the customer number when repeat orders from the same customer should stay with the same service. Rules apply to the invitation modules you name. Each module still checks its own order status and delay.
+Choose **Edit rules** and decide what keeps the assignment:
+
+| Keep it per | Result |
+| --- | --- |
+| Order number | Each purchase has a fixed destination. |
+| Customer number | Repeat orders from one customer stay with the same service. |
+
+Rules apply only to the invitation modules you name. Each module still checks its own order status and delay.
 
 For a complete rule pair that sends about two thirds of eligible orders to Google, see [Split invitations between two review services](/cookbook/optimized-review-invite-flow#split-review-invitations).

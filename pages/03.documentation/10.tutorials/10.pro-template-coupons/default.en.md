@@ -19,7 +19,7 @@ taxonomy:
 
 <span id="personalized-coupons"></span>The MailBeez V5 coupon engine uses a coupon template to generate a unique code for each recipient. The template sets the discount, how long the code is valid and the rules for redeeming it. Your shop needs a supported coupon system.
 
-A clear expiry date gives customers a reason to use the offer before it ends. MailBeez can remind customers when their coupons are about to expire. Available redemption limits, such as one use per code, depend on your shop’s coupon system. [Coupon expiry reminder](/mailbeez/coupon_expire)
+A clear expiry date gives customers a reason to use the offer in time. With the [Coupon expiry reminder](/mailbeez/coupon_expire), MailBeez reminds them shortly before the coupon expires. Which redemption limits you can set, such as one use per code, depends on your shop’s coupon system.
 
 ## Use a coupon template in an email
 
@@ -30,3 +30,5 @@ A clear expiry date gives customers a reason to use the offer before it ends. Ma
 ## Track redemptions
 
 Open **Content → Coupons → Generated** to find issued codes. Look up the code from the email to check the details of that coupon. If your shop records redemptions, you can see whether the recipient’s code was used.
+
+Practice this in the Academy: [Prepare an offer you can reuse](https://academy.mailbeez.com/en/courses/prepare-shop-email/coupon-template).

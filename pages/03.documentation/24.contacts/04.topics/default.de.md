@@ -21,3 +21,5 @@ An deinem Stand auf der Fahrradmesse möchten einige Besucher mehr über die aus
 3. Erstelle unter [Listen und Segmente](/contacts/lists-segments) eine Zielgruppe. Wähle die passende Kontaktquelle und filtere nach dem Thema „Fahrradmesse“. Wenn du diese Zielgruppe für den Newsletter auswählst, erreichst du nur die Messekontakte aus dieser Quelle.
 
 Öffentliche Themen können Besucher im Anmeldeformular selbst auswählen. Für eine Kennzeichnung, die nur dein Team sehen soll, verwende **Interne Segmente**.
+
+Übe das in der Academy: [Themen so benennen wie im Anmeldeformular](https://academy.mailbeez.com/de/courses/import-contacts-into-a-topic/choose-topic).

@@ -89,17 +89,19 @@ Halte Käufer über ihre Bestellung auf dem Laufenden oder erinnere sie an eine 
 
 ### Einführung
 
+Begrüße Kunden, wenn sie ein Konto eröffnen.
+
 [doc-grid columns="2"]
 [doc-link-card href="/de/mailbeez/create_account" title="Willkommensemail" description="Stelle neuen Kunden nach der Registrierung deinen Shop und dein Team vor." new-tab="false" /]
 [/doc-grid]
 
 ### Kundenbindung
 
-Kurz nach dem Kauf ist dein Shop den Kunden noch gut in Erinnerung. Das ist ein guter Zeitpunkt, sie zu einem weiteren Einkauf einzuladen. Mit der Rückgewinnung sprichst du Kunden nach einer längeren Bestellpause an.
+Erinnere Kunden rechtzeitig an die nächste Bestellung oder lade sie nach einer längeren Pause wieder ein.
 
 [doc-grid columns="2"]
 [doc-link-card href="/de/mailbeez/winback_advanced" title="Kunden zurückgewinnen" description="Lade Kunden per E-Mail wieder in deinen Shop ein, wenn ihre letzte Bestellung länger zurückliegt." new-tab="false" /]
-[doc-link-card href="/de/mailbeez/reorder_advanced" title="Nachbestellung" description="Lade Kunden kurz nach dem Kauf per E-Mail zu einer weiteren Bestellung ein, auf Wunsch mit einem persönlichen Gutschein." new-tab="false" /]
+[doc-link-card href="/de/mailbeez/reorder_advanced" title="Nachbestellung" description="Erinnere Kunden rechtzeitig an die nächste Bestellung, auf Wunsch mit einem persönlichen Gutschein." new-tab="false" /]
 [/doc-grid]
 
 ### Bewertungen & Feedback

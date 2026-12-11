@@ -64,7 +64,7 @@ If a coupon is valid for a month, consider how long its owner may need the brows
 [doc-step]
 **Check the link before enabling cleanup**
 
-Open a newly archived test email in the browser and check the guide and its images. With **Delete expired archive entries automatically** enabled, cleanup removes entries that have reached the retention period. Zero days makes an entry eligible at the next cleanup. Once removed, its browser link can no longer show the email.
+Open a newly archived test email in the browser and check the text and images. With **Delete expired archive entries automatically** enabled, cleanup removes entries that have reached the retention period. Zero days makes an entry eligible at the next cleanup. Once removed, its browser link can no longer show the email.
 [/doc-step]
 
 [/doc-steps]

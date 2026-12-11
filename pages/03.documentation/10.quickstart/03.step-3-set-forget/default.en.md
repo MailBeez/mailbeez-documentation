@@ -36,31 +36,39 @@ metadata:
 #  last_modified: true
 ---
 
-In [step 2](/quickstart/step-2-choose-your-mailbeez), you set up the welcome email for new customers. Now register a test account in your shop. On the next automatic run, MailBeez should select the new account and prepare the welcome email in simulation mode.
+Register a test account in your shop and check that the next automatic run picks it up. Simulation mode keeps the welcome email away from real customers.
 
 ## Check the first run
 
 [doc-steps]
 [doc-step]
-**Prepare the automatic run**
+**Turn on simulation**
 
-Choose **Simulation** in the upper right. Allow scheduled simulations in [Simulation Mode settings](/configbeez/config_simulation). To read the finished welcome email, enable simulation copies and enter your test inbox.
+Choose **Simulation** in the upper right. In [Simulation Mode](/configbeez/config_simulation), allow scheduled simulations. To get a copy of the email, enable simulation copies and enter your test inbox.
 [/doc-step]
 [doc-step]
-**Register a customer account**
+**Register a test account**
 
-Visit your storefront as a new customer would. Register with an email address you control that has no existing shop account. Note the address and registration time. Registration alone triggers the welcome flow.
+Open your storefront and register with an email address you control that has no account yet. Note the time.
 [/doc-step]
 [doc-step]
-**Wait for the scheduled run**
+**Wait for the next run**
 
-With the registration delay set to 0 days, the account qualifies on the next automatic run within the flow’s sending window. If you chose a longer delay, check the first run after that delay has passed.
+With the delay from [step 2](/quickstart/step-2-choose-your-mailbeez) set to 0 days, the account qualifies on the next automatic run within the flow’s sending window.
 [/doc-step]
 [doc-step]
-**Find the test account in the results**
+**Find the account in the results**
 
-After the run, open the simulation results for **Welcome email**. Finding the test account’s address among the selected recipients confirms that MailBeez picked up the registration. If you enabled copies, open the welcome email in the simulation inbox and check the greeting and text. Your shop may send its own account confirmation as soon as you register.
+Open the simulation results for **Welcome email**. Your test address should be among the selected recipients. If you enabled copies, read the email in your test inbox.
 [/doc-step]
 [/doc-steps]
 
-If the address is missing, first check whether an automatic run took place after registration. For a self-hosted shop, [Automatic processing](/configbeez/automatic-processing) explains what starts the run. If it ran, compare the registration time with the delay and maximum account age in the [welcome flow](/mailbeez/create_account).
+## If the address is missing
+
+1. Check that an automatic run took place after you registered. For a self-hosted shop, [Automatic processing](/configbeez/automatic-processing) explains what starts a run.
+2. Compare the registration time with the delay and the maximum account age in the [welcome flow](/mailbeez/create_account).
+
+## Good to know
+
+- Your shop may send its own account confirmation when you register. That email doesn’t come from MailBeez.
+- If you chose a longer delay, check the first run after the delay has passed.

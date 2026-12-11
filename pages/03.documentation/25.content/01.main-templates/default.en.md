@@ -11,7 +11,7 @@ taxonomy:
 Under **Content → Main Templates**, you manage the header and footer shared by campaign emails. Edits apply to every email that uses the same main template.
 
 [doc-example]
-You replace the logo used by birthday greetings and newsletters. Preview both emails. A wide logo can look right above a short greeting yet push the first products too far down in the newsletter.
+You replace the logo used by birthday greetings and newsletters. Preview both emails. A wide logo can look right above a short greeting but push the first products too far down in the newsletter.
 [/doc-example]
 
 1. Open **Content → Main Templates → Main Designs**. Choose the design your campaign uses and select **Preview**.
@@ -23,3 +23,5 @@ You replace the logo used by birthday greetings and newsletters. Preview both em
 [doc-grid columns="2"]
 [doc-link-card href="/tutorials/setting-up-main-template" title="Edit a main template" new-tab="false" /]
 [/doc-grid]
+
+Practice this in the Academy: [Make your shop recognizable](https://academy.mailbeez.com/en/courses/prepare-shop-email/shared-design).

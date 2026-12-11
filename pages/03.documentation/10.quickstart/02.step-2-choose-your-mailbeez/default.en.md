@@ -36,7 +36,7 @@ metadata:
 #  last_modified: true
 ---
 
-The ready-made [Welcome email](/mailbeez/create_account) flow introduces your shop to each new customer. In the next step, you’ll try your greeting with a test account.
+The ready-made [Welcome email](/mailbeez/create_account) flow introduces your shop to each new customer. Set it up here, then test it in the next step.
 
 [doc-steps]
 [doc-step]
@@ -47,20 +47,20 @@ Open **Campaigns → Automations → MailBeez Flows**. Click **Add Automation** 
 [doc-step]
 **Set the delay**
 
-Open [doc-options-icon /] **Options → Configure**. For this test, set the wait after registration to 0 days. MailBeez can then select your new account on the next scheduled run within the flow’s sending window.
+Open [doc-options-icon /] **Options → Configure**. For this test, set the wait after registration to 0 days.
 [/doc-step]
 [doc-step]
 **Write your greeting**
 
-Open the welcome email in the email editor. Write a subject line that customers will recognise as coming from your shop. Introduce your team and tell customers how to get in touch.
+Open the welcome email in the email editor. Write a subject line that customers will recognize as yours. Introduce your team and say how to get in touch.
 [/doc-step]
 [doc-step]
 **Check the test email**
 
-Send yourself a test email. As you read it, can you tell who the greeting is from and where to ask a question? If you included a contact link, try it.
+Send yourself a test email. Is it clear who it’s from and where to ask a question? If you added a contact link, try it.
 [/doc-step]
 [/doc-steps]
 
-Your greeting is ready to [try in simulation mode](/quickstart/step-3-set-forget).
+Next: [try your greeting in simulation mode](/quickstart/step-3-set-forget).
 
-For another first flow, try [Win back inactive customers](/mailbeez/winback_advanced). There you choose when to reach out based on how long it’s been since the customer’s last order shipped.
+Prefer a different first flow? Try [Win back inactive customers](/mailbeez/winback_advanced).

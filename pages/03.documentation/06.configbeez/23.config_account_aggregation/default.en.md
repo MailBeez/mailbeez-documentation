@@ -57,7 +57,7 @@ Choose **Check tables** to see whether the add-on recognizes the tables in your 
 [/doc-step]
 
 [doc-step]
-**Decide what the buyer should be able to do afterwards**
+**Decide what the buyer should be able to do afterward**
 
 Check the customer group and login settings, especially when only guest records match. **Accounts per batch** limits the work in one run. Turning simulation off allows subsequent runs to change real customer records.
 [/doc-step]

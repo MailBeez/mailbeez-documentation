@@ -62,7 +62,12 @@ Enter your shop’s identifier under **Trusted Shops ID**. Save and choose **Tes
 [doc-step]
 **Set a useful refresh interval**
 
-**Review cache duration (minutes)** controls how long MailBeez reuses a download. The next request after expiry fetches the feed again. The number shown also depends on the feed and the display settings. **Maximum imported reviews** is a legacy setting and does not guarantee a particular count.
+- **Review cache duration (minutes)**<br>
+  How long MailBeez reuses a download. The next request after that fetches the feed again.
+- **Maximum imported reviews**<br>
+  A legacy setting. It doesn’t guarantee a particular count.
+
+The number of reviews shown also depends on the feed and the display settings.
 [/doc-step]
 
 [/doc-steps]

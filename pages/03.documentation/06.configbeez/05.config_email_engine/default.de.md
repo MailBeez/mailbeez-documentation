@@ -42,16 +42,24 @@ metadata:
 #  last_modified: true
 ---
 
-Unter **System → Konfiguration → Versandmethode** legst du fest, wie MailBeez deine E-Mails verschickt. Wähle **Shop** für die Mailfunktion deines Shops, **SMTP** für deinen eigenen Versanddienst oder **MailBeez.Email**, wenn du Zustellmeldungen in MailBeez sehen möchtest. Der [Vergleich der drei Versandmethoden](/grundlagen/e-mail-zustellung#methodenvergleich) zeigt dir, wo du den Versand bei jeder Methode nachverfolgen kannst.
+Unter **System → Konfiguration → Versandmethode** legst du fest, wie MailBeez deine E-Mails verschickt. Der [Vergleich der drei Versandmethoden](/grundlagen/e-mail-zustellung#methodenvergleich) zeigt, wo du den Versand bei jeder Methode nachverfolgen kannst.
 
-- **Gambio-Archiv.** Bei der Versandmethode **Shop** speichert Gambio jede MailBeez-Nachricht in der Tabelle `emails`.
-  Mit **SMTP** oder **MailBeez.Email** kannst du [das Archiv umgehen](/grundlagen/e-mail-zustellung#wie-gambio-e-mails-beim-v).
-- **Ein-Klick-Abmeldung.** Wähle **SMTP** oder **MailBeez.Email**, damit Postfächer wie Gmail eine Abmeldeschaltfläche anzeigen können.
-  [So prüfst du die Abmelde-Kopfzeilen in einem Newsletter](/grundlagen/e-mail-zustellung#abmeldung-direkt-im-postf).
+| Methode | Versand über | Ein-Klick-Abmeldung | Gambio-Archiv |
+| --- | --- | --- | --- |
+| **Shop** | Die Mailfunktion deines Shops | Nein | Gambio speichert jede E-Mail in der Tabelle `emails` |
+| **SMTP** | Deinen eigenen Versanddienst | Ja | [Wird umgangen](/grundlagen/e-mail-zustellung#wie-gambio-e-mails-beim-v) |
+| **MailBeez.Email** | MailBeez, mit Zustellmeldungen in MailBeez | Ja | [Wird umgangen](/grundlagen/e-mail-zustellung#wie-gambio-e-mails-beim-v) |
 
-Speichere für **SMTP** oder **MailBeez.Email** die Verbindungsdaten deines Anbieters. Wähle danach **Verbindung prüfen**. Bei **MailBeez.Email** findest du unter **Domain-Prüfung** die DNS-Vorgaben für dein Konto.
+Mit der Ein-Klick-Abmeldung können Postfächer wie Gmail eine Abmeldeschaltfläche anzeigen. [So prüfst du die Abmelde-Kopfzeilen in einem Newsletter](/grundlagen/e-mail-zustellung#abmeldung-direkt-im-postf).
 
-Wähle für einen Test mit einer der drei Methoden **Test-E-Mail senden…** und schicke die Nachricht an ein eigenes Postfach. Prüfe den sichtbaren Absender und antworte einmal, um zu sehen, wo Kundenantworten ankommen. Du kannst an [dieser Testnachricht auch SPF, DKIM und DMARC prüfen](/grundlagen/e-mail-zustellung#testnachricht).
+## Verbinden und testen
+
+1. Speichere für **SMTP** oder **MailBeez.Email** die Verbindungsdaten deines Anbieters und wähle **Verbindung prüfen**.
+2. Bei **MailBeez.Email** findest du unter **Domain-Prüfung** die DNS-Vorgaben für dein Konto.
+3. Wähle bei jeder Methode **Test-E-Mail senden…** und schicke die Nachricht an ein eigenes Postfach.
+4. Prüfe den sichtbaren Absender. Antworte einmal, um zu sehen, wo Kundenantworten ankommen.
+
+Du kannst an [dieser Testnachricht auch SPF, DKIM und DMARC prüfen](/grundlagen/e-mail-zustellung#testnachricht).
 
 <span id="diese-einstellungen-sind-"></span>
 
